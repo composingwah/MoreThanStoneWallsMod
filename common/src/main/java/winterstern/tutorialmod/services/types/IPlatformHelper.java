@@ -1,4 +1,4 @@
-package winterstern.tutorialmod.platform.services;
+package winterstern.tutorialmod.services.types;
 
 public interface IPlatformHelper {
 

@@ -2,7 +2,7 @@ package winterstern.tutorialmod;
 
 import net.fabricmc.api.ModInitializer;
 
-public class TutorialMod implements ModInitializer {
+public class TutorialModFabric implements ModInitializer {
     
     @Override
     public void onInitialize() {

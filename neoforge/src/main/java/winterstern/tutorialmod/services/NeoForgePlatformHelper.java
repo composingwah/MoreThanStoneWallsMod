@@ -1,6 +1,6 @@
-package winterstern.tutorialmod.platform;
+package winterstern.tutorialmod.services;
 
-import winterstern.tutorialmod.platform.services.IPlatformHelper;
+import winterstern.tutorialmod.services.types.IPlatformHelper;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.loading.FMLLoader;
 
