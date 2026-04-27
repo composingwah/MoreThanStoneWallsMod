@@ -7,6 +7,7 @@ import winterstern.tutorialmod.services.util.RegistryHandle;
 
 public final class ModItems {
     private ModItems() {
+        throw new UnsupportedOperationException("This class is a registry class");
     }
 
     public static void load() {

@@ -1,5 +1,6 @@
 package winterstern.tutorialmod;
 
+import winterstern.tutorialmod.init.ModBlocks;
 import winterstern.tutorialmod.init.ModItems;
 import winterstern.tutorialmod.services.Services;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -29,6 +30,7 @@ public class CommonClass {
             Constants.LOG.info("Hello to tutorialmod");
         }
 
+        ModBlocks.load();
         ModItems.load();
     }
 }
