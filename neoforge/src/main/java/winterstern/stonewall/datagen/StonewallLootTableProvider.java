@@ -34,6 +34,8 @@ public class StonewallLootTableProvider extends LootTableProvider {
         @Override
         protected void generate() {
             dropSelf(ModBlocks.EXAMPLE_BLOCK.block().get());
+            dropSelf(ModBlocks.EXAMPLE_SLAB.block().get());
+            dropSelf(ModBlocks.EXAMPLE_WALL.block().get());
         }
 
         @Override

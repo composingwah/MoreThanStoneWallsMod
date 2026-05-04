@@ -17,8 +17,16 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
     @Override
     protected void addTags(HolderLookup.Provider provider) {
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
-                .add(ModBlocks.EXAMPLE_BLOCK.block().get());
+                .add(ModBlocks.EXAMPLE_BLOCK.block().get())
+                .add(ModBlocks.EXAMPLE_SLAB.block().get())
+                .add(ModBlocks.EXAMPLE_WALL.block().get());
         tag(BlockTags.NEEDS_IRON_TOOL)
-                .add(ModBlocks.EXAMPLE_BLOCK.block().get());
+                .add(ModBlocks.EXAMPLE_BLOCK.block().get())
+                .add(ModBlocks.EXAMPLE_SLAB.block().get())
+                .add(ModBlocks.EXAMPLE_WALL.block().get());
+        tag(BlockTags.SLABS)
+                .add(ModBlocks.EXAMPLE_SLAB.block().get());
+        tag(BlockTags.WALLS)
+                .add(ModBlocks.EXAMPLE_WALL.block().get());
     }
 }

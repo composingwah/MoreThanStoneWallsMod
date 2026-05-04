@@ -1,5 +1,7 @@
 {
   "values": [
-    "stonewall:example_block"
+    "stonewall:example_block",
+    "stonewall:example_slab",
+    "stonewall:example_wall"
   ]
 }

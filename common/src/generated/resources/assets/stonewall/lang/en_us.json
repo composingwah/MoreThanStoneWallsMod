@@ -1,6 +1,10 @@
 {
   "block.stonewall.example_block": "Example Block",
+  "block.stonewall.example_slab": "Example Slab",
+  "block.stonewall.example_wall": "Example Wall",
   "item.stonewall.example_block": "Example Block",
   "item.stonewall.example_item": "Example item",
-  "item.stonewall.example_item2": "Example item 2"
+  "item.stonewall.example_item2": "Example item 2",
+  "item.stonewall.example_slab": "Example Slab",
+  "item.stonewall.example_wall": "Example Wall"
 }

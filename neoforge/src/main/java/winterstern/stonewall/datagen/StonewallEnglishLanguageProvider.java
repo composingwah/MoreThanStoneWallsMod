@@ -15,10 +15,14 @@ public class StonewallEnglishLanguageProvider extends LanguageProvider {
 
     @Override
     protected void addTranslations() {
-        add(ModItems.EXAMPLE_ITEM.get(), "Example item");
-        add(ModItems.EXAMPLE_ITEM2.get(), "Example item 2");
+        add(ModItems.EXAMPLE_ITEM.get(), "Example items");
+        add(ModItems.EXAMPLE_ITEM2.get(), "Example items 2");
         add(ModBlocks.EXAMPLE_BLOCK.block().get(), "Example Block");
         add(ModBlocks.EXAMPLE_BLOCK.item().get(), "Example Block");
+        add(ModBlocks.EXAMPLE_SLAB.block().get(), "Example Slab");
+        add(ModBlocks.EXAMPLE_SLAB.item().get(),"Example Slab");
+        add(ModBlocks.EXAMPLE_WALL.block().get(), "Example Wall");
+        add(ModBlocks.EXAMPLE_WALL.item().get(), "Example Wall");
     }
 
     private void

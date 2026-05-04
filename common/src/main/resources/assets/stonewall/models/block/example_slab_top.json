@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "minecraft:block/oak_planks",
+    "side": "stonewall:block/example_block",
+    "top": "stonewall:block/example_block"
+  }
+}
