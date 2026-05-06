@@ -1,4 +1,4 @@
-package winterstern.stonewall.init;
+package winterstern.stonewall.init.registry;
 
 import net.minecraft.world.item.Item;
 import winterstern.stonewall.services.Services;

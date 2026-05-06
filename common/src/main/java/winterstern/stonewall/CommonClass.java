@@ -1,7 +1,8 @@
 package winterstern.stonewall;
 
-import winterstern.stonewall.init.ModBlocks;
-import winterstern.stonewall.init.ModItems;
+import winterstern.stonewall.init.registry.ModBlocks;
+import winterstern.stonewall.init.registry.ModItems;
+import winterstern.stonewall.init.registry.ModTabs;
 import winterstern.stonewall.services.Services;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.Items;
@@ -32,5 +33,6 @@ public class CommonClass {
 
         ModBlocks.load();
         ModItems.load();
+        ModTabs.load();
     }
 }

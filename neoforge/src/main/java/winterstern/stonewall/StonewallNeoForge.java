@@ -18,6 +18,7 @@ public class StonewallNeoForge {
         Constants.LOG.info("Hello NeoForge world!");
         CommonClass.init();
         eventBus.addListener(StonewallDatagen::onGatherClientData);
+        eventBus.addListener(StonewallDatagen::onGatherServerData);
         NeoForgeRegistryHelper.register(eventBus);
 
     }

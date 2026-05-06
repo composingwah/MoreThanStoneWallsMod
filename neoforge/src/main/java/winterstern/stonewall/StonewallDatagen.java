@@ -11,10 +11,12 @@ public final class StonewallDatagen {
     }
 
     public static void onGatherClientData(GatherDataEvent.Client event) {
-        event.createProvider(StonewallModelProvider::new);
         event.createProvider(StonewallEnglishLanguageProvider::new);
-        event.createProvider(StonewallBlockTagProvider::new);
+        event.createProvider(StonewallModelProvider::new);
         event.createProvider(StonewallLootTableProvider::new);
+        event.createProvider(StonewallBlockTagProvider::new);
+    }
 
+    public static void onGatherServerData(GatherDataEvent.Server event) {
     }
 }

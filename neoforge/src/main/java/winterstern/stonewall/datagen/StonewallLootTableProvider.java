@@ -7,7 +7,8 @@ import net.minecraft.data.loot.LootTableProvider;
 import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
-import winterstern.stonewall.init.ModBlocks;
+import org.jspecify.annotations.NonNull;
+import winterstern.stonewall.init.registry.ModBlocks;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
 
 import java.util.List;
@@ -34,12 +35,16 @@ public class StonewallLootTableProvider extends LootTableProvider {
         @Override
         protected void generate() {
             dropSelf(ModBlocks.EXAMPLE_BLOCK.block().get());
+            dropSelf(ModBlocks.EXAMPLE_FENCE.block().get());
+            dropSelf(ModBlocks.EXAMPLE_FENCE_GATE.block().get());
             dropSelf(ModBlocks.EXAMPLE_SLAB.block().get());
+            dropSelf(ModBlocks.EXAMPLE_STAIR.block().get());
             dropSelf(ModBlocks.EXAMPLE_WALL.block().get());
+
         }
 
         @Override
-        protected Iterable<Block> getKnownBlocks() {
+        protected @NonNull Iterable<Block> getKnownBlocks() {
             return NeoForgeRegistryHelper.BLOCKS.getEntries()
                     .stream()
                     .map(entry ->(Block) entry.value())
