@@ -1,0 +1,10 @@
+{
+  "values": [
+    "stonewall:example_block",
+    "stonewall:example_fence",
+    "stonewall:example_fence_gate",
+    "stonewall:example_slab",
+    "stonewall:example_stairs",
+    "stonewall:example_wall"
+  ]
+}

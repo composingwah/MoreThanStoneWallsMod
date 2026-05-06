@@ -1,0 +1,16 @@
+{
+  "block.stonewall.example_block": "Example Block",
+  "item.stonewall.example_block": "Example Block",
+  "item.stonewall.example_item": "Example Item",
+  "item.stonewall.example_item2": "Example Item 2",
+  "block.stonewall.example_fence": "Example Fence",
+  "item.stonewall.example_fence": "Example Fence",
+  "block.stonewall.example_fence_gate": "Example Fence Gate",
+  "item.stonewall.example_fence_gate": "Example Fence Gate",
+  "block.stonewall.example_slab": "Example Slab",
+  "item.stonewall.example_slab": "Example Slab",
+  "block.stonewall.example_stairs": "Example Stairs",
+  "item.stonewall.example_stairs": "Example Stairs",
+  "block.stonewall.example_wall": "Example Wall",
+  "item.stonewall.example_wall": "Example Wall"
+}
