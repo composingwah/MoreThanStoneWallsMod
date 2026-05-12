@@ -8,9 +8,8 @@ import winterstern.stonewall.services.Services;
 import winterstern.stonewall.services.util.RegistryHandle;
 
 import java.util.Objects;
-import java.util.function.BiConsumer;
 
-public class ModTabs {
+public final class ModTabs {
     private ModTabs() {
         throw new UnsupportedOperationException("This class is a registry class");
     }
@@ -19,7 +18,7 @@ public class ModTabs {
     public static final RegistryHandle<CreativeModeTab> EXAMPLE_TAB =
             Services.REGISTRY.registerCreativeTab("example_tab", () -> new ItemStack(ModItems.EXAMPLE_ITEM.get()),
                     output -> BuiltInRegistries.ITEM.stream()
-                            .filter(item -> Objects.equals(BuiltInRegistries.ITEM.getKey(item).getNamespace(), Constants.MOD_ID))
+                            .filter(entry -> Objects.equals(BuiltInRegistries.ITEM.getKey(entry).getNamespace(), Constants.MOD_ID))
                             .forEachOrdered(output::accept));
 
     public static void load() {

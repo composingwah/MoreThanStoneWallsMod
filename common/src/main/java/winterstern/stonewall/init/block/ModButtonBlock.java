@@ -1,0 +1,14 @@
+package winterstern.stonewall.init.block;
+
+import net.minecraft.world.level.block.ButtonBlock;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
+
+public class ModButtonBlock extends ButtonBlock {
+    public ModButtonBlock(BlockSetType type, int ticksToStayPressed, Properties properties) {
+        super(type, ticksToStayPressed, properties);
+    }
+    public ModButtonBlock(Properties properties) {
+        super(BlockSetType.STONE, 8, properties);
+
+    }
+}

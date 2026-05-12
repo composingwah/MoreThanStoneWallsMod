@@ -35,10 +35,17 @@ public class StonewallLootTableProvider extends LootTableProvider {
         @Override
         protected void generate() {
             dropSelf(ModBlocks.EXAMPLE_BLOCK.block().get());
+            dropSelf(ModBlocks.EXAMPLE_BUTTON.block().get());
+            dropSelf(ModBlocks.EXAMPLE_CHAIN.block().get());
+            add(ModBlocks.EXAMPLE_DOOR.block().get(), this::createDoorTable);
             dropSelf(ModBlocks.EXAMPLE_FENCE.block().get());
             dropSelf(ModBlocks.EXAMPLE_FENCE_GATE.block().get());
-            dropSelf(ModBlocks.EXAMPLE_SLAB.block().get());
-            dropSelf(ModBlocks.EXAMPLE_STAIR.block().get());
+            dropSelf(ModBlocks.EXAMPLE_LADDER.block().get());
+            dropSelf(ModBlocks.EXAMPLE_PILLAR_BLOCK.block().get());
+            dropSelf(ModBlocks.EXAMPlE_PRESSURE_PLATE.block().get());
+            add(ModBlocks.EXAMPLE_SLAB.block().get(), this::createSlabItemTable);
+            dropSelf(ModBlocks.EXAMPLE_STAIRS.block().get());
+            dropSelf(ModBlocks.EXAMPLE_TRAPDOOR.block().get());
             dropSelf(ModBlocks.EXAMPLE_WALL.block().get());
 
         }
