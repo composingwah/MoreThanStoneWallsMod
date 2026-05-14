@@ -21,7 +21,7 @@ public class StonewallModelProvider extends ModelProvider{
         itemModels.generateFlatItem(ModItems.EXAMPLE_ITEM.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.EXAMPLE_ITEM2.get(), ModelTemplates.FLAT_ITEM);
 
-                blockModels.createTrivialCube(ModBlocks.EXAMPLE_PILLAR_BLOCK.block().get());
+        blockModels.createTrivialCube(ModBlocks.EXAMPLE_PILLAR_BLOCK.block().get());
         blockModels.createTrivialCube(ModBlocks.EXAMPLE_CHAIN.block().get());
         blockModels.createTrivialCube(ModBlocks.EXAMPLE_LADDER.block().get());
 

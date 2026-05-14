@@ -1,1 +1,0 @@
-example fence gates get destroyed by water when open

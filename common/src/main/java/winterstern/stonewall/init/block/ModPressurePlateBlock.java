@@ -5,9 +5,9 @@ import net.minecraft.world.level.block.state.properties.BlockSetType;
 
 public class ModPressurePlateBlock extends PressurePlateBlock {
     public ModPressurePlateBlock(BlockSetType type, Properties properties) {
-        super(type, properties);
+        super(type, properties.noCollision());
     }
     public ModPressurePlateBlock(Properties properties) {
-        super(BlockSetType.BAMBOO, properties);
+        super(BlockSetType.STONE, properties.noCollision());
     }
 }

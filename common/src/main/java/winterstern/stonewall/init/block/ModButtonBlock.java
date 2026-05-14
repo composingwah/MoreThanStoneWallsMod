@@ -8,7 +8,7 @@ public class ModButtonBlock extends ButtonBlock {
         super(type, ticksToStayPressed, properties);
     }
     public ModButtonBlock(Properties properties) {
-        super(BlockSetType.STONE, 8, properties);
+        super(BlockSetType.STONE, 20, properties);
 
     }
 }

@@ -10,9 +10,9 @@ public class ModFenceGateBlock extends FenceGateBlock {
         super(WoodType.BAMBOO, block.block().get().properties());
     }
     public ModFenceGateBlock(Block block) {
-        super(WoodType.BAMBOO, block.properties());
+        super(WoodType.BAMBOO, block.properties().forceSolidOn());
     }
     public ModFenceGateBlock( Properties properties) {
-        super(WoodType.BAMBOO, properties);
+        super(WoodType.BAMBOO, properties.forceSolidOn());
     }
 }
