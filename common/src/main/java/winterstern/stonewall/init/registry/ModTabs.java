@@ -15,8 +15,8 @@ public final class ModTabs {
     }
 
 
-    public static final RegistryHandle<CreativeModeTab> EXAMPLE_TAB =
-            Services.REGISTRY.registerCreativeTab("example_tab", () -> new ItemStack(ModItems.EXAMPLE_ITEM.get()),
+    public static final RegistryHandle<CreativeModeTab> STONEWALL_TAB =
+            Services.REGISTRY.registerCreativeTab("stonewall_tab", () -> new ItemStack(ModItems.MALACHITE.get()),
                     output -> BuiltInRegistries.ITEM.stream()
                             .filter(entry -> Objects.equals(BuiltInRegistries.ITEM.getKey(entry).getNamespace(), Constants.MOD_ID))
                             .forEachOrdered(output::accept));

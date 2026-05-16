@@ -16,37 +16,34 @@ public class StonewallEnglishLanguageProvider extends LanguageProvider {
 
     @Override
     protected void addTranslations() {
-        add(ModItems.EXAMPLE_ITEM.get(), "Example Item");
-        add(ModItems.EXAMPLE_ITEM2.get(), "Example Item 2");
+        add(ModItems.MALACHITE.get(), "Malachite");
 
-        add(ModBlocks.EXAMPLE_BLOCK.block().get(), "Example Block");
-        add(ModBlocks.EXAMPLE_BLOCK.item().get(), "Example Block");
-        add(ModBlocks.EXAMPLE_BUTTON.block().get(), "Example Button");
-        add(ModBlocks.EXAMPLE_BUTTON.item().get(), "Example Button");
-        add(ModBlocks.EXAMPLE_CHAIN.block().get(), "Example Chain");
-        add(ModBlocks.EXAMPLE_CHAIN.item().get(), "Example Chain");
-        add(ModBlocks.EXAMPLE_DOOR.block().get(), "Example Door");
-        add(ModBlocks.EXAMPLE_DOOR.item().get(), "Example Door");
-        add(ModBlocks.EXAMPLE_FENCE.block().get(), "Example Fence");
-        add(ModBlocks.EXAMPLE_FENCE.item().get(), "Example Fence");
-        add(ModBlocks.EXAMPLE_FENCE_GATE.block().get(), "Example Fence Gate");
-        add(ModBlocks.EXAMPLE_FENCE_GATE.item().get(), "Example Fence Gate");
-        add(ModBlocks.EXAMPLE_LADDER.block().get(), "Example Ladder");
-        add(ModBlocks.EXAMPLE_LADDER.item().get(), "Example Ladder");
-        add(ModBlocks.EXAMPLE_PILLAR_BLOCK.block().get(), "Example Pillar");
-        add(ModBlocks.EXAMPLE_PILLAR_BLOCK.item().get(), "Example Pillar");
-        add(ModBlocks.EXAMPlE_PRESSURE_PLATE.block().get(), "Example Pressure Plate");
-        add(ModBlocks.EXAMPlE_PRESSURE_PLATE.item().get(), "Example Pressure Plate");
-        add(ModBlocks.EXAMPLE_SLAB.block().get(), "Example Slab");
-        add(ModBlocks.EXAMPLE_SLAB.item().get(), "Example Slab");
-        add(ModBlocks.EXAMPLE_STAIRS.block().get(), "Example Stairs");
-        add(ModBlocks.EXAMPLE_STAIRS.item().get(), "Example Stairs");
-        add(ModBlocks.EXAMPLE_TRAPDOOR.block().get(), "Example Trapdoor");
-        add(ModBlocks.EXAMPLE_TRAPDOOR.item().get(), "Example Trapdoor");
-        add(ModBlocks.EXAMPLE_WALL.block().get(), "Example Wall");
-        add(ModBlocks.EXAMPLE_WALL.item().get(), "Example Wall");
+        add(ModBlocks.MALACHITE_ORE.block().get(), "Malachite Ore");
+        add(ModBlocks.MALACHITE_ORE.item().get(), "Malachite Ore");
+        add(ModBlocks.MALACHITE_DEEPSLATE_ORE.block().get(), "Malachite Deepslate Ore");
+        add(ModBlocks.MALACHITE_DEEPSLATE_ORE.item().get(), "Malachite Deepslate Ore");
+        add(ModBlocks.MALACHITE_BLOCK.block().get(), "Malachite Block");
+        add(ModBlocks.MALACHITE_BLOCK.item().get(), "Malachite Block");
+        add(ModBlocks.MALACHITE_BUTTON.block().get(), "Malachite Button");
+        add(ModBlocks.MALACHITE_BUTTON.item().get(), "Malachite Button");
+        add(ModBlocks.MALACHITE_DOOR.block().get(), "Malachite Door");
+        add(ModBlocks.MALACHITE_DOOR.item().get(), "Malachite Door");
+        add(ModBlocks.MALACHITE_FENCE.block().get(), "Malachite Fence");
+        add(ModBlocks.MALACHITE_FENCE.item().get(), "Malachite Fence");
+        add(ModBlocks.MALACHITE_FENCE_GATE.block().get(), "Malachite Fence Gate");
+        add(ModBlocks.MALACHITE_FENCE_GATE.item().get(), "Malachite Fence Gate");
+        add(ModBlocks.MALACHITE_PRESSURE_PLATE.block().get(), "Malachite Pressure Plate");
+        add(ModBlocks.MALACHITE_PRESSURE_PLATE.item().get(), "Malachite Pressure Plate");
+        add(ModBlocks.MALACHITE_SLAB.block().get(), "Malachite Slab");
+        add(ModBlocks.MALACHITE_SLAB.item().get(), "Malachite Slab");
+        add(ModBlocks.MAlACHITE_STAIRS.block().get(), "Malachite Stairs");
+        add(ModBlocks.MAlACHITE_STAIRS.item().get(), "Malachite Stairs");
+        add(ModBlocks.MALACHITE_TRAPDOOR.block().get(), "Malachite Trapdoor");
+        add(ModBlocks.MALACHITE_TRAPDOOR.item().get(), "Malachite Trapdoor");
+        add(ModBlocks.MALACHITE_WALL.block().get(), "Malachite Wall");
+        add(ModBlocks.MALACHITE_WALL.item().get(), "Malachite Wall");
 
-        add(ModTabs.EXAMPLE_TAB.get().getDisplayName(), "Example Tab");
+        add(ModTabs.STONEWALL_TAB.get().getDisplayName(), "Stonewall");
     }
 
     private void add (Component component, String value) {

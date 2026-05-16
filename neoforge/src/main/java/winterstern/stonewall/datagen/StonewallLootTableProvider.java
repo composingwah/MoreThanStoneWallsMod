@@ -9,6 +9,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.init.registry.ModBlocks;
+import winterstern.stonewall.init.registry.ModItems;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
 
 import java.util.List;
@@ -34,19 +35,19 @@ public class StonewallLootTableProvider extends LootTableProvider {
 
         @Override
         protected void generate() {
-            dropSelf(ModBlocks.EXAMPLE_BLOCK.block().get());
-            dropSelf(ModBlocks.EXAMPLE_BUTTON.block().get());
-            dropSelf(ModBlocks.EXAMPLE_CHAIN.block().get());
-            add(ModBlocks.EXAMPLE_DOOR.block().get(), this::createDoorTable);
-            dropSelf(ModBlocks.EXAMPLE_FENCE.block().get());
-            dropSelf(ModBlocks.EXAMPLE_FENCE_GATE.block().get());
-            dropSelf(ModBlocks.EXAMPLE_LADDER.block().get());
-            dropSelf(ModBlocks.EXAMPLE_PILLAR_BLOCK.block().get());
-            dropSelf(ModBlocks.EXAMPlE_PRESSURE_PLATE.block().get());
-            add(ModBlocks.EXAMPLE_SLAB.block().get(), this::createSlabItemTable);
-            dropSelf(ModBlocks.EXAMPLE_STAIRS.block().get());
-            dropSelf(ModBlocks.EXAMPLE_TRAPDOOR.block().get());
-            dropSelf(ModBlocks.EXAMPLE_WALL.block().get());
+
+            add(ModBlocks.MALACHITE_ORE.block().get(), block ->  createOreDrop(block, ModItems.MALACHITE.get()));
+            add(ModBlocks.MALACHITE_DEEPSLATE_ORE.block().get(), block ->  createOreDrop(block, ModItems.MALACHITE.get()));
+            dropSelf(ModBlocks.MALACHITE_BLOCK.block().get());
+            dropSelf(ModBlocks.MALACHITE_BUTTON.block().get());
+            add(ModBlocks.MALACHITE_DOOR.block().get(), this::createDoorTable);
+            dropSelf(ModBlocks.MALACHITE_FENCE.block().get());
+            dropSelf(ModBlocks.MALACHITE_FENCE_GATE.block().get());
+            dropSelf(ModBlocks.MALACHITE_PRESSURE_PLATE.block().get());
+            add(ModBlocks.MALACHITE_SLAB.block().get(), this::createSlabItemTable);
+            dropSelf(ModBlocks.MAlACHITE_STAIRS.block().get());
+            dropSelf(ModBlocks.MALACHITE_TRAPDOOR.block().get());
+            dropSelf(ModBlocks.MALACHITE_WALL.block().get());
 
         }
 

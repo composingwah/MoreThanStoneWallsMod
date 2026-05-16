@@ -1,17 +1,16 @@
 {
   "values": [
-    "stonewall:example_block",
-    "stonewall:example_button",
-    "stonewall:example_chain",
-    "stonewall:example_door",
-    "stonewall:example_fence",
-    "stonewall:example_fence_gate",
-    "stonewall:example_ladder",
-    "stonewall:example_pillar",
-    "stonewall:example_pressure_plate",
-    "stonewall:example_slab",
-    "stonewall:example_stairs",
-    "stonewall:example_trapdoor",
-    "stonewall:example_wall"
+    "stonewall:malachite_ore",
+    "stonewall:malachite_deepslate_ore",
+    "stonewall:malachite_block",
+    "stonewall:malachite_button",
+    "stonewall:malachite_door",
+    "stonewall:malachite_fence",
+    "stonewall:malachite_fence_gate",
+    "stonewall:malachite_pressure_plate",
+    "stonewall:malachite_slab",
+    "stonewall:malachite_stairs",
+    "stonewall:malachite_trapdoor",
+    "stonewall:malachite_wall"
   ]
 }

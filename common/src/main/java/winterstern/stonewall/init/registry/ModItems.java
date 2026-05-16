@@ -13,9 +13,6 @@ public final class ModItems {
     public static void load() {
     }
 
-    public static final RegistryHandle<Item> EXAMPLE_ITEM = Services.REGISTRY.registerItem("example_item",
-        properties -> new Item(properties.stacksTo (32)));
-
-    public static final RegistryHandle<Item> EXAMPLE_ITEM2 = Services.REGISTRY.registerItem("example_item2",
-            properties -> new Item(properties));
+    public static final RegistryHandle<Item> MALACHITE = Services.REGISTRY.registerItem("malachite",
+            Item::new);
 }
