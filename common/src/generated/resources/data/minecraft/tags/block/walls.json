@@ -1,5 +1,8 @@
 {
   "values": [
+    "stonewall:stone_wall",
+    "stonewall:smooth_stone_wall",
+    "stonewall:deepslate_wall",
     "stonewall:malachite_wall"
   ]
 }

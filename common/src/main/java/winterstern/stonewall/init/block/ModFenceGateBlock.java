@@ -7,7 +7,7 @@ import winterstern.stonewall.services.util.BlockWithItemRegistryHandle;
 
 public class ModFenceGateBlock extends FenceGateBlock {
     public ModFenceGateBlock(BlockWithItemRegistryHandle<Block> block) {
-        super(WoodType.BAMBOO, block.block().get().properties());
+        super(WoodType.BAMBOO, block.block().get().properties().forceSolidOn());
     }
     public ModFenceGateBlock(Block block) {
         super(WoodType.BAMBOO, block.properties().forceSolidOn());

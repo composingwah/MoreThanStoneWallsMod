@@ -36,6 +36,24 @@ public class StonewallLootTableProvider extends LootTableProvider {
         @Override
         protected void generate() {
 
+            //Stone Set
+
+            dropSelf(ModBlocks.STONE_WALL.block().get());
+            dropSelf(ModBlocks.SMOOTH_STONE_STAIRS.block().get());
+            dropSelf(ModBlocks.SMOOTH_STONE_WALL.block().get());
+            dropSelf(ModBlocks.SMOOTH_STONE_BUTTON.block().get());
+            dropSelf(ModBlocks.SMOOTH_STONE_PRESSURE_PLATE.block().get());
+
+            //Deepslate Set
+
+            add(ModBlocks.DEEPSLATE_SLAB.block().get(), this::createSlabItemTable);
+            dropSelf(ModBlocks.DEEPSLATE_STAIRS.block().get());
+            dropSelf(ModBlocks.DEEPSLATE_WALL.block().get());
+            dropSelf(ModBlocks.POLISHED_DEEPSLATE_BUTTON.block().get());
+            dropSelf(ModBlocks.POLISHED_DEEPSLATE_PRESSURE_PLATE.block().get());
+
+            //Malachite Set
+
             add(ModBlocks.MALACHITE_ORE.block().get(), block ->  createOreDrop(block, ModItems.MALACHITE.get()));
             add(ModBlocks.MALACHITE_DEEPSLATE_ORE.block().get(), block ->  createOreDrop(block, ModItems.MALACHITE.get()));
             dropSelf(ModBlocks.MALACHITE_BLOCK.block().get());

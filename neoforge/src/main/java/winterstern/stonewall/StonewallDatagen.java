@@ -1,10 +1,7 @@
 package winterstern.stonewall;
 
 import net.neoforged.neoforge.data.event.GatherDataEvent;
-import winterstern.stonewall.datagen.StonewallBlockTagProvider;
-import winterstern.stonewall.datagen.StonewallEnglishLanguageProvider;
-import winterstern.stonewall.datagen.StonewallLootTableProvider;
-import winterstern.stonewall.datagen.StonewallModelProvider;
+import winterstern.stonewall.datagen.*;
 
 public final class StonewallDatagen {
     private StonewallDatagen() {
@@ -15,6 +12,8 @@ public final class StonewallDatagen {
         event.createProvider(StonewallModelProvider::new);
         event.createProvider(StonewallLootTableProvider::new);
         event.createProvider(StonewallBlockTagProvider::new);
+        event.createProvider(StonewallIItemTagProvider::new);
+        event.createProvider(StonewallRecipeProvider.Runner::new);
     }
 
     public static void onGatherServerData(GatherDataEvent.Server event) {

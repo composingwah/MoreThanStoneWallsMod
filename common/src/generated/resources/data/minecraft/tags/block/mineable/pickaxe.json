@@ -1,5 +1,15 @@
 {
   "values": [
+    "stonewall:stone_wall",
+    "stonewall:smooth_stone_stairs",
+    "stonewall:smooth_stone_wall",
+    "stonewall:smooth_stone_button",
+    "stonewall:smooth_stone_pressure_plate",
+    "stonewall:deepslate_slab",
+    "stonewall:deepslate_stairs",
+    "stonewall:deepslate_wall",
+    "stonewall:polished_deepslate_button",
+    "stonewall:polished_deepslate_pressure_plate",
     "stonewall:malachite_ore",
     "stonewall:malachite_deepslate_ore",
     "stonewall:malachite_block",
