@@ -28,6 +28,35 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 ModBlocks.DEEPSLATE_WALL.block().get(),
                 ModBlocks.POLISHED_DEEPSLATE_BUTTON.block().get(),
                 ModBlocks.POLISHED_DEEPSLATE_PRESSURE_PLATE.block().get(),
+                ModBlocks.GILDED_BLACKSTONE_SLAB.block().get(),
+                ModBlocks.GILDED_BLACKSTONE_STAIRS.block().get(),
+                ModBlocks.GILDED_BLACKSTONE_WALL.block().get(),
+                ModBlocks.POLISHED_TUFF_BUTTON.block().get(),
+                ModBlocks.POLISHED_TUFF_PRESSURE_PLATE.block().get(),
+                ModBlocks.POlISHED_GRANITE_WALL.block().get(),
+                ModBlocks.POLISHED_GRANITE_BUTTON.block().get(),
+                ModBlocks.POLISHED_GRANITE_PRESSURE_PLATE.block().get(),
+                ModBlocks.POlISHED_DIORITE_WALL.block().get(),
+                ModBlocks.POLISHED_DIORITE_BUTTON.block().get(),
+                ModBlocks.POLISHED_DIORITE_PRESSURE_PLATE.block().get(),
+                ModBlocks.POlISHED_ANDESITE_WALL.block().get(),
+                ModBlocks.POLISHED_ANDESITE_BUTTON.block().get(),
+                ModBlocks.POLISHED_ANDESITE_PRESSURE_PLATE.block().get(),
+                ModBlocks.DRIPSTONE_SLAB.block().get(),
+                ModBlocks.DRIPSTONE_STAIRS.block().get(),
+                ModBlocks.DRIPSTONE_WALL.block().get(),
+                ModBlocks.CALCITE_SLAB.block().get(),
+                ModBlocks.CALCITE_STAIRS.block().get(),
+                ModBlocks.CALCITE_WALL.block().get(),
+                ModBlocks.END_STONE_SLAB.block().get(),
+                ModBlocks.END_STONE_STAIRS.block().get(),
+                ModBlocks.END_STONE_WALL.block().get(),
+                ModBlocks.NETHERRACK_SLAB.block().get(),
+                ModBlocks.NETHERRACK_STAIRS.block().get(),
+                ModBlocks.NETHERRACK_WALL.block().get(),
+                ModBlocks.PACKED_MUD_SLAB.block().get(),
+                ModBlocks.PACKED_MUD_STAIRS.block().get(),
+                ModBlocks.PACKED_MUD_WALL.block().get(),
                 ModBlocks.MALACHITE_ORE.block().get(),
                 ModBlocks.MALACHITE_DEEPSLATE_ORE.block().get(),
                 ModBlocks.MALACHITE_BLOCK.block().get(),
@@ -46,6 +75,10 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
         tag(BlockTags.BUTTONS).add(
                 ModBlocks.SMOOTH_STONE_BUTTON.block().get(),
                 ModBlocks.POLISHED_DEEPSLATE_BUTTON.block().get(),
+                ModBlocks.POLISHED_TUFF_BUTTON.block().get(),
+                ModBlocks.POLISHED_GRANITE_BUTTON.block().get(),
+                ModBlocks.POLISHED_DIORITE_BUTTON.block().get(),
+                ModBlocks.POLISHED_ANDESITE_BUTTON.block().get(),
                 ModBlocks.MALACHITE_BUTTON.block().get());
         tag(BlockTags.DOORS).add(
                 ModBlocks.MALACHITE_DOOR.block().get());
@@ -56,13 +89,29 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
         tag(BlockTags.PRESSURE_PLATES).add(
                 ModBlocks.SMOOTH_STONE_PRESSURE_PLATE.block().get(),
                 ModBlocks.POLISHED_DEEPSLATE_PRESSURE_PLATE.block().get(),
+                ModBlocks.POLISHED_TUFF_PRESSURE_PLATE.block().get(),
+                ModBlocks.POLISHED_GRANITE_PRESSURE_PLATE.block().get(),
+                ModBlocks.POLISHED_DIORITE_PRESSURE_PLATE.block().get(),
+                ModBlocks.POLISHED_ANDESITE_PRESSURE_PLATE.block().get(),
                 ModBlocks.MALACHITE_PRESSURE_PLATE.block().get());
         tag(BlockTags.SLABS).add(
                 ModBlocks.DEEPSLATE_SLAB.block().get(),
+                ModBlocks.GILDED_BLACKSTONE_SLAB.block().get(),
+                ModBlocks.DRIPSTONE_SLAB.block().get(),
+                ModBlocks.CALCITE_SLAB.block().get(),
+                ModBlocks.END_STONE_SLAB.block().get(),
+                ModBlocks.NETHERRACK_SLAB.block().get(),
+                ModBlocks.PACKED_MUD_SLAB.block().get(),
                 ModBlocks.MALACHITE_SLAB.block().get());
         tag(BlockTags.STAIRS).add(
                 ModBlocks.SMOOTH_STONE_STAIRS.block().get(),
                 ModBlocks.DEEPSLATE_STAIRS.block().get(),
+                ModBlocks.GILDED_BLACKSTONE_STAIRS.block().get(),
+                ModBlocks.DRIPSTONE_STAIRS.block().get(),
+                ModBlocks.CALCITE_STAIRS.block().get(),
+                ModBlocks.END_STONE_STAIRS.block().get(),
+                ModBlocks.NETHERRACK_STAIRS.block().get(),
+                ModBlocks.PACKED_MUD_STAIRS.block().get(),
                 ModBlocks.MAlACHITE_STAIRS.block().get());
         tag(BlockTags.TRAPDOORS).add(
                 ModBlocks.MALACHITE_TRAPDOOR.block().get());
@@ -70,6 +119,15 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 ModBlocks.STONE_WALL.block().get(),
                 ModBlocks.SMOOTH_STONE_WALL.block().get(),
                 ModBlocks.DEEPSLATE_WALL.block().get(),
+                ModBlocks.GILDED_BLACKSTONE_WALL.block().get(),
+                ModBlocks.POlISHED_GRANITE_WALL.block().get(),
+                ModBlocks.POlISHED_DIORITE_WALL.block().get(),
+                ModBlocks.POlISHED_ANDESITE_WALL.block().get(),
+                ModBlocks.DRIPSTONE_WALL.block().get(),
+                ModBlocks.CALCITE_WALL.block().get(),
+                ModBlocks.END_STONE_WALL.block().get(),
+                ModBlocks.NETHERRACK_WALL.block().get(),
+                ModBlocks.PACKED_MUD_WALL.block().get(),
                 ModBlocks.MALACHITE_WALL.block().get());
         tag(BlockTags.STONE_BUTTONS).add(
                 ModBlocks.MALACHITE_BUTTON.block().get());

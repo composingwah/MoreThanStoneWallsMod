@@ -12,6 +12,6 @@ public class ModSlabBlock extends SlabBlock {
         super(block.properties());
     }
     public ModSlabBlock(Properties properties) {
-        super((properties));
+        super(properties);
     }
 }

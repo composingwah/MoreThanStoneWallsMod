@@ -52,6 +52,65 @@ public class StonewallLootTableProvider extends LootTableProvider {
             dropSelf(ModBlocks.POLISHED_DEEPSLATE_BUTTON.block().get());
             dropSelf(ModBlocks.POLISHED_DEEPSLATE_PRESSURE_PLATE.block().get());
 
+            //Gilded Blackstone Set
+
+            add(ModBlocks.GILDED_BLACKSTONE_SLAB.block().get(), this::createSlabItemTable);
+            dropSelf(ModBlocks.GILDED_BLACKSTONE_STAIRS.block().get());
+            dropSelf(ModBlocks.GILDED_BLACKSTONE_WALL.block().get());
+
+            //Tuff Set
+
+            dropSelf(ModBlocks.POLISHED_TUFF_BUTTON.block().get());
+            dropSelf(ModBlocks.POLISHED_TUFF_PRESSURE_PLATE.block().get());
+
+            //Granite Set
+
+            dropSelf(ModBlocks.POlISHED_GRANITE_WALL.block().get());
+            dropSelf(ModBlocks.POLISHED_GRANITE_BUTTON.block().get());
+            dropSelf(ModBlocks.POLISHED_GRANITE_PRESSURE_PLATE.block().get());
+
+            //Diorite Set
+
+            dropSelf(ModBlocks.POlISHED_DIORITE_WALL.block().get());
+            dropSelf(ModBlocks.POLISHED_DIORITE_BUTTON.block().get());
+            dropSelf(ModBlocks.POLISHED_DIORITE_PRESSURE_PLATE.block().get());
+
+            //Andesite Set
+
+            dropSelf(ModBlocks.POlISHED_ANDESITE_WALL.block().get());
+            dropSelf(ModBlocks.POLISHED_ANDESITE_BUTTON.block().get());
+            dropSelf(ModBlocks.POLISHED_ANDESITE_PRESSURE_PLATE.block().get());
+
+            //Dripstone Set
+
+            add(ModBlocks.DRIPSTONE_SLAB.block().get(), this::createSlabItemTable);
+            dropSelf(ModBlocks.DRIPSTONE_STAIRS.block().get());
+            dropSelf(ModBlocks.DRIPSTONE_WALL.block().get());
+
+            //Calcite Set
+
+            add(ModBlocks.CALCITE_SLAB.block().get(), this::createSlabItemTable);
+            dropSelf(ModBlocks.CALCITE_STAIRS.block().get());
+            dropSelf(ModBlocks.CALCITE_WALL.block().get());
+
+            //End Stone Set
+
+            add(ModBlocks.END_STONE_SLAB.block().get(), this::createSlabItemTable);
+            dropSelf(ModBlocks.END_STONE_STAIRS.block().get());
+            dropSelf(ModBlocks.END_STONE_WALL.block().get());
+
+            //Netherrack Set
+
+            add(ModBlocks.NETHERRACK_SLAB.block().get(), this::createSlabItemTable);
+            dropSelf(ModBlocks.NETHERRACK_STAIRS.block().get());
+            dropSelf(ModBlocks.NETHERRACK_WALL.block().get());
+
+            //Packed Mud Set
+
+            add(ModBlocks.PACKED_MUD_SLAB.block().get(), this::createSlabItemTable);
+            dropSelf(ModBlocks.PACKED_MUD_STAIRS.block().get());
+            dropSelf(ModBlocks.PACKED_MUD_WALL.block().get());
+
             //Malachite Set
 
             add(ModBlocks.MALACHITE_ORE.block().get(), block ->  createOreDrop(block, ModItems.MALACHITE.get()));

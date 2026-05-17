@@ -1,5 +1,6 @@
 package winterstern.stonewall.init.registry;
 
+import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
@@ -64,7 +65,143 @@ public final class ModBlocks {
             properties -> new ModPressurePlateBlock(properties.mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM)
                     .requiresCorrectToolForDrops().sound(SoundType.DEEPSLATE)), BlockItem::new);
 
+    //Gilded Blackstone Blocks
 
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> GILDED_BLACKSTONE_SLAB =
+            Services.REGISTRY.registerBlockWithItem("gilded_blackstone_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(1.5F, 6.0F).sound(SoundType.GILDED_BLACKSTONE)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> GILDED_BLACKSTONE_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("gilded_blackstone_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(1.5F, 6.0F).sound(SoundType.GILDED_BLACKSTONE)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> GILDED_BLACKSTONE_WALL =
+            Services.REGISTRY.registerBlockWithItem("gilded_blackstone_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(1.5F, 6.0F).sound(SoundType.GILDED_BLACKSTONE)), BlockItem::new);
+
+    //Tuff blocks
+
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_TUFF_BUTTON =
+            Services.REGISTRY.registerBlockWithItem("polished_tuff_button",
+                    properties -> new ModButtonBlock(properties.sound(SoundType.TUFF)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_TUFF_PRESSURE_PLATE =
+            Services.REGISTRY.registerBlockWithItem("polished_tuff_pressure_plate",
+                    properties -> new ModPressurePlateBlock(properties.mapColor(MapColor.TERRACOTTA_GRAY).sound(SoundType.TUFF)), BlockItem::new);
+
+    //Granite Blocks
+
+    public static final BlockWithItemRegistryHandle<ModWallBlock> POlISHED_GRANITE_WALL =
+            Services.REGISTRY.registerBlockWithItem("polished_granite_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.DIRT).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(1.5F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_GRANITE_BUTTON =
+            Services.REGISTRY.registerBlockWithItem("polished_granite_button",
+                    ModButtonBlock::new, BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_GRANITE_PRESSURE_PLATE =
+            Services.REGISTRY.registerBlockWithItem("polished_granite_pressure_plate",
+                    properties -> new ModPressurePlateBlock(properties.mapColor(MapColor.DIRT)), BlockItem::new);
+
+    //Diorite Blocks
+
+    public static final BlockWithItemRegistryHandle<ModWallBlock> POlISHED_DIORITE_WALL =
+            Services.REGISTRY.registerBlockWithItem("polished_diorite_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(1.5F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_DIORITE_BUTTON =
+            Services.REGISTRY.registerBlockWithItem("polished_diorite_button",
+                    ModButtonBlock::new, BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_DIORITE_PRESSURE_PLATE =
+            Services.REGISTRY.registerBlockWithItem("polished_diorite_pressure_plate",
+                    properties -> new ModPressurePlateBlock(properties.mapColor(MapColor.QUARTZ)), BlockItem::new);
+
+    //Andesite Blocks
+
+    public static final BlockWithItemRegistryHandle<ModWallBlock> POlISHED_ANDESITE_WALL =
+            Services.REGISTRY.registerBlockWithItem("polished_andesite_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(1.5F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_ANDESITE_BUTTON =
+            Services.REGISTRY.registerBlockWithItem("polished_andesite_button",
+                    ModButtonBlock::new, BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_ANDESITE_PRESSURE_PLATE =
+            Services.REGISTRY.registerBlockWithItem("polished_andesite_pressure_plate",
+                    properties -> new ModPressurePlateBlock(properties.mapColor(MapColor.STONE)), BlockItem::new);
+
+    //Dripstone Blocks
+
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> DRIPSTONE_SLAB =
+            Services.REGISTRY.registerBlockWithItem("dripstone_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.TERRACOTTA_BROWN).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.DRIPSTONE_BLOCK).requiresCorrectToolForDrops().strength(1.5F, 1.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> DRIPSTONE_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("dripstone_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.TERRACOTTA_BROWN).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.DRIPSTONE_BLOCK).requiresCorrectToolForDrops().strength(1.5F, 1.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> DRIPSTONE_WALL =
+            Services.REGISTRY.registerBlockWithItem("dripstone_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.TERRACOTTA_BROWN).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.DRIPSTONE_BLOCK).requiresCorrectToolForDrops().strength(1.5F, 1.0F)), BlockItem::new);
+
+    //Calcite Blocks
+
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> CALCITE_SLAB =
+            Services.REGISTRY.registerBlockWithItem("calcite_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.CALCITE).requiresCorrectToolForDrops().strength(0.75F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> CALCITE_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("calcite_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.CALCITE).requiresCorrectToolForDrops().strength(0.75F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> CALCITE_WALL =
+            Services.REGISTRY.registerBlockWithItem("calcite_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.CALCITE).requiresCorrectToolForDrops().strength(0.75F)), BlockItem::new);
+
+    //Endstone Blocks
+
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> END_STONE_SLAB =
+            Services.REGISTRY.registerBlockWithItem("end_stone_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.SAND).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(3F, 9.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> END_STONE_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("end_stone_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.SAND).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(3F, 9.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> END_STONE_WALL =
+            Services.REGISTRY.registerBlockWithItem("end_stone_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.SAND).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(3F, 9.0F)), BlockItem::new);
+
+    //Netherrack Blocks
+
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> NETHERRACK_SLAB =
+            Services.REGISTRY.registerBlockWithItem("netherrack_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.NETHERRACK).requiresCorrectToolForDrops().strength(0.4F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> NETHERRACK_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("netherrack_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.NETHERRACK).requiresCorrectToolForDrops().strength(0.4F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> NETHERRACK_WALL =
+            Services.REGISTRY.registerBlockWithItem("netherrack_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.NETHERRACK).requiresCorrectToolForDrops().strength(0.4F)), BlockItem::new);
+
+    //Packed Mud Blocks
+
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> PACKED_MUD_SLAB =
+            Services.REGISTRY.registerBlockWithItem("packed_mud_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.DIRT)
+                            .sound(SoundType.PACKED_MUD).strength(1.0F, 3.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> PACKED_MUD_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("packed_mud_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.DIRT)
+                            .sound(SoundType.PACKED_MUD).strength(1.0F, 3.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> PACKED_MUD_WALL =
+            Services.REGISTRY.registerBlockWithItem("packed_mud_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.DIRT)
+                            .sound(SoundType.PACKED_MUD).strength(1.0F, 3.0F)), BlockItem::new);
 
     //Malachite Blocks
 
@@ -73,13 +210,13 @@ public final class ModBlocks {
             properties -> new Block(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.CHIME).requiresCorrectToolForDrops().strength(1.5F, 6.0F)),
             (block, properties) -> new BlockItem(block, properties));
 
-    public static final BlockWithItemRegistryHandle<Block> MALACHITE_ORE =
+    public static final BlockWithItemRegistryHandle<DropExperienceBlock> MALACHITE_ORE =
             Services.REGISTRY.registerBlockWithItem("malachite_ore",
-            properties -> new Block(properties.mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM)
+            properties -> new DropExperienceBlock(UniformInt.of(0,3),properties.mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM)
                     .requiresCorrectToolForDrops().strength(1.7F, 8.0F)), BlockItem::new);
-    public static final BlockWithItemRegistryHandle<Block> MALACHITE_DEEPSLATE_ORE =
+    public static final BlockWithItemRegistryHandle<DropExperienceBlock> MALACHITE_DEEPSLATE_ORE =
             Services.REGISTRY.registerBlockWithItem("malachite_deepslate_ore",
-            properties -> new Block(properties.mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM)
+            properties -> new DropExperienceBlock(UniformInt.of(0,3),properties.mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM)
                     .requiresCorrectToolForDrops().strength(1.9F, 10.0F).sound(SoundType.DEEPSLATE)), BlockItem::new);
 
     public static BlockWithItemRegistryHandle<ModSlabBlock> MALACHITE_SLAB =
@@ -104,8 +241,7 @@ public final class ModBlocks {
                     .requiresCorrectToolForDrops().strength(1.5F, 6.0F)), BlockItem::new);
     public static BlockWithItemRegistryHandle<ModButtonBlock> MALACHITE_BUTTON =
             Services.REGISTRY.registerBlockWithItem("malachite_button",
-            properties -> new ModButtonBlock(properties.instrument(NoteBlockInstrument.CHIME)
-                    .requiresCorrectToolForDrops().strength(0.5F, 1.0F)), BlockItem::new);
+                    ModButtonBlock::new, BlockItem::new);
     public static BlockWithItemRegistryHandle<ModPressurePlateBlock> MALACHITE_PRESSURE_PLATE =
             Services.REGISTRY.registerBlockWithItem("malachite_pressure_plate",
             properties -> new ModPressurePlateBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.CHIME)

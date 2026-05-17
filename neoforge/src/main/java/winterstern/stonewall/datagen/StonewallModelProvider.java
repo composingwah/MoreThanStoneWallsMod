@@ -20,7 +20,6 @@ public class StonewallModelProvider extends ModelProvider{
     protected void registerModels(BlockModelGenerators blockModels, ItemModelGenerators itemModels) {
 
         //Stone Set
-
         blockModels.familyWithExistingFullBlock(Blocks.STONE)
                 .wall(ModBlocks.STONE_WALL.block().get());
         blockModels.familyWithExistingFullBlock(Blocks.SMOOTH_STONE)
@@ -30,7 +29,6 @@ public class StonewallModelProvider extends ModelProvider{
                 .pressurePlate(ModBlocks.SMOOTH_STONE_PRESSURE_PLATE.block().get());
 
         //Deepslate Set
-
         blockModels.familyWithExistingFullBlock(Blocks.DEEPSLATE)
                 .slab(ModBlocks.DEEPSLATE_SLAB.block().get())
                 .stairs(ModBlocks.DEEPSLATE_STAIRS.block().get())
@@ -38,6 +36,65 @@ public class StonewallModelProvider extends ModelProvider{
         blockModels.familyWithExistingFullBlock(Blocks.POLISHED_DEEPSLATE)
                 .button(ModBlocks.POLISHED_DEEPSLATE_BUTTON.block().get())
                 .pressurePlate(ModBlocks.POLISHED_DEEPSLATE_PRESSURE_PLATE.block().get());
+
+        //Gilded Blackstone Set
+        blockModels.familyWithExistingFullBlock(Blocks.GILDED_BLACKSTONE)
+                .slab(ModBlocks.GILDED_BLACKSTONE_SLAB.block().get())
+                .stairs(ModBlocks.GILDED_BLACKSTONE_STAIRS.block().get())
+                .wall(ModBlocks.GILDED_BLACKSTONE_WALL.block().get());
+
+        //Tuff Set
+        blockModels.familyWithExistingFullBlock(Blocks.POLISHED_TUFF)
+                .button(ModBlocks.POLISHED_TUFF_BUTTON.block().get())
+                .pressurePlate(ModBlocks.POLISHED_TUFF_PRESSURE_PLATE.block().get());
+
+        //Granite Set
+        blockModels.familyWithExistingFullBlock(Blocks.POLISHED_GRANITE)
+                .wall(ModBlocks.POlISHED_GRANITE_WALL.block().get())
+                .button(ModBlocks.POLISHED_GRANITE_BUTTON.block().get())
+                .pressurePlate(ModBlocks.POLISHED_GRANITE_PRESSURE_PLATE.block().get());
+
+        //Diorite Set
+        blockModels.familyWithExistingFullBlock(Blocks.POLISHED_DIORITE)
+                .wall(ModBlocks.POlISHED_DIORITE_WALL.block().get())
+                .button(ModBlocks.POLISHED_DIORITE_BUTTON.block().get())
+                .pressurePlate(ModBlocks.POLISHED_DIORITE_PRESSURE_PLATE.block().get());
+
+        //Andesite Set
+        blockModels.familyWithExistingFullBlock(Blocks.POLISHED_ANDESITE)
+                .wall(ModBlocks.POlISHED_ANDESITE_WALL.block().get())
+                .button(ModBlocks.POLISHED_ANDESITE_BUTTON.block().get())
+                .pressurePlate(ModBlocks.POLISHED_ANDESITE_PRESSURE_PLATE.block().get());
+
+        //Dripstone Set
+        blockModels.familyWithExistingFullBlock(Blocks.DRIPSTONE_BLOCK)
+                .slab(ModBlocks.DRIPSTONE_SLAB.block().get())
+                .stairs(ModBlocks.DRIPSTONE_STAIRS.block().get())
+                .wall(ModBlocks.DRIPSTONE_WALL.block().get());
+
+        //Calcite Set
+        blockModels.familyWithExistingFullBlock(Blocks.CALCITE)
+                .slab(ModBlocks.CALCITE_SLAB.block().get())
+                .stairs(ModBlocks.CALCITE_STAIRS.block().get())
+                .wall(ModBlocks.CALCITE_WALL.block().get());
+
+        //End Stone Set
+        blockModels.familyWithExistingFullBlock(Blocks.END_STONE)
+                .slab(ModBlocks.END_STONE_SLAB.block().get())
+                .stairs(ModBlocks.END_STONE_STAIRS.block().get())
+                .wall(ModBlocks.END_STONE_WALL.block().get());
+
+        //Netherrack Set
+        blockModels.familyWithExistingFullBlock(Blocks.NETHERRACK)
+                .slab(ModBlocks.NETHERRACK_SLAB.block().get())
+                .stairs(ModBlocks.NETHERRACK_STAIRS.block().get())
+                .wall(ModBlocks.NETHERRACK_WALL.block().get());
+
+        //Packed Mud Set
+        blockModels.familyWithExistingFullBlock(Blocks.PACKED_MUD)
+                .slab(ModBlocks.PACKED_MUD_SLAB.block().get())
+                .stairs(ModBlocks.PACKED_MUD_STAIRS.block().get())
+                .wall(ModBlocks.PACKED_MUD_WALL.block().get());
 
         //Malachite Set
 

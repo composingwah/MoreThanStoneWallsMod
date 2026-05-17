@@ -37,6 +37,10 @@ public class StonewallIItemTagProvider extends ItemTagsProvider {
         tag(ItemTags.BUTTONS).add(
                 ModBlocks.SMOOTH_STONE_BUTTON.item().get(),
                 ModBlocks.POLISHED_DEEPSLATE_BUTTON.item().get(),
+                ModBlocks.POLISHED_TUFF_BUTTON.item().get(),
+                ModBlocks.POLISHED_GRANITE_BUTTON.item().get(),
+                ModBlocks.POLISHED_DIORITE_BUTTON.item().get(),
+                ModBlocks.POLISHED_ANDESITE_BUTTON.item().get(),
                 ModBlocks.MALACHITE_BUTTON.item().get());
         tag(ItemTags.DOORS).add(
                 ModBlocks.MALACHITE_DOOR.item().get());
@@ -46,10 +50,22 @@ public class StonewallIItemTagProvider extends ItemTagsProvider {
                 ModBlocks.MALACHITE_FENCE_GATE.item().get());
         tag(ItemTags.SLABS).add(
                 ModBlocks.DEEPSLATE_SLAB.item().get(),
+                ModBlocks.GILDED_BLACKSTONE_SLAB.item().get(),
+                ModBlocks.DRIPSTONE_SLAB.item().get(),
+                ModBlocks.CALCITE_SLAB.item().get(),
+                ModBlocks.END_STONE_SLAB.item().get(),
+                ModBlocks.NETHERRACK_SLAB.item().get(),
+                ModBlocks.PACKED_MUD_SLAB.item().get(),
                 ModBlocks.MALACHITE_SLAB.item().get());
         tag(ItemTags.STAIRS).add(
                 ModBlocks.SMOOTH_STONE_STAIRS.item().get(),
                 ModBlocks.DEEPSLATE_STAIRS.item().get(),
+                ModBlocks.GILDED_BLACKSTONE_STAIRS.item().get(),
+                ModBlocks.DRIPSTONE_STAIRS.item().get(),
+                ModBlocks.CALCITE_STAIRS.item().get(),
+                ModBlocks.END_STONE_STAIRS.item().get(),
+                ModBlocks.NETHERRACK_STAIRS.item().get(),
+                ModBlocks.PACKED_MUD_STAIRS.item().get(),
                 ModBlocks.MAlACHITE_STAIRS.item().get());
         tag(ItemTags.TRAPDOORS).add(
                 ModBlocks.MALACHITE_TRAPDOOR.item().get());
@@ -57,10 +73,23 @@ public class StonewallIItemTagProvider extends ItemTagsProvider {
                 ModBlocks.STONE_WALL.item().get(),
                 ModBlocks.SMOOTH_STONE_WALL.item().get(),
                 ModBlocks.DEEPSLATE_WALL.item().get(),
+                ModBlocks.GILDED_BLACKSTONE_WALL.item().get(),
+                ModBlocks.POlISHED_GRANITE_WALL.item().get(),
+                ModBlocks.POlISHED_DIORITE_WALL.item().get(),
+                ModBlocks.POlISHED_ANDESITE_WALL.item().get(),
+                ModBlocks.DRIPSTONE_WALL.item().get(),
+                ModBlocks.CALCITE_WALL.item().get(),
+                ModBlocks.END_STONE_WALL.item().get(),
+                ModBlocks.NETHERRACK_WALL.item().get(),
+                ModBlocks.PACKED_MUD_WALL.item().get(),
                 ModBlocks.MALACHITE_WALL.item().get());
         tag(ItemTags.STONE_BUTTONS).add(
                 ModBlocks.SMOOTH_STONE_BUTTON.item().get(),
                 ModBlocks.POLISHED_DEEPSLATE_BUTTON.item().get(),
+                ModBlocks.POLISHED_TUFF_BUTTON.item().get(),
+                ModBlocks.POLISHED_GRANITE_BUTTON.item().get(),
+                ModBlocks.POLISHED_DIORITE_BUTTON.item().get(),
+                ModBlocks.POLISHED_ANDESITE_BUTTON.item().get(),
                 ModBlocks.MALACHITE_BUTTON.item().get());
     }
 }

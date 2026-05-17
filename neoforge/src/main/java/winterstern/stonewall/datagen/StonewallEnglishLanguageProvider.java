@@ -3,7 +3,6 @@ package winterstern.stonewall.datagen;
 import net.minecraft.data.PackOutput;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.contents.TranslatableContents;
-import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.LanguageProvider;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.registry.ModBlocks;
@@ -32,13 +31,72 @@ public class StonewallEnglishLanguageProvider extends LanguageProvider {
         add(ModBlocks.SMOOTH_STONE_BUTTON, "Smooth Stone Button");
         add(ModBlocks.SMOOTH_STONE_PRESSURE_PLATE, "Smooth Stone Pressure Plate");
 
-        //Deepslate Set;
+        //Deepslate Set:
 
         add(ModBlocks.DEEPSLATE_SLAB, "Deepslate Slab");
         add(ModBlocks.DEEPSLATE_STAIRS, "Deepslate Stairs");
         add(ModBlocks.DEEPSLATE_WALL, "Deepslate Wall");
         add(ModBlocks.POLISHED_DEEPSLATE_BUTTON, "Polished Deepslate Button");
         add(ModBlocks.POLISHED_DEEPSLATE_PRESSURE_PLATE, "Polished Deepslate Pressure Plate");
+
+        //Blackstone Set:
+
+        add(ModBlocks.GILDED_BLACKSTONE_SLAB, "Gilded Blackstone Slab");
+        add(ModBlocks.GILDED_BLACKSTONE_STAIRS, "Gilded Blackstone Stairs");
+        add(ModBlocks.GILDED_BLACKSTONE_WALL, "Gilded Blackstone Wall");
+
+        //Tuff Set:
+
+        add(ModBlocks.POLISHED_TUFF_BUTTON, "Polished Tuff Button");
+        add(ModBlocks.POLISHED_TUFF_PRESSURE_PLATE, "Polished Tuff Pressure Plate");
+
+        //Granite Set:
+
+        add(ModBlocks.POlISHED_GRANITE_WALL, "Polished Granite Wall");
+        add(ModBlocks.POLISHED_GRANITE_BUTTON, "Polished Granite Button");
+        add(ModBlocks.POLISHED_GRANITE_PRESSURE_PLATE, "Polished Granite Pressure Plate");
+
+        //Diorite Set:
+
+        add(ModBlocks.POlISHED_DIORITE_WALL, "Polished Diorite Wall");
+        add(ModBlocks.POLISHED_DIORITE_BUTTON, "Polished Diorite Button");
+        add(ModBlocks.POLISHED_DIORITE_PRESSURE_PLATE, "Polished Diorite Pressure Plate");
+
+        //Andesite Set:
+
+        add(ModBlocks.POlISHED_ANDESITE_WALL, "Polished Andesite Wall");
+        add(ModBlocks.POLISHED_ANDESITE_BUTTON, "Polished Andesite Button");
+        add(ModBlocks.POLISHED_ANDESITE_PRESSURE_PLATE, "Polished Andesite Pressure Plate");
+
+        //Dripstone Set:
+
+        add(ModBlocks.DRIPSTONE_SLAB, "Dripstone Slab");
+        add(ModBlocks.DRIPSTONE_STAIRS, "Dripstone Stairs");
+        add(ModBlocks.DRIPSTONE_WALL, "Dripstone Wall");
+
+        //Calcite Set:
+
+        add(ModBlocks.CALCITE_SLAB, "Calcite Slab");
+        add(ModBlocks.CALCITE_STAIRS, "Calcite Stairs");
+        add(ModBlocks.CALCITE_WALL, "Calcite Wall");
+
+        //End stone Set:
+
+        add(ModBlocks.END_STONE_SLAB, "End Stone Slab");
+        add(ModBlocks.END_STONE_STAIRS, "End Stone Stairs");
+        add(ModBlocks.END_STONE_WALL, "End Stone Wall");
+
+
+
+        add(ModBlocks.NETHERRACK_SLAB, "Netherrack Slab");
+        add(ModBlocks.NETHERRACK_STAIRS, "Netherrack Stairs");
+        add(ModBlocks.NETHERRACK_WALL, "Netherrack Wall");
+
+
+
+        add(ModBlocks.PACKED_MUD_SLAB, "Packed Mud Slab");
+        add(ModBlocks.PACKED_MUD_STAIRS, "Packed Mud Stairs");
+        add(ModBlocks.PACKED_MUD_WALL, "Packed Mud Wall");
 
         //Malachite Set:
 
