@@ -1,10 +1,16 @@
 package winterstern.stonewall.datagen;
 
+import com.google.common.collect.ImmutableMap;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.data.BlockFamily;
+import net.minecraft.data.BlockFamily.Variant;
 import net.minecraft.data.PackOutput;
+import net.minecraft.data.recipes.RecipeBuilder;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.world.flag.FeatureFlagSet;
+import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CookingBookCategory;
 import net.minecraft.world.item.crafting.Ingredient;
@@ -16,11 +22,64 @@ import winterstern.stonewall.init.registry.ModBlocks;
 import winterstern.stonewall.init.registry.ModItems;
 
 import java.util.List;
+import java.util.Map;
 import java.util.concurrent.CompletableFuture;
+import java.util.stream.Stream;
 
 public class StonewallRecipeProvider extends RecipeProvider {
+    @FunctionalInterface
+    interface ModFamilyRecipeProvider {
+        RecipeBuilder create(StonewallRecipeProvider var1, ItemLike var2, ItemLike var3);
+    }
+
     protected StonewallRecipeProvider(HolderLookup.Provider registries, RecipeOutput output) {
         super(registries, output);
+    }
+
+    private static final Map<Variant, ModFamilyRecipeProvider> SHAPE_BUILDERS = ImmutableMap.<Variant, ModFamilyRecipeProvider>builder()
+            .put(Variant.BUTTON, (ModFamilyRecipeProvider)(context, result, base) -> context.buttonBuilder(result, Ingredient.of(base)))
+            .put(Variant.CHISELED, (ModFamilyRecipeProvider)(context, result, base) -> context.chiseledBuilder(RecipeCategory.BUILDING_BLOCKS, result, Ingredient.of(base)))
+            .put(Variant.CUT, (ModFamilyRecipeProvider)(context, result, base) -> context.cutBuilder(RecipeCategory.BUILDING_BLOCKS, result, Ingredient.of(base)))
+            .put(Variant.DOOR, (ModFamilyRecipeProvider)(context, result, base) -> context.doorBuilder(result, Ingredient.of(base)))
+            .put(Variant.CUSTOM_FENCE, (ModFamilyRecipeProvider)(context, result, base) -> context.fenceBuilder(result, Ingredient.of(base)))
+            .put(Variant.FENCE, (ModFamilyRecipeProvider)(context, result, base) -> context.fenceBuilder(result, Ingredient.of(base)))
+            .put(Variant.CUSTOM_FENCE_GATE, (ModFamilyRecipeProvider)(context, result, base) -> context.fenceGateBuilder(result, Ingredient.of(base)))
+            .put(Variant.FENCE_GATE, (ModFamilyRecipeProvider)(context, result, base) -> context.fenceGateBuilder(result, Ingredient.of(base)))
+            .put(Variant.SIGN, (ModFamilyRecipeProvider)(context, result, base) -> context.signBuilder(result, Ingredient.of(base)))
+            .put(Variant.SLAB, (ModFamilyRecipeProvider)(context, result, base) -> context.slabBuilder(RecipeCategory.BUILDING_BLOCKS, result, Ingredient.of(base)))
+            .put(Variant.STAIRS, (ModFamilyRecipeProvider)(context, result, base) -> context.stairBuilder(result, Ingredient.of(base)))
+            .put(Variant.PRESSURE_PLATE, (ModFamilyRecipeProvider)(context, result, base) -> context.pressurePlateBuilder(RecipeCategory.REDSTONE, result, Ingredient.of(base)))
+            .put(Variant.POLISHED, (ModFamilyRecipeProvider)(context, result, base) -> context.polishedBuilder(RecipeCategory.BUILDING_BLOCKS, result, Ingredient.of(base)))
+            .put(Variant.TRAPDOOR, (ModFamilyRecipeProvider)(context, result, base) -> context.trapdoorBuilder(result, Ingredient.of(base)))
+            .put(Variant.WALL, (ModFamilyRecipeProvider)(context, result, base) -> context.wallBuilder(RecipeCategory.DECORATIONS, result, Ingredient.of(base)))
+            .build();
+
+    @Override
+    protected void generateRecipes(final BlockFamily family, final FeatureFlagSet flagSet) {
+        family.getVariants().forEach((variant, result) -> {
+            if (result.requiredFeatures().isSubsetOf(flagSet)) {
+                ModFamilyRecipeProvider recipeFunction = (ModFamilyRecipeProvider)SHAPE_BUILDERS.get(variant);
+                ItemLike base = this.getBaseBlockForCrafting(family, variant);
+                if (recipeFunction != null) {
+                    RecipeBuilder builder = recipeFunction.create(this, result, base);
+                    family.getRecipeGroupPrefix().ifPresent(prefix -> builder.group(prefix + (variant == Variant.CUT ? "" : "_" + variant.getRecipeGroup())));
+                    builder.unlockedBy((String)family.getRecipeUnlockedBy().orElseGet(() -> getHasName(base)), this.has(base));
+                    builder.save(this.output);
+                }
+
+                if (variant == Variant.CRACKED) {
+                    this.smeltingResultFromBase(result, base);
+                }
+                if (family.shouldGenerateStonecutterRecipe()) {
+                    if (variant == Variant.SLAB) {
+                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base, 2);
+                    }
+                    else if (variant == Variant.WALL || variant ==Variant.STAIRS || variant == Variant.CUT || variant == Variant.BRICKS || variant == Variant.CHISELED || variant == Variant.POLISHED || variant == Variant.COBBLED || variant == Variant.MOSAIC || variant == Variant.TILES) {
+                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base);
+                    }
+                }
+            }
+        });
     }
 
     protected void button(ItemLike result, ItemLike base) {
@@ -31,102 +90,18 @@ public class StonewallRecipeProvider extends RecipeProvider {
         this.stairBuilder(result, Ingredient.of(base)).unlockedBy(getHasName(base), this.has(base)).save(this.output);
     }
 
-    @Override
     protected void buildRecipes() {
 
-        //Stone Set
-        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_WALL.item().get(), Blocks.STONE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_WALL.item().get(), Blocks.STONE);
-        stairs(ModBlocks.SMOOTH_STONE_STAIRS.item().get(), Blocks.SMOOTH_STONE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SMOOTH_STONE_STAIRS.item().get(), Blocks.SMOOTH_STONE);
-        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SMOOTH_STONE_WALL.item().get(), Blocks.SMOOTH_STONE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SMOOTH_STONE_WALL.item().get(), Blocks.SMOOTH_STONE);
-        button(ModBlocks.SMOOTH_STONE_BUTTON.item().get(), Blocks.SMOOTH_STONE);
-        pressurePlate(ModBlocks.SMOOTH_STONE_PRESSURE_PLATE.item().get(), Blocks.SMOOTH_STONE);
-
-        //Deepslate Set
-        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DEEPSLATE_SLAB.item().get(), Blocks.DEEPSLATE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DEEPSLATE_SLAB.item().get(), Blocks.DEEPSLATE, 2);
-        stairs(ModBlocks.DEEPSLATE_STAIRS.item().get(), Blocks.DEEPSLATE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DEEPSLATE_STAIRS.item().get(), Blocks.DEEPSLATE);
-        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DEEPSLATE_WALL.item().get(), Blocks.DEEPSLATE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DEEPSLATE_WALL.item().get(), Blocks.DEEPSLATE);
-        button(ModBlocks.POLISHED_DEEPSLATE_BUTTON.item().get(), Blocks.POLISHED_DEEPSLATE);
-        pressurePlate(ModBlocks.POLISHED_DEEPSLATE_PRESSURE_PLATE.item().get(), Blocks.POLISHED_DEEPSLATE);
-
-        //Gilded Blackstone Set
-
-        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_SLAB.item().get(), Blocks.GILDED_BLACKSTONE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_SLAB.item().get(),  Blocks.GILDED_BLACKSTONE, 2);
-        stairs(ModBlocks.GILDED_BLACKSTONE_STAIRS.item().get(), Blocks.GILDED_BLACKSTONE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_STAIRS.item().get(),  Blocks.GILDED_BLACKSTONE);
-        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_WALL.item().get(), Blocks.GILDED_BLACKSTONE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_WALL.item().get(),  Blocks.GILDED_BLACKSTONE);
-
-        //Tuff Set
-        button(ModBlocks.POLISHED_TUFF_BUTTON.item().get(), Blocks.POLISHED_TUFF);
-        pressurePlate(ModBlocks.POLISHED_TUFF_PRESSURE_PLATE.item().get(), Blocks.POLISHED_TUFF);
+        generateForEnabledBlockFamilies(FeatureFlagSet.of(FeatureFlags.VANILLA));
 
         //Granite Set
-        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POlISHED_GRANITE_WALL.item().get(), Blocks.POLISHED_GRANITE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POlISHED_GRANITE_WALL.item().get(), Blocks.POLISHED_GRANITE);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POlISHED_GRANITE_WALL.item().get(), Blocks.GRANITE);
-        button(ModBlocks.POLISHED_GRANITE_BUTTON.item().get(), Blocks.POLISHED_GRANITE);
-        pressurePlate(ModBlocks.POLISHED_GRANITE_PRESSURE_PLATE.item().get(), Blocks.POLISHED_GRANITE);
 
         //Diorite Set
-        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POlISHED_DIORITE_WALL.item().get(), Blocks.POLISHED_DIORITE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POlISHED_DIORITE_WALL.item().get(), Blocks.POLISHED_DIORITE);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POlISHED_DIORITE_WALL.item().get(), Blocks.DIORITE);
-        button(ModBlocks.POLISHED_DIORITE_BUTTON.item().get(), Blocks.POLISHED_DIORITE);
-        pressurePlate(ModBlocks.POLISHED_DIORITE_PRESSURE_PLATE.item().get(), Blocks.POLISHED_DIORITE);
 
         //Andesite Set
-        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POlISHED_ANDESITE_WALL.item().get(), Blocks.POLISHED_ANDESITE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POlISHED_ANDESITE_WALL.item().get(), Blocks.POLISHED_ANDESITE);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POlISHED_ANDESITE_WALL.item().get(), Blocks.ANDESITE);
-        button(ModBlocks.POLISHED_ANDESITE_BUTTON.item().get(), Blocks.POLISHED_ANDESITE);
-        pressurePlate(ModBlocks.POLISHED_ANDESITE_PRESSURE_PLATE.item().get(), Blocks.POLISHED_ANDESITE);
-
-        //Dripstone Set
-        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_SLAB.item().get(), Blocks.DRIPSTONE_BLOCK);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_SLAB.item().get(), Blocks.DRIPSTONE_BLOCK, 2);
-        stairs(ModBlocks.DRIPSTONE_STAIRS.item().get(), Blocks.DRIPSTONE_BLOCK);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_STAIRS.item().get(), Blocks.DRIPSTONE_BLOCK);
-        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_WALL.item().get(), Blocks.DRIPSTONE_BLOCK);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_WALL.item().get(), Blocks.DRIPSTONE_BLOCK);
-
-        //Calcite Set
-        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CALCITE_SLAB.item().get(), Blocks.CALCITE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CALCITE_SLAB.item().get(), Blocks.CALCITE, 2);
-        stairs(ModBlocks.CALCITE_STAIRS.item().get(), Blocks.CALCITE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CALCITE_STAIRS.item().get(), Blocks.CALCITE);
-        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CALCITE_WALL.item().get(), Blocks.CALCITE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CALCITE_WALL.item().get(), Blocks.CALCITE);
-
-        //End Stone Set
-        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.END_STONE_SLAB.item().get(), Blocks.END_STONE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.END_STONE_SLAB.item().get(), Blocks.END_STONE, 2);
-        stairs(ModBlocks.END_STONE_STAIRS.item().get(), Blocks.END_STONE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.END_STONE_STAIRS.item().get(), Blocks.END_STONE);
-        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.END_STONE_WALL.item().get(), Blocks.END_STONE);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.END_STONE_WALL.item().get(), Blocks.END_STONE);
-
-        //Netherrack Set
-        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.NETHERRACK_SLAB.item().get(), Blocks.NETHERRACK);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.NETHERRACK_SLAB.item().get(), Blocks.NETHERRACK, 2);
-        stairs(ModBlocks.NETHERRACK_STAIRS.item().get(), Blocks.NETHERRACK);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.NETHERRACK_STAIRS.item().get(), Blocks.NETHERRACK);
-        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.NETHERRACK_WALL.item().get(), Blocks.NETHERRACK);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.NETHERRACK_WALL.item().get(), Blocks.NETHERRACK);
-
-        //Packed Mud Set
-        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.PACKED_MUD_SLAB.item().get(), Blocks.PACKED_MUD);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.PACKED_MUD_SLAB.item().get(), Blocks.PACKED_MUD, 2);
-        stairs(ModBlocks.PACKED_MUD_STAIRS.item().get(), Blocks.PACKED_MUD);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.PACKED_MUD_STAIRS.item().get(), Blocks.PACKED_MUD);
-        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.PACKED_MUD_WALL.item().get(), Blocks.PACKED_MUD);
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.PACKED_MUD_WALL.item().get(), Blocks.PACKED_MUD);
 
         //Malachite Set
         List<ItemLike> malachiteOres = List.of(ModBlocks.MALACHITE_ORE.item().get(), ModBlocks.MALACHITE_DEEPSLATE_ORE.item().get());
@@ -135,16 +110,19 @@ public class StonewallRecipeProvider extends RecipeProvider {
         oreBlasting(malachiteOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.MALACHITE.get(),
                 1.0F, 100, "malachite");
         smeltingResultFromBase(Items.COPPER_NUGGET, ModItems.MALACHITE.get());
+        oneToOneConversionRecipe(Items.CYAN_DYE, ModItems.MALACHITE.get(), "malachite");
+    }
 
-        twoByTwoPacker(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MALACHITE_BLOCK.item().get(), ModItems.MALACHITE.get());
-        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MALACHITE_WALL.item().get(), ModBlocks.MALACHITE_BLOCK.item().get());
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MALACHITE_WALL.item().get(), ModBlocks.MALACHITE_BLOCK.item().get());
-        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MALACHITE_SLAB.item().get(), ModBlocks.MALACHITE_BLOCK.item().get());
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MALACHITE_SLAB.item().get(), ModBlocks.MALACHITE_BLOCK.item().get(), 2);
-        stairs(ModBlocks.MAlACHITE_STAIRS.item().get(), ModBlocks.MALACHITE_BLOCK.item().get());
-        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MAlACHITE_STAIRS.item().get(), ModBlocks.MALACHITE_BLOCK.item().get());
-
-
+    @Override
+    protected void generateForEnabledBlockFamilies(FeatureFlagSet enabledFeatures) {
+        ModBlockFamilies.getAllFamilies()
+                .filter(
+                        BlockFamily::shouldGenerateCraftingRecipe
+                ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));
+        /*ModBlockFamilies.getAllFamilies()
+                .filter(
+                        BlockFamily::shouldGenerateStonecutterRecipe
+                ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));*/
     }
 
     public static class Runner extends RecipeProvider.Runner {
