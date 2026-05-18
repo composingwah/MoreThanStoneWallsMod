@@ -3,10 +3,13 @@ package winterstern.stonewall.datagen;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.ItemTags;
+import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.ItemTagsProvider;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.registry.ModBlocks;
+import winterstern.stonewall.init.registry.ModItemTags;
+import winterstern.stonewall.init.registry.ModItems;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -91,5 +94,33 @@ public class StonewallIItemTagProvider extends ItemTagsProvider {
                 ModBlocks.POLISHED_DIORITE_BUTTON.item().get(),
                 ModBlocks.POLISHED_ANDESITE_BUTTON.item().get(),
                 ModBlocks.MALACHITE_BUTTON.item().get());
+        tag(ModItemTags.MALACHITE_ORES).add(
+                ModBlocks.MALACHITE_ORE.item().get(),
+                ModBlocks.MALACHITE_DEEPSLATE_ORE.item().get());
+        tag(ModItemTags.MALACHITE_BLOCKS).add(
+                ModBlocks.MALACHITE_BLOCK.item().get(),
+                ModBlocks.MALACHITE_BUTTON.item().get(),
+                ModBlocks.MALACHITE_DOOR.item().get(),
+                ModBlocks.MALACHITE_FENCE.item().get(),
+                ModBlocks.MALACHITE_FENCE_GATE.item().get(),
+                ModBlocks.MALACHITE_PRESSURE_PLATE.item().get(),
+                ModBlocks.MALACHITE_SLAB.item().get(),
+                ModBlocks.MAlACHITE_STAIRS.item().get(),
+                ModBlocks.MALACHITE_TRAPDOOR.item().get(),
+                ModBlocks.MALACHITE_WALL.item().get());
+        tag(ModItemTags.C_MALACHITE_ORES)
+                .addTag(ModItemTags.MALACHITE_ORES);
+        tag(ModItemTags.C_MALACHITE)
+                .add(ModItems.MALACHITE.get());
+        tag(Tags.Items.GEMS).add(
+                ModItems.MALACHITE.get());
+        tag(Tags.Items.ORES).addTag(
+                ModItemTags.MALACHITE_ORES);
+        tag(Tags.Items.ORE_RATES_DENSE).addTag(
+                ModItemTags.MALACHITE_ORES);
+        tag(Tags.Items.ORES_IN_GROUND_STONE)
+                .add(ModBlocks.MALACHITE_ORE.item().get());
+        tag(Tags.Items.ORES_IN_GROUND_DEEPSLATE)
+                .add(ModBlocks.MALACHITE_DEEPSLATE_ORE.item().get());
     }
 }

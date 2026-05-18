@@ -5,6 +5,7 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CookingBookCategory;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.ItemLike;
@@ -133,6 +134,7 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 1.0F, 200, "malachite");
         oreBlasting(malachiteOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.MALACHITE.get(),
                 1.0F, 100, "malachite");
+        smeltingResultFromBase(Items.COPPER_NUGGET, ModItems.MALACHITE.get());
 
         twoByTwoPacker(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MALACHITE_BLOCK.item().get(), ModItems.MALACHITE.get());
         wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MALACHITE_WALL.item().get(), ModBlocks.MALACHITE_BLOCK.item().get());

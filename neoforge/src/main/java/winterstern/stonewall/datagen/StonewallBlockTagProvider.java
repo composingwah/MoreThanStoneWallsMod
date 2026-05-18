@@ -3,9 +3,11 @@ package winterstern.stonewall.datagen;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
+import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.Constants;
+import winterstern.stonewall.init.registry.ModBlockTags;
 import winterstern.stonewall.init.registry.ModBlocks;
 
 import java.util.concurrent.CompletableFuture;
@@ -133,5 +135,29 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 ModBlocks.MALACHITE_BUTTON.block().get());
         tag(BlockTags.STONE_PRESSURE_PLATES).add(
                 ModBlocks.MALACHITE_PRESSURE_PLATE.block().get());
+        tag(ModBlockTags.MALACHITE_ORES).add(
+                ModBlocks.MALACHITE_ORE.block().get(),
+                ModBlocks.MALACHITE_DEEPSLATE_ORE.block().get());
+        tag(ModBlockTags.MALACHITE_BLOCKS).add(
+                ModBlocks.MALACHITE_BLOCK.block().get(),
+                ModBlocks.MALACHITE_BUTTON.block().get(),
+                ModBlocks.MALACHITE_DOOR.block().get(),
+                ModBlocks.MALACHITE_FENCE.block().get(),
+                ModBlocks.MALACHITE_FENCE_GATE.block().get(),
+                ModBlocks.MALACHITE_PRESSURE_PLATE.block().get(),
+                ModBlocks.MALACHITE_SLAB.block().get(),
+                ModBlocks.MAlACHITE_STAIRS.block().get(),
+                ModBlocks.MALACHITE_TRAPDOOR.block().get(),
+                ModBlocks.MALACHITE_WALL.block().get());
+        tag(ModBlockTags.C_MALACHITE_ORES)
+                .addTag(ModBlockTags.MALACHITE_ORES);
+        tag(Tags.Blocks.ORES).addTag(
+                ModBlockTags.MALACHITE_ORES);
+        tag(Tags.Blocks.ORE_RATES_DENSE).addTag(
+                ModBlockTags.MALACHITE_ORES);
+        tag(Tags.Blocks.ORES_IN_GROUND_STONE).add(
+                ModBlocks.MALACHITE_ORE.block().get());
+        tag(Tags.Blocks.ORES_IN_GROUND_DEEPSLATE).add(
+                ModBlocks.MALACHITE_DEEPSLATE_ORE.block().get());
     }
 }
