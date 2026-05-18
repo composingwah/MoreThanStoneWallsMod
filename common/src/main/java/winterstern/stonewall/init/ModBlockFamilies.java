@@ -1,4 +1,4 @@
-package winterstern.stonewall.datagen;
+package winterstern.stonewall.init;
 
 import com.google.common.collect.Maps;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -40,6 +40,10 @@ public class ModBlockFamilies {
             .slab(ModBlocks.DEEPSLATE_SLAB.block().get())
             .stairs(ModBlocks.DEEPSLATE_STAIRS.block().get())
             .wall(ModBlocks.DEEPSLATE_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily POLISHED_DEEPSLATE = familyBuilder(Blocks.POLISHED_DEEPSLATE)
+            .button(ModBlocks.POLISHED_DEEPSLATE_BUTTON.block().get())
+            .pressurePlate(ModBlocks.POLISHED_DEEPSLATE_PRESSURE_PLATE.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily GILDED_BLACKSTONE = familyBuilder(Blocks.GILDED_BLACKSTONE)
             .slab(ModBlocks.GILDED_BLACKSTONE_SLAB.block().get())

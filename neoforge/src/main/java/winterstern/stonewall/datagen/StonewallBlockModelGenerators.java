@@ -1,0 +1,98 @@
+package winterstern.stonewall.datagen;
+
+import net.minecraft.client.data.models.BlockModelGenerators;
+import net.minecraft.client.data.models.ItemModelOutput;
+import net.minecraft.client.data.models.blockstates.BlockModelDefinitionGenerator;
+import net.minecraft.client.data.models.model.*;
+import net.minecraft.data.BlockFamily;
+import net.minecraft.resources.Identifier;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import winterstern.stonewall.init.registry.ModBlocks;
+
+import java.lang.reflect.Field;
+import java.util.function.BiConsumer;
+import java.util.function.Consumer;
+
+public class StonewallBlockModelGenerators extends BlockModelGenerators {
+
+    public StonewallBlockModelGenerators(Consumer<BlockModelDefinitionGenerator> blockStateOutput, ItemModelOutput itemModelOutput, BiConsumer<Identifier, ModelInstance> modelOutput) {
+        super(blockStateOutput, itemModelOutput, modelOutput);
+    }
+
+    @Override
+    public BlockFamilyProvider familyWithExistingFullBlock(Block fullBlock) {
+        TextureMapping mapping;
+        if (fullBlock == Blocks.BASALT || fullBlock == Blocks.POLISHED_BASALT) {
+            mapping = TexturedModel.COLUMN_WITH_WALL.get(fullBlock).getMapping();
+            mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(fullBlock, "_side"));
+        }else if (fullBlock == Blocks.SMOOTH_STONE) {
+            mapping = TexturedModel.COLUMN.get(Blocks.SMOOTH_STONE_SLAB).getMapping();
+            mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(Blocks.SMOOTH_STONE_SLAB, "_side"));
+            mapping.put(TextureSlot.TOP, TextureMapping.getBlockTexture(Blocks.SMOOTH_STONE, ""));
+            mapping.put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(Blocks.SMOOTH_STONE, ""));
+        } else if (fullBlock == Blocks.SNOW_BLOCK) {
+            mapping = TexturedModel.CUBE.get(Blocks.SNOW).getMapping();
+            mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(Blocks.SNOW, ""));
+            mapping.put(TextureSlot.TOP, TextureMapping.getBlockTexture(Blocks.SNOW, ""));
+            mapping.put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(Blocks.SNOW, ""));
+        } else {
+            TexturedModel texturedModel = BlockModelGenerators.TEXTURED_MODELS.getOrDefault(fullBlock, TexturedModel.CUBE.get(fullBlock));
+            mapping = texturedModel.getMapping()
+                    .put(TextureSlot.WALL, TextureMapping.getBlockTexture(fullBlock))
+                    .put(TextureSlot.TEXTURE, TextureMapping.getBlockTexture(fullBlock));
+        }
+        if (fullBlock == Blocks.BASALT || fullBlock == Blocks.POLISHED_BASALT || fullBlock == Blocks.QUARTZ_BLOCK) {
+            mapping.put(TextureSlot.WALL, TextureMapping.getBlockTexture(fullBlock, "_side"));
+            mapping.put(TextureSlot.TEXTURE, TextureMapping.getBlockTexture(fullBlock, "_side"));
+        } else if (fullBlock == Blocks.SMOOTH_SANDSTONE) {
+            mapping.put(TextureSlot.WALL, TextureMapping.getBlockTexture(Blocks.SANDSTONE, "_top"));
+            mapping.put(TextureSlot.TEXTURE, TextureMapping.getBlockTexture(Blocks.SANDSTONE, "_top"));
+        } else if (fullBlock == Blocks.SMOOTH_RED_SANDSTONE) {
+            mapping.put(TextureSlot.WALL, TextureMapping.getBlockTexture(Blocks.RED_SANDSTONE, "_top"));
+            mapping.put(TextureSlot.TEXTURE, TextureMapping.getBlockTexture(Blocks.RED_SANDSTONE, "_top"));
+        }else if (fullBlock == Blocks.SMOOTH_QUARTZ) {
+            mapping.put(TextureSlot.WALL, TextureMapping.getBlockTexture(Blocks.QUARTZ_BLOCK, "_bottom"));
+            mapping.put(TextureSlot.TEXTURE, TextureMapping.getBlockTexture(Blocks.QUARTZ_BLOCK, "_bottom"));
+        } else if (fullBlock == Blocks.SNOW_BLOCK) {
+            mapping.put(TextureSlot.WALL, TextureMapping.getBlockTexture(Blocks.SNOW, ""));
+            mapping.put(TextureSlot.TEXTURE, TextureMapping.getBlockTexture(Blocks.SNOW, ""));
+        } else {
+            mapping.put(TextureSlot.WALL, TextureMapping.getBlockTexture(fullBlock, ""));
+            mapping.put(TextureSlot.TEXTURE, TextureMapping.getBlockTexture(fullBlock, ""));
+        }
+        var provider = new BlockFamilyProvider(mapping);
+        try {
+            Field field = BlockFamilyProvider.class.getDeclaredField("fullBlock");
+            field.setAccessible(true);
+            field.set(provider, plainModel(ModelLocationUtils.getModelLocation(fullBlock)));
+        } catch (NoSuchFieldException | IllegalAccessException e) {
+            throw new RuntimeException(e);
+        }
+        return provider;
+    }
+
+    @Override
+    public void run() {
+
+        this.createTrivialCube(ModBlocks.MALACHITE_ORE.block().get());
+        this.createTrivialCube(ModBlocks.MALACHITE_DEEPSLATE_ORE.block().get());
+
+        this.family(ModBlocks.MALACHITE_BLOCK.block().get())
+                .pressurePlate(ModBlocks.MALACHITE_PRESSURE_PLATE.block().get())
+                .button(ModBlocks.MALACHITE_BUTTON.block().get())
+                .fence(ModBlocks.MALACHITE_FENCE.block().get())
+                .fenceGate(ModBlocks.MALACHITE_FENCE_GATE.block().get())
+                .door(ModBlocks.MALACHITE_DOOR.block().get())
+                .trapdoor(ModBlocks.MALACHITE_TRAPDOOR.block().get());
+
+        winterstern.stonewall.init.ModBlockFamilies.getAllFamilies()
+                .filter(BlockFamily::shouldGenerateModel)
+                .forEach(
+                        family -> {
+                            familyWithExistingFullBlock(family.getBaseBlock()).generateFor(family);
+                            System.out.println(family);
+                        }
+                );
+    }
+}

@@ -24,7 +24,6 @@ import winterstern.stonewall.init.registry.ModItems;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.CompletableFuture;
-import java.util.stream.Stream;
 
 public class StonewallRecipeProvider extends RecipeProvider {
     @FunctionalInterface
@@ -115,7 +114,7 @@ public class StonewallRecipeProvider extends RecipeProvider {
 
     @Override
     protected void generateForEnabledBlockFamilies(FeatureFlagSet enabledFeatures) {
-        ModBlockFamilies.getAllFamilies()
+        winterstern.stonewall.init.ModBlockFamilies.getAllFamilies()
                 .filter(
                         BlockFamily::shouldGenerateCraftingRecipe
                 ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));
