@@ -94,6 +94,23 @@ public class ModBlockFamilies {
             .stairs(ModBlocks.PACKED_MUD_STAIRS.block().get())
             .wall(ModBlocks.PACKED_MUD_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily SMOOTH_BASALT = familyBuilder(Blocks.SMOOTH_BASALT)
+            .slab(ModBlocks.SMOOTH_BASALT_SLAB.block().get())
+            .stairs(ModBlocks.SMOOTH_BASALT_STAIRS.block().get())
+            .wall(ModBlocks.SMOOTH_BASALT_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily BASALT = familyBuilder(Blocks.BASALT)
+            .slab(ModBlocks.BASALT_SLAB.block().get())
+            .stairs(ModBlocks.BASALT_STAIRS.block().get())
+            .wall(ModBlocks.BASALT_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily POLISHED_BASALT = familyBuilder(Blocks.POLISHED_BASALT)
+            .slab(ModBlocks.POLISHED_BASALT_SLAB.block().get())
+            .stairs(ModBlocks.POLISHED_BASALT_STAIRS.block().get())
+            .wall(ModBlocks.POLISHED_BASALT_WALL.block().get())
+            .button(ModBlocks.POLISHED_BASALT_BUTTON.block().get())
+            .pressurePlate(ModBlocks.POLISHED_BASALT_PRESSURE_PLATE.block().get())
+            .generateStonecutterRecipe().getFamily();
     public static final BlockFamily MALACHITE = familyBuilder(ModBlocks.MALACHITE_BLOCK.block().get())
             .slab(ModBlocks.MALACHITE_SLAB.block().get())
             .stairs(ModBlocks.MAlACHITE_STAIRS.block().get())
