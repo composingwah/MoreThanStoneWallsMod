@@ -2,12 +2,16 @@ package winterstern.stonewall.datagen;
 
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelOutput;
+import net.minecraft.client.data.models.MultiVariant;
 import net.minecraft.client.data.models.blockstates.BlockModelDefinitionGenerator;
+import net.minecraft.client.data.models.blockstates.MultiPartGenerator;
 import net.minecraft.client.data.models.model.*;
 import net.minecraft.data.BlockFamily;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.block.state.properties.WallSide;
 import winterstern.stonewall.init.registry.ModBlocks;
 
 import java.lang.reflect.Field;
@@ -76,7 +80,7 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
     public void run() {
 
         this.createTrivialCube(ModBlocks.MALACHITE_ORE.block().get());
-        this.createTrivialCube(ModBlocks.MALACHITE_DEEPSLATE_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DEEPSLATE_MALACHITE_ORE.block().get());
 
         this.family(ModBlocks.MALACHITE_BLOCK.block().get())
                 .pressurePlate(ModBlocks.MALACHITE_PRESSURE_PLATE.block().get())

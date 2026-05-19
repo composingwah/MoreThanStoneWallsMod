@@ -203,6 +203,55 @@ public final class ModBlocks {
                     properties -> new ModWallBlock(properties.mapColor(MapColor.DIRT)
                             .sound(SoundType.PACKED_MUD).strength(1.0F, 3.0F)), BlockItem::new);
 
+    //Basalt Blocks
+
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> SMOOTH_BASALT_SLAB =
+            Services.REGISTRY.registerBlockWithItem("smooth_basalt_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.BASALT).strength(1.25F, 4.2F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> SMOOTH_BASALT_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("smooth_basalt_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.BASALT).strength(1.25F, 4.2F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> SMOOTH_BASALT_WALL =
+            Services.REGISTRY.registerBlockWithItem("smooth_basalt_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.BASALT).strength(1.25F, 4.2F)), BlockItem::new);
+
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> BASALT_SLAB =
+            Services.REGISTRY.registerBlockWithItem("basalt_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.BASALT).strength(1.25F, 4.2F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> BASALT_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("basalt_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.BASALT).strength(1.25F, 4.2F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> BASALT_WALL =
+            Services.REGISTRY.registerBlockWithItem("basalt_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.BASALT).strength(1.25F, 4.2F)), BlockItem::new);
+
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> POLISHED_BASALT_SLAB =
+            Services.REGISTRY.registerBlockWithItem("polished_basalt_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.BASALT).strength(1.25F, 4.2F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> POLISHED_BASALT_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("polished_basalt_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.BASALT).strength(1.25F, 4.2F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_BASALT_WALL =
+            Services.REGISTRY.registerBlockWithItem("polished_basalt_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.BASALT).strength(1.25F, 4.2F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_BASALT_BUTTON =
+            Services.REGISTRY.registerBlockWithItem("polished_basalt_button",
+                    properties -> new ModButtonBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.BASALT).strength(1.25F, 4.2F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_BASALT_PRESSURE_PLATE =
+            Services.REGISTRY.registerBlockWithItem("polished_basalt_pressure_plate",
+                    properties -> new ModPressurePlateBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.BASALT).strength(1.25F, 4.2F)), BlockItem::new);
+
     //Malachite Blocks
 
     public static final BlockWithItemRegistryHandle<Block> MALACHITE_BLOCK =
@@ -214,8 +263,8 @@ public final class ModBlocks {
             Services.REGISTRY.registerBlockWithItem("malachite_ore",
             properties -> new DropExperienceBlock(UniformInt.of(0,3),properties.mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM)
                     .requiresCorrectToolForDrops().strength(1.7F, 8.0F)), BlockItem::new);
-    public static final BlockWithItemRegistryHandle<DropExperienceBlock> MALACHITE_DEEPSLATE_ORE =
-            Services.REGISTRY.registerBlockWithItem("malachite_deepslate_ore",
+    public static final BlockWithItemRegistryHandle<DropExperienceBlock> DEEPSLATE_MALACHITE_ORE =
+            Services.REGISTRY.registerBlockWithItem("deepslate_malachite_ore",
             properties -> new DropExperienceBlock(UniformInt.of(0,3),properties.mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM)
                     .requiresCorrectToolForDrops().strength(1.9F, 10.0F).sound(SoundType.DEEPSLATE)), BlockItem::new);
 
