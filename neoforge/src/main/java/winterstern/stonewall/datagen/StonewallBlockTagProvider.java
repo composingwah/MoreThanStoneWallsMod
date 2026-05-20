@@ -33,7 +33,8 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
     protected void addTags(HolderLookup.@NonNull Provider provider) {
         getKnownBlocks().forEach(
                 block -> {
-                    if (block.getDescriptionId().contains("stone")
+                    if (!(block.getDescriptionId().contains("snow") || block.getDescriptionId().contains("glow"))
+                            && (block.getDescriptionId().contains("stone")
                             || block.getDescriptionId().contains("deepslate")
                             || block.getDescriptionId().contains("granite")
                             || block.getDescriptionId().contains("diorite")
@@ -42,7 +43,7 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                             || block.getDescriptionId().contains("netherrack")
                             || block.getDescriptionId().contains("basalt")
                             || block.getDescriptionId().contains("prismarine")
-                            || (block.getDescriptionId().contains("brick") && !block.getDescriptionId().contains("snow"))
+                            || block.getDescriptionId().contains("brick")
                             || block.getDescriptionId().contains("purpur")
                             || block.getDescriptionId().contains("quartz")
                             || block.getDescriptionId().contains("malachite")
@@ -54,7 +55,7 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                             || block.getDescriptionId().contains("amethyst")
                             || block.getDescriptionId().contains("iron")
                             || block.getDescriptionId().contains("copper")
-                            || block.getDescriptionId().contains("gold")) {
+                            || block.getDescriptionId().contains("gold"))) {
                         tag(BlockTags.MINEABLE_WITH_PICKAXE).add(block);
                         if (block instanceof ModButtonBlock) {
                             tag(BlockTags.STONE_BUTTONS).add(block);
@@ -74,6 +75,8 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                         } else if (block.getDescriptionId().contains("end")) {
                             tag(BlockTags.DRAGON_IMMUNE).add(block);
                         }
+                    } else if (block.getDescriptionId().contains("snow")) {
+                        tag(BlockTags.MINEABLE_WITH_SHOVEL).add(block);
                     }
 
                     if (block instanceof ModSlabBlock) {

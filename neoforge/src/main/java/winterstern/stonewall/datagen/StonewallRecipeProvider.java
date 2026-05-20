@@ -102,6 +102,19 @@ public class StonewallRecipeProvider extends RecipeProvider {
         //Andesite Set
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POlISHED_ANDESITE_WALL.item().get(), Blocks.ANDESITE);
 
+        //Sandstone Set
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CUT_SANDSTONE_STAIRS.item().get(), Blocks.SANDSTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CUT_SANDSTONE_WALL.item().get(), Blocks.SANDSTONE);
+
+        //Red Sandstone Set
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CUT_RED_SANDSTONE_STAIRS.item().get(), Blocks.RED_SANDSTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CUT_RED_SANDSTONE_WALL.item().get(), Blocks.RED_SANDSTONE);
+
+        //Quartz Set
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.QUARTZ_BRICK_SLAB.item().get(), Blocks.QUARTZ_BLOCK, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.QUARTZ_BRICK_STAIRS.item().get(), Blocks.QUARTZ_BLOCK);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.QUARTZ_BRICK_WALL.item().get(), Blocks.QUARTZ_BLOCK);
+
         //Malachite Set
         List<ItemLike> malachiteOres = List.of(ModBlocks.MALACHITE_ORE.item().get(), ModBlocks.DEEPSLATE_MALACHITE_ORE.item().get());
         oreSmelting(malachiteOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.MALACHITE.get(),
@@ -118,10 +131,6 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 .filter(
                         BlockFamily::shouldGenerateCraftingRecipe
                 ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));
-        /*ModBlockFamilies.getAllFamilies()
-                .filter(
-                        BlockFamily::shouldGenerateStonecutterRecipe
-                ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));*/
     }
 
     public static class Runner extends RecipeProvider.Runner {

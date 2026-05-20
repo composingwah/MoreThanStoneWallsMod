@@ -111,6 +111,120 @@ public class ModBlockFamilies {
             .button(ModBlocks.POLISHED_BASALT_BUTTON.block().get())
             .pressurePlate(ModBlocks.POLISHED_BASALT_PRESSURE_PLATE.block().get())
             .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily SMOOTH_SANDSTONE = familyBuilder(Blocks.SMOOTH_SANDSTONE)
+            .wall(ModBlocks.SMOOTH_SANDSTONE_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily CUT_SANDSTONE = familyBuilder(Blocks.CUT_SANDSTONE)
+            .stairs(ModBlocks.CUT_SANDSTONE_STAIRS.block().get())
+            .wall(ModBlocks.CUT_SANDSTONE_WALL.block().get())
+            .button(ModBlocks.CUT_SANDSTONE_BUTTON.block().get())
+            .pressurePlate(ModBlocks.CUT_SANDSTONE_PRESSURE_PLATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily SMOOTH_RED_SANDSTONE = familyBuilder(Blocks.SMOOTH_RED_SANDSTONE)
+            .wall(ModBlocks.SMOOTH_RED_SANDSTONE_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily CUT_RED_SANDSTONE = familyBuilder(Blocks.CUT_RED_SANDSTONE)
+            .stairs(ModBlocks.CUT_RED_SANDSTONE_STAIRS.block().get())
+            .wall(ModBlocks.CUT_RED_SANDSTONE_WALL.block().get())
+            .button(ModBlocks.CUT_RED_SANDSTONE_BUTTON.block().get())
+            .pressurePlate(ModBlocks.CUT_RED_SANDSTONE_PRESSURE_PLATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily PRISMARINE_BRICKS = familyBuilder(Blocks.PRISMARINE_BRICKS)
+            .wall(ModBlocks.PRISMARINE_BRICK_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily DARK_PRISMARINE = familyBuilder(Blocks.DARK_PRISMARINE)
+            .wall(ModBlocks.DARK_PRISMARINE_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily PURPUR = familyBuilder(Blocks.PURPUR_BLOCK)
+            .wall(ModBlocks.PURPUR_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily SMOOTH_QUARTZ = familyBuilder(Blocks.SMOOTH_QUARTZ)
+            .wall(ModBlocks.SMOOTH_QUARTZ_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily QUARTZ = familyBuilder(Blocks.QUARTZ_BLOCK)
+            .wall(ModBlocks.QUARTZ_WALL.block().get())
+            .button(ModBlocks.QUARTZ_BUTTON.block().get())
+            .pressurePlate(ModBlocks.QUARTZ_PRESSURE_PLATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily QUARTZ_BRICKS = familyBuilder(Blocks.QUARTZ_BRICKS)
+            .slab(ModBlocks.QUARTZ_BRICK_SLAB.block().get())
+            .stairs(ModBlocks.QUARTZ_BRICK_STAIRS.block().get())
+            .wall(ModBlocks.QUARTZ_BRICK_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily LAPIS = familyBuilder(Blocks.LAPIS_BLOCK)
+            .slab(ModBlocks.LAPIS_SLAB.block().get())
+            .stairs(ModBlocks.LAPIS_STAIRS.block().get())
+            .wall(ModBlocks.LAPIS_WALL.block().get())
+            .button(ModBlocks.LAPIS_BUTTON.block().get())
+            .pressurePlate(ModBlocks.LAPIS_PRESSURE_PLATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily REDSTONE = familyBuilder(Blocks.REDSTONE_BLOCK)
+            .slab(ModBlocks.REDSTONE_SLAB.block().get())
+            .stairs(ModBlocks.REDSTONE_STAIRS.block().get())
+            .wall(ModBlocks.REDSTONE_WALL.block().get())
+            .button(ModBlocks.REDSTONE_BUTTON.block().get())
+            .pressurePlate(ModBlocks.REDSTONE_PRESSURE_PLATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily PACKED_ICE = familyBuilder(Blocks.PACKED_ICE)
+            .slab(ModBlocks.PACKED_ICE_SLAB.block().get())
+            .stairs(ModBlocks.PACKED_ICE_STAIRS.block().get())
+            .wall(ModBlocks.PACKED_ICE_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily BLUE_ICE = familyBuilder(Blocks.BLUE_ICE)
+            .slab(ModBlocks.BLUE_ICE_SLAB.block().get())
+            .stairs(ModBlocks.BLUE_ICE_STAIRS.block().get())
+            .wall(ModBlocks.BLUE_ICE_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily SNOW = familyBuilder(Blocks.SNOW_BLOCK)
+            .slab(ModBlocks.SNOW_SLAB.block().get())
+            .stairs(ModBlocks.SNOW_STAIRS.block().get())
+            .wall(ModBlocks.SNOW_WALL.block().get())
+            .getFamily();
+    public static final BlockFamily COAL = familyBuilder(Blocks.COAL_BLOCK)
+            .slab(ModBlocks.COAL_SLAB.block().get())
+            .stairs(ModBlocks.COAL_STAIRS.block().get())
+            .wall(ModBlocks.COAL_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily OBSIDIAN = familyBuilder(Blocks.OBSIDIAN)
+            .slab(ModBlocks.OBSIDIAN_SLAB.block().get())
+            .stairs(ModBlocks.OBSIDIAN_STAIRS.block().get())
+            .wall(ModBlocks.OBSIDIAN_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily CRYING_OBSIDIAN = familyBuilder(Blocks.CRYING_OBSIDIAN)
+            .slab(ModBlocks.CRYING_OBSIDIAN_SLAB.block().get())
+            .stairs(ModBlocks.CRYING_OBSIDIAN_STAIRS.block().get())
+            .wall(ModBlocks.CRYING_OBSIDIAN_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily BONE_BLOCK = familyBuilder(Blocks.BONE_BLOCK)
+            .slab(ModBlocks.BONE_SLAB.block().get())
+            .stairs(ModBlocks.BONE_STAIRS.block().get())
+            .wall(ModBlocks.BONE_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily AMETHYST = familyBuilder(Blocks.AMETHYST_BLOCK)
+            .slab(ModBlocks.AMETHYST_SLAB.block().get())
+            .stairs(ModBlocks.AMETHYST_STAIRS.block().get())
+            .wall(ModBlocks.AMETHYST_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily GLOWSTONE = familyBuilder(Blocks.GLOWSTONE)
+            .slab(ModBlocks.GLOWSTONE_SLAB.block().get())
+            .stairs(ModBlocks.GLOWSTONE_STAIRS.block().get())
+            .wall(ModBlocks.GLOWSTONE_WALL.block().get())
+            .getFamily();
+    public static final BlockFamily RAW_IRON = familyBuilder(Blocks.RAW_IRON_BLOCK)
+            .slab(ModBlocks.RAW_IRON_SLAB.block().get())
+            .stairs(ModBlocks.RAW_IRON_STAIRS.block().get())
+            .wall(ModBlocks.RAW_IRON_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily RAW_COPPER = familyBuilder(Blocks.RAW_COPPER_BLOCK)
+            .slab(ModBlocks.RAW_COPPER_SLAB.block().get())
+            .stairs(ModBlocks.RAW_COPPER_STAIRS.block().get())
+            .wall(ModBlocks.RAW_COPPER_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily RAW_GOLD = familyBuilder(Blocks.RAW_GOLD_BLOCK)
+            .slab(ModBlocks.RAW_GOLD_SLAB.block().get())
+            .stairs(ModBlocks.RAW_GOLD_STAIRS.block().get())
+            .wall(ModBlocks.RAW_GOLD_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
     public static final BlockFamily MALACHITE = familyBuilder(ModBlocks.MALACHITE_BLOCK.block().get())
             .slab(ModBlocks.MALACHITE_SLAB.block().get())
             .stairs(ModBlocks.MAlACHITE_STAIRS.block().get())

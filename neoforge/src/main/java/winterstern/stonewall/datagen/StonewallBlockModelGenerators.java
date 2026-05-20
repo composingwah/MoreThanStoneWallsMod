@@ -27,7 +27,7 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
     @Override
     public BlockFamilyProvider familyWithExistingFullBlock(Block fullBlock) {
         TextureMapping mapping;
-        if (fullBlock == Blocks.BASALT || fullBlock == Blocks.POLISHED_BASALT) {
+        if (fullBlock == Blocks.BASALT || fullBlock == Blocks.POLISHED_BASALT || fullBlock == Blocks.BONE_BLOCK) {
             mapping = TexturedModel.COLUMN_WITH_WALL.get(fullBlock).getMapping();
             mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(fullBlock, "_side"));
         }else if (fullBlock == Blocks.SMOOTH_STONE) {
@@ -46,7 +46,7 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
                     .put(TextureSlot.WALL, TextureMapping.getBlockTexture(fullBlock))
                     .put(TextureSlot.TEXTURE, TextureMapping.getBlockTexture(fullBlock));
         }
-        if (fullBlock == Blocks.BASALT || fullBlock == Blocks.POLISHED_BASALT || fullBlock == Blocks.QUARTZ_BLOCK) {
+        if (fullBlock == Blocks.BASALT || fullBlock == Blocks.POLISHED_BASALT || fullBlock == Blocks.QUARTZ_BLOCK || fullBlock == Blocks.BONE_BLOCK) {
             mapping.put(TextureSlot.WALL, TextureMapping.getBlockTexture(fullBlock, "_side"));
             mapping.put(TextureSlot.TEXTURE, TextureMapping.getBlockTexture(fullBlock, "_side"));
         } else if (fullBlock == Blocks.SMOOTH_SANDSTONE) {
