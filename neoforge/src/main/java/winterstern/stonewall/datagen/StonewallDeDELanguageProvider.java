@@ -1,0 +1,366 @@
+package winterstern.stonewall.datagen;
+
+import net.minecraft.data.PackOutput;
+import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.contents.TranslatableContents;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.level.block.Block;
+import net.neoforged.neoforge.common.data.LanguageProvider;
+import winterstern.stonewall.Constants;
+import winterstern.stonewall.init.registry.ModTabs;
+import winterstern.stonewall.services.NeoForgeRegistryHelper;
+
+public class StonewallDeDELanguageProvider extends LanguageProvider {
+    public StonewallDeDELanguageProvider(PackOutput output) {
+        super(output, Constants.MOD_ID, "de_de");
+    }
+
+    public static Boolean isFeminine(String string) {
+        if (string.contains("stufe")
+                || string.contains("treppe")
+                || string.contains("mauer")
+                || string.contains("tür")
+                || string.contains("druckplatte")
+                || string.contains("säule")) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static Boolean isNeutrum(String string) {
+        if (string.contains("zauntor")) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public static Boolean isPlural(String string) {
+        if (isFeminine(string) || isNeutrum(string) || string.contains("zaun")) {
+            return false;
+        } else if (string.contains("ziegel") || string.contains("fliesen")) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    protected Iterable<Block> getKnownBlocks() {
+        return NeoForgeRegistryHelper.BLOCKS.getEntries()
+                .stream()
+                .map(entry ->(Block) entry.value())
+                .toList();
+    }
+
+    protected Iterable<Item> getKnownItems() {
+        return NeoForgeRegistryHelper.ITEMS.getEntries()
+                .stream()
+                .map(entry ->(Item) entry.value())
+                .toList();
+    }
+
+    public static String formatString(String input) {
+        String replaced = input.replace('_', ' ');
+        String reformatted = "";
+        String translatedtype = "";
+        String translatedvariant = "";
+        String translatedmaterial = "";
+        String translatedqualifier = "";
+        String translated = "";
+
+        if (replaced.contains("item")) {
+            reformatted = replaced.replace("item.stonewall.", "");
+        } else if (replaced.contains("block")) {
+            reformatted = replaced.replace("block.stonewall.", "");
+        }
+
+        if (reformatted.contains("wall")) {
+            translatedtype = reformatted.replace(" wall", "mauer");
+        } else if (reformatted.contains("slab")) {
+            translatedtype = reformatted.replace(" slab", "stufe");
+        } else if (reformatted.contains("stairs")) {
+            translatedtype = reformatted.replace(" stairs", "treppe");
+        } else if (reformatted.contains("button")) {
+            translatedtype = reformatted.replace(" button", "knopf");
+        } else if (reformatted.contains("pressure plate")) {
+            translatedtype = reformatted.replace(" pressure plate", "druckplatte");
+        } else if (reformatted.contains("trapdoor")) {
+            translatedtype = reformatted.replace(" trapdoor", "falltür");
+        } else if (reformatted.contains("door")) {
+            translatedtype = reformatted.replace(" door", "tür");
+        } else if (reformatted.contains("fence gate")) {
+            translatedtype = reformatted.replace(" fence gate", "zauntor");
+        } else if (reformatted.contains("fence")) {
+            translatedtype = reformatted.replace(" fence", "zaun");
+        } else if (reformatted.contains("block")) {
+            translatedtype = reformatted.replace(" block", "block");
+        } else if (reformatted.contains("pillar")) {
+            translatedtype = reformatted.replace(" pillar", "säule");
+        } else if (reformatted.contains("ore")) {
+            translatedtype = reformatted.replace(" ore", "erz");
+        } else {
+            translatedtype = reformatted;
+        }
+
+        if (translatedtype.contains("cobbled ")) {
+            translatedvariant = translatedtype.replace("cobbled ", "bruch");
+        } else if (translatedtype.contains("cobble")) {
+            translatedvariant = translatedtype.replace("cobble", "bruch");
+        } else if (translatedtype.contains(" adorned bricks")) {
+            translatedvariant = translatedtype.replace(" adorned bricks", "verzierte ziegel");
+        } else if (translatedtype.contains(" adorned brick")) {
+            translatedvariant = translatedtype.replace(" adorned brick", "verzierte ziegel");
+        } else if (translatedtype.contains(" bricks")) {
+            translatedvariant = translatedtype.replace(" bricks", "ziegel");
+        } else if (translatedtype.contains(" brick")) {
+            translatedvariant = translatedtype.replace(" brick", "ziegel");
+        } else if (translatedtype.contains("bricks")) {
+            translatedvariant = translatedtype.replace("bricks", "ziegelsteine");
+        } else if (translatedtype.contains("brick")) {
+            translatedvariant = translatedtype.replace("brick", "ziegelstein");
+        } else if (translatedtype.contains("tiles")) {
+            translatedvariant = translatedtype.replace("tiles", "fliesen");
+        } else {
+            translatedvariant = translatedtype;
+        }
+
+        if (translatedvariant.contains("raw gold")) {
+            translatedmaterial = translatedvariant.replace("raw gold", "rohgold");
+        } else if (translatedvariant.contains("raw copper")) {
+            translatedmaterial = translatedvariant.replace("raw copper", "rohkupfer");
+        } else if (translatedvariant.contains("raw iron")) {
+            translatedmaterial = translatedvariant.replace("raw iron", "roheisen");
+        } else if (translatedvariant.contains("glowstone")) {
+            translatedmaterial = translatedvariant.replace("glowstone", "leuchtstein");
+        } else if (translatedvariant.contains("bone")) {
+            translatedmaterial = translatedvariant.replace("bone", "knochen");
+        } else if (translatedvariant.contains("crying obsidian")) {
+            if (isFeminine(translatedvariant) || isPlural(translatedvariant)) {
+                translatedmaterial = translatedvariant.replace("crying obsidian", "weinende obsidian");
+            } else if (isNeutrum(translatedvariant)){
+                translatedmaterial = translatedvariant.replace("crying obsidian", "weinendes obsidian");
+            } else {
+                translatedmaterial = translatedvariant.replace("crying obsidian", "weinender obsidian");
+            }
+        } else if (translatedvariant.contains("coal")) {
+            translatedmaterial = translatedvariant.replace("coal", "kohle");
+        } else if (translatedvariant.contains("snow")) {
+            translatedmaterial = translatedvariant.replace("snow", "schnee");
+        } else if (translatedvariant.contains("blue ice")) {
+            translatedmaterial = translatedvariant.replace("blue ice", "blaueis");
+        } else if (translatedvariant.contains("packed ice")) {
+            translatedmaterial = translatedvariant.replace("packed ice", "packeis");
+        } else if (translatedvariant.contains("redstone")) {
+            translatedmaterial = translatedvariant.replace("redstone", "redstone -");
+        } else if (translatedvariant.contains("lapis")) {
+            translatedmaterial = translatedvariant.replace("lapis", "lapislazuli");
+        } else if (translatedvariant.contains("malachite")) {
+            translatedmaterial = translatedvariant.replace("malachite", "malachit");
+        } else if (translatedvariant.contains("quartz")) {
+            translatedmaterial = translatedvariant.replace("quartz", "quarz");
+        } else if (translatedvariant.contains("red nether")) {
+            translatedmaterial = translatedvariant.replace("red nether", "rote nether");
+        } else if (translatedvariant.contains("resin")) {
+            translatedmaterial = translatedvariant.replace("resin", "harz");
+        } else if (translatedvariant.contains("dark prismarine")) {
+            if (isFeminine(translatedvariant) || isPlural(translatedvariant)) {
+                translatedmaterial = translatedvariant.replace("dark prismarine", "dunkle prismarin");
+            } else if (isNeutrum(translatedvariant)){
+                translatedmaterial = translatedvariant.replace("dark prismarine", "dunkles prismarin");
+            } else {
+                translatedmaterial = translatedvariant.replace("dark prismarinen", "dunkler prismarin");
+            }
+        } else if (translatedvariant.contains("prismarine")) {
+            translatedmaterial = translatedvariant.replace("prismarine", "prismarin");
+        } else if (translatedvariant.contains("soul sandstone")) {
+            translatedmaterial = translatedvariant.replace("soul sandstone", "seelensandstein");
+        } else if (translatedvariant.contains("red sandstone")) {
+            if (isFeminine(translatedvariant) || isPlural(translatedvariant)) {
+                translatedmaterial = translatedvariant.replace("red sandstone", "rote sandstein");
+            } else if (isNeutrum(translatedvariant)){
+                translatedmaterial = translatedvariant.replace("red sandstone", "rotes sandstein");
+            } else {
+                translatedmaterial = translatedvariant.replace("red sandstone", "roter sandstein");
+            }
+        } else if (translatedvariant.contains("sandstone")) {
+            translatedmaterial = translatedvariant.replace("sandstone", "sandstein");
+        } else if (translatedvariant.contains("packed mud")) {
+            if (isFeminine(translatedvariant) || isPlural(translatedvariant)) {
+                translatedmaterial = translatedvariant.replace("packed mud", "feste schlamm");
+            } else if (isNeutrum(translatedvariant)){
+                translatedmaterial = translatedvariant.replace("packed mud", "festes schlamm");
+            } else {
+                translatedmaterial = translatedvariant.replace("packed mud", "fester schlamm");
+            }
+        } else if (translatedvariant.contains("mud")) {
+            translatedmaterial = translatedvariant.replace("mud", "schlamm");
+        } else if (translatedvariant.contains("end stone")) {
+            translatedmaterial = translatedvariant.replace("end stone", "endstein");
+        } else if (translatedvariant.contains("calcite")) {
+            translatedmaterial = translatedvariant.replace("calcite", "kalzit");
+        } else if (translatedvariant.contains("dripstone")) {
+            translatedmaterial = translatedvariant.replace("dripstone", "tropfstein");
+        } else if (translatedvariant.contains("andesite")) {
+            translatedmaterial = translatedvariant.replace("andesite", "andesit");
+        } else if (translatedvariant.contains("diorite")) {
+            translatedmaterial = translatedvariant.replace("diorite", "diorit");
+        } else if (translatedvariant.contains("granite")) {
+            translatedmaterial = translatedvariant.replace("granite", "granit");
+        } else if (translatedvariant.contains("tuff")) {
+            translatedmaterial = translatedvariant.replace("tuff", "tuffstein");
+        } else if (translatedvariant.contains("granite")) {
+            translatedmaterial = translatedvariant.replace("granite", "granit");
+        } else if (translatedvariant.contains("gilded blackstone")) {
+            if (isFeminine(translatedvariant) || isPlural(translatedvariant)) {
+                translatedmaterial = translatedvariant.replace("gilded blackstone", "golddurchzogene schwarzstein");
+            } else if (isNeutrum(translatedvariant)){
+                translatedmaterial = translatedvariant.replace("gilded blackstone", "golddurchzogenes schwarzstein");
+            } else {
+                translatedmaterial = translatedvariant.replace("gilded blackstone", "golddurchzogener schwarzstein");
+            }
+        } else if (translatedvariant.contains("blackstone")) {
+            translatedmaterial = translatedvariant.replace("blackstone", "schwarzstein");
+        } else if (translatedvariant.contains("deepslate")) {
+            if (translatedvariant.contains("erz")) {
+                translatedmaterial = translatedvariant.replace("deepslate ", "tiefenschiefer -");
+            } else {
+                translatedmaterial = translatedvariant.replace("deepslate", "tiefenschiefer");
+            }
+        } else if (translatedvariant.contains("stone")) {
+            translatedmaterial = translatedvariant.replace("stone", "stein");
+        } else {
+            translatedmaterial = translatedvariant;
+        }
+
+        if (translatedmaterial.contains("mossy")) {
+            if (translatedmaterial.contains("smooth")) {
+                if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
+                    translatedqualifier = translatedmaterial.replace("smooth mossy", "glatte bemooste");
+                } else if (isNeutrum(translatedmaterial)){
+                    translatedqualifier = translatedmaterial.replace("smooth mossy", "glattes bemoostes");
+                } else {
+                    translatedqualifier = translatedmaterial.replace("smooth mossy", "glatter bemooster");
+                }
+            } else if (translatedmaterial.contains("cut")) {
+                if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
+                    translatedqualifier = translatedmaterial.replace("cut mossy", "geschnittene bemooste");
+                } else if (isNeutrum(translatedmaterial)){
+                    translatedqualifier = translatedmaterial.replace("cut mossy", "geschnittenes bemoostes");
+                } else {
+                    translatedqualifier = translatedmaterial.replace("cut mossy", "geschnittener bemooster");
+                }
+            } else if (translatedmaterial.contains("polished")) {
+                if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
+                    translatedqualifier = translatedmaterial.replace("polished mossy", "polierte bemooste");
+                } else if (isNeutrum(translatedmaterial)){
+                    translatedqualifier = translatedmaterial.replace("polished mossy", "poliertes bemoostes");
+                } else {
+                    translatedqualifier = translatedmaterial.replace("polished mossy", "polierter bemooster");
+                }
+            } else {
+                if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
+                    translatedqualifier = translatedmaterial.replace("mossy", "bemooste");
+                } else if (isNeutrum(translatedmaterial)){
+                    translatedqualifier = translatedmaterial.replace("mossy", "bemoostes");
+                } else {
+                    translatedqualifier = translatedmaterial.replace("mossy", "bemooster");
+                }
+            }
+        } else if (translatedmaterial.contains("smooth")) {
+            if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
+                translatedqualifier = translatedmaterial.replace("smooth", "glatte");
+            } else if (isNeutrum(translatedmaterial)){
+                translatedqualifier = translatedmaterial.replace("smooth", "glattes");
+            } else {
+                translatedqualifier = translatedmaterial.replace("smooth", "glatter");
+            }
+        } else if (translatedmaterial.contains("cut")) {
+            if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
+                translatedqualifier = translatedmaterial.replace("cut", "geschnittene");
+            } else if (isNeutrum(translatedmaterial)){
+                translatedqualifier = translatedmaterial.replace("cut", "geschnittenes");
+            } else {
+                translatedqualifier = translatedmaterial.replace("cut", "geschnittener");
+            }
+        } else if (translatedmaterial.contains("polished")) {
+            if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
+                translatedqualifier = translatedmaterial.replace("polished", "polierte");
+            } else if (isNeutrum(translatedmaterial)){
+                translatedqualifier = translatedmaterial.replace("polished", "poliertes");
+            } else {
+                translatedqualifier = translatedmaterial.replace("polished", "polierter");
+            }
+        } else if (translatedmaterial.contains("erz")) {
+            if (translatedmaterial.contains("deepslate")) {
+                translatedqualifier = translatedmaterial.replace("deepslate ", "tiefenschiefer -");
+            } else {
+                translatedqualifier = translatedmaterial;
+            }
+        } else {
+            translatedqualifier = translatedmaterial;
+        }
+
+        if (translatedqualifier.contains("cracked")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("cracked", "rissige");
+            } else if (isNeutrum(translatedmaterial)){
+                translated = translatedqualifier.replace("cracked", "rissiges");
+            } else {
+                translated = translatedqualifier.replace("cracked", "rissiger");
+            }
+        } else if (translatedqualifier.contains("chiseled")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("chiseled", "gemeißelte");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("chiseled", "gemeißeltes");
+            } else {
+                translated = translatedqualifier.replace("chiseled", "gemeißelter");
+            }
+        } else {
+            translated = translatedqualifier;
+        }
+
+        String[] words = translated.split(" ");
+
+        StringBuilder result = new StringBuilder();
+
+        for (String word : words) {
+            if (!word.isEmpty()) {
+                if (word.contains("-")) {
+                    result.append("-")
+                            .append(Character.toUpperCase(word.charAt(1)))
+                            .append(word.substring(2));
+                } else {
+                    result.append(" ").append(Character.toUpperCase(word.charAt(0)))
+                            .append(word.substring(1));
+                }
+            }
+        }
+
+        return result.toString().trim();
+    }
+
+    private void add (Component component, String value) {
+        if (component.getContents() instanceof TranslatableContents translatableContents) {
+            add(translatableContents.getKey(), value);
+        }
+    }
+
+
+    @Override
+    protected void addTranslations() {
+        getKnownBlocks().forEach(
+                block -> {
+                    this.add(block, formatString(block.getDescriptionId()));
+                }
+        );
+        getKnownItems().forEach(
+                item -> {
+                    this.add(item, formatString(item.getDescriptionId()));
+                }
+        );
+
+        add(ModTabs.STONEWALL_TAB.get().getDisplayName(), "Stonewall");
+    }
+}

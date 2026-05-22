@@ -135,14 +135,38 @@ public class ModBlockFamilies {
     public static final BlockFamily DARK_PRISMARINE = familyBuilder(Blocks.DARK_PRISMARINE)
             .wall(ModBlocks.DARK_PRISMARINE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily BRICKS = familyBuilder(Blocks.BRICKS)
+            .fence(ModBlocks.BRICK_FENCE.block().get())
+            .fenceGate(ModBlocks.BRICK_FENCE_GATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily RESIN_BLOCKS = familyBuilder(Blocks.RESIN_BLOCK)
+            .slab(ModBlocks.RESIN_SLAB.block().get())
+            .stairs(ModBlocks.RESIN_STAIRS.block().get())
+            .wall(ModBlocks.RESIN_WALL.block().get())
+            .getFamily();
+    public static final BlockFamily RESIN_BRICKS = familyBuilder(Blocks.RESIN_BRICKS)
+            .fence(ModBlocks.RESIN_BRICK_FENCE.block().get())
+            .fenceGate(ModBlocks.RESIN_BRICK_FENCE_GATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily NETHER_BRICKS = familyBuilder(Blocks.NETHER_BRICKS)
+            .fenceGate(ModBlocks.NETHER_BRICK_FENCE_GATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily RED_NETHER_BRICKS = familyBuilder(Blocks.RED_NETHER_BRICKS)
+            .fence(ModBlocks.RED_NETHER_BRICK_FENCE.block().get())
+            .fenceGate(ModBlocks.RED_NETHER_BRICK_FENCE_GATE.block().get())
+            .generateStonecutterRecipe().getFamily();
     public static final BlockFamily PURPUR = familyBuilder(Blocks.PURPUR_BLOCK)
             .wall(ModBlocks.PURPUR_WALL.block().get())
+            .fence(ModBlocks.PURPUR_FENCE.block().get())
+            .fenceGate(ModBlocks.PURPUR_FENCE_GATE.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily SMOOTH_QUARTZ = familyBuilder(Blocks.SMOOTH_QUARTZ)
             .wall(ModBlocks.SMOOTH_QUARTZ_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily QUARTZ = familyBuilder(Blocks.QUARTZ_BLOCK)
             .wall(ModBlocks.QUARTZ_WALL.block().get())
+            .fence(ModBlocks.QUARTZ_FENCE.block().get())
+            .fenceGate(ModBlocks.QUARTZ_FENCE_GATE.block().get())
             .button(ModBlocks.QUARTZ_BUTTON.block().get())
             .pressurePlate(ModBlocks.QUARTZ_PRESSURE_PLATE.block().get())
             .generateStonecutterRecipe().getFamily();
@@ -151,12 +175,35 @@ public class ModBlockFamilies {
             .stairs(ModBlocks.QUARTZ_BRICK_STAIRS.block().get())
             .wall(ModBlocks.QUARTZ_BRICK_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily QUARTZ_ADORNED_BRICKS = familyBuilder(ModBlocks.QUARTZ_ADORNED_BRICKS.block().get())
+            .slab(ModBlocks.QUARTZ_ADORNED_BRICK_SLAB.block().get())
+            .stairs(ModBlocks.QUARTZ_ADORNED_BRICK_STAIRS.block().get())
+            .fence(ModBlocks.QUARTZ_ADORNED_BRICK_FENCE.block().get())
+            .fenceGate(ModBlocks.QUARTZ_ADORNED_BRICK_FENCE_GATE.block().get())
+            .wall(ModBlocks.QUARTZ_ADORNED_BRICK_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
     public static final BlockFamily LAPIS = familyBuilder(Blocks.LAPIS_BLOCK)
+            .bricks(ModBlocks.LAPIS_BRICKS.block().get())
+            .chiseled(ModBlocks.CHISELED_LAPIS_BLOCK.block().get())
             .slab(ModBlocks.LAPIS_SLAB.block().get())
             .stairs(ModBlocks.LAPIS_STAIRS.block().get())
             .wall(ModBlocks.LAPIS_WALL.block().get())
+            .fence(ModBlocks.LAPIS_FENCE.block().get())
+            .fenceGate(ModBlocks.LAPIS_FENCE_GATE.block().get())
             .button(ModBlocks.LAPIS_BUTTON.block().get())
             .pressurePlate(ModBlocks.LAPIS_PRESSURE_PLATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily LAPIS_BRICKS = familyBuilder(ModBlocks.LAPIS_BRICKS.block().get())
+            .slab(ModBlocks.LAPIS_BRICK_SLAB.block().get())
+            .stairs(ModBlocks.LAPIS_BRICK_STAIRS.block().get())
+            .wall(ModBlocks.LAPIS_BRICK_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily LAPIS_ADORNED_BRICKS = familyBuilder(ModBlocks.LAPIS_ADORNED_BRICKS.block().get())
+            .slab(ModBlocks.LAPIS_ADORNED_BRICK_SLAB.block().get())
+            .stairs(ModBlocks.LAPIS_ADORNED_BRICK_STAIRS.block().get())
+            .fence(ModBlocks.LAPIS_ADORNED_BRICK_FENCE.block().get())
+            .fenceGate(ModBlocks.LAPIS_ADORNED_BRICK_FENCE_GATE.block().get())
+            .wall(ModBlocks.LAPIS_ADORNED_BRICK_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily REDSTONE = familyBuilder(Blocks.REDSTONE_BLOCK)
             .slab(ModBlocks.REDSTONE_SLAB.block().get())
@@ -164,6 +211,33 @@ public class ModBlockFamilies {
             .wall(ModBlocks.REDSTONE_WALL.block().get())
             .button(ModBlocks.REDSTONE_BUTTON.block().get())
             .pressurePlate(ModBlocks.REDSTONE_PRESSURE_PLATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily COAL = familyBuilder(Blocks.COAL_BLOCK)
+            .slab(ModBlocks.COAL_SLAB.block().get())
+            .stairs(ModBlocks.COAL_STAIRS.block().get())
+            .wall(ModBlocks.COAL_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily POLISHED_COAL = familyBuilder(ModBlocks.POLISHED_COAL_BLOCK.block().get())
+            .bricks(ModBlocks.POLISHED_COAL_BRICKS.block().get())
+            .slab(ModBlocks.POLISHED_COAL_SLAB.block().get())
+            .stairs(ModBlocks.POLISHED_COAL_STAIRS.block().get())
+            .fence(ModBlocks.POLISHED_COAL_FENCE.block().get())
+            .fenceGate(ModBlocks.POLISHED_COAL_FENCE_GATE.block().get())
+            .wall(ModBlocks.POLISHED_COAL_WALL.block().get())
+            .button(ModBlocks.POLISHED_COAL_BUTTON.block().get())
+            .pressurePlate(ModBlocks.POLISHED_COAL_PRESSURE_PLATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily POLISHED_COAL_BRICKS = familyBuilder(ModBlocks.POLISHED_COAL_BRICKS.block().get())
+            .slab(ModBlocks.POLISHED_COAL_BRICK_SLAB.block().get())
+            .stairs(ModBlocks.POLISHED_COAL_BRICK_STAIRS.block().get())
+            .wall(ModBlocks.POLISHED_COAL_BRICK_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily COAL_ADORNED_BRICKS = familyBuilder(ModBlocks.COAL_ADORNED_BRICKS.block().get())
+            .slab(ModBlocks.COAL_ADORNED_BRICK_SLAB.block().get())
+            .stairs(ModBlocks.COAL_ADORNED_BRICK_STAIRS.block().get())
+            .fence(ModBlocks.COAL_ADORNED_BRICK_FENCE.block().get())
+            .fenceGate(ModBlocks.COAL_ADORNED_BRICK_FENCE_GATE.block().get())
+            .wall(ModBlocks.COAL_ADORNED_BRICK_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily PACKED_ICE = familyBuilder(Blocks.PACKED_ICE)
             .slab(ModBlocks.PACKED_ICE_SLAB.block().get())
@@ -180,11 +254,6 @@ public class ModBlockFamilies {
             .stairs(ModBlocks.SNOW_STAIRS.block().get())
             .wall(ModBlocks.SNOW_WALL.block().get())
             .getFamily();
-    public static final BlockFamily COAL = familyBuilder(Blocks.COAL_BLOCK)
-            .slab(ModBlocks.COAL_SLAB.block().get())
-            .stairs(ModBlocks.COAL_STAIRS.block().get())
-            .wall(ModBlocks.COAL_WALL.block().get())
-            .generateStonecutterRecipe().getFamily();
     public static final BlockFamily OBSIDIAN = familyBuilder(Blocks.OBSIDIAN)
             .slab(ModBlocks.OBSIDIAN_SLAB.block().get())
             .stairs(ModBlocks.OBSIDIAN_STAIRS.block().get())
@@ -226,8 +295,28 @@ public class ModBlockFamilies {
             .wall(ModBlocks.RAW_GOLD_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily MALACHITE = familyBuilder(ModBlocks.MALACHITE_BLOCK.block().get())
+            .bricks(ModBlocks.MALACHITE_BRICKS.block().get())
+            .chiseled(ModBlocks.CHISELED_MALACHITE_BLOCK.block().get())
             .slab(ModBlocks.MALACHITE_SLAB.block().get())
             .stairs(ModBlocks.MAlACHITE_STAIRS.block().get())
             .wall(ModBlocks.MALACHITE_WALL.block().get())
+            .button(ModBlocks.MALACHITE_BUTTON.block().get())
+            .pressurePlate(ModBlocks.MALACHITE_PRESSURE_PLATE.block().get())
+            .fence(ModBlocks.MALACHITE_FENCE.block().get())
+            .fenceGate(ModBlocks.MALACHITE_FENCE_GATE.block().get())
+            .door(ModBlocks.MALACHITE_DOOR.block().get())
+            .trapdoor(ModBlocks.MALACHITE_TRAPDOOR.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily MALACHITE_BRICKS = familyBuilder(ModBlocks.MALACHITE_BRICKS.block().get())
+            .slab(ModBlocks.MALACHITE_BRICK_SLAB.block().get())
+            .stairs(ModBlocks.MALACHITE_BRICK_STAIRS.block().get())
+            .wall(ModBlocks.MALACHITE_BRICK_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily MALACHITE_ADORNED_BRICKS = familyBuilder(ModBlocks.MALACHITE_ADORNED_BRICKS.block().get())
+            .slab(ModBlocks.MALACHITE_ADORNED_BRICK_SLAB.block().get())
+            .stairs(ModBlocks.MALACHITE_ADORNED_BRICK_STAIRS.block().get())
+            .wall(ModBlocks.MALACHITE_ADORNED_BRICK_WALL.block().get())
+            .fence(ModBlocks.MALACHITE_ADORNED_BRICK_FENCE.block().get())
+            .fenceGate(ModBlocks.MALACHITE_ADORNED_BRICK_FENCE_GATE.block().get())
             .generateStonecutterRecipe().getFamily();
 }

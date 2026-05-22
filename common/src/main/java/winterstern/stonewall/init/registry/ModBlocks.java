@@ -322,8 +322,71 @@ public final class ModBlocks {
                     properties -> new ModWallBlock(properties.mapColor(MapColor.DIAMOND).instrument(NoteBlockInstrument.BASEDRUM)
                             .requiresCorrectToolForDrops().strength(1.5F, 6.0F)), BlockItem::new);
 
+    //Brick Blocks
+
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> BRICK_FENCE =
+            Services.REGISTRY.registerBlockWithItem("brick_fence",
+                    properties -> new ModFenceBlock(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> BRICK_FENCE_GATE =
+            Services.REGISTRY.registerBlockWithItem("brick_fence_gate",
+                    properties -> new ModFenceGateBlock(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+
+
+    //Resin Blocks
+
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> RESIN_SLAB =
+            Services.REGISTRY.registerBlockWithItem("resin_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.TERRACOTTA_ORANGE).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.RESIN)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> RESIN_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("resin_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.TERRACOTTA_ORANGE).instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.RESIN)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> RESIN_WALL =
+            Services.REGISTRY.registerBlockWithItem("resin_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.TERRACOTTA_ORANGE).instrument(NoteBlockInstrument.BASEDRUM).
+                            sound(SoundType.RESIN)), BlockItem::new);
+
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> RESIN_BRICK_FENCE =
+            Services.REGISTRY.registerBlockWithItem("resin_brick_fence",
+                    properties -> new ModFenceBlock(properties.mapColor(MapColor.TERRACOTTA_ORANGE).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().sound(SoundType.RESIN_BRICKS).strength(1.5F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> RESIN_BRICK_FENCE_GATE =
+            Services.REGISTRY.registerBlockWithItem("resin_brick_fence_gate",
+                    properties -> new ModFenceGateBlock(properties.mapColor(MapColor.TERRACOTTA_ORANGE).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().sound(SoundType.RESIN_BRICKS).strength(1.5F, 6.0F)), BlockItem::new);
+
+
+    //Nether Brick Blocks
+
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> NETHER_BRICK_FENCE_GATE =
+            Services.REGISTRY.registerBlockWithItem("nether_brick_fence_gate",
+                    properties -> new ModFenceGateBlock(properties.mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F).sound(SoundType.NETHER_BRICKS)), BlockItem::new);
+
+    //Red Nether Brick Blocks
+
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> RED_NETHER_BRICK_FENCE =
+            Services.REGISTRY.registerBlockWithItem("red_nether_brick_fence",
+                    properties -> new ModFenceBlock(properties.mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F).sound(SoundType.NETHER_BRICKS)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> RED_NETHER_BRICK_FENCE_GATE =
+            Services.REGISTRY.registerBlockWithItem("red_nether_brick_fence_gate",
+                    properties -> new ModFenceGateBlock(properties.mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F).sound(SoundType.NETHER_BRICKS)), BlockItem::new);
+
     //Purpur Blocks
 
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> PURPUR_FENCE =
+            Services.REGISTRY.registerBlockWithItem("purpur_fence",
+                    properties -> new ModFenceBlock(properties.mapColor(MapColor.COLOR_MAGENTA).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(1.5F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> PURPUR_FENCE_GATE =
+            Services.REGISTRY.registerBlockWithItem("purpur_gence_gate",
+                    properties -> new ModFenceGateBlock(properties.mapColor(MapColor.COLOR_MAGENTA).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(1.5F, 6.0F)), BlockItem::new);
     public static final BlockWithItemRegistryHandle<ModWallBlock> PURPUR_WALL =
             Services.REGISTRY.registerBlockWithItem("purpur_wall",
                     properties -> new ModWallBlock(properties.mapColor(MapColor.COLOR_MAGENTA).instrument(NoteBlockInstrument.BASEDRUM)
@@ -336,6 +399,14 @@ public final class ModBlocks {
                     properties -> new ModWallBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM)
                             .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
 
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> QUARTZ_FENCE =
+            Services.REGISTRY.registerBlockWithItem("quartz_fence",
+                    properties -> new ModFenceBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(0.8F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> QUARTZ_FENCE_GATE =
+            Services.REGISTRY.registerBlockWithItem("quartz_fence_gate",
+                    properties -> new ModFenceGateBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(0.8F)), BlockItem::new);
     public static final BlockWithItemRegistryHandle<ModWallBlock> QUARTZ_WALL =
             Services.REGISTRY.registerBlockWithItem("quartz_wall",
                     properties -> new ModWallBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM)
@@ -360,15 +431,52 @@ public final class ModBlocks {
                     properties -> new ModWallBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM)
                             .requiresCorrectToolForDrops().strength(0.8F)), BlockItem::new);
 
+    public static final BlockWithItemRegistryHandle<Block> QUARTZ_ADORNED_BRICKS =
+            Services.REGISTRY.registerBlockWithItem("quartz_adorned_bricks",
+                    properties -> new Block(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> QUARTZ_ADORNED_BRICK_SLAB =
+            Services.REGISTRY.registerBlockWithItem("quartz_adorned_brick_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> QUARTZ_ADORNED_BRICK_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("quartz_adorned_brick_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> QUARTZ_ADORNED_BRICK_FENCE =
+            Services.REGISTRY.registerBlockWithItem("quartz_adorned_brick_fence",
+                    properties -> new ModFenceBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> QUARTZ_ADORNED_BRICK_FENCE_GATE =
+            Services.REGISTRY.registerBlockWithItem("quartz_adorned_brick_fence_gate",
+                    properties -> new ModFenceGateBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> QUARTZ_ADORNED_BRICK_WALL =
+            Services.REGISTRY.registerBlockWithItem("quartz_adorned_brick_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+
     //Lapis Lazuli
 
     public static final BlockWithItemRegistryHandle<ModSlabBlock> LAPIS_SLAB =
             Services.REGISTRY.registerBlockWithItem("lapis_slab",
                     properties -> new ModSlabBlock(properties.mapColor(MapColor.LAPIS)
                             .requiresCorrectToolForDrops().strength(3.0F, 3.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<Block> CHISELED_LAPIS_BLOCK =
+            Services.REGISTRY.registerBlockWithItem("chiseled_lapis_block",
+                    properties -> new Block(properties.mapColor(MapColor.LAPIS)
+                            .requiresCorrectToolForDrops().strength(3.0F, 3.0F)), BlockItem::new);
     public static final BlockWithItemRegistryHandle<ModStairBlock> LAPIS_STAIRS =
             Services.REGISTRY.registerBlockWithItem("lapis_stairs",
                     properties -> new ModStairBlock(properties.mapColor(MapColor.LAPIS)
+                            .requiresCorrectToolForDrops().strength(3.0F, 3.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> LAPIS_FENCE =
+            Services.REGISTRY.registerBlockWithItem("lapis_fence",
+                    properties -> new ModFenceBlock(properties.mapColor(MapColor.LAPIS)
+                            .requiresCorrectToolForDrops().strength(3.0F, 3.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> LAPIS_FENCE_GATE =
+            Services.REGISTRY.registerBlockWithItem("lapis_fence_gate",
+                    properties -> new ModFenceGateBlock(properties.mapColor(MapColor.LAPIS)
                             .requiresCorrectToolForDrops().strength(3.0F, 3.0F)), BlockItem::new);
     public static final BlockWithItemRegistryHandle<ModWallBlock> LAPIS_WALL =
             Services.REGISTRY.registerBlockWithItem("lapis_wall",
@@ -380,6 +488,48 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> LAPIS_PRESSURE_PLATE =
             Services.REGISTRY.registerBlockWithItem("lapis_pressure_plate",
                     properties -> new ModPressurePlateBlock(properties.mapColor(MapColor.LAPIS)), BlockItem::new);
+
+    public static final BlockWithItemRegistryHandle<Block> LAPIS_BRICKS =
+            Services.REGISTRY.registerBlockWithItem("lapis_bricks",
+                    properties -> new Block(properties.mapColor(MapColor.LAPIS)
+                            .requiresCorrectToolForDrops().strength(3.0F, 3.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> LAPIS_BRICK_SLAB =
+            Services.REGISTRY.registerBlockWithItem("lapis_brick_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.LAPIS)
+                            .requiresCorrectToolForDrops().strength(3.0F, 3.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> LAPIS_BRICK_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("lapis_brick_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.LAPIS)
+                            .requiresCorrectToolForDrops().strength(3.0F, 3.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> LAPIS_BRICK_WALL =
+            Services.REGISTRY.registerBlockWithItem("lapis_brick_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.LAPIS)
+                            .requiresCorrectToolForDrops().strength(3.0F, 3.0F)), BlockItem::new);
+
+    public static final BlockWithItemRegistryHandle<Block> LAPIS_ADORNED_BRICKS =
+            Services.REGISTRY.registerBlockWithItem("lapis_adorned_bricks",
+                    properties -> new Block(properties.mapColor(MapColor.LAPIS).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> LAPIS_ADORNED_BRICK_SLAB =
+            Services.REGISTRY.registerBlockWithItem("lapis_adorned_brick_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.LAPIS).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> LAPIS_ADORNED_BRICK_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("lapis_adorned_brick_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.LAPIS).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> LAPIS_ADORNED_BRICK_FENCE =
+            Services.REGISTRY.registerBlockWithItem("lapis_adorned_brick_fence",
+                    properties -> new ModFenceBlock(properties.mapColor(MapColor.LAPIS).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> LAPIS_ADORNED_BRICK_FENCE_GATE =
+            Services.REGISTRY.registerBlockWithItem("lapis_adorned_brick_fence_gate",
+                    properties -> new ModFenceGateBlock(properties.mapColor(MapColor.LAPIS).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> LAPIS_ADORNED_BRICK_WALL =
+            Services.REGISTRY.registerBlockWithItem("lapis_adorned_brick_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.LAPIS).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
 
     //Redstone
 
@@ -398,6 +548,97 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModRedstonePressurePlateBlock> REDSTONE_PRESSURE_PLATE =
             Services.REGISTRY.registerBlockWithItem("redstone_pressure_plate",
                     ModRedstonePressurePlateBlock::new, BlockItem::new);
+
+    //Coal
+
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> COAL_SLAB =
+            Services.REGISTRY.registerBlockWithItem("coal_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(5.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> COAL_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("coal_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(5.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> COAL_WALL =
+            Services.REGISTRY.registerBlockWithItem("coal_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(5.0F)), BlockItem::new);
+
+    public static final BlockWithItemRegistryHandle<Block> POLISHED_COAL_BLOCK =
+            Services.REGISTRY.registerBlockWithItem("polished_coal_block",
+            properties -> new Block(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                    .requiresCorrectToolForDrops().strength(5.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> POLISHED_COAL_SLAB =
+            Services.REGISTRY.registerBlockWithItem("polished_coal_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(5.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> POLISHED_COAL_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("polished_coal_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(5.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> POLISHED_COAL_FENCE =
+            Services.REGISTRY.registerBlockWithItem("polished_coal_fence",
+                    properties -> new ModFenceBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(5.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> POLISHED_COAL_FENCE_GATE =
+            Services.REGISTRY.registerBlockWithItem("polished_coal_fence_gate",
+                    properties -> new ModFenceGateBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(5.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_COAL_WALL =
+            Services.REGISTRY.registerBlockWithItem("polished_coal_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(5.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_COAL_BUTTON =
+            Services.REGISTRY.registerBlockWithItem("polished_coal_button",
+                    ModButtonBlock::new, BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_COAL_PRESSURE_PLATE =
+            Services.REGISTRY.registerBlockWithItem("polished_coal_pressure_plate",
+                    properties -> new ModPressurePlateBlock(properties.mapColor(MapColor.COLOR_BLACK)), BlockItem::new);
+
+
+    public static final BlockWithItemRegistryHandle<Block> POLISHED_COAL_BRICKS =
+            Services.REGISTRY.registerBlockWithItem("polished_coal_bricks",
+                    properties -> new Block(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(5.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> POLISHED_COAL_BRICK_SLAB =
+            Services.REGISTRY.registerBlockWithItem("polished_coal_brick_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(5.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> POLISHED_COAL_BRICK_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("polished_coal_brick_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(5.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_COAL_BRICK_WALL =
+            Services.REGISTRY.registerBlockWithItem("polished_coal_brick_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops().strength(5.0F)), BlockItem::new);
+
+
+    public static final BlockWithItemRegistryHandle<Block> COAL_ADORNED_BRICKS =
+            Services.REGISTRY.registerBlockWithItem("coal_adorned_bricks",
+                    properties -> new Block(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> COAL_ADORNED_BRICK_SLAB =
+            Services.REGISTRY.registerBlockWithItem("coal_adorned_brick_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> COAL_ADORNED_BRICK_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("coal_adorned_brick_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> COAL_ADORNED_BRICK_FENCE =
+            Services.REGISTRY.registerBlockWithItem("coal_adorned_brick_fence",
+                    properties -> new ModFenceBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> COAL_ADORNED_BRICK_FENCE_GATE =
+            Services.REGISTRY.registerBlockWithItem("coal_adorned_brick_fence_gate",
+                    properties -> new ModFenceGateBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> COAL_ADORNED_BRICK_WALL =
+            Services.REGISTRY.registerBlockWithItem("coal_adorned_brick_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+
 
     //Packed Ice
 
@@ -443,21 +684,6 @@ public final class ModBlocks {
             Services.REGISTRY.registerBlockWithItem("snow_wall",
                     properties -> new ModWallBlock(properties.mapColor(MapColor.SNOW)
                             .requiresCorrectToolForDrops().strength(0.2F).sound(SoundType.SNOW)), BlockItem::new);
-
-    //Coal
-
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> COAL_SLAB =
-            Services.REGISTRY.registerBlockWithItem("coal_slab",
-                    properties -> new ModSlabBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
-                            .requiresCorrectToolForDrops().strength(5.0F)), BlockItem::new);
-    public static final BlockWithItemRegistryHandle<ModStairBlock> COAL_STAIRS =
-            Services.REGISTRY.registerBlockWithItem("coal_stairs",
-                    properties -> new ModStairBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
-                            .requiresCorrectToolForDrops().strength(5.0F)), BlockItem::new);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> COAL_WALL =
-            Services.REGISTRY.registerBlockWithItem("coal_wall",
-                    properties -> new ModWallBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
-                            .requiresCorrectToolForDrops().strength(5.0F)), BlockItem::new);
 
     //Obsidian
 
@@ -589,6 +815,10 @@ public final class ModBlocks {
             properties -> new DropExperienceBlock(UniformInt.of(0,3),properties.mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM)
                     .requiresCorrectToolForDrops().strength(1.9F, 10.0F).sound(SoundType.DEEPSLATE)), BlockItem::new);
 
+    public static final BlockWithItemRegistryHandle<Block> CHISELED_MALACHITE_BLOCK =
+            Services.REGISTRY.registerBlockWithItem("chiseled_malachite_block",
+                    properties -> new Block(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.CHIME)
+                            .requiresCorrectToolForDrops().strength(1.5F, 6.0F)), BlockItem::new);
     public static BlockWithItemRegistryHandle<ModSlabBlock> MALACHITE_SLAB =
             Services.REGISTRY.registerBlockWithItem("malachite_slab",
             properties -> new ModSlabBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.CHIME)
@@ -603,7 +833,7 @@ public final class ModBlocks {
                     .requiresCorrectToolForDrops().strength(1.5F, 6.0F)), BlockItem::new);
     public static BlockWithItemRegistryHandle<ModFenceGateBlock> MALACHITE_FENCE_GATE =
             Services.REGISTRY.registerBlockWithItem("malachite_fence_gate",
-            properties -> new ModFenceGateBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.CHIME)
+            properties -> new ModFenceGateBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.CHIME).sound(SoundType.STONE)
                     .requiresCorrectToolForDrops().strength(1.5F, 6.0F)), BlockItem::new);
     public static BlockWithItemRegistryHandle<ModWallBlock> MALACHITE_WALL =
             Services.REGISTRY.registerBlockWithItem("malachite_wall",
@@ -618,10 +848,52 @@ public final class ModBlocks {
                     .requiresCorrectToolForDrops().strength(0.5F, 1.0F)), BlockItem::new);
     public static BlockWithItemRegistryHandle<ModDoorBlock> MALACHITE_DOOR =
             Services.REGISTRY.registerBlockWithItem("malachite_door",
-            properties -> new ModDoorBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.CHIME)
+            properties -> new ModDoorBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.CHIME).sound(SoundType.STONE)
                     .requiresCorrectToolForDrops().strength(1.5F, 6.0F)), BlockItem::new);
     public static BlockWithItemRegistryHandle<ModTrapdoorBlock> MALACHITE_TRAPDOOR =
             Services.REGISTRY.registerBlockWithItem("malachite_trapdoor",
-            properties -> new ModTrapdoorBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.CHIME)
+            properties -> new ModTrapdoorBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.CHIME).sound(SoundType.STONE)
                     .requiresCorrectToolForDrops().strength(1.5F, 6.0F)), BlockItem::new);
+
+    public static BlockWithItemRegistryHandle<Block> MALACHITE_BRICKS =
+            Services.REGISTRY.registerBlockWithItem("malachite_bricks",
+                    properties -> new Block(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.CHIME)
+                            .requiresCorrectToolForDrops().strength(1.5F, 6.0F)), BlockItem::new);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> MALACHITE_BRICK_SLAB =
+            Services.REGISTRY.registerBlockWithItem("malachite_brick_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.CHIME)
+                            .requiresCorrectToolForDrops().strength(1.5F, 6.0F)), BlockItem::new);
+    public static BlockWithItemRegistryHandle<ModStairBlock> MALACHITE_BRICK_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("malachite_brick_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.CHIME)
+                            .requiresCorrectToolForDrops().strength(1.5F, 6.0F)), BlockItem::new);
+    public static BlockWithItemRegistryHandle<ModWallBlock> MALACHITE_BRICK_WALL =
+            Services.REGISTRY.registerBlockWithItem("malachite_brick_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.CHIME)
+                            .requiresCorrectToolForDrops().strength(1.5F, 6.0F)), BlockItem::new);
+
+    public static BlockWithItemRegistryHandle<Block> MALACHITE_ADORNED_BRICKS =
+            Services.REGISTRY.registerBlockWithItem("malachite_adorned_bricks",
+                    properties -> new Block(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> MALACHITE_ADORNED_BRICK_SLAB =
+            Services.REGISTRY.registerBlockWithItem("malachite_adorned_brick_slab",
+                    properties -> new ModSlabBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static BlockWithItemRegistryHandle<ModStairBlock> MALACHITE_ADORNED_BRICK_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("malachite_adorned_brick_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static BlockWithItemRegistryHandle<ModWallBlock> MALACHITE_ADORNED_BRICK_WALL =
+            Services.REGISTRY.registerBlockWithItem("malachite_adorned_brick_wall",
+                    properties -> new ModWallBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static BlockWithItemRegistryHandle<ModFenceBlock> MALACHITE_ADORNED_BRICK_FENCE =
+            Services.REGISTRY.registerBlockWithItem("malachite_adorned_brick_fence",
+                    properties -> new ModFenceBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
+    public static BlockWithItemRegistryHandle<ModFenceGateBlock> MALACHITE_ADORNED_BRICK_FENCE_GATE =
+            Services.REGISTRY.registerBlockWithItem("malachite_adorned_brick_fence_gate",
+                    properties -> new ModFenceGateBlock(properties.mapColor(MapColor.COLOR_GREEN).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)), BlockItem::new);
 }

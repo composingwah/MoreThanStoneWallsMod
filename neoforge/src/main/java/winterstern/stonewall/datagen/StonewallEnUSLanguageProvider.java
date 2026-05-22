@@ -7,14 +7,11 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.LanguageProvider;
 import winterstern.stonewall.Constants;
-import winterstern.stonewall.init.registry.ModBlocks;
-import winterstern.stonewall.init.registry.ModItems;
 import winterstern.stonewall.init.registry.ModTabs;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
-import winterstern.stonewall.services.util.BlockWithItemRegistryHandle;
 
-public class StonewallEnglishLanguageProvider extends LanguageProvider {
-    public StonewallEnglishLanguageProvider(PackOutput output) {
+public class StonewallEnUSLanguageProvider extends LanguageProvider {
+    public StonewallEnUSLanguageProvider(PackOutput output) {
         super(output, Constants.MOD_ID, "en_us");
     }
 

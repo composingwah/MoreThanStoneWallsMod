@@ -9,16 +9,20 @@ import net.minecraft.data.recipes.RecipeBuilder;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.tags.TagKey;
 import net.minecraft.world.flag.FeatureFlagSet;
 import net.minecraft.world.flag.FeatureFlags;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CookingBookCategory;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Blocks;
+import net.neoforged.neoforge.common.Tags;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.registry.ModBlocks;
+import winterstern.stonewall.init.registry.ModItemTags;
 import winterstern.stonewall.init.registry.ModItems;
 
 import java.util.List;
@@ -59,11 +63,13 @@ public class StonewallRecipeProvider extends RecipeProvider {
             if (result.requiredFeatures().isSubsetOf(flagSet)) {
                 ModFamilyRecipeProvider recipeFunction = (ModFamilyRecipeProvider)SHAPE_BUILDERS.get(variant);
                 ItemLike base = this.getBaseBlockForCrafting(family, variant);
-                if (recipeFunction != null) {
-                    RecipeBuilder builder = recipeFunction.create(this, result, base);
-                    family.getRecipeGroupPrefix().ifPresent(prefix -> builder.group(prefix + (variant == Variant.CUT ? "" : "_" + variant.getRecipeGroup())));
-                    builder.unlockedBy((String)family.getRecipeUnlockedBy().orElseGet(() -> getHasName(base)), this.has(base));
-                    builder.save(this.output);
+                if (variant != Variant.FENCE && variant != Variant.FENCE_GATE && variant != Variant.CUSTOM_FENCE && variant != Variant.CUSTOM_FENCE_GATE) {
+                    if (recipeFunction != null) {
+                        RecipeBuilder builder = recipeFunction.create(this, result, base);
+                        family.getRecipeGroupPrefix().ifPresent(prefix -> builder.group(prefix + (variant == Variant.CUT ? "" : "_" + variant.getRecipeGroup())));
+                        builder.unlockedBy((String)family.getRecipeUnlockedBy().orElseGet(() -> getHasName(base)), this.has(base));
+                        builder.save(this.output);
+                    }
                 }
 
                 if (variant == Variant.CRACKED) {
@@ -73,8 +79,17 @@ public class StonewallRecipeProvider extends RecipeProvider {
                     if (variant == Variant.SLAB) {
                         this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base, 2);
                     }
-                    else if (variant == Variant.WALL || variant ==Variant.STAIRS || variant == Variant.CUT || variant == Variant.BRICKS || variant == Variant.CHISELED || variant == Variant.POLISHED || variant == Variant.COBBLED || variant == Variant.MOSAIC || variant == Variant.TILES) {
+                    else if (variant == Variant.WALL
+                            || variant ==Variant.STAIRS
+                            || variant == Variant.CUT
+                            || variant == Variant.BRICKS
+                            || variant == Variant.POLISHED
+                            || variant == Variant.COBBLED
+                            || variant == Variant.MOSAIC
+                            || variant == Variant.TILES) {
                         this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base);
+                    } else if (variant == Variant.CHISELED) {
+                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, this.getBaseBlockForCrafting(family, Variant.SLAB));
                     }
                 }
             }
@@ -87,6 +102,55 @@ public class StonewallRecipeProvider extends RecipeProvider {
 
     protected void stairs(ItemLike result, ItemLike base) {
         this.stairBuilder(result, Ingredient.of(base)).unlockedBy(getHasName(base), this.has(base)).save(this.output);
+    }
+
+    protected void adornedBricks(ItemLike result, ItemLike material) {
+        this.shaped(RecipeCategory.BUILDING_BLOCKS, result)
+                .define('b', Tags.Items.BRICKS_NORMAL).define('m', material)
+                .pattern("bm").pattern("mb").group("adorned_bricks")
+                .unlockedBy(getHasName(material), this.has(material)).save(this.output);
+    }
+    protected void adornedBricks(ItemLike result, TagKey<Item> material) {
+        this.shaped(RecipeCategory.BUILDING_BLOCKS, result)
+                .define('b', Tags.Items.BRICKS_NORMAL).define('m', material)
+                .pattern("bm").pattern("mb").group("adorned_bricks")
+                .unlockedBy("has" + material.toString() , this.has(material)).save(this.output);
+    }
+    protected void fence(ItemLike result, ItemLike material, ItemLike stick) {
+        this.shaped(RecipeCategory.BUILDING_BLOCKS, result, 3)
+                .define('s', stick).define('m', material)
+                .pattern("msm").pattern("msm").group("fences")
+                .unlockedBy(getHasName(material), this.has(material)).save(this.output);
+    }
+    protected void fence(ItemLike result, ItemLike material, ItemLike stick, int count) {
+        this.shaped(RecipeCategory.BUILDING_BLOCKS, result, count)
+                .define('s', stick).define('m', material)
+                .pattern("msm").pattern("msm").group("fences")
+                .unlockedBy(getHasName(material), this.has(material)).save(this.output);
+    }
+    protected void fence(ItemLike result, ItemLike material, TagKey<Item> stick, int count) {
+        this.shaped(RecipeCategory.BUILDING_BLOCKS, result, count)
+                .define('s', stick).define('m', material)
+                .pattern("msm").pattern("msm").group("fences")
+                .unlockedBy(getHasName(material), this.has(material)).save(this.output);
+    }
+    protected void fenceGate(ItemLike result, ItemLike material, ItemLike stick) {
+        this.shaped(RecipeCategory.BUILDING_BLOCKS, result)
+                .define('s', stick).define('m', material)
+                .pattern("sms").pattern("sms").group("fences")
+                .unlockedBy(getHasName(material), this.has(material)).save(this.output);
+    }
+    protected void fenceGate(ItemLike result, ItemLike material, ItemLike stick, int count) {
+        this.shaped(RecipeCategory.BUILDING_BLOCKS, result, count)
+                .define('s', stick).define('m', material)
+                .pattern("sms").pattern("sms").group("fences")
+                .unlockedBy(getHasName(material), this.has(material)).save(this.output);
+    }
+    protected void fenceGate(ItemLike result, ItemLike material, TagKey<Item> stick, int count) {
+        this.shaped(RecipeCategory.BUILDING_BLOCKS, result, count)
+                .define('s', stick).define('m', material)
+                .pattern("sms").pattern("sms").group("fences")
+                .unlockedBy(getHasName(material), this.has(material)).save(this.output);
     }
 
     protected void buildRecipes() {
@@ -110,10 +174,68 @@ public class StonewallRecipeProvider extends RecipeProvider {
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CUT_RED_SANDSTONE_STAIRS.item().get(), Blocks.RED_SANDSTONE);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CUT_RED_SANDSTONE_WALL.item().get(), Blocks.RED_SANDSTONE);
 
+        //Bricks Set
+        fence(ModBlocks.BRICK_FENCE.item().get(), Blocks.BRICKS, Tags.Items.BRICKS_NORMAL, 6);
+        fenceGate(ModBlocks.BRICK_FENCE_GATE.item().get(), Blocks.BRICKS, Tags.Items.BRICKS_NORMAL, 2);
+
+        //Resin Bricks Set
+        fence(ModBlocks.RESIN_BRICK_FENCE.item().get(), Blocks.RESIN_BRICKS, Tags.Items.BRICKS_RESIN, 6);
+        fenceGate(ModBlocks.RESIN_BRICK_FENCE_GATE.item().get(), Blocks.RESIN_BRICKS, Tags.Items.BRICKS_RESIN, 2);
+
+        //Nether Bricks Set
+        fenceGate(ModBlocks.NETHER_BRICK_FENCE_GATE.item().get(), Blocks.NETHER_BRICKS, Tags.Items.BRICKS_NETHER, 2);
+
+        //Red Nether Bricks Set
+        fence(ModBlocks.RED_NETHER_BRICK_FENCE.item().get(), Blocks.RED_NETHER_BRICKS, Tags.Items.BRICKS_NETHER, 6);
+        fenceGate(ModBlocks.RED_NETHER_BRICK_FENCE_GATE.item().get(), Blocks.RED_NETHER_BRICKS, Tags.Items.BRICKS_NETHER, 2);
+
+        //Purpur Set
+        fence(ModBlocks.PURPUR_FENCE.item().get(), Blocks.PURPUR_BLOCK, Items.POPPED_CHORUS_FRUIT, 6);
+        fenceGate(ModBlocks.PURPUR_FENCE_GATE.item().get(), Blocks.PURPUR_BLOCK, Items.POPPED_CHORUS_FRUIT, 2);
+
         //Quartz Set
+        fence(ModBlocks.QUARTZ_FENCE.item().get(), Blocks.QUARTZ_BLOCK, Tags.Items.GEMS_QUARTZ, 6);
+        fenceGate(ModBlocks.QUARTZ_FENCE_GATE.item().get(), Blocks.QUARTZ_BLOCK, Tags.Items.GEMS_QUARTZ, 2);
+
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.QUARTZ_BRICK_SLAB.item().get(), Blocks.QUARTZ_BLOCK, 2);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.QUARTZ_BRICK_STAIRS.item().get(), Blocks.QUARTZ_BLOCK);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.QUARTZ_BRICK_WALL.item().get(), Blocks.QUARTZ_BLOCK);
+
+        adornedBricks(ModBlocks.QUARTZ_ADORNED_BRICKS.item().get(), Tags.Items.GEMS_QUARTZ);
+        fence(ModBlocks.QUARTZ_ADORNED_BRICK_FENCE.item().get(), ModBlocks.QUARTZ_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
+        fenceGate(ModBlocks.QUARTZ_ADORNED_BRICK_FENCE_GATE.item().get(), ModBlocks.QUARTZ_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
+
+        //Lapis Set
+        fence(ModBlocks.LAPIS_FENCE.item().get(), Blocks.LAPIS_BLOCK, Tags.Items.GEMS_LAPIS, 6);
+        fenceGate(ModBlocks.LAPIS_FENCE_GATE.item().get(), Blocks.LAPIS_BLOCK, Tags.Items.GEMS_LAPIS, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.LAPIS_BRICK_SLAB.item().get(), Blocks.LAPIS_BLOCK, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.LAPIS_BRICK_STAIRS.item().get(), Blocks.LAPIS_BLOCK);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.LAPIS_BRICK_WALL.item().get(), Blocks.LAPIS_BLOCK);
+
+        adornedBricks(ModBlocks.LAPIS_ADORNED_BRICKS.item().get(), Tags.Items.GEMS_LAPIS);
+        fence(ModBlocks.LAPIS_ADORNED_BRICK_FENCE.item().get(), ModBlocks.LAPIS_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
+        fenceGate(ModBlocks.LAPIS_ADORNED_BRICK_FENCE_GATE.item().get(), ModBlocks.LAPIS_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
+
+        //Coal Set
+        polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_COAL_BLOCK.item().get(), Blocks.COAL_BLOCK);
+        fence(ModBlocks.POLISHED_COAL_FENCE.item().get(), ModBlocks.POLISHED_COAL_BLOCK.item().get(), Items.COAL, 6);
+        fenceGate(ModBlocks.POLISHED_COAL_FENCE_GATE.item().get(), ModBlocks.POLISHED_COAL_BLOCK.item().get(), Items.COAL, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_COAL_BLOCK.item().get(), Blocks.COAL_BLOCK);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_COAL_SLAB.item().get(), Blocks.COAL_BLOCK, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_COAL_STAIRS.item().get(), Blocks.COAL_BLOCK);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_COAL_WALL.item().get(), Blocks.COAL_BLOCK);
+
+
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_COAL_BRICK_SLAB.item().get(), Blocks.COAL_BLOCK, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_COAL_BRICK_STAIRS.item().get(), Blocks.COAL_BLOCK);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_COAL_BRICK_WALL.item().get(), Blocks.COAL_BLOCK);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_COAL_BRICK_SLAB.item().get(), ModBlocks.POLISHED_COAL_BLOCK.item().get(), 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_COAL_BRICK_STAIRS.item().get(), ModBlocks.POLISHED_COAL_BLOCK.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_COAL_BRICK_WALL.item().get(), ModBlocks.POLISHED_COAL_BLOCK.item().get());
+
+
+        fence(ModBlocks.COAL_ADORNED_BRICK_FENCE.item().get(), ModBlocks.COAL_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
+        fenceGate(ModBlocks.COAL_ADORNED_BRICK_FENCE_GATE.item().get(), ModBlocks.COAL_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
 
         //Malachite Set
         List<ItemLike> malachiteOres = List.of(ModBlocks.MALACHITE_ORE.item().get(), ModBlocks.DEEPSLATE_MALACHITE_ORE.item().get());
@@ -122,7 +244,20 @@ public class StonewallRecipeProvider extends RecipeProvider {
         oreBlasting(malachiteOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.MALACHITE.get(),
                 1.0F, 100, "malachite");
         smeltingResultFromBase(Items.COPPER_NUGGET, ModItems.MALACHITE.get());
-        oneToOneConversionRecipe(Items.CYAN_DYE, ModItems.MALACHITE.get(), "malachite");
+        oneToOneConversionRecipe(Items.GREEN_DYE, ModItems.MALACHITE.get(), "malachite");
+
+        fence(ModBlocks.MALACHITE_FENCE.item().get(), ModBlocks.MALACHITE_BLOCK.item().get(), ModItemTags.C_MALACHITE, 6);
+        fenceGate(ModBlocks.MALACHITE_FENCE_GATE.item().get(), ModBlocks.MALACHITE_BLOCK.item().get(), ModItemTags.C_MALACHITE, 2);
+
+        adornedBricks(ModBlocks.MALACHITE_ADORNED_BRICKS.item().get(), ModItemTags.C_MALACHITE);
+        fence(ModBlocks.MALACHITE_ADORNED_BRICK_FENCE.item().get(), ModBlocks.MALACHITE_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
+        fenceGate(ModBlocks.MALACHITE_ADORNED_BRICK_FENCE_GATE.item().get(), ModBlocks.MALACHITE_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
+
+
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MALACHITE_BRICK_SLAB.item().get(), ModBlocks.MALACHITE_BLOCK.item().get(), 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MALACHITE_BRICK_STAIRS.item().get(), ModBlocks.MALACHITE_BLOCK.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MALACHITE_BRICK_WALL.item().get(), ModBlocks.MALACHITE_BLOCK.item().get());
+
     }
 
     @Override

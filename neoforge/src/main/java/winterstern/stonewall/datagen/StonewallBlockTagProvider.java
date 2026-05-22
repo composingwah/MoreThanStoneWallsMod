@@ -4,6 +4,7 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.DropExperienceBlock;
 import net.minecraft.world.level.block.PressurePlateBlock;
 import net.neoforged.neoforge.common.Tags;
@@ -29,33 +30,50 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 .toList();
     }
 
+    protected Boolean isStone(Block block) {
+        boolean isStone = false;
+        if (block.getDescriptionId().contains("deepslate")
+                || block.getDescriptionId().contains("granite")
+                || block.getDescriptionId().contains("diorite")
+                || block.getDescriptionId().contains("andesite")
+                || block.getDescriptionId().contains("calcite")
+                || block.getDescriptionId().contains("netherrack")
+                || block.getDescriptionId().contains("basalt")
+                || block.getDescriptionId().contains("prismarine")
+                || block.getDescriptionId().contains("purpur")
+                || block.getDescriptionId().contains("quartz")
+                || block.getDescriptionId().contains("malachite")
+                || block.getDescriptionId().contains("lapis")
+                || block.getDescriptionId().contains("ice")
+                || block.getDescriptionId().contains("coal")
+                || block.getDescriptionId().contains("obsidian")
+                || block.getDescriptionId().contains("bone")
+                || block.getDescriptionId().contains("amethyst")
+                || block.getDescriptionId().contains("iron")
+                || block.getDescriptionId().contains("copper")
+                || block.getDescriptionId().contains("gold")
+                || block.getDescriptionId().contains("stone")
+                || block.getDescriptionId().contains("brick")
+                || block.getDescriptionId().contains("tiles")) {
+            if (!block.getDescriptionId().contains("snow")
+                    && !block.getDescriptionId().contains("glow")) {
+                if (block.getDescriptionId().contains("resin")) {
+                    if (block.getDescriptionId().contains("brick") || block.getDescriptionId().contains("tiles")) {
+                        isStone = true;
+                    }
+                } else {
+                    isStone = true;
+                }
+            }
+        }
+        return isStone;
+    }
+
     @Override
     protected void addTags(HolderLookup.@NonNull Provider provider) {
         getKnownBlocks().forEach(
                 block -> {
-                    if (!(block.getDescriptionId().contains("snow") || block.getDescriptionId().contains("glow"))
-                            && (block.getDescriptionId().contains("stone")
-                            || block.getDescriptionId().contains("deepslate")
-                            || block.getDescriptionId().contains("granite")
-                            || block.getDescriptionId().contains("diorite")
-                            || block.getDescriptionId().contains("andesite")
-                            || block.getDescriptionId().contains("calcite")
-                            || block.getDescriptionId().contains("netherrack")
-                            || block.getDescriptionId().contains("basalt")
-                            || block.getDescriptionId().contains("prismarine")
-                            || block.getDescriptionId().contains("brick")
-                            || block.getDescriptionId().contains("purpur")
-                            || block.getDescriptionId().contains("quartz")
-                            || block.getDescriptionId().contains("malachite")
-                            || block.getDescriptionId().contains("lapis")
-                            || block.getDescriptionId().contains("ice")
-                            || block.getDescriptionId().contains("coal")
-                            || block.getDescriptionId().contains("obsidian")
-                            || block.getDescriptionId().contains("bone")
-                            || block.getDescriptionId().contains("amethyst")
-                            || block.getDescriptionId().contains("iron")
-                            || block.getDescriptionId().contains("copper")
-                            || block.getDescriptionId().contains("gold"))) {
+                    if (isStone(block)) {
                         tag(BlockTags.MINEABLE_WITH_PICKAXE).add(block);
                         if (block instanceof ModButtonBlock) {
                             tag(BlockTags.STONE_BUTTONS).add(block);

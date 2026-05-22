@@ -28,33 +28,44 @@ public class StonewallIItemTagProvider extends ItemTagsProvider {
                 .toList();
     }
 
+    protected Boolean isStone(Item item) {
+        boolean isStone = false;
+        if (item.getDescriptionId().contains("deepslate")
+                || item.getDescriptionId().contains("granite")
+                || item.getDescriptionId().contains("diorite")
+                || item.getDescriptionId().contains("andesite")
+                || item.getDescriptionId().contains("calcite")
+                || item.getDescriptionId().contains("netherrack")
+                || item.getDescriptionId().contains("basalt")
+                || item.getDescriptionId().contains("prismarine")
+                || item.getDescriptionId().contains("purpur")
+                || item.getDescriptionId().contains("quartz")
+                || item.getDescriptionId().contains("malachite")
+                || item.getDescriptionId().contains("lapis")
+                || item.getDescriptionId().contains("ice")
+                || item.getDescriptionId().contains("coal")
+                || item.getDescriptionId().contains("obsidian")
+                || item.getDescriptionId().contains("bone")
+                || item.getDescriptionId().contains("amethyst")
+                || item.getDescriptionId().contains("iron")
+                || item.getDescriptionId().contains("copper")
+                || item.getDescriptionId().contains("gold")
+                || item.getDescriptionId().contains("stone")
+                || item.getDescriptionId().contains("brick")
+                || item.getDescriptionId().contains("tiles")) {
+            if (!item.getDescriptionId().contains("snow")
+                    && !item.getDescriptionId().contains("glow")) {
+                isStone = true;
+            }
+        }
+        return isStone;
+    }
+
     @Override
     protected void addTags(HolderLookup.@NonNull Provider provider) {
         getKnownItems().forEach(
                 item -> {
-                    if (item.getDescriptionId().contains("stone")
-                            || item.getDescriptionId().contains("deepslate")
-                            || item.getDescriptionId().contains("granite")
-                            || item.getDescriptionId().contains("diorite")
-                            || item.getDescriptionId().contains("andesite")
-                            || item.getDescriptionId().contains("calcite")
-                            || item.getDescriptionId().contains("netherrack")
-                            || item.getDescriptionId().contains("basalt")
-                            || item.getDescriptionId().contains("prismarine")
-                            || (item.getDescriptionId().contains("brick") && !item.getDescriptionId().contains("snow"))
-                            || item.getDescriptionId().contains("purpur")
-                            || item.getDescriptionId().contains("quartz")
-                            || item.getDescriptionId().contains("malachite")
-                            || item.getDescriptionId().contains("lapis")
-                            //|| item.getDescriptionId().contains("ice")
-                            || item.getDescriptionId().contains("coal")
-                            || item.getDescriptionId().contains("obsidian")
-                            || item.getDescriptionId().contains("bone")
-                            || item.getDescriptionId().contains("amethyst")
-                            //|| item.getDescriptionId().contains("iron")
-                            //|| item.getDescriptionId().contains("copper")
-                            //|| item.getDescriptionId().contains("gold")
-                    ) {
+                    if (isStone(item)) {
                         if (item.getDescriptionId().contains("button")) {
                             tag(ItemTags.STONE_BUTTONS).add(item);
                         }
@@ -77,17 +88,19 @@ public class StonewallIItemTagProvider extends ItemTagsProvider {
                         tag(ItemTags.BUTTONS).add(item);
                     } else if (item.getDescriptionId().contains("ore")) {
                         tag(Tags.Items.ORES).add(item);
+                        if (item.getDescriptionId().contains("malachite")) {
+                            tag(ModItemTags.MALACHITE_ORES).add(item);
+                            tag(ModItemTags.C_MALACHITE_ORES).add(item);
+                            tag(Tags.Items.ORE_RATES_DENSE).add(item);
+                        }
                         if (item.getDescriptionId().contains("deepslate")) {
-                            tag(Tags.Items.ORES_IN_GROUND_DEEPSLATE);
+                            tag(Tags.Items.ORES_IN_GROUND_DEEPSLATE).add(item);
                         } else {
-                            tag(Tags.Items.ORES_IN_GROUND_STONE);
+                            tag(Tags.Items.ORES_IN_GROUND_STONE).add(item);
                         }
                     }
                 }
         );
-        tag(ModItemTags.MALACHITE_ORES).add(
-                ModBlocks.MALACHITE_ORE.item().get(),
-                ModBlocks.DEEPSLATE_MALACHITE_ORE.item().get());
         tag(ModItemTags.MALACHITE_BLOCKS).add(
                 ModBlocks.MALACHITE_BLOCK.item().get(),
                 ModBlocks.MALACHITE_BUTTON.item().get(),
@@ -99,13 +112,9 @@ public class StonewallIItemTagProvider extends ItemTagsProvider {
                 ModBlocks.MAlACHITE_STAIRS.item().get(),
                 ModBlocks.MALACHITE_TRAPDOOR.item().get(),
                 ModBlocks.MALACHITE_WALL.item().get());
-        tag(ModItemTags.C_MALACHITE_ORES)
-                .addTag(ModItemTags.MALACHITE_ORES);
         tag(ModItemTags.C_MALACHITE)
                 .add(ModItems.MALACHITE.get());
-        tag(Tags.Items.GEMS).add(
-                ModItems.MALACHITE.get());
-        tag(Tags.Items.ORE_RATES_DENSE).addTag(
-                ModItemTags.MALACHITE_ORES);
+        tag(Tags.Items.GEMS)
+                .add(ModItems.MALACHITE.get());
     }
 }

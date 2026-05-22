@@ -78,17 +78,18 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
 
     @Override
     public void run() {
+        this.createTrivialCube(ModBlocks.QUARTZ_ADORNED_BRICKS.block().get());
+
+        this.createTrivialCube(ModBlocks.LAPIS_ADORNED_BRICKS.block().get());
+
+        this.createTrivialCube(ModBlocks.POLISHED_COAL_BLOCK.block().get());
+        this.createTrivialCube(ModBlocks.COAL_ADORNED_BRICKS.block().get());
 
         this.createTrivialCube(ModBlocks.MALACHITE_ORE.block().get());
         this.createTrivialCube(ModBlocks.DEEPSLATE_MALACHITE_ORE.block().get());
 
-        this.family(ModBlocks.MALACHITE_BLOCK.block().get())
-                .pressurePlate(ModBlocks.MALACHITE_PRESSURE_PLATE.block().get())
-                .button(ModBlocks.MALACHITE_BUTTON.block().get())
-                .fence(ModBlocks.MALACHITE_FENCE.block().get())
-                .fenceGate(ModBlocks.MALACHITE_FENCE_GATE.block().get())
-                .door(ModBlocks.MALACHITE_DOOR.block().get())
-                .trapdoor(ModBlocks.MALACHITE_TRAPDOOR.block().get());
+        this.createTrivialCube(ModBlocks.MALACHITE_BLOCK.block().get());
+        this.createTrivialCube(ModBlocks.MALACHITE_ADORNED_BRICKS.block().get());
 
         winterstern.stonewall.init.ModBlockFamilies.getAllFamilies()
                 .filter(BlockFamily::shouldGenerateModel)
