@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "stonewall:polished_coal_block"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "stonewall:polished_coal_pressure_plate"
+  }
+}

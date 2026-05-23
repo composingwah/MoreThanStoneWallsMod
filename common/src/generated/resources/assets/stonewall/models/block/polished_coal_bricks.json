@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "stonewall:block/polished_coal_bricks"
+  }
+}

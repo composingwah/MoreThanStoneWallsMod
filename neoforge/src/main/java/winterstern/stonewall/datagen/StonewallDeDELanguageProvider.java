@@ -119,8 +119,10 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             translatedvariant = translatedtype.replace("bricks", "ziegelsteine");
         } else if (translatedtype.contains("brick")) {
             translatedvariant = translatedtype.replace("brick", "ziegelstein");
-        } else if (translatedtype.contains("tiles")) {
-            translatedvariant = translatedtype.replace("tiles", "fliesen");
+        } else if (translatedtype.contains(" tiles")) {
+            translatedvariant = translatedtype.replace(" tiles", "fliesen");
+        } else if (translatedtype.contains(" tile")) {
+            translatedvariant = translatedtype.replace(" tile", "fliesen");
         } else {
             translatedvariant = translatedtype;
         }
@@ -265,6 +267,40 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
                     translatedqualifier = translatedmaterial.replace("mossy", "bemoostes");
                 } else {
                     translatedqualifier = translatedmaterial.replace("mossy", "bemooster");
+                }
+            }
+        } else if (translatedmaterial.contains("cracked")) {
+            if (translatedmaterial.contains("smooth")) {
+                if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
+                    translatedqualifier = translatedmaterial.replace("cracked smooth", "glatte rissige");
+                } else if (isNeutrum(translatedmaterial)){
+                    translatedqualifier = translatedmaterial.replace("cracked smooth", "glattes rissiges");
+                } else {
+                    translatedqualifier = translatedmaterial.replace("cracked smooth", "glatter rissiger");
+                }
+            } else if (translatedmaterial.contains("cut")) {
+                if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
+                    translatedqualifier = translatedmaterial.replace("cracked cut", "geschnittene rissige");
+                } else if (isNeutrum(translatedmaterial)){
+                    translatedqualifier = translatedmaterial.replace("cracked cut", "geschnittenes rissiges");
+                } else {
+                    translatedqualifier = translatedmaterial.replace("cracked cut", "geschnittener rissiger");
+                }
+            } else if (translatedmaterial.contains("polished")) {
+                if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
+                    translatedqualifier = translatedmaterial.replace("cracked polished", "polierte rissige");
+                } else if (isNeutrum(translatedmaterial)){
+                    translatedqualifier = translatedmaterial.replace("cracked polished", "poliertes rissiges");
+                } else {
+                    translatedqualifier = translatedmaterial.replace("cracked polished", "polierter rissiger");
+                }
+            } else {
+                if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
+                    translatedqualifier = translatedmaterial.replace("cracked", "rissige");
+                } else if (isNeutrum(translatedmaterial)){
+                    translatedqualifier = translatedmaterial.replace("cracked", "rissiges");
+                } else {
+                    translatedqualifier = translatedmaterial.replace("cracked", "rissiger");
                 }
             }
         } else if (translatedmaterial.contains("smooth")) {

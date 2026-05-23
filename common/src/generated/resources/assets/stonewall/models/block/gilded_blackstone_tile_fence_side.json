@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_side",
+  "textures": {
+    "texture": "stonewall:block/gilded_blackstone_tiles"
+  }
+}

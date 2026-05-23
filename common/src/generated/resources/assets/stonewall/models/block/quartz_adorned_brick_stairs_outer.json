@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "stonewall:block/quartz_adorned_bricks",
+    "side": "stonewall:block/quartz_adorned_bricks",
+    "top": "stonewall:block/quartz_adorned_bricks"
+  }
+}

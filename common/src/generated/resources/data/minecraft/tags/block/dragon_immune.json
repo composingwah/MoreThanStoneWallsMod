@@ -1,0 +1,13 @@
+{
+  "values": [
+    "stonewall:end_stone_slab",
+    "stonewall:end_stone_stairs",
+    "stonewall:end_stone_wall",
+    "stonewall:obsidian_slab",
+    "stonewall:obsidian_stairs",
+    "stonewall:obsidian_wall",
+    "stonewall:crying_obsidian_slab",
+    "stonewall:crying_obsidian_stairs",
+    "stonewall:crying_obsidian_wall"
+  ]
+}

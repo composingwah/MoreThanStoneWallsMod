@@ -78,6 +78,14 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
 
     @Override
     public void run() {
+        this.createTrivialCube(ModBlocks.STONE_TILES.block().get());
+
+        this.createTrivialCube(ModBlocks.BLACKSTONE_TILES.block().get());
+
+        this.createTrivialCube(ModBlocks.POLISHED_GILDED_BLACKSTONE.block().get());
+
+        this.createTrivialCube(ModBlocks.TUFF_TILES.block().get());
+
         this.createTrivialCube(ModBlocks.QUARTZ_ADORNED_BRICKS.block().get());
 
         this.createTrivialCube(ModBlocks.LAPIS_ADORNED_BRICKS.block().get());

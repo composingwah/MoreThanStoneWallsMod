@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:polished_gilded_blackstone",
+  "result": {
+    "count": 2,
+    "id": "stonewall:gilded_blackstone_tile_slab"
+  }
+}

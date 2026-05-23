@@ -9,6 +9,7 @@ import net.minecraft.data.recipes.RecipeBuilder;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.flag.FeatureFlagSet;
 import net.minecraft.world.flag.FeatureFlags;
@@ -156,6 +157,91 @@ public class StonewallRecipeProvider extends RecipeProvider {
     protected void buildRecipes() {
 
         generateForEnabledBlockFamilies(FeatureFlagSet.of(FeatureFlags.VANILLA));
+
+        //Stone Set
+        polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_TILES.item().get(), Blocks.COBBLESTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_TILES.item().get(), Blocks.COBBLESTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_TILE_SLAB.item().get(), Blocks.COBBLESTONE, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_TILE_STAIRS.item().get(), Blocks.COBBLESTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_TILE_WALL.item().get(), Blocks.COBBLESTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_TILES.item().get(), Blocks.STONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_TILE_SLAB.item().get(), Blocks.STONE, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_TILE_STAIRS.item().get(), Blocks.STONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_TILE_WALL.item().get(), Blocks.STONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_TILES.item().get(), Blocks.STONE_BRICKS);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_TILE_SLAB.item().get(), Blocks.STONE_BRICKS, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_TILE_STAIRS.item().get(), Blocks.STONE_BRICKS);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_TILE_WALL.item().get(), Blocks.STONE_BRICKS);
+        fence(ModBlocks.STONE_TILE_FENCE.item().get(), ModBlocks.STONE_TILES.item().get(), Tags.Items.COBBLESTONES_NORMAL, 6);
+        fenceGate(ModBlocks.STONE_TILE_FENCE_GATE.item().get(), ModBlocks.STONE_TILES.item().get(), Tags.Items.COBBLESTONES_NORMAL, 2);
+
+        //Deepslate Set
+        fence(ModBlocks.DEEPSLATE_TILE_FENCE.item().get(), Blocks.DEEPSLATE_TILES, Tags.Items.COBBLESTONES_DEEPSLATE, 6);
+        fenceGate(ModBlocks.DEEPSLATE_TILE_FENCE_GATE.item().get(), Blocks.DEEPSLATE_TILES, Tags.Items.COBBLESTONES_DEEPSLATE, 2);
+
+        //Blackstone Set
+        polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACKSTONE_TILES.item().get(), Blocks.POLISHED_BLACKSTONE_BRICKS);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACKSTONE_TILES.item().get(), Blocks.POLISHED_BLACKSTONE_BRICKS);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACKSTONE_TILE_SLAB.item().get(), Blocks.POLISHED_BLACKSTONE_BRICKS, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACKSTONE_TILE_STAIRS.item().get(), Blocks.POLISHED_BLACKSTONE_BRICKS);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACKSTONE_TILE_WALL.item().get(), Blocks.POLISHED_BLACKSTONE_BRICKS);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACKSTONE_TILES.item().get(), Blocks.POLISHED_BLACKSTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACKSTONE_TILE_SLAB.item().get(), Blocks.POLISHED_BLACKSTONE, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACKSTONE_TILE_STAIRS.item().get(), Blocks.POLISHED_BLACKSTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACKSTONE_TILE_WALL.item().get(), Blocks.POLISHED_BLACKSTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACKSTONE_TILES.item().get(), Blocks.BLACKSTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACKSTONE_TILE_SLAB.item().get(), Blocks.BLACKSTONE, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACKSTONE_TILE_STAIRS.item().get(), Blocks.BLACKSTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACKSTONE_TILE_WALL.item().get(), Blocks.BLACKSTONE);
+        fence(ModBlocks.BLACKSTONE_TILE_FENCE.item().get(), ModBlocks.BLACKSTONE_TILES.item().get(), Blocks.BLACKSTONE, 6);
+        fenceGate(ModBlocks.BLACKSTONE_TILE_FENCE_GATE.item().get(), ModBlocks.BLACKSTONE_TILES.item().get(), Blocks.BLACKSTONE, 2);
+
+        //Gilded Blackstone Set
+        polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_GILDED_BLACKSTONE.item().get(), Blocks.GILDED_BLACKSTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_GILDED_BLACKSTONE.item().get(), Blocks.GILDED_BLACKSTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CHISELED_POLISHED_GILDED_BLACKSTONE.item().get(), Blocks.GILDED_BLACKSTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_GILDED_BLACKSTONE_SLAB.item().get(), Blocks.GILDED_BLACKSTONE, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_GILDED_BLACKSTONE_STAIRS.item().get(), Blocks.GILDED_BLACKSTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_GILDED_BLACKSTONE_WALL.item().get(), Blocks.GILDED_BLACKSTONE);
+
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_BRICKS.item().get(), Blocks.GILDED_BLACKSTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_BRICK_SLAB.item().get(), Blocks.GILDED_BLACKSTONE, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_BRICK_STAIRS.item().get(), Blocks.GILDED_BLACKSTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_BRICK_WALL.item().get(), Blocks.GILDED_BLACKSTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_BRICK_SLAB.item().get(), ModBlocks.POLISHED_GILDED_BLACKSTONE.block().get(), 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_BRICK_STAIRS.item().get(), ModBlocks.POLISHED_GILDED_BLACKSTONE.block().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_BRICK_WALL.item().get(), ModBlocks.POLISHED_GILDED_BLACKSTONE.block().get());
+
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_TILES.item().get(), Blocks.GILDED_BLACKSTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_TILE_SLAB.item().get(), Blocks.GILDED_BLACKSTONE, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_TILE_STAIRS.item().get(), Blocks.GILDED_BLACKSTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_TILE_WALL.item().get(), Blocks.GILDED_BLACKSTONE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_TILES.item().get(), ModBlocks.POLISHED_GILDED_BLACKSTONE.block().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_TILE_SLAB.item().get(), ModBlocks.POLISHED_GILDED_BLACKSTONE.block().get(), 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_TILE_STAIRS.item().get(), ModBlocks.POLISHED_GILDED_BLACKSTONE.block().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_TILE_WALL.item().get(), ModBlocks.POLISHED_GILDED_BLACKSTONE.block().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_TILE_SLAB.item().get(), ModBlocks.GILDED_BLACKSTONE_BRICKS.block().get(), 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_TILE_STAIRS.item().get(), ModBlocks.GILDED_BLACKSTONE_BRICKS.block().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GILDED_BLACKSTONE_TILE_WALL.item().get(), ModBlocks.GILDED_BLACKSTONE_BRICKS.block().get());
+        fence(ModBlocks.GILDED_BLACKSTONE_TILE_FENCE.item().get(), ModBlocks.GILDED_BLACKSTONE_TILES.item().get(), Blocks.GILDED_BLACKSTONE, 6);
+        fenceGate(ModBlocks.GILDED_BLACKSTONE_TILE_FENCE_GATE.item().get(), ModBlocks.GILDED_BLACKSTONE_TILES.item().get(), Blocks.GILDED_BLACKSTONE, 2);
+
+        //Tuff Set
+        polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_TILES.item().get(), Blocks.TUFF_BRICKS);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_TILES.item().get(), Blocks.TUFF_BRICKS);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_TILE_SLAB.item().get(), Blocks.TUFF_BRICKS, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_TILE_STAIRS.item().get(), Blocks.TUFF_BRICKS);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_TILE_WALL.item().get(), Blocks.TUFF_BRICKS);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_TILES.item().get(), Blocks.POLISHED_TUFF);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_TILE_SLAB.item().get(), Blocks.POLISHED_TUFF, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_TILE_STAIRS.item().get(), Blocks.POLISHED_TUFF);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_TILE_WALL.item().get(), Blocks.POLISHED_TUFF);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_TILES.item().get(), Blocks.TUFF);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_TILE_SLAB.item().get(), Blocks.TUFF, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_TILE_STAIRS.item().get(), Blocks.TUFF);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_TILE_WALL.item().get(), Blocks.TUFF);
+        fence(ModBlocks.TUFF_TILE_FENCE.item().get(), ModBlocks.TUFF_TILES.item().get(), Blocks.TUFF, 6);
+        fenceGate(ModBlocks.TUFF_TILE_FENCE_GATE.item().get(), ModBlocks.TUFF_TILES.item().get(), Blocks.TUFF, 2);
 
         //Granite Set
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POlISHED_GRANITE_WALL.item().get(), Blocks.GRANITE);

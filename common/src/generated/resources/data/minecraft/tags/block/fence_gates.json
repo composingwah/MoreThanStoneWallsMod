@@ -1,0 +1,22 @@
+{
+  "values": [
+    "stonewall:stone_tile_fence_gate",
+    "stonewall:deepslate_tile_fence_gate",
+    "stonewall:blackstone_tile_fence_gate",
+    "stonewall:gilded_blackstone_tile_fence_gate",
+    "stonewall:tuff_tile_fence_gate",
+    "stonewall:brick_fence_gate",
+    "stonewall:resin_brick_fence_gate",
+    "stonewall:nether_brick_fence_gate",
+    "stonewall:red_nether_brick_fence_gate",
+    "stonewall:purpur_gence_gate",
+    "stonewall:quartz_fence_gate",
+    "stonewall:quartz_adorned_brick_fence_gate",
+    "stonewall:lapis_fence_gate",
+    "stonewall:lapis_adorned_brick_fence_gate",
+    "stonewall:polished_coal_fence_gate",
+    "stonewall:coal_adorned_brick_fence_gate",
+    "stonewall:malachite_fence_gate",
+    "stonewall:malachite_adorned_brick_fence_gate"
+  ]
+}
