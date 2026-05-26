@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "adorned_bricks",
+  "key": {
+    "b": "#c:bricks/normal",
+    "m": "#minecraft:coals"
+  },
+  "pattern": [
+    "bm",
+    "mb"
+  ],
+  "result": {
+    "id": "stonewall:coal_adorned_bricks"
+  }
+}

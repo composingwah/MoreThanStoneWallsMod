@@ -4,14 +4,12 @@ import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelOutput;
 import net.minecraft.client.data.models.MultiVariant;
 import net.minecraft.client.data.models.blockstates.BlockModelDefinitionGenerator;
-import net.minecraft.client.data.models.blockstates.MultiPartGenerator;
 import net.minecraft.client.data.models.model.*;
 import net.minecraft.data.BlockFamily;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.state.properties.BlockStateProperties;
-import net.minecraft.world.level.block.state.properties.WallSide;
+import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.init.registry.ModBlocks;
 
 import java.lang.reflect.Field;
@@ -25,7 +23,7 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
     }
 
     @Override
-    public BlockFamilyProvider familyWithExistingFullBlock(Block fullBlock) {
+    public @NonNull BlockFamilyProvider familyWithExistingFullBlock(@NonNull Block fullBlock) {
         TextureMapping mapping;
         if (fullBlock == Blocks.BASALT || fullBlock == Blocks.POLISHED_BASALT || fullBlock == Blocks.BONE_BLOCK) {
             mapping = TexturedModel.COLUMN_WITH_WALL.get(fullBlock).getMapping();
@@ -35,6 +33,11 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
             mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(Blocks.SMOOTH_STONE_SLAB, "_side"));
             mapping.put(TextureSlot.TOP, TextureMapping.getBlockTexture(Blocks.SMOOTH_STONE, ""));
             mapping.put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(Blocks.SMOOTH_STONE, ""));
+        }else if (fullBlock == ModBlocks.MOSSY_SMOOTH_STONE.block().get()) {
+            mapping = TexturedModel.COLUMN.get(ModBlocks.MOSSY_SMOOTH_STONE_SLAB.block().get()).getMapping();
+            mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(ModBlocks.MOSSY_SMOOTH_STONE_SLAB.block().get(), "_side"));
+            mapping.put(TextureSlot.TOP, TextureMapping.getBlockTexture(ModBlocks.MOSSY_SMOOTH_STONE.block().get(), ""));
+            mapping.put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(ModBlocks.MOSSY_SMOOTH_STONE.block().get(), ""));
         } else if (fullBlock == Blocks.SNOW_BLOCK) {
             mapping = TexturedModel.CUBE.get(Blocks.SNOW).getMapping();
             mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(Blocks.SNOW, ""));
@@ -76,9 +79,22 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         return provider;
     }
 
+    public void createSmoothSlab(Block base, Block slab) {
+        TextureMapping textureMappingBase = TextureMapping.cube(base);
+        TextureMapping textureMappingSlab = TextureMapping.column(TextureMapping.getBlockTexture(slab, "_side"), textureMappingBase.get(TextureSlot.TOP));
+        MultiVariant multiVariantBottom = plainVariant(ModelTemplates.SLAB_BOTTOM.create(slab, textureMappingSlab, this.modelOutput));
+        MultiVariant multiVariantTop = plainVariant(ModelTemplates.SLAB_TOP.create(slab, textureMappingSlab, this.modelOutput));
+        MultiVariant multiVariantDouble = plainVariant(ModelTemplates.CUBE_COLUMN.createWithOverride(slab, "_double", textureMappingSlab, this.modelOutput));
+        this.blockStateOutput.accept(createSlab(slab, multiVariantBottom, multiVariantTop, multiVariantDouble));
+    }
+
     @Override
     public void run() {
         this.createTrivialCube(ModBlocks.STONE_TILES.block().get());
+
+        this.createTrivialCube(ModBlocks.MOSSY_STONE.block().get());
+        this.createTrivialCube(ModBlocks.MOSSY_SMOOTH_STONE.block().get());
+        this.createTrivialCube(ModBlocks.MOSSY_STONE_TILES.block().get());
 
         this.createTrivialCube(ModBlocks.BLACKSTONE_TILES.block().get());
 
@@ -103,7 +119,14 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
                 .filter(BlockFamily::shouldGenerateModel)
                 .forEach(
                         family -> {
-                            familyWithExistingFullBlock(family.getBaseBlock()).generateFor(family);
+                            if (family.getBaseBlock() == ModBlocks.MOSSY_SMOOTH_STONE.block().get()) {
+                                createSmoothSlab(family.getBaseBlock(), family.get(BlockFamily.Variant.SLAB));
+                                familyWithExistingFullBlock(family.getBaseBlock())
+                                        .stairs(family.get(BlockFamily.Variant.STAIRS))
+                                        .wall(family.get(BlockFamily.Variant.WALL));
+                            } else {
+                                familyWithExistingFullBlock(family.getBaseBlock()).generateFor(family);
+                            }
                             System.out.println(family);
                         }
                 );

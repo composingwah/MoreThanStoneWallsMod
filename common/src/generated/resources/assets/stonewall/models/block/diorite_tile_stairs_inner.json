@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "stonewall:block/diorite_tiles",
+    "side": "stonewall:block/diorite_tiles",
+    "top": "stonewall:block/diorite_tiles"
+  }
+}

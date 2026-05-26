@@ -1,6 +1,9 @@
 {
   "values": [
     "stonewall:stone_tile_slab",
+    "stonewall:mossy_stone_slab",
+    "stonewall:mossy_smooth_stone_slab",
+    "stonewall:mossy_stone_tile_slab",
     "stonewall:deepslate_slab",
     "stonewall:blackstone_tile_slab",
     "stonewall:gilded_blackstone_slab",
@@ -8,6 +11,12 @@
     "stonewall:gilded_blackstone_brick_slab",
     "stonewall:gilded_blackstone_tile_slab",
     "stonewall:tuff_tile_slab",
+    "stonewall:granite_brick_slab",
+    "stonewall:granite_tile_slab",
+    "stonewall:diorite_brick_slab",
+    "stonewall:diorite_tile_slab",
+    "stonewall:andesite_brick_slab",
+    "stonewall:andesite_tile_slab",
     "stonewall:dripstone_slab",
     "stonewall:calcite_slab",
     "stonewall:end_stone_slab",

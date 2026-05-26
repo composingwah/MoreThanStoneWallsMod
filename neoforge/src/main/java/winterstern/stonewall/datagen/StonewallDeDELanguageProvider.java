@@ -16,34 +16,22 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
     }
 
     public static Boolean isFeminine(String string) {
-        if (string.contains("stufe")
+        return string.contains("stufe")
                 || string.contains("treppe")
                 || string.contains("mauer")
                 || string.contains("tür")
                 || string.contains("druckplatte")
-                || string.contains("säule")) {
-            return true;
-        } else {
-            return false;
-        }
+                || string.contains("säule");
     }
 
     public static Boolean isNeutrum(String string) {
-        if (string.contains("zauntor")) {
-            return true;
-        } else {
-            return false;
-        }
+        return string.contains("zauntor");
     }
 
     public static Boolean isPlural(String string) {
         if (isFeminine(string) || isNeutrum(string) || string.contains("zaun")) {
             return false;
-        } else if (string.contains("ziegel") || string.contains("fliesen")) {
-            return true;
-        } else {
-            return false;
-        }
+        } else return string.contains("ziegel") || string.contains("fliesen");
     }
 
     protected Iterable<Block> getKnownBlocks() {
@@ -73,6 +61,8 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             reformatted = replaced.replace("item.stonewall.", "");
         } else if (replaced.contains("block")) {
             reformatted = replaced.replace("block.stonewall.", "");
+        } else {
+            reformatted = replaced;
         }
 
         if (reformatted.contains("wall")) {
@@ -238,27 +228,27 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
         if (translatedmaterial.contains("mossy")) {
             if (translatedmaterial.contains("smooth")) {
                 if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
-                    translatedqualifier = translatedmaterial.replace("smooth mossy", "glatte bemooste");
+                    translatedqualifier = translatedmaterial.replace("mossy smooth", "glatte bemooste");
                 } else if (isNeutrum(translatedmaterial)){
-                    translatedqualifier = translatedmaterial.replace("smooth mossy", "glattes bemoostes");
+                    translatedqualifier = translatedmaterial.replace("mossy smooth", "glattes bemoostes");
                 } else {
-                    translatedqualifier = translatedmaterial.replace("smooth mossy", "glatter bemooster");
+                    translatedqualifier = translatedmaterial.replace("mossy smooth", "glatter bemooster");
                 }
             } else if (translatedmaterial.contains("cut")) {
                 if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
-                    translatedqualifier = translatedmaterial.replace("cut mossy", "geschnittene bemooste");
+                    translatedqualifier = translatedmaterial.replace("mossy cut", "geschnittene bemooste");
                 } else if (isNeutrum(translatedmaterial)){
-                    translatedqualifier = translatedmaterial.replace("cut mossy", "geschnittenes bemoostes");
+                    translatedqualifier = translatedmaterial.replace("mossy cut", "geschnittenes bemoostes");
                 } else {
-                    translatedqualifier = translatedmaterial.replace("cut mossy", "geschnittener bemooster");
+                    translatedqualifier = translatedmaterial.replace("mossy cut", "geschnittener bemooster");
                 }
             } else if (translatedmaterial.contains("polished")) {
                 if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
-                    translatedqualifier = translatedmaterial.replace("polished mossy", "polierte bemooste");
+                    translatedqualifier = translatedmaterial.replace("mossy polished", "polierte bemooste");
                 } else if (isNeutrum(translatedmaterial)){
-                    translatedqualifier = translatedmaterial.replace("polished mossy", "poliertes bemoostes");
+                    translatedqualifier = translatedmaterial.replace("mossy polished", "poliertes bemoostes");
                 } else {
-                    translatedqualifier = translatedmaterial.replace("polished mossy", "polierter bemooster");
+                    translatedqualifier = translatedmaterial.replace("mossy polished", "polierter bemooster");
                 }
             } else {
                 if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
