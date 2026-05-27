@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "stonewall:block/calcite_bricks",
+    "side": "stonewall:block/calcite_bricks",
+    "top": "stonewall:block/calcite_bricks"
+  }
+}

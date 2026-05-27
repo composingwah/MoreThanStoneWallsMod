@@ -2,6 +2,7 @@ package winterstern.stonewall.services.types;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.sounds.SoundEvent;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
@@ -37,6 +38,8 @@ public interface IRegistryHelper {
     <T extends Item> RegistryHandle<T> registerItem(String name, Function<Item.Properties, T> item);
 
     RegistryHandle<CreativeModeTab> registerCreativeTab(String name, Supplier<ItemStack> icon, Consumer<CreativeTabOutput> entries);
+
+    RegistryHandle<SoundEvent> registerSoundEvent(String name);
 
     static ResourceKey<Block> blockKey(String name) {
         return ResourceKey.create(Registries.BLOCK, Constants.id(name));

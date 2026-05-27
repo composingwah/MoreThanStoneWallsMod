@@ -102,6 +102,10 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
 
         this.createTrivialCube(ModBlocks.TUFF_TILES.block().get());
 
+        this.createTrivialCube(ModBlocks.POLISHED_CALCITE.block().get());
+
+        this.createTrivialCube(ModBlocks.POLISHED_DRIPSTONE.block().get());
+
         this.createTrivialCube(ModBlocks.QUARTZ_ADORNED_BRICKS.block().get());
 
         this.createTrivialCube(ModBlocks.LAPIS_ADORNED_BRICKS.block().get());

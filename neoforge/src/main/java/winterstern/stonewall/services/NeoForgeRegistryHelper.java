@@ -3,6 +3,7 @@ package winterstern.stonewall.services;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
+import net.minecraft.sounds.SoundEvent;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
@@ -26,12 +27,14 @@ import java.util.function.Supplier;
 public class NeoForgeRegistryHelper implements IRegistryHelper {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(Constants.MOD_ID);
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(Constants.MOD_ID);
-    private static final DeferredRegister<CreativeModeTab> CREAtIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, Constants.MOD_ID);
+    private static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, Constants.MOD_ID);
+    public static final DeferredRegister<SoundEvent> SOUND_EVENTS = DeferredRegister.create(Registries.SOUND_EVENT , Constants.MOD_ID);
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);
         ITEMS.register(eventBus);
-        CREAtIVE_MODE_TABS.register(eventBus);
+        CREATIVE_MODE_TABS.register(eventBus);
+        SOUND_EVENTS.register(eventBus);
     }
 
     @Override
@@ -77,7 +80,7 @@ public class NeoForgeRegistryHelper implements IRegistryHelper {
     @Override
     public RegistryHandle<CreativeModeTab> registerCreativeTab(String name, Supplier<ItemStack> icon, Consumer<CreativeTabOutput> entries) {
         Identifier id = Constants.id(name);
-        DeferredHolder<CreativeModeTab, CreativeModeTab> deferredTab = CREAtIVE_MODE_TABS.register(name,
+        DeferredHolder<CreativeModeTab, CreativeModeTab> deferredTab = CREATIVE_MODE_TABS.register(name,
                 () -> CreativeModeTab.builder()
                         .title(Component.translatable("itemGroup." + Constants.MOD_ID + name))
                         .icon(icon)
@@ -95,4 +98,24 @@ public class NeoForgeRegistryHelper implements IRegistryHelper {
             }
         };
     }
+
+    public RegistryHandle<SoundEvent> registerSoundEvent(String registryName) {
+     Identifier id = Constants.id(registryName);
+     Identifier location = Identifier.fromNamespaceAndPath(Constants.MOD_ID, registryName);
+     DeferredHolder<SoundEvent, SoundEvent> deferredSound = SOUND_EVENTS.register(registryName,
+             () -> SoundEvent.createVariableRangeEvent(location));
+     return new RegistryHandle<>() {
+         @Override
+         public Identifier id() {
+             return id;
+         }
+
+         @Override
+         public SoundEvent get() {
+             return deferredSound.get();
+         }
+     };
+    }
+
+
 }

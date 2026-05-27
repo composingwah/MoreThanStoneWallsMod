@@ -6,6 +6,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.sounds.SoundEvent;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
@@ -82,6 +83,24 @@ public class FabricRegistryHelper implements IRegistryHelper {
 
             @Override
             public CreativeModeTab get() {
+                return registered;
+            }
+        };
+    }
+
+    @Override
+    public RegistryHandle<SoundEvent> registerSoundEvent(String registryName) {
+        Identifier id = Constants.id(registryName);
+        Identifier location = Identifier.fromNamespaceAndPath(Constants.MOD_ID, registryName);
+        SoundEvent registered = Registry.register(BuiltInRegistries.SOUND_EVENT, id, SoundEvent.createVariableRangeEvent(location));
+        return new RegistryHandle<>() {
+            @Override
+            public Identifier id() {
+                return id;
+            }
+
+            @Override
+            public SoundEvent get() {
                 return registered;
             }
         };

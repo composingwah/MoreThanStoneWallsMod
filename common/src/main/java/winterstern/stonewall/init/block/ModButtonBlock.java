@@ -12,4 +12,8 @@ public class ModButtonBlock extends ButtonBlock {
         super(BlockSetType.STONE, 20, properties.pushReaction(PushReaction.DESTROY).noCollision().strength(0.5F));
 
     }
+    public ModButtonBlock(BlockSetType type, Properties properties) {
+        super(type, 20, properties.pushReaction(PushReaction.DESTROY).noCollision().strength(0.5F));
+
+    }
 }
