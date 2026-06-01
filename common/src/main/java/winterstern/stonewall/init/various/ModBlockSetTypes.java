@@ -1,6 +1,7 @@
 package winterstern.stonewall.init.various;
 
 import it.unimi.dsi.fastutil.objects.Object2ObjectArrayMap;
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import winterstern.stonewall.init.registry.ModSoundEvents;
@@ -17,15 +18,15 @@ public record ModBlockSetTypes() {
     public static final BlockSetType NETHER_BRICKS = ModBlockSetTypes.register(
             new BlockSetType(
                     "nether_bricks", true, false, false, BlockSetType.PressurePlateSensitivity.MOBS, SoundType.NETHER_BRICKS,
-                    ModSoundEvents.BRICK_DOOR_CLOSE.get(), ModSoundEvents.BRICK_DOOR_OPEN.get(), ModSoundEvents.BRICK_TRAPDOOR_CLOSE.get(), ModSoundEvents.BRICK_TRAPDOOR_OPEN.get(),
-                    ModSoundEvents.STONE_PRESSURE_PLATE_CLICK_OFF, ModSoundEvents.STONE_PRESSURE_PLATE_CLICK_ON, ModSoundEvents.STONE_BUTTON_CLICK_OFF, ModSoundEvents.STONE_BUTTON_CLICK_ON
+                    SoundEvents.COPPER_DOOR_CLOSE, SoundEvents.COPPER_DOOR_OPEN, SoundEvents.COPPER_TRAPDOOR_CLOSE, SoundEvents.COPPER_TRAPDOOR_OPEN,
+                    SoundEvents.STONE_PRESSURE_PLATE_CLICK_OFF, SoundEvents.STONE_PRESSURE_PLATE_CLICK_ON, SoundEvents.STONE_BUTTON_CLICK_OFF, SoundEvents.STONE_BUTTON_CLICK_ON
             )
     );
     public static final BlockSetType STONES = ModBlockSetTypes.register(
             new BlockSetType(
-                    "nether_bricks", true, false, false, BlockSetType.PressurePlateSensitivity.MOBS, SoundType.STONE,
-                    ModSoundEvents.STONE_DOOR_CLOSE.get(), ModSoundEvents.STONE_DOOR_OPEN.get(), ModSoundEvents.STONE_TRAPDOOR_CLOSE.get(), ModSoundEvents.STONE_TRAPDOOR_OPEN.get(),
-                    ModSoundEvents.STONE_PRESSURE_PLATE_CLICK_OFF, ModSoundEvents.STONE_PRESSURE_PLATE_CLICK_ON, ModSoundEvents.STONE_BUTTON_CLICK_OFF, ModSoundEvents.STONE_BUTTON_CLICK_ON
+                    "stones_", true, false, false, BlockSetType.PressurePlateSensitivity.MOBS, SoundType.STONE,
+                    SoundEvents.COPPER_DOOR_CLOSE, SoundEvents.COPPER_DOOR_OPEN, SoundEvents.COPPER_TRAPDOOR_CLOSE, SoundEvents.COPPER_TRAPDOOR_OPEN,
+                    SoundEvents.STONE_PRESSURE_PLATE_CLICK_OFF, SoundEvents.STONE_PRESSURE_PLATE_CLICK_ON, SoundEvents.STONE_BUTTON_CLICK_OFF, SoundEvents.STONE_BUTTON_CLICK_ON
             )
     );
 }

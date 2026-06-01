@@ -1,6 +1,6 @@
 {
   "block.stonewall.amethyst_slab": "Amethyst Slab",
-  "block.stonewall.amethyst_stair": "Amethyst Stair",
+  "block.stonewall.amethyst_stairs": "Amethyst Stairs",
   "block.stonewall.amethyst_wall": "Amethyst Wall",
   "block.stonewall.andesite_brick_slab": "Andesite Brick Slab",
   "block.stonewall.andesite_brick_stairs": "Andesite Brick Stairs",
@@ -316,7 +316,7 @@
   "block.stonewall.tuff_tile_wall": "Tuff Tile Wall",
   "block.stonewall.tuff_tiles": "Tuff Tiles",
   "item.stonewall.amethyst_slab": "Amethyst Slab",
-  "item.stonewall.amethyst_stair": "Amethyst Stair",
+  "item.stonewall.amethyst_stairs": "Amethyst Stairs",
   "item.stonewall.amethyst_wall": "Amethyst Wall",
   "item.stonewall.andesite_brick_slab": "Andesite Brick Slab",
   "item.stonewall.andesite_brick_stairs": "Andesite Brick Stairs",

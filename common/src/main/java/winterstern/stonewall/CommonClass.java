@@ -32,9 +32,9 @@ public class CommonClass {
             Constants.LOG.info("Hello to stonewall");
         }
 
+        ModSoundEvents.load();
         ModBlocks.load();
         ModItems.load();
         ModTabs.load();
-        ModSoundEvents.load();
     }
 }

@@ -1,10 +1,10 @@
 {
   "values": [
-    "stonewall:obsidian_slab",
     "stonewall:obsidian_stairs",
+    "stonewall:obsidian_slab",
     "stonewall:obsidian_wall",
-    "stonewall:crying_obsidian_slab",
     "stonewall:crying_obsidian_stairs",
+    "stonewall:crying_obsidian_slab",
     "stonewall:crying_obsidian_wall"
   ]
 }
