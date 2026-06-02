@@ -14,6 +14,9 @@ public class ModBlockTags {
     public static final TagKey<Block> C_MALACHITE_ORES = createCommon("ores/malachite");
     public static final TagKey<Block> MALACHITE_BLOCKS = create("malachite_blocks");
 
+    public static final TagKey<Block> ORES_IN_GROUND_DRIPSTONE = createCommon("ores_in_ground/dripstone");
+    public static final TagKey<Block> DRIPSTONE_ORE_REPLACEABLE = createCommon("dripstone_ore_replaceable");
+
     public static TagKey<Block> create(String name) {
         return TagKey.create(Registries.BLOCK, Constants.id(name));
     }

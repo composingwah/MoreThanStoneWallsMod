@@ -6,7 +6,6 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.util.valueproviders.IntProvider;
 import net.minecraft.util.valueproviders.UniformInt;
-import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -133,6 +132,36 @@ public final class ModBlocks {
     }
     static BlockWithItemRegistryHandle<ModPressurePlateBlock> pressurePlate(String name, BlockWithItemRegistryHandle block, BlockSetType type) {
         return Services.REGISTRY.registerBlockWithItem(name, _ -> new ModPressurePlateBlock(type, BlockBehaviour.Properties.ofFullCopy((BlockBehaviour) block.block().get())
+                .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
+    static BlockWithItemRegistryHandle<ModExperienceBlock> ores(String name, IntProvider intProvider, float strength) {
+        SoundType soundType;
+        MapColor mapColor;
+        float destroyTime;
+        float explosionResistance;
+        if (name.contains("deepslate")) {
+            soundType = SoundType.DEEPSLATE;
+            mapColor = MapColor.DEEPSLATE;
+            destroyTime = strength * 1.1F;
+            explosionResistance = strength * 1.1F * 5;
+        } else if (name.contains("dripstone")){
+            soundType = SoundType.DRIPSTONE_BLOCK;
+            mapColor = MapColor.TERRACOTTA_BROWN;
+            destroyTime = strength;
+            explosionResistance = strength * 5;
+        } else {
+            soundType = SoundType.STONE;
+            mapColor = MapColor.STONE;
+            destroyTime = strength;
+            explosionResistance = strength * 5;
+        }
+        return Services.REGISTRY.registerBlockWithItem(name, _ -> new ModExperienceBlock(intProvider, BlockBehaviour.Properties.ofFullCopy(Blocks.STONE)
+                .requiresCorrectToolForDrops()
+                .sound(soundType)
+                .mapColor(mapColor)
+                .destroyTime(destroyTime)
+                .explosionResistance(explosionResistance)
+                .instrument(NoteBlockInstrument.BASEDRUM)
                 .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
     }
 
@@ -909,13 +938,11 @@ public final class ModBlocks {
                             .instrument(NoteBlockInstrument.CHIME).requiresCorrectToolForDrops().strength(1.5F, 6.0F)));
 
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> MALACHITE_ORE =
-            Services.REGISTRY.registerBlockWithItem("malachite_ore",
-            properties -> new ModExperienceBlock(UniformInt.of(0,3), properties.mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM)
-                    .requiresCorrectToolForDrops().strength(1.7F, 8.0F)));
+            ores("malachite_ore", UniformInt.of(0, 3), 1.7F);
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> DEEPSLATE_MALACHITE_ORE =
-            Services.REGISTRY.registerBlockWithItem("deepslate_malachite_ore",
-            properties -> new ModExperienceBlock(UniformInt.of(0,3), properties.mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM)
-                    .requiresCorrectToolForDrops().strength(1.9F, 10.0F).sound(SoundType.DEEPSLATE)));
+            ores("deepslate_malachite_ore", UniformInt.of(0, 3), 1.7F);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DRIPSTONE_MALACHITE_ORE =
+            ores("dripstone_malachite_ore", UniformInt.of(0, 3), 1.7F);
 
     public static final BlockWithItemRegistryHandle<ModBlock> CHISELED_MALACHITE_BLOCK =
             block("chiseled_malachite_block", ModBlocks.MALACHITE_BLOCK);

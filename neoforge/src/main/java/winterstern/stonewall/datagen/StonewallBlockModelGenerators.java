@@ -115,6 +115,7 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
 
         this.createTrivialCube(ModBlocks.MALACHITE_ORE.block().get());
         this.createTrivialCube(ModBlocks.DEEPSLATE_MALACHITE_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DRIPSTONE_MALACHITE_ORE.block().get());
 
         this.createTrivialCube(ModBlocks.MALACHITE_BLOCK.block().get());
         this.createTrivialCube(ModBlocks.MALACHITE_ADORNED_BRICKS.block().get());

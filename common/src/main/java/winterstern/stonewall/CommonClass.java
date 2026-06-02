@@ -7,6 +7,7 @@ import winterstern.stonewall.init.registry.ModTabs;
 import winterstern.stonewall.services.Services;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.Items;
+import winterstern.stonewall.worldgen.ModWorldGen;
 
 // This class is part of the common project meaning it is shared between all supported loaders. Code written here can only
 // import and access the vanilla codebase, libraries used by vanilla, and optionally third party libraries that provide
@@ -36,5 +37,6 @@ public class CommonClass {
         ModBlocks.load();
         ModItems.load();
         ModTabs.load();
+        ModWorldGen.load();
     }
 }

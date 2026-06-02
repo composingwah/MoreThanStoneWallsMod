@@ -5,15 +5,12 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.DropExperienceBlock;
-import net.minecraft.world.level.block.PressurePlateBlock;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.block.*;
 import winterstern.stonewall.init.registry.ModBlockTags;
-import winterstern.stonewall.init.registry.ModBlocks;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
 
 import java.util.concurrent.CompletableFuture;
@@ -71,6 +68,7 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.@NonNull Provider provider) {
+        tag(ModBlockTags.DRIPSTONE_ORE_REPLACEABLE).add(Blocks.DRIPSTONE_BLOCK);
         getKnownBlocks().forEach(
                 block -> {
                     if (isStone(block)) {
@@ -120,6 +118,8 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                         tag(Tags.Blocks.ORES).add(block);
                         if (block.getDescriptionId().contains("deepslate")) {
                             tag(Tags.Blocks.ORES_IN_GROUND_DEEPSLATE).add(block);
+                        } else if (block.getDescriptionId().contains("dripstone")){
+                            tag(ModBlockTags.ORES_IN_GROUND_DRIPSTONE).add(block);
                         } else {
                             tag(Tags.Blocks.ORES_IN_GROUND_STONE).add(block);
                         }

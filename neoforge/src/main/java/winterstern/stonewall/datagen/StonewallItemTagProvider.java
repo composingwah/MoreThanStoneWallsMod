@@ -4,7 +4,6 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.ItemTagsProvider;
 import org.jspecify.annotations.NonNull;
@@ -16,8 +15,8 @@ import winterstern.stonewall.services.NeoForgeRegistryHelper;
 
 import java.util.concurrent.CompletableFuture;
 
-public class StonewallIItemTagProvider extends ItemTagsProvider {
-    public StonewallIItemTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
+public class StonewallItemTagProvider extends ItemTagsProvider {
+    public StonewallItemTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
         super(output, lookupProvider, Constants.MOD_ID);
     }
 

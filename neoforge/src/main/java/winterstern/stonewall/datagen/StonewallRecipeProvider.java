@@ -5,10 +5,7 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.data.BlockFamily;
 import net.minecraft.data.BlockFamily.Variant;
 import net.minecraft.data.PackOutput;
-import net.minecraft.data.recipes.RecipeBuilder;
-import net.minecraft.data.recipes.RecipeCategory;
-import net.minecraft.data.recipes.RecipeOutput;
-import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.data.recipes.*;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.flag.FeatureFlagSet;
@@ -303,6 +300,18 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 .pattern("sms").pattern("sms").group("fences")
                 .unlockedBy(getHasName(material), this.has(material)).save(this.output);
     }
+    protected void smelting(ItemLike result, ItemLike material, RecipeCategory category, CookingBookCategory cookingCategory, float experience, int cookingTime) {
+        SimpleCookingRecipeBuilder.smelting(Ingredient.of(material), category, cookingCategory, result, experience, cookingTime)
+                .group("misc")
+                .unlockedBy(getHasName(material), this.has(material))
+                .save(this.output);
+    }
+    protected void blasting(ItemLike result, ItemLike material, RecipeCategory category, CookingBookCategory cookingCategory, float experience, int cookingTime) {
+        SimpleCookingRecipeBuilder.blasting(Ingredient.of(material), category, cookingCategory, result, experience, cookingTime)
+                .group("misc")
+                .unlockedBy(getHasName(material), this.has(material))
+                .save(this.output);
+    }
 
     protected void buildRecipes() {
 
@@ -441,7 +450,11 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 1.0F, 200, "malachite");
         oreBlasting(malachiteOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.MALACHITE.get(),
                 1.0F, 100, "malachite");
-        smeltingResultFromBase(Items.COPPER_NUGGET, ModItems.MALACHITE.get());
+        oreSmelting(List.of(ModItems.MALACHITE.get()), RecipeCategory.MISC, CookingBookCategory.MISC, Items.COPPER_NUGGET,
+                0.2F, 100, "malachite");
+        oreBlasting(List.of(ModItems.MALACHITE.get()), RecipeCategory.MISC, CookingBookCategory.MISC, Items.COPPER_NUGGET,
+                0.2F, 50, "malachite");
+
         oneToOneConversionRecipe(Items.GREEN_DYE, ModItems.MALACHITE.get(), "malachite");
 
         fence(ModBlocks.MALACHITE_FENCE.item().get(), ModBlocks.MALACHITE_BLOCK.item().get(), ModItemTags.C_MALACHITE, 6);

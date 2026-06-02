@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#stonewall:generates_swamp_malachite",
+  "features": "stonewall:malachite_ore_swamps",
+  "step": "underground_ores"
+}

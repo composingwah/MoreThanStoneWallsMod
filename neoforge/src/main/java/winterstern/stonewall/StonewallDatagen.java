@@ -11,11 +11,13 @@ public final class StonewallDatagen {
         event.createProvider(StonewallEnUSLanguageProvider::new);
         event.createProvider(StonewallDeDELanguageProvider::new);
         event.createProvider(StonewallBlockTagProvider::new);
-        event.createProvider(StonewallIItemTagProvider::new);
+        event.createProvider(StonewallItemTagProvider::new);
+        event.createProvider(StonewallBiomeTagProvider::new);
         event.createProvider(StonewallRecipeProvider.Runner::new);
         event.createProvider(StonewallModelProvider::new);
         event.createProvider(StonewallLootTableProvider::new);
         event.createProvider(StonewallSoundDefinitionsProvider::new);
+        event.createProvider(StonewallWorldgenProvider::new);
     }
 
     public static void onGatherServerData(GatherDataEvent.Server event) {

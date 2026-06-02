@@ -23,7 +23,6 @@ import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.init.block.ModDoorBlock;
 import winterstern.stonewall.init.block.ModSlabBlock;
-import winterstern.stonewall.init.registry.ModBlocks;
 import winterstern.stonewall.init.registry.ModItems;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
 
@@ -71,7 +70,7 @@ public class StonewallLootTableProvider extends LootTableProvider {
                         } else if (block instanceof DoorBlock || block instanceof ModDoorBlock) {
                             this.add(block, createDoorTable(block));
                         } else if (block instanceof DropExperienceBlock) {
-                            if (block == ModBlocks.MALACHITE_ORE.block().get() || block == ModBlocks.DEEPSLATE_MALACHITE_ORE.block().get()) {
+                            if (block.getDescriptionId().contains("malachite_ore")) {
                                 this.add(block, createMultipleOreDrops(block, ModItems.MALACHITE.get(), 1.0F, 4.0F));
                             }
                         } else {

@@ -1,8 +1,9 @@
 {
   "type": "minecraft:smelting",
-  "category": "blocks",
-  "cookingtime": 200,
-  "experience": 0.1,
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.2,
+  "group": "malachite",
   "ingredient": "stonewall:malachite",
   "result": {
     "id": "minecraft:copper_nugget"

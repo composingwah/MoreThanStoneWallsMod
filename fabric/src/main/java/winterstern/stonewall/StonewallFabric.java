@@ -1,6 +1,7 @@
 package winterstern.stonewall;
 
 import net.fabricmc.api.ModInitializer;
+import winterstern.stonewall.worldgen.StonewallFabricWorldgen;
 
 public class StonewallFabric implements ModInitializer {
     
@@ -14,5 +15,6 @@ public class StonewallFabric implements ModInitializer {
         // Use Fabric to bootstrap the Common mod.
         Constants.LOG.info("Hello Fabric world!");
         CommonClass.init();
+        StonewallFabricWorldgen.load();
     }
 }
