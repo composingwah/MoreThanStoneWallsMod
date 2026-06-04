@@ -13,6 +13,14 @@ public class ModRedstoneStairBlock extends ModStairBlock {
         return false;
     }
 
+    private int signalStrength = 15;
+
+    public ModRedstoneStairBlock(Properties properties, int signal) {
+        super(properties.mapColor(MapColor.FIRE)
+                .sound(SoundType.METAL).isRedstoneConductor(ModRedstoneStairBlock::never)
+                .requiresCorrectToolForDrops().strength(5.0F, 6.0F));
+        signalStrength = signal;
+    }
     public ModRedstoneStairBlock(Properties properties) {
         super(properties.mapColor(MapColor.FIRE)
                 .sound(SoundType.METAL).isRedstoneConductor(ModRedstoneStairBlock::never)
@@ -23,6 +31,6 @@ public class ModRedstoneStairBlock extends ModStairBlock {
     }
 
     protected int getSignal(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
-        return 15;
+        return signalStrength;
     }
 }

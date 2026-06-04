@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_redstone_adorned_bricks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "stonewall:redstone_adorned_bricks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "stonewall:redstone_adorned_brick_stairs"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_redstone_adorned_bricks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "stonewall:redstone_adorned_brick_stairs"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:polished_redstone_block",
+  "result": {
+    "count": 2,
+    "id": "stonewall:polished_redstone_brick_slab"
+  }
+}

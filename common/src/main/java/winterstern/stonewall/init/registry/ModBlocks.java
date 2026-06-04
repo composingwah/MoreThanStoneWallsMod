@@ -118,6 +118,14 @@ public final class ModBlocks {
         return Services.REGISTRY.registerBlockWithItem(name, _ -> new ModButtonBlock(type, BlockBehaviour.Properties.ofFullCopy((BlockBehaviour) block.block().get())
                 .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
     }
+    static BlockWithItemRegistryHandle<ModButtonBlock> button(String name, Block block, BlockSetType type, int pressedTime) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ -> new ModButtonBlock(type, pressedTime, BlockBehaviour.Properties.ofFullCopy(block)
+                .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
+    static BlockWithItemRegistryHandle<ModButtonBlock> button(String name, BlockWithItemRegistryHandle block, BlockSetType type, int pressedTime) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ -> new ModButtonBlock(type, pressedTime, BlockBehaviour.Properties.ofFullCopy((BlockBehaviour) block.block().get())
+                .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
     static BlockWithItemRegistryHandle<ModPressurePlateBlock> pressurePlate(String name, Block block) {
         return Services.REGISTRY.registerBlockWithItem(name, _ -> new ModPressurePlateBlock(BlockBehaviour.Properties.ofFullCopy(block)
                 .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
@@ -133,6 +141,14 @@ public final class ModBlocks {
     static BlockWithItemRegistryHandle<ModPressurePlateBlock> pressurePlate(String name, BlockWithItemRegistryHandle block, BlockSetType type) {
         return Services.REGISTRY.registerBlockWithItem(name, _ -> new ModPressurePlateBlock(type, BlockBehaviour.Properties.ofFullCopy((BlockBehaviour) block.block().get())
                 .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
+    static BlockWithItemRegistryHandle<ModPressurePlateBlock> pressurePlate(String name, Block block, BlockSetType type, int time) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ -> new ModPressurePlateBlock(type, BlockBehaviour.Properties.ofFullCopy(block)
+                .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), time));
+    }
+    static BlockWithItemRegistryHandle<ModPressurePlateBlock> pressurePlate(String name, BlockWithItemRegistryHandle block, BlockSetType type, int time) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ -> new ModPressurePlateBlock(type, BlockBehaviour.Properties.ofFullCopy((BlockBehaviour) block.block().get())
+                .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), time));
     }
     static BlockWithItemRegistryHandle<ModExperienceBlock> ores(String name, IntProvider intProvider, float strength) {
         SoundType soundType;
@@ -775,6 +791,58 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModRedstonePressurePlateBlock> REDSTONE_PRESSURE_PLATE =
             Services.REGISTRY.registerBlockWithItem("redstone_pressure_plate", ModRedstonePressurePlateBlock::new);
 
+    public static final BlockWithItemRegistryHandle<ModRedstoneBlock> POLISHED_REDSTONE_BLOCK =
+            Services.REGISTRY.registerBlockWithItem("polished_redstone_block",
+                    properties -> new ModRedstoneBlock(properties, 7));
+    public static final BlockWithItemRegistryHandle<ModRedstoneBlock> CHISELED_REDSTONE_BLOCK =
+            Services.REGISTRY.registerBlockWithItem("chiseled_redstone_block",
+                    properties -> new ModRedstoneBlock(properties, 7));
+    public static final BlockWithItemRegistryHandle<ModRedstoneStairBlock> POLISHED_REDSTONE_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("polished_redstone_stairs",
+                    properties -> new ModRedstoneStairBlock(properties, 7));
+    public static final BlockWithItemRegistryHandle<ModRedstoneSlabBlock> POLISHED_REDSTONE_SLAB =
+            Services.REGISTRY.registerBlockWithItem("polished_redstone_slab",
+                    properties -> new ModRedstoneSlabBlock(properties, 7));
+    public static final BlockWithItemRegistryHandle<ModRedstoneWallBlock> POLISHED_REDSTONE_WALL =
+            Services.REGISTRY.registerBlockWithItem("polished_redstone_wall",
+                    properties -> new ModRedstoneWallBlock(properties, 7));
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> POLISHED_REDSTONE_FENCE =
+            fence("polished_redstone_fence", Blocks.REDSTONE_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> POLISHED_REDSTONE_FENCE_GATE =
+            fenceGate("polished_redstone_fence_gate", Blocks.REDSTONE_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_REDSTONE_BUTTON =
+            button("polished_redstone_button", Blocks.REDSTONE_BLOCK, BlockSetType.STONE, 40);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_REDSTONE_PRESSURE_PLATE =
+            pressurePlate("polished_redstone_pressure_plate", Blocks.REDSTONE_BLOCK, BlockSetType.STONE, 40);
+
+    public static final BlockWithItemRegistryHandle<ModRedstoneBlock> POLISHED_REDSTONE_BRICKS =
+            Services.REGISTRY.registerBlockWithItem("polished_redstone_bricks",
+                    properties -> new ModRedstoneBlock(properties, 3));
+    public static final BlockWithItemRegistryHandle<ModRedstoneStairBlock> POLISHED_REDSTONE_BRICK_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("polished_redstone_brick_stairs",
+                    properties -> new ModRedstoneStairBlock(properties, 3));
+    public static final BlockWithItemRegistryHandle<ModRedstoneSlabBlock> POLISHED_REDSTONE_BRICK_SLAB =
+            Services.REGISTRY.registerBlockWithItem("polished_redstone_brick_slab",
+                    properties -> new ModRedstoneSlabBlock(properties, 3));
+    public static final BlockWithItemRegistryHandle<ModRedstoneWallBlock> POLISHED_REDSTONE_BRICK_WALL =
+            Services.REGISTRY.registerBlockWithItem("polished_redstone_brick_wall",
+                    properties -> new ModRedstoneWallBlock(properties, 3));
+
+    public static final BlockWithItemRegistryHandle<ModBlock> REDSTONE_ADORNED_BRICKS =
+            block("redstone_adorned_bricks",
+                    properties -> new ModBlock(properties.mapColor(MapColor.FIRE).instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.NETHER_BRICKS)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+    public static final BlockWithItemRegistryHandle<ModStairBlock> REDSTONE_ADORNED_BRICK_STAIRS =
+            stairs("redstone_adorned_brick_stairs", ModBlocks.REDSTONE_ADORNED_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> REDSTONE_ADORNED_BRICK_SLAB =
+            slab("redstone_adorned_brick_slab", ModBlocks.REDSTONE_ADORNED_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> REDSTONE_ADORNED_BRICK_WALL =
+            wall("redstone_adorned_brick_wall", ModBlocks.REDSTONE_ADORNED_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> REDSTONE_ADORNED_BRICK_FENCE =
+            fence("redstone_adorned_brick_fence", ModBlocks.REDSTONE_ADORNED_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> REDSTONE_ADORNED_BRICK_FENCE_GATE =
+            fenceGate("redstone_adorned_brick_fence_gate", ModBlocks.REDSTONE_ADORNED_BRICKS, ModWoodTypes.NETHER_BRICKS);
+
     //Coal
 
     public static final BlockWithItemRegistryHandle<ModStairBlock> COAL_STAIRS =
@@ -788,6 +856,8 @@ public final class ModBlocks {
             block("polished_coal_block",
             properties -> new ModBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
                     .requiresCorrectToolForDrops().strength(5.0F)));
+    public static final BlockWithItemRegistryHandle<ModBlock> CHISELED_COAL_BLOCK =
+            block("chiseled_coal_block", ModBlocks.POLISHED_COAL_BLOCK);
     public static final BlockWithItemRegistryHandle<ModStairBlock> POLISHED_COAL_STAIRS =
             stairs("polished_coal_stairs", ModBlocks.POLISHED_COAL_BLOCK);
     public static final BlockWithItemRegistryHandle<ModSlabBlock> POLISHED_COAL_SLAB =

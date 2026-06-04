@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "stonewall:block/polished_redstone_block",
+    "side": "stonewall:block/polished_redstone_block",
+    "top": "stonewall:block/polished_redstone_block"
+  }
+}

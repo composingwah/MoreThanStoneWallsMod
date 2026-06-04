@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:redstone_adorned_bricks",
+  "result": {
+    "id": "stonewall:redstone_adorned_brick_wall"
+  }
+}

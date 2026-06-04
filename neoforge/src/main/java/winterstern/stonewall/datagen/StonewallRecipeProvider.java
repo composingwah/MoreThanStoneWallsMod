@@ -141,6 +141,11 @@ public class StonewallRecipeProvider extends RecipeProvider {
                         } else if (family == ModBlockFamilies.POLISHED_COAL_BRICKS) {
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.COAL_BLOCK, 2);
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_COAL_BLOCK.item().get(), 2);
+                        } else if (family == ModBlockFamilies.POLISHED_REDSTONE) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.REDSTONE_BLOCK, 2);
+                        } else if (family == ModBlockFamilies.POLISHED_REDSTONE_BRICKS) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.REDSTONE_BLOCK, 2);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_REDSTONE_BLOCK.item().get(), 2);
                         } else if (family == ModBlockFamilies.MALACHITE_BRICKS) {
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MALACHITE_BLOCK.item().get(), 2);
                         }
@@ -227,11 +232,19 @@ public class StonewallRecipeProvider extends RecipeProvider {
                         } else if (family == ModBlockFamilies.POLISHED_COAL_BRICKS) {
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.COAL_BLOCK);
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_COAL_BLOCK.item().get());
+                        } else if (family == ModBlockFamilies.POLISHED_REDSTONE) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.REDSTONE_BLOCK);
+                        } else if (family == ModBlockFamilies.POLISHED_REDSTONE_BRICKS) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.REDSTONE_BLOCK);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_REDSTONE_BLOCK.item().get());
                         } else if (family == ModBlockFamilies.MALACHITE_BRICKS) {
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MALACHITE_BLOCK.item().get());
                         }
                     } else if (variant == Variant.CHISELED) {
                         this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, this.getBaseBlockForCrafting(family, Variant.SLAB));
+                        if (family == ModBlockFamilies.POLISHED_COAL) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.COAL_BLOCK);
+                        }
                     }
                 }
             }
@@ -433,6 +446,16 @@ public class StonewallRecipeProvider extends RecipeProvider {
         adornedBricks(ModBlocks.LAPIS_ADORNED_BRICKS.item().get(), Tags.Items.GEMS_LAPIS);
         fence(ModBlocks.LAPIS_ADORNED_BRICK_FENCE.item().get(), ModBlocks.LAPIS_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
         fenceGate(ModBlocks.LAPIS_ADORNED_BRICK_FENCE_GATE.item().get(), ModBlocks.LAPIS_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
+
+        //Redstone Set
+        polished(RecipeCategory.REDSTONE, ModBlocks.POLISHED_REDSTONE_BLOCK.item().get(), Blocks.REDSTONE_BLOCK);
+        stonecutterResultFromBase(RecipeCategory.REDSTONE, ModBlocks.POLISHED_REDSTONE_BLOCK.item().get(), Blocks.REDSTONE_BLOCK);
+        fence(ModBlocks.POLISHED_REDSTONE_FENCE.item().get(), ModBlocks.POLISHED_REDSTONE_BLOCK.item().get(), Tags.Items.DUSTS_REDSTONE, 6);
+        fenceGate(ModBlocks.POLISHED_REDSTONE_FENCE_GATE.item().get(), ModBlocks.POLISHED_REDSTONE_BLOCK.item().get(), Tags.Items.DUSTS_REDSTONE, 2);
+
+        adornedBricks(ModBlocks.REDSTONE_ADORNED_BRICKS.item().get(), Tags.Items.DUSTS_REDSTONE);
+        fence(ModBlocks.REDSTONE_ADORNED_BRICK_FENCE.item().get(), ModBlocks.REDSTONE_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
+        fenceGate(ModBlocks.REDSTONE_ADORNED_BRICK_FENCE_GATE.item().get(), ModBlocks.REDSTONE_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
 
         //Coal Set
         polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_COAL_BLOCK.item().get(), Blocks.COAL_BLOCK);
