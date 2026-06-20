@@ -93,11 +93,6 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                         else if (item.getDescriptionId().contains("purple")) tag(Tags.Items.DYED_PURPLE).add(item);
                         else if (item.getDescriptionId().contains("magenta")) tag(Tags.Items.DYED_MAGENTA).add(item);
                         else if (item.getDescriptionId().contains("pink")) tag(Tags.Items.DYED_PINK).add(item);
-
-                        tag(Tags.Items.DYED).addTags(Tags.Items.DYED_WHITE, Tags.Items.DYED_LIGHT_GRAY, Tags.Items.DYED_GRAY, Tags.Items.DYED_BLACK,
-                                Tags.Items.DYED_BROWN, Tags.Items.DYED_RED, Tags.Items.DYED_ORANGE, Tags.Items.DYED_YELLOW,
-                                Tags.Items.DYED_LIME, Tags.Items.DYED_GREEN, Tags.Items.DYED_CYAN, Tags.Items.DYED_LIGHT_BLUE,
-                                Tags.Items.DYED_BLUE, Tags.Items.DYED_PURPLE, Tags.Items.DYED_MAGENTA, Tags.Items.DYED_PINK);
                     }
                     if (item.getDescriptionId().contains("slab")) {
                         tag(ItemTags.SLABS).add(item);
@@ -130,6 +125,10 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                     }
                 }
         );
+        tag(Tags.Items.DYED).addTags(Tags.Items.DYED_WHITE, Tags.Items.DYED_LIGHT_GRAY, Tags.Items.DYED_GRAY, Tags.Items.DYED_BLACK,
+                Tags.Items.DYED_BROWN, Tags.Items.DYED_RED, Tags.Items.DYED_ORANGE, Tags.Items.DYED_YELLOW,
+                Tags.Items.DYED_LIME, Tags.Items.DYED_GREEN, Tags.Items.DYED_CYAN, Tags.Items.DYED_LIGHT_BLUE,
+                Tags.Items.DYED_BLUE, Tags.Items.DYED_PURPLE, Tags.Items.DYED_MAGENTA, Tags.Items.DYED_PINK);
         tag(ModItemTags.MALACHITE_BLOCKS).add(
                 ModBlocks.MALACHITE_BLOCK.item().get(),
                 ModBlocks.MALACHITE_BUTTON.item().get(),

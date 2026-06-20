@@ -4,6 +4,9 @@
     "stonewall:black_wool_slab",
     "stonewall:black_concrete_stairs",
     "stonewall:black_concrete_slab",
-    "stonewall:black_concrete_wall"
+    "stonewall:black_concrete_wall",
+    "stonewall:black_terracotta_stairs",
+    "stonewall:black_terracotta_slab",
+    "stonewall:black_terracotta_wall"
   ]
 }

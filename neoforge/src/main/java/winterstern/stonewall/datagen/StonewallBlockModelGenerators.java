@@ -28,16 +28,21 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         if (fullBlock == Blocks.BASALT || fullBlock == Blocks.POLISHED_BASALT || fullBlock == Blocks.BONE_BLOCK) {
             mapping = TexturedModel.COLUMN_WITH_WALL.get(fullBlock).getMapping();
             mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(fullBlock, "_side"));
-        }else if (fullBlock == Blocks.SMOOTH_STONE) {
+        } else if (fullBlock == Blocks.SMOOTH_STONE) {
             mapping = TexturedModel.COLUMN.get(Blocks.SMOOTH_STONE_SLAB).getMapping();
             mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(Blocks.SMOOTH_STONE_SLAB, "_side"));
             mapping.put(TextureSlot.TOP, TextureMapping.getBlockTexture(Blocks.SMOOTH_STONE, ""));
             mapping.put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(Blocks.SMOOTH_STONE, ""));
-        }else if (fullBlock == ModBlocks.MOSSY_SMOOTH_STONE.block().get()) {
+        } else if (fullBlock == ModBlocks.MOSSY_SMOOTH_STONE.block().get()) {
             mapping = TexturedModel.COLUMN.get(ModBlocks.MOSSY_SMOOTH_STONE_SLAB.block().get()).getMapping();
             mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(ModBlocks.MOSSY_SMOOTH_STONE_SLAB.block().get(), "_side"));
             mapping.put(TextureSlot.TOP, TextureMapping.getBlockTexture(ModBlocks.MOSSY_SMOOTH_STONE.block().get(), ""));
             mapping.put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(ModBlocks.MOSSY_SMOOTH_STONE.block().get(), ""));
+        } else if (fullBlock == ModBlocks.SMOOTH_END_STONE.block().get()) {
+            mapping = TexturedModel.COLUMN.get(ModBlocks.SMOOTH_END_STONE_SLAB.block().get()).getMapping();
+            mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(ModBlocks.SMOOTH_END_STONE_SLAB.block().get(), "_side"));
+            mapping.put(TextureSlot.TOP, TextureMapping.getBlockTexture(ModBlocks.SMOOTH_END_STONE.block().get(), ""));
+            mapping.put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(ModBlocks.SMOOTH_END_STONE.block().get(), ""));
         } else if (fullBlock == Blocks.SNOW_BLOCK) {
             mapping = TexturedModel.CUBE.get(Blocks.SNOW).getMapping();
             mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(Blocks.SNOW, ""));
@@ -106,6 +111,9 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
 
         this.createTrivialCube(ModBlocks.POLISHED_DRIPSTONE.block().get());
 
+        this.createTrivialCube(ModBlocks.SMOOTH_END_STONE.block().get());
+        this.createTrivialCube(ModBlocks.END_STONE_TILES.block().get());
+
         this.createTrivialCube(ModBlocks.POLISHED_NETHERRACK.block().get());
 
         this.createTrivialCube(ModBlocks.QUARTZ_ADORNED_BRICKS.block().get());
@@ -134,6 +142,13 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
                                 familyWithExistingFullBlock(family.getBaseBlock())
                                         .stairs(family.get(BlockFamily.Variant.STAIRS))
                                         .wall(family.get(BlockFamily.Variant.WALL));
+                            } else if (family.getBaseBlock() == ModBlocks.SMOOTH_END_STONE.block().get()) {
+                                createSmoothSlab(family.getBaseBlock(), family.get(BlockFamily.Variant.SLAB));
+                                familyWithExistingFullBlock(family.getBaseBlock())
+                                        .stairs(family.get(BlockFamily.Variant.STAIRS))
+                                        .wall(family.get(BlockFamily.Variant.WALL))
+                                        .button(family.get(BlockFamily.Variant.BUTTON))
+                                        .pressurePlate(family.get(BlockFamily.Variant.PRESSURE_PLATE));
                             } else {
                                 familyWithExistingFullBlock(family.getBaseBlock()).generateFor(family);
                             }

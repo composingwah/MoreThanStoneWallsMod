@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:basalt_bricks",
+  "result": {
+    "id": "stonewall:basalt_tile_stairs"
+  }
+}

@@ -5,6 +5,8 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.ButtonBlock;
+import net.minecraft.world.level.block.PressurePlateBlock;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import org.jspecify.annotations.NonNull;
@@ -91,8 +93,13 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                                 || block.getDescriptionId().contains("copper")
                                 || block.getDescriptionId().contains("iron")) {
                             tag(BlockTags.NEEDS_STONE_TOOL).add(block);
-                        } else if (block.getDescriptionId().contains("end")) {
+                        } else if (block.getDescriptionId().contains("end")
+                                || block.getDescriptionId().contains("purpur")) {
                             tag(BlockTags.DRAGON_IMMUNE).add(block);
+                        } else if (block.getDescriptionId().contains("netherrack") && (block instanceof ModButtonBlock || block instanceof ModPressurePlateBlock)) {
+                            tag(BlockTags.INFINIBURN_OVERWORLD).add(block);
+                            tag(BlockTags.INFINIBURN_NETHER).add(block);
+                            tag(BlockTags.INFINIBURN_END).add(block);
                         }
                     } else if (block.getDescriptionId().contains("snow")) {
                         tag(BlockTags.MINEABLE_WITH_SHOVEL).add(block);
@@ -122,11 +129,6 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                         else if (block.getDescriptionId().contains("purple")) tag(Tags.Blocks.DYED_PURPLE).add(block);
                         else if (block.getDescriptionId().contains("magenta")) tag(Tags.Blocks.DYED_MAGENTA).add(block);
                         else if (block.getDescriptionId().contains("pink")) tag(Tags.Blocks.DYED_PINK).add(block);
-
-                        tag(Tags.Blocks.DYED).addTags(Tags.Blocks.DYED_WHITE, Tags.Blocks.DYED_LIGHT_GRAY, Tags.Blocks.DYED_GRAY, Tags.Blocks.DYED_BLACK,
-                                Tags.Blocks.DYED_BROWN, Tags.Blocks.DYED_RED, Tags.Blocks.DYED_ORANGE, Tags.Blocks.DYED_YELLOW,
-                                Tags.Blocks.DYED_LIME, Tags.Blocks.DYED_GREEN, Tags.Blocks.DYED_CYAN, Tags.Blocks.DYED_LIGHT_BLUE,
-                                Tags.Blocks.DYED_BLUE, Tags.Blocks.DYED_PURPLE, Tags.Blocks.DYED_MAGENTA, Tags.Blocks.DYED_PINK);
                     }
 
                     if (block instanceof ModSlabBlock) {
@@ -166,5 +168,11 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                     }
                 }
         );
+        tag(BlockTags.DRAGON_IMMUNE).add(Blocks.END_STONE_BRICKS, Blocks.END_STONE_BRICK_SLAB, Blocks.END_STONE_BRICK_STAIRS, Blocks.END_STONE_BRICK_WALL,
+                Blocks.PURPUR_BLOCK, Blocks.PURPUR_PILLAR, Blocks.PURPUR_SLAB, Blocks.PURPUR_STAIRS);
+        tag(Tags.Blocks.DYED).addTags(Tags.Blocks.DYED_WHITE, Tags.Blocks.DYED_LIGHT_GRAY, Tags.Blocks.DYED_GRAY, Tags.Blocks.DYED_BLACK,
+                Tags.Blocks.DYED_BROWN, Tags.Blocks.DYED_RED, Tags.Blocks.DYED_ORANGE, Tags.Blocks.DYED_YELLOW,
+                Tags.Blocks.DYED_LIME, Tags.Blocks.DYED_GREEN, Tags.Blocks.DYED_CYAN, Tags.Blocks.DYED_LIGHT_BLUE,
+                Tags.Blocks.DYED_BLUE, Tags.Blocks.DYED_PURPLE, Tags.Blocks.DYED_MAGENTA, Tags.Blocks.DYED_PINK);
     }
 }

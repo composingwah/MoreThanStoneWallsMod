@@ -24,8 +24,44 @@ public record ModWoodTypes() {
             "nether_bricks", ModBlockSetTypes.NETHER_BRICKS, SoundType.NETHER_BRICKS, SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
             )
     );
+    public static final WoodType DEEPSLATE = ModWoodTypes.register(new WoodType(
+                    "deepslate", ModBlockSetTypes.DEEPSLATE, SoundType.DEEPSLATE_TILES, SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
+            )
+    );
+    public static final WoodType GILDED_BLACKSTONE = ModWoodTypes.register(new WoodType(
+                    "gilded_blackstone", ModBlockSetTypes.GILDED_BLACKSTONE, SoundType.GILDED_BLACKSTONE, SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
+            )
+    );
+    public static final WoodType TUFF = ModWoodTypes.register(new WoodType(
+                    "tuff", ModBlockSetTypes.TUFF, SoundType.TUFF_BRICKS, SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
+            )
+    );
+    public static final WoodType DRIPSTONE = ModWoodTypes.register(new WoodType(
+                    "dripstone", ModBlockSetTypes.DRIPSTONE, SoundType.DRIPSTONE_BLOCK, SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
+            )
+    );
+    public static final WoodType CALCITE = ModWoodTypes.register(new WoodType(
+                    "calcite", ModBlockSetTypes.CALCITE, SoundType.CALCITE, SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
+            )
+    );
     public static final WoodType STONE = ModWoodTypes.register(new WoodType(
                     "stone", ModBlockSetTypes.STONES, SoundType.STONE, SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
+            )
+    );
+    public static final WoodType NETHERRACK = ModWoodTypes.register(new WoodType(
+                    "netherrack", ModBlockSetTypes.NETHERRACK, SoundType.NETHERRACK, SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
+            )
+    );
+    public static final WoodType BASALT = ModWoodTypes.register(new WoodType(
+                    "basalt", ModBlockSetTypes.BASALT, SoundType.BASALT, SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
+            )
+    );
+    public static final WoodType RESIN = ModWoodTypes.register(new WoodType(
+                    "resin", ModBlockSetTypes.RESIN, SoundType.RESIN_BRICKS, SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
+            )
+    );
+    public static final WoodType REDSTONE = ModWoodTypes.register(new WoodType(
+                    "redstone", ModBlockSetTypes.REDSTONE, SoundType.METAL, SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
             )
     );
 }

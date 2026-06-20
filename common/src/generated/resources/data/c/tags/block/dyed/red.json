@@ -4,6 +4,9 @@
     "stonewall:red_wool_slab",
     "stonewall:red_concrete_stairs",
     "stonewall:red_concrete_slab",
-    "stonewall:red_concrete_wall"
+    "stonewall:red_concrete_wall",
+    "stonewall:red_terracotta_stairs",
+    "stonewall:red_terracotta_slab",
+    "stonewall:red_terracotta_wall"
   ]
 }

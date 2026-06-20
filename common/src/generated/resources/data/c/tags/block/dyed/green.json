@@ -4,6 +4,9 @@
     "stonewall:green_wool_slab",
     "stonewall:green_concrete_stairs",
     "stonewall:green_concrete_slab",
-    "stonewall:green_concrete_wall"
+    "stonewall:green_concrete_wall",
+    "stonewall:green_terracotta_stairs",
+    "stonewall:green_terracotta_slab",
+    "stonewall:green_terracotta_wall"
   ]
 }

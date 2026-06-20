@@ -262,14 +262,14 @@ public final class ModBlocks {
             wall("deepslate_wall", Blocks.DEEPSLATE);
 
     public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_DEEPSLATE_BUTTON =
-            button("polished_deepslate_button", Blocks.POLISHED_DEEPSLATE);
+            button("polished_deepslate_button", Blocks.POLISHED_DEEPSLATE, ModBlockSetTypes.DEEPSLATE);
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_DEEPSLATE_PRESSURE_PLATE =
-            pressurePlate("polished_deepslate_pressure_plate", Blocks.POLISHED_DEEPSLATE);
+            pressurePlate("polished_deepslate_pressure_plate", Blocks.POLISHED_DEEPSLATE, ModBlockSetTypes.DEEPSLATE);
 
     public static final BlockWithItemRegistryHandle<ModFenceBlock> DEEPSLATE_TILE_FENCE =
             fence("deepslate_tile_fence", Blocks.DEEPSLATE_TILES);
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> DEEPSLATE_TILE_FENCE_GATE =
-            fenceGate("deepslate_tile_fence_gate", Blocks.DEEPSLATE_TILES, ModWoodTypes.STONE);
+            fenceGate("deepslate_tile_fence_gate", Blocks.DEEPSLATE_TILES, ModWoodTypes.DEEPSLATE);
 
     //Blackstone Blocks
 
@@ -335,14 +335,14 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModFenceBlock> GILDED_BLACKSTONE_TILE_FENCE =
             fence("gilded_blackstone_tile_fence", ModBlocks.GILDED_BLACKSTONE_TILES);
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> GILDED_BLACKSTONE_TILE_FENCE_GATE =
-            fenceGate("gilded_blackstone_tile_fence_gate", ModBlocks.GILDED_BLACKSTONE_TILES, ModWoodTypes.STONE);
+            fenceGate("gilded_blackstone_tile_fence_gate", ModBlocks.GILDED_BLACKSTONE_TILES, ModWoodTypes.GILDED_BLACKSTONE);
 
     //Tuff blocks
 
     public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_TUFF_BUTTON =
-            button("polished_tuff_button", Blocks.POLISHED_TUFF);
+            button("polished_tuff_button", Blocks.POLISHED_TUFF, ModBlockSetTypes.TUFF);
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_TUFF_PRESSURE_PLATE =
-            pressurePlate("polished_tuff_pressure_plate", Blocks.POLISHED_TUFF);
+            pressurePlate("polished_tuff_pressure_plate", Blocks.POLISHED_TUFF, ModBlockSetTypes.TUFF);
 
     public static final BlockWithItemRegistryHandle<ModBlock> TUFF_TILES =
             block("tuff_tiles", Blocks.TUFF_BRICKS);
@@ -357,7 +357,7 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModFenceBlock> TUFF_TILE_FENCE =
             fence("tuff_tile_fence", ModBlocks.TUFF_TILES);
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> TUFF_TILE_FENCE_GATE =
-            fenceGate("tuff_tile_fence_gate", ModBlocks.TUFF_TILES, ModWoodTypes.STONE);
+            fenceGate("tuff_tile_fence_gate", ModBlocks.TUFF_TILES, ModWoodTypes.TUFF);
 
     //Granite Blocks
 
@@ -482,9 +482,9 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_DRIPSTONE_WALL =
             wall("polished_dripstone_wall", ModBlocks.POLISHED_DRIPSTONE);
     public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_DRIPSTONE_BUTTON =
-            button("polished_dripstone_button", ModBlocks.POLISHED_DRIPSTONE);
+            button("polished_dripstone_button", ModBlocks.POLISHED_DRIPSTONE, ModBlockSetTypes.DRIPSTONE);
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_DRIPSTONE_PRESSURE_PLATE =
-            pressurePlate("polished_dripstone_pressure_plate", ModBlocks.POLISHED_DRIPSTONE);
+            pressurePlate("polished_dripstone_pressure_plate", ModBlocks.POLISHED_DRIPSTONE, ModBlockSetTypes.DRIPSTONE);
 
     public static final BlockWithItemRegistryHandle<ModBlock> DRIPSTONE_BRICKS =
             block("dripstone_bricks", ModBlocks.POLISHED_DRIPSTONE);
@@ -510,7 +510,7 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModFenceBlock> DRIPSTONE_TILE_FENCE =
             fence("dripstone_tile_fence", ModBlocks.DRIPSTONE_TILES);
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> DRIPSTONE_TILE_FENCE_GATE =
-            fenceGate("dripstone_tile_fence_gate", ModBlocks.DRIPSTONE_TILES);
+            fenceGate("dripstone_tile_fence_gate", ModBlocks.DRIPSTONE_TILES, ModWoodTypes.DRIPSTONE);
 
     //Calcite Blocks
 
@@ -532,9 +532,9 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_CALCITE_WALL =
             wall("polished_calcite_wall", ModBlocks.POLISHED_CALCITE);
     public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_CALCITE_BUTTON =
-            button("polished_calcite_button", ModBlocks.POLISHED_CALCITE);
+            button("polished_calcite_button", ModBlocks.POLISHED_CALCITE, ModBlockSetTypes.CALCITE);
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_CALCITE_PRESSURE_PLATE =
-            pressurePlate("polished_calcite_pressure_plate", ModBlocks.POLISHED_CALCITE);
+            pressurePlate("polished_calcite_pressure_plate", ModBlocks.POLISHED_CALCITE, ModBlockSetTypes.CALCITE);
 
     public static final BlockWithItemRegistryHandle<ModBlock> CALCITE_BRICKS =
             block("calcite_bricks", ModBlocks.POLISHED_CALCITE);
@@ -560,7 +560,7 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModFenceBlock> CALCITE_TILE_FENCE =
             fence("calcite_tile_fence", ModBlocks.CALCITE_TILES);
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> CALCITE_TILE_FENCE_GATE =
-            fenceGate("calcite_tile_fence_gate", ModBlocks.CALCITE_TILES);
+            fenceGate("calcite_tile_fence_gate", ModBlocks.CALCITE_TILES, ModWoodTypes.CALCITE);
 
     //Endstone Blocks
 
@@ -570,6 +570,35 @@ public final class ModBlocks {
             slab("end_stone_slab", Blocks.END_STONE);
     public static final BlockWithItemRegistryHandle<ModWallBlock> END_STONE_WALL =
             wall("end_stone_wall", Blocks.END_STONE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> SMOOTH_END_STONE =
+            block("smooth_end_stone", properties -> new ModBlock(properties.mapColor(MapColor.SAND).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()
+                    .strength(4.0F, 9.0F)));
+    public static final BlockWithItemRegistryHandle<ModStairBlock> SMOOTH_END_STONE_STAIRS =
+            stairs("smooth_end_stone_stairs", ModBlocks.SMOOTH_END_STONE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> SMOOTH_END_STONE_SLAB =
+            slab("smooth_end_stone_slab", ModBlocks.SMOOTH_END_STONE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> SMOOTH_END_STONE_WALL =
+            wall("smooth_end_stone_wall", ModBlocks.SMOOTH_END_STONE);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> SMOOTH_END_STONE_BUTTON =
+            button("smooth_end_stone_button", ModBlocks.SMOOTH_END_STONE);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> SMOOTH_END_STONE_PRESSURE_PLATE =
+            pressurePlate("smooth_end_stone_pressure_plate", ModBlocks.SMOOTH_END_STONE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> END_STONE_TILES =
+            block("end_stone_tiles", Blocks.END_STONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_END_STONE_TILES =
+            block("cracked_end_stone_tiles", ModBlocks.END_STONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> END_STONE_TILE_STAIRS =
+            stairs("end_stone_tile_stairs", ModBlocks.END_STONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> END_STONE_TILE_SLAB =
+            slab("end_stone_tile_slab", ModBlocks.END_STONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> END_STONE_TILE_WALL =
+            wall("end_stone_tile_wall", ModBlocks.END_STONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> END_STONE_TILE_FENCE =
+            fence("end_stone_tile_fence", ModBlocks.END_STONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> END_STONE_TILE_FENCE_GATE =
+            fenceGate("end_stone_tile_fence_gate", ModBlocks.END_STONE_TILES, ModWoodTypes.STONE);
 
     //Netherrack Blocks
 
@@ -589,9 +618,9 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_NETHERRACK_WALL =
             wall("polished_netherrack_wall", ModBlocks.POLISHED_NETHERRACK);
     public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_NETHERRACK_BUTTON =
-            button("polished_netherrack_button", ModBlocks.POLISHED_NETHERRACK);
+            button("polished_netherrack_button", ModBlocks.POLISHED_NETHERRACK, ModBlockSetTypes.NETHERRACK);
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_NETHERRACK_PRESSURE_PLATE =
-            pressurePlate("polished_netherrack_pressure_plate", ModBlocks.POLISHED_NETHERRACK);
+            pressurePlate("polished_netherrack_pressure_plate", ModBlocks.POLISHED_NETHERRACK, ModBlockSetTypes.NETHERRACK);
 
     public static final BlockWithItemRegistryHandle<ModBlock> NETHERRACK_BRICKS =
             block("netherrack_bricks", ModBlocks.POLISHED_NETHERRACK);
@@ -613,7 +642,7 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModFenceBlock> NETHERRACK_TILE_FENCE =
             fence("netherrack_tile_fence", ModBlocks.NETHERRACK_TILES);
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> NETHERRACK_TILE_FENCE_GATE =
-            fenceGate("netherrack_tile_fence_gate", ModBlocks.NETHERRACK_TILES);
+            fenceGate("netherrack_tile_fence_gate", ModBlocks.NETHERRACK_TILES, ModWoodTypes.NETHERRACK);
 
     //Packed Mud Blocks
 
@@ -647,9 +676,37 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_BASALT_WALL =
             wall("polished_basalt_wall", Blocks.POLISHED_BASALT);
     public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_BASALT_BUTTON =
-            button("polished_basalt_button", Blocks.POLISHED_BASALT);
+            button("polished_basalt_button", Blocks.POLISHED_BASALT, ModBlockSetTypes.BASALT);
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_BASALT_PRESSURE_PLATE =
-            pressurePlate("polished_basalt_pressure_plate", Blocks.POLISHED_BASALT);
+            pressurePlate("polished_basalt_pressure_plate", Blocks.POLISHED_BASALT, ModBlockSetTypes.BASALT);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> BASALT_BRICKS =
+            block("basalt_bricks", Blocks.POLISHED_BASALT);
+    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_BASALT_BRICKS =
+            block("cracked_basalt_bricks", ModBlocks.BASALT_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> BASALT_BRICK_STAIRS =
+            stairs("basalt_brick_stairs", ModBlocks.BASALT_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> BASALT_BRICK_SLAB =
+            slab("basalt_brick_slab", ModBlocks.BASALT_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> BASALT_BRICK_WALL =
+            wall("basalt_brick_wall", ModBlocks.BASALT_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> BASALT_TILES =
+            block("basalt_tiles", ModBlocks.BASALT_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_BASALT_TILES =
+            block("cracked_basalt_tiles", ModBlocks.BASALT_TILES);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> BASALT_TILE_STAIRS =
+            stairs("basalt_tile_stairs", ModBlocks.BASALT_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> BASALT_TILE_SLAB =
+            slab("basalt_tile_slab", ModBlocks.BASALT_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> BASALT_TILE_WALL =
+            wall("basalt_tile_wall", ModBlocks.BASALT_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> BASALT_TILE_FENCE =
+            fence("basalt_tile_fence", ModBlocks.BASALT_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> BASALT_TILE_FENCE_GATE =
+            fenceGate("basalt_tile_fence_gate", ModBlocks.BASALT_TILES, ModWoodTypes.BASALT);
+
+
 
     //Sandstone Blocks
 
@@ -707,7 +764,7 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModFenceBlock> RESIN_BRICK_FENCE =
             fence("resin_brick_fence", Blocks.RESIN_BRICKS);
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> RESIN_BRICK_FENCE_GATE =
-            fenceGate("resin_brick_fence_gate", Blocks.RESIN_BRICKS, ModWoodTypes.NETHER_BRICKS);
+            fenceGate("resin_brick_fence_gate", Blocks.RESIN_BRICKS, ModWoodTypes.RESIN);
 
 
     //Nether Brick Blocks
@@ -844,11 +901,11 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModFenceBlock> POLISHED_REDSTONE_FENCE =
             fence("polished_redstone_fence", Blocks.REDSTONE_BLOCK);
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> POLISHED_REDSTONE_FENCE_GATE =
-            fenceGate("polished_redstone_fence_gate", Blocks.REDSTONE_BLOCK);
+            fenceGate("polished_redstone_fence_gate", Blocks.REDSTONE_BLOCK, ModWoodTypes.REDSTONE);
     public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_REDSTONE_BUTTON =
-            button("polished_redstone_button", Blocks.REDSTONE_BLOCK, BlockSetType.STONE, 40);
+            button("polished_redstone_button", Blocks.REDSTONE_BLOCK, ModBlockSetTypes.REDSTONE, 40);
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_REDSTONE_PRESSURE_PLATE =
-            pressurePlate("polished_redstone_pressure_plate", Blocks.REDSTONE_BLOCK, BlockSetType.STONE, 40);
+            pressurePlate("polished_redstone_pressure_plate", Blocks.REDSTONE_BLOCK, ModBlockSetTypes.REDSTONE, 40);
 
     public static final BlockWithItemRegistryHandle<ModRedstoneBlock> POLISHED_REDSTONE_BRICKS =
             Services.REGISTRY.registerBlockWithItem("polished_redstone_bricks",
@@ -1267,4 +1324,111 @@ public final class ModBlocks {
             wall("magenta_concrete_wall", Blocks.MAGENTA_CONCRETE);
     public static BlockWithItemRegistryHandle<ModWallBlock> PINK_CONCRETE_WALL =
             wall("pink_concrete_wall", Blocks.PINK_CONCRETE);
+
+    //Terracotta
+
+    public static BlockWithItemRegistryHandle<ModStairBlock> TERRACOTTA_STAIRS =
+            stairs("terracotta_stairs", Blocks.TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModStairBlock> WHITE_TERRACOTTA_STAIRS =
+            stairs("white_terracotta_stairs", Blocks.WHITE_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModStairBlock> LIGHT_GRAY_TERRACOTTA_STAIRS =
+            stairs("light_gray_terracotta_stairs", Blocks.LIGHT_GRAY_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModStairBlock> GRAY_TERRACOTTA_STAIRS =
+            stairs("gray_terracotta_stairs", Blocks.GRAY_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModStairBlock> BLACK_TERRACOTTA_STAIRS =
+            stairs("black_terracotta_stairs", Blocks.BLACK_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModStairBlock> BROWN_TERRACOTTA_STAIRS =
+            stairs("brown_terracotta_stairs", Blocks.BROWN_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModStairBlock> RED_TERRACOTTA_STAIRS =
+            stairs("red_terracotta_stairs", Blocks.RED_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModStairBlock> ORANGE_TERRACOTTA_STAIRS =
+            stairs("orange_terracotta_stairs", Blocks.ORANGE_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModStairBlock> YELLOW_TERRACOTTA_STAIRS =
+            stairs("yellow_terracotta_stairs", Blocks.YELLOW_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModStairBlock> LIME_TERRACOTTA_STAIRS =
+            stairs("lime_terracotta_stairs", Blocks.LIME_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModStairBlock> GREEN_TERRACOTTA_STAIRS =
+            stairs("green_terracotta_stairs", Blocks.GREEN_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModStairBlock> CYAN_TERRACOTTA_STAIRS =
+            stairs("cyan_terracotta_stairs", Blocks.CYAN_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModStairBlock> LIGHT_BLUE_TERRACOTTA_STAIRS =
+            stairs("light_blue_terracotta_stairs", Blocks.LIGHT_BLUE_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModStairBlock> BLUE_TERRACOTTA_STAIRS =
+            stairs("blue_terracotta_stairs", Blocks.BLUE_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModStairBlock> PURPLE_TERRACOTTA_STAIRS =
+            stairs("purple_terracotta_stairs", Blocks.PURPLE_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModStairBlock> MAGENTA_TERRACOTTA_STAIRS =
+            stairs("magenta_terracotta_stairs", Blocks.MAGENTA_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModStairBlock> PINK_TERRACOTTA_STAIRS =
+            stairs("pink_terracotta_stairs", Blocks.PINK_TERRACOTTA);
+
+    public static BlockWithItemRegistryHandle<ModSlabBlock> TERRACOTTA_SLAB =
+            slab("terracotta_slab", Blocks.TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> WHITE_TERRACOTTA_SLAB =
+            slab("white_terracotta_slab", Blocks.WHITE_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> LIGHT_GRAY_TERRACOTTA_SLAB =
+            slab("light_gray_terracotta_slab", Blocks.LIGHT_GRAY_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> GRAY_TERRACOTTA_SLAB =
+            slab("gray_terracotta_slab", Blocks.GRAY_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> BLACK_TERRACOTTA_SLAB =
+            slab("black_terracotta_slab", Blocks.BLACK_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> BROWN_TERRACOTTA_SLAB =
+            slab("brown_terracotta_slab", Blocks.BROWN_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> RED_TERRACOTTA_SLAB =
+            slab("red_terracotta_slab", Blocks.RED_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> ORANGE_TERRACOTTA_SLAB =
+            slab("orange_terracotta_slab", Blocks.ORANGE_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> YELLOW_TERRACOTTA_SLAB =
+            slab("yellow_terracotta_slab", Blocks.YELLOW_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> LIME_TERRACOTTA_SLAB =
+            slab("lime_terracotta_slab", Blocks.LIME_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> GREEN_TERRACOTTA_SLAB =
+            slab("green_terracotta_slab", Blocks.GREEN_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> CYAN_TERRACOTTA_SLAB =
+            slab("cyan_terracotta_slab", Blocks.CYAN_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> LIGHT_BLUE_TERRACOTTA_SLAB =
+            slab("light_blue_terracotta_slab", Blocks.LIGHT_BLUE_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> BLUE_TERRACOTTA_SLAB =
+            slab("blue_terracotta_slab", Blocks.BLUE_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> PURPLE_TERRACOTTA_SLAB =
+            slab("purple_terracotta_slab", Blocks.PURPLE_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> MAGENTA_TERRACOTTA_SLAB =
+            slab("magenta_terracotta_slab", Blocks.MAGENTA_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> PINK_TERRACOTTA_SLAB =
+            slab("pink_terracotta_slab", Blocks.PINK_TERRACOTTA);
+
+    public static BlockWithItemRegistryHandle<ModWallBlock> TERRACOTTA_WALL =
+            wall("terracotta_wall", Blocks.TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModWallBlock> WHITE_TERRACOTTA_WALL =
+            wall("white_terracotta_wall", Blocks.WHITE_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModWallBlock> LIGHT_GRAY_TERRACOTTA_WALL =
+            wall("light_gray_terracotta_wall", Blocks.LIGHT_GRAY_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModWallBlock> GRAY_TERRACOTTA_WALL =
+            wall("gray_terracotta_wall", Blocks.GRAY_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModWallBlock> BLACK_TERRACOTTA_WALL =
+            wall("black_terracotta_wall", Blocks.BLACK_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModWallBlock> BROWN_TERRACOTTA_WALL =
+            wall("brown_terracotta_wall", Blocks.BROWN_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModWallBlock> RED_TERRACOTTA_WALL =
+            wall("red_terracotta_wall", Blocks.RED_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModWallBlock> ORANGE_TERRACOTTA_WALL =
+            wall("orange_terracotta_wall", Blocks.ORANGE_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModWallBlock> YELLOW_TERRACOTTA_WALL =
+            wall("yellow_terracotta_wall", Blocks.YELLOW_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModWallBlock> LIME_TERRACOTTA_WALL =
+            wall("lime_terracotta_wall", Blocks.LIME_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModWallBlock> GREEN_TERRACOTTA_WALL =
+            wall("green_terracotta_wall", Blocks.GREEN_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModWallBlock> CYAN_TERRACOTTA_WALL =
+            wall("cyan_terracotta_wall", Blocks.CYAN_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModWallBlock> LIGHT_BLUE_TERRACOTTA_WALL =
+            wall("light_blue_terracotta_wall", Blocks.LIGHT_BLUE_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModWallBlock> BLUE_TERRACOTTA_WALL =
+            wall("blue_terracotta_wall", Blocks.BLUE_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModWallBlock> PURPLE_TERRACOTTA_WALL =
+            wall("purple_terracotta_wall", Blocks.PURPLE_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModWallBlock> MAGENTA_TERRACOTTA_WALL =
+            wall("magenta_terracotta_wall", Blocks.MAGENTA_TERRACOTTA);
+    public static BlockWithItemRegistryHandle<ModWallBlock> PINK_TERRACOTTA_WALL =
+            wall("pink_terracotta_wall", Blocks.PINK_TERRACOTTA);
 }

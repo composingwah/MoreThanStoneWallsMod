@@ -4,6 +4,9 @@
     "stonewall:blue_wool_slab",
     "stonewall:blue_concrete_stairs",
     "stonewall:blue_concrete_slab",
-    "stonewall:blue_concrete_wall"
+    "stonewall:blue_concrete_wall",
+    "stonewall:blue_terracotta_stairs",
+    "stonewall:blue_terracotta_slab",
+    "stonewall:blue_terracotta_wall"
   ]
 }

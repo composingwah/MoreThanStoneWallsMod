@@ -4,6 +4,9 @@
     "stonewall:magenta_wool_slab",
     "stonewall:magenta_concrete_stairs",
     "stonewall:magenta_concrete_slab",
-    "stonewall:magenta_concrete_wall"
+    "stonewall:magenta_concrete_wall",
+    "stonewall:magenta_terracotta_stairs",
+    "stonewall:magenta_terracotta_slab",
+    "stonewall:magenta_terracotta_wall"
   ]
 }

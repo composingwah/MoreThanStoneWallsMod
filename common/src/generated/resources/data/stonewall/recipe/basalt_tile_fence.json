@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "fences",
+  "key": {
+    "m": "stonewall:basalt_tiles",
+    "s": "minecraft:basalt"
+  },
+  "pattern": [
+    "msm",
+    "msm"
+  ],
+  "result": {
+    "count": 4,
+    "id": "stonewall:basalt_tile_fence"
+  }
+}

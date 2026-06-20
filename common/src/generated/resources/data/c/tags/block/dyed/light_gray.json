@@ -4,6 +4,9 @@
     "stonewall:light_gray_wool_slab",
     "stonewall:light_gray_concrete_stairs",
     "stonewall:light_gray_concrete_slab",
-    "stonewall:light_gray_concrete_wall"
+    "stonewall:light_gray_concrete_wall",
+    "stonewall:light_gray_terracotta_stairs",
+    "stonewall:light_gray_terracotta_slab",
+    "stonewall:light_gray_terracotta_wall"
   ]
 }
