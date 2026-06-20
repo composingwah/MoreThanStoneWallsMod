@@ -75,175 +75,113 @@ public class StonewallRecipeProvider extends RecipeProvider {
                     this.smeltingResultFromBase(result, base);
                 }
                 if (family.shouldGenerateStonecutterRecipe()) {
-                    if (variant == Variant.SLAB) {
-                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base, 2);
-                        if (family == ModBlockFamilies.STONE_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.STONE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.COBBLESTONE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.STONE_BRICKS, 2);
-                        } else if (family == ModBlockFamilies.MOSSY_STONE_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_STONE.item().get(), 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.MOSSY_COBBLESTONE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.MOSSY_STONE_BRICKS, 2);
-                        } else if (family == ModBlockFamilies.BLACKSTONE_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.BLACKSTONE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_BLACKSTONE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_BLACKSTONE_BRICKS, 2);
-                        } else if (family == ModBlockFamilies.POLISHED_GILDED_BLACKSTONE) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GILDED_BLACKSTONE, 2);
-                        } else if (family == ModBlockFamilies.GILDED_BLACKSTONE_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GILDED_BLACKSTONE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_GILDED_BLACKSTONE.item().get(), 2);
-                        } else if (family == ModBlockFamilies.GILDED_BLACKSTONE_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GILDED_BLACKSTONE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_GILDED_BLACKSTONE.item().get(), 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.GILDED_BLACKSTONE_BRICKS.item().get(), 2);
-                        } else if (family == ModBlockFamilies.TUFF_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.TUFF, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_TUFF, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.TUFF_BRICKS, 2);
-                        } else if (family == ModBlockFamilies.GRANITE_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GRANITE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_GRANITE, 2);
-                        } else if (family == ModBlockFamilies.GRANITE_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GRANITE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_GRANITE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.GRANITE_BRICKS.item().get(), 2);
-                        } else if (family == ModBlockFamilies.DIORITE_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DIORITE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_DIORITE, 2);
-                        } else if (family == ModBlockFamilies.DIORITE_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DIORITE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_DIORITE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.DIORITE_BRICKS.item().get(), 2);
-                        } else if (family == ModBlockFamilies.ANDESITE_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.ANDESITE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_ANDESITE, 2);
-                        } else if (family == ModBlockFamilies.ANDESITE_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.ANDESITE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_ANDESITE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.ANDESITE_BRICKS.item().get(), 2);
-                        } else if (family == ModBlockFamilies.POLISHED_CALCITE) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.CALCITE, 2);
-                        } else if (family == ModBlockFamilies.CALCITE_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.CALCITE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_CALCITE.item().get(), 2);
-                        } else if (family == ModBlockFamilies.CALCITE_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.CALCITE, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_CALCITE.item().get(), 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.CALCITE_BRICKS.item().get(), 2);
-                        } else if (family == ModBlockFamilies.QUARTZ_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.QUARTZ_BLOCK, 2);
-                        } else if (family == ModBlockFamilies.LAPIS_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.LAPIS_BLOCK, 2);
-                        } else if (family == ModBlockFamilies.POLISHED_COAL) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.COAL_BLOCK, 2);
-                        } else if (family == ModBlockFamilies.POLISHED_COAL_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.COAL_BLOCK, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_COAL_BLOCK.item().get(), 2);
-                        } else if (family == ModBlockFamilies.POLISHED_REDSTONE) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.REDSTONE_BLOCK, 2);
-                        } else if (family == ModBlockFamilies.POLISHED_REDSTONE_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.REDSTONE_BLOCK, 2);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_REDSTONE_BLOCK.item().get(), 2);
-                        } else if (family == ModBlockFamilies.MALACHITE_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MALACHITE_BLOCK.item().get(), 2);
-                        }
-                    }
-                    else if (variant == Variant.WALL
-                            || variant ==Variant.STAIRS
+                    if (variant == Variant.SLAB
+                            || variant == Variant.STAIRS
+                            || variant == Variant.WALL
                             || variant == Variant.CUT
                             || variant == Variant.BRICKS
                             || variant == Variant.POLISHED
                             || variant == Variant.COBBLED
                             || variant == Variant.MOSAIC
                             || variant == Variant.TILES) {
-                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base);
+                        int count = variant == Variant.SLAB ? 2 : 1;
+                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base, count);
                         if (family == ModBlockFamilies.STONE_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.STONE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.COBBLESTONE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.STONE_BRICKS);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.STONE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.COBBLESTONE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.STONE_BRICKS, count);
                         } else if (family == ModBlockFamilies.MOSSY_STONE_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_STONE.item().get());
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.MOSSY_COBBLESTONE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.MOSSY_STONE_BRICKS);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_STONE.item().get(), count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.MOSSY_COBBLESTONE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.MOSSY_STONE_BRICKS, count);
                         } else if (family == ModBlockFamilies.BLACKSTONE_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.BLACKSTONE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_BLACKSTONE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_BLACKSTONE_BRICKS);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.BLACKSTONE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_BLACKSTONE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_BLACKSTONE_BRICKS, count);
                         } else if (family == ModBlockFamilies.POLISHED_GILDED_BLACKSTONE) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GILDED_BLACKSTONE);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GILDED_BLACKSTONE, count);
                         } else if (family == ModBlockFamilies.GILDED_BLACKSTONE_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GILDED_BLACKSTONE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_GILDED_BLACKSTONE.item().get());
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GILDED_BLACKSTONE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_GILDED_BLACKSTONE.item().get(), count);
                         } else if (family == ModBlockFamilies.GILDED_BLACKSTONE_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GILDED_BLACKSTONE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_GILDED_BLACKSTONE.item().get());
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.GILDED_BLACKSTONE_BRICKS.item().get());
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GILDED_BLACKSTONE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_GILDED_BLACKSTONE.item().get(), count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.GILDED_BLACKSTONE_BRICKS.item().get(), count);
                         } else if (family == ModBlockFamilies.TUFF_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.TUFF);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_TUFF);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.TUFF_BRICKS);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.TUFF, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_TUFF, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.TUFF_BRICKS, count);
                         } else if (family == ModBlockFamilies.GRANITE_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GRANITE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_GRANITE);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GRANITE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_GRANITE, count);
                         } else if (family == ModBlockFamilies.GRANITE_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GRANITE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_GRANITE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.GRANITE_BRICKS.item().get());
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GRANITE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_GRANITE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.GRANITE_BRICKS.item().get(), count);
                         } else if (family == ModBlockFamilies.DIORITE_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DIORITE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_DIORITE);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DIORITE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_DIORITE, count);
                         } else if (family == ModBlockFamilies.DIORITE_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DIORITE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_DIORITE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.DIORITE_BRICKS.item().get());
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DIORITE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_DIORITE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.DIORITE_BRICKS.item().get(), count);
                         } else if (family == ModBlockFamilies.ANDESITE_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.ANDESITE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_ANDESITE);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.ANDESITE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_ANDESITE, count);
                         } else if (family == ModBlockFamilies.ANDESITE_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.ANDESITE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_ANDESITE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.ANDESITE_BRICKS.item().get());
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.ANDESITE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_ANDESITE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.ANDESITE_BRICKS.item().get(), count);
                         } else if (family == ModBlockFamilies.POLISHED_CALCITE) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.CALCITE);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.CALCITE, count);
                         } else if (family == ModBlockFamilies.CALCITE_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.CALCITE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_CALCITE.item().get());
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.CALCITE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_CALCITE.item().get(), count);
                         } else if (family == ModBlockFamilies.CALCITE_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.CALCITE);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_CALCITE.item().get());
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.CALCITE_BRICKS.item().get());
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.CALCITE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_CALCITE.item().get(), count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.CALCITE_BRICKS.item().get(), count);
                         } else if (family == ModBlockFamilies.POLISHED_DRIPSTONE) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DRIPSTONE_BLOCK);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DRIPSTONE_BLOCK, count);
                         } else if (family == ModBlockFamilies.DRIPSTONE_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DRIPSTONE_BLOCK);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_DRIPSTONE.item().get());
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DRIPSTONE_BLOCK, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_DRIPSTONE.item().get(), count);
                         } else if (family == ModBlockFamilies.DRIPSTONE_TILES) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DRIPSTONE_BLOCK);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_DRIPSTONE.item().get());
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.DRIPSTONE_BRICKS.item().get());
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DRIPSTONE_BLOCK, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_DRIPSTONE.item().get(), count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.DRIPSTONE_BRICKS.item().get(), count);
+                        } else if (family == ModBlockFamilies.POLISHED_NETHERRACK) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.NETHERRACK, count);
+                        } else if (family == ModBlockFamilies.NETHERRACK_BRICKS) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.NETHERRACK, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_NETHERRACK.item().get(), count);
+                        } else if (family == ModBlockFamilies.NETHERRACK_TILES) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.NETHERRACK, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_NETHERRACK.item().get(), count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.NETHERRACK_BRICKS.item().get(), count);
                         } else if (family == ModBlockFamilies.QUARTZ_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.QUARTZ_BLOCK);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.QUARTZ_BLOCK, count);
                         } else if (family == ModBlockFamilies.LAPIS_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.LAPIS_BLOCK);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.LAPIS_BLOCK, count);
                         } else if (family == ModBlockFamilies.POLISHED_COAL) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.COAL_BLOCK);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.COAL_BLOCK, count);
                         } else if (family == ModBlockFamilies.POLISHED_COAL_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.COAL_BLOCK);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_COAL_BLOCK.item().get());
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.COAL_BLOCK, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_COAL_BLOCK.item().get(), count);
                         } else if (family == ModBlockFamilies.POLISHED_REDSTONE) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.REDSTONE_BLOCK);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.REDSTONE_BLOCK, count);
                         } else if (family == ModBlockFamilies.POLISHED_REDSTONE_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.REDSTONE_BLOCK);
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_REDSTONE_BLOCK.item().get());
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.REDSTONE_BLOCK, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_REDSTONE_BLOCK.item().get(), count);
                         } else if (family == ModBlockFamilies.MALACHITE_BRICKS) {
-                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MALACHITE_BLOCK.item().get());
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MALACHITE_BLOCK.item().get(), count);
                         }
                     } else if (variant == Variant.CHISELED) {
                         this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, this.getBaseBlockForCrafting(family, Variant.SLAB));
                         if (family == ModBlockFamilies.POLISHED_COAL) {
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.COAL_BLOCK);
+                        } else if (family == ModBlockFamilies.POLISHED_REDSTONE) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.REDSTONE_BLOCK);
                         }
                     }
                 }
@@ -403,6 +341,13 @@ public class StonewallRecipeProvider extends RecipeProvider {
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_DRIPSTONE.item().get(), Blocks.DRIPSTONE_BLOCK);
         fence(ModBlocks.DRIPSTONE_TILE_FENCE.item().get(), ModBlocks.DRIPSTONE_TILES.item().get(), Blocks.DRIPSTONE_BLOCK, 6);
         fenceGate(ModBlocks.DRIPSTONE_TILE_FENCE_GATE.item().get(), ModBlocks.DRIPSTONE_TILES.item().get(), Blocks.DRIPSTONE_BLOCK, 2);
+
+        //Netherrack Set
+        polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_NETHERRACK.item().get(), Blocks.NETHERRACK);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_NETHERRACK.item().get(), Blocks.NETHERRACK);
+        fence(ModBlocks.NETHERRACK_TILE_FENCE.item().get(), ModBlocks.NETHERRACK_TILES.item().get(), Blocks.NETHERRACK, 6);
+        fenceGate(ModBlocks.NETHERRACK_TILE_FENCE_GATE.item().get(), ModBlocks.NETHERRACK_TILES.item().get(), Blocks.NETHERRACK, 2);
+
 
         //Sandstone Set
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CUT_SANDSTONE_STAIRS.item().get(), Blocks.SANDSTONE);

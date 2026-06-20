@@ -580,6 +580,41 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> NETHERRACK_WALL =
             wall("netherrack_wall", Blocks.NETHERRACK);
 
+    public static final BlockWithItemRegistryHandle<ModBlock> POLISHED_NETHERRACK =
+            block("polished_netherrack", Blocks.NETHERRACK);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> POLISHED_NETHERRACK_STAIRS =
+            stairs("polished_netherrack_stairs", ModBlocks.POLISHED_NETHERRACK);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> POLISHED_NETHERRACK_SLAB =
+            slab("polished_netherrack_slab", ModBlocks.POLISHED_NETHERRACK);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_NETHERRACK_WALL =
+            wall("polished_netherrack_wall", ModBlocks.POLISHED_NETHERRACK);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_NETHERRACK_BUTTON =
+            button("polished_netherrack_button", ModBlocks.POLISHED_NETHERRACK);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_NETHERRACK_PRESSURE_PLATE =
+            pressurePlate("polished_netherrack_pressure_plate", ModBlocks.POLISHED_NETHERRACK);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> NETHERRACK_BRICKS =
+            block("netherrack_bricks", ModBlocks.POLISHED_NETHERRACK);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> NETHERRACK_BRICK_STAIRS =
+            stairs("netherrack_brick_stairs", ModBlocks.NETHERRACK_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> NETHERRACK_BRICK_SLAB =
+            slab("netherrack_brick_slab", ModBlocks.NETHERRACK_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> NETHERRACK_BRICK_WALL =
+            wall("netherrack_brick_wall", ModBlocks.NETHERRACK_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> NETHERRACK_TILES =
+            block("netherrack_tiles", ModBlocks.NETHERRACK_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> NETHERRACK_TILE_STAIRS =
+            stairs("netherrack_tile_stairs", ModBlocks.NETHERRACK_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> NETHERRACK_TILE_SLAB =
+            slab("netherrack_tile_slab", ModBlocks.NETHERRACK_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> NETHERRACK_TILE_WALL =
+            wall("netherrack_tile_wall", ModBlocks.NETHERRACK_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> NETHERRACK_TILE_FENCE =
+            fence("netherrack_tile_fence", ModBlocks.NETHERRACK_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> NETHERRACK_TILE_FENCE_GATE =
+            fenceGate("netherrack_tile_fence_gate", ModBlocks.NETHERRACK_TILES);
+
     //Packed Mud Blocks
 
     public static final BlockWithItemRegistryHandle<ModStairBlock> PACKED_MUD_STAIRS =
@@ -1062,4 +1097,174 @@ public final class ModBlocks {
             fence("malachite_adorned_brick_fence", ModBlocks.MALACHITE_ADORNED_BRICKS);
     public static BlockWithItemRegistryHandle<ModFenceGateBlock> MALACHITE_ADORNED_BRICK_FENCE_GATE =
             fenceGate("malachite_adorned_brick_fence_gate", ModBlocks.MALACHITE_ADORNED_BRICKS);
+
+    //Colored Blocks:
+    //Wool:
+
+    public static BlockWithItemRegistryHandle<ModStairBlock> WHITE_WOOL_STAIRS =
+            stairs("white_wool_stairs", Blocks.WHITE_WOOL);
+    public static BlockWithItemRegistryHandle<ModStairBlock> LIGHT_GRAY_WOOL_STAIRS =
+            stairs("light_gray_wool_stairs", Blocks.LIGHT_GRAY_WOOL);
+    public static BlockWithItemRegistryHandle<ModStairBlock> GRAY_WOOL_STAIRS =
+            stairs("gray_wool_stairs", Blocks.GRAY_WOOL);
+    public static BlockWithItemRegistryHandle<ModStairBlock> BLACK_WOOL_STAIRS =
+            stairs("black_wool_stairs", Blocks.BLACK_WOOL);
+    public static BlockWithItemRegistryHandle<ModStairBlock> BROWN_WOOL_STAIRS =
+            stairs("brown_wool_stairs", Blocks.BROWN_WOOL);
+    public static BlockWithItemRegistryHandle<ModStairBlock> RED_WOOL_STAIRS =
+            stairs("red_wool_stairs", Blocks.RED_WOOL);
+    public static BlockWithItemRegistryHandle<ModStairBlock> ORANGE_WOOL_STAIRS =
+            stairs("orange_wool_stairs", Blocks.ORANGE_WOOL);
+    public static BlockWithItemRegistryHandle<ModStairBlock> YELLOW_WOOL_STAIRS =
+            stairs("yellow_wool_stairs", Blocks.YELLOW_WOOL);
+    public static BlockWithItemRegistryHandle<ModStairBlock> LIME_WOOL_STAIRS =
+            stairs("lime_wool_stairs", Blocks.LIME_WOOL);
+    public static BlockWithItemRegistryHandle<ModStairBlock> GREEN_WOOL_STAIRS =
+            stairs("green_wool_stairs", Blocks.GREEN_WOOL);
+    public static BlockWithItemRegistryHandle<ModStairBlock> CYAN_WOOL_STAIRS =
+            stairs("cyan_wool_stairs", Blocks.CYAN_WOOL);
+    public static BlockWithItemRegistryHandle<ModStairBlock> LIGHT_BLUE_WOOL_STAIRS =
+            stairs("light_blue_wool_stairs", Blocks.LIGHT_BLUE_WOOL);
+    public static BlockWithItemRegistryHandle<ModStairBlock> BLUE_WOOL_STAIRS =
+            stairs("blue_wool_stairs", Blocks.BLUE_WOOL);
+    public static BlockWithItemRegistryHandle<ModStairBlock> PURPLE_WOOL_STAIRS =
+            stairs("purple_wool_stairs", Blocks.PURPLE_WOOL);
+    public static BlockWithItemRegistryHandle<ModStairBlock> MAGENTA_WOOL_STAIRS =
+            stairs("magenta_wool_stairs", Blocks.MAGENTA_WOOL);
+    public static BlockWithItemRegistryHandle<ModStairBlock> PINK_WOOL_STAIRS =
+            stairs("pink_wool_stairs", Blocks.PINK_WOOL);
+
+    public static BlockWithItemRegistryHandle<ModSlabBlock> WHITE_WOOL_SLAB =
+            slab("white_wool_slab", Blocks.WHITE_WOOL);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> LIGHT_GRAY_WOOL_SLAB =
+            slab("light_gray_wool_slab", Blocks.LIGHT_GRAY_WOOL);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> GRAY_WOOL_SLAB =
+            slab("gray_wool_slab", Blocks.GRAY_WOOL);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> BLACK_WOOL_SLAB =
+            slab("black_wool_slab", Blocks.BLACK_WOOL);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> BROWN_WOOL_SLAB =
+            slab("brown_wool_slab", Blocks.BROWN_WOOL);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> RED_WOOL_SLAB =
+            slab("red_wool_slab", Blocks.RED_WOOL);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> ORANGE_WOOL_SLAB =
+            slab("orange_wool_slab", Blocks.ORANGE_WOOL);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> YELLOW_WOOL_SLAB =
+            slab("yellow_wool_slab", Blocks.YELLOW_WOOL);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> LIME_WOOL_SLAB =
+            slab("lime_wool_slab", Blocks.LIME_WOOL);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> GREEN_WOOL_SLAB =
+            slab("green_wool_slab", Blocks.GREEN_WOOL);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> CYAN_WOOL_SLAB =
+            slab("cyan_wool_slab", Blocks.CYAN_WOOL);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> LIGHT_BLUE_WOOL_SLAB =
+            slab("light_blue_wool_slab", Blocks.LIGHT_BLUE_WOOL);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> BLUE_WOOL_SLAB =
+            slab("blue_wool_slab", Blocks.BLUE_WOOL);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> PURPLE_WOOL_SLAB =
+            slab("purple_wool_slab", Blocks.PURPLE_WOOL);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> MAGENTA_WOOL_SLAB =
+            slab("magenta_wool_slab", Blocks.MAGENTA_WOOL);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> PINK_WOOL_SLAB =
+            slab("pink_wool_slab", Blocks.PINK_WOOL);
+
+    //Concrete
+
+    public static BlockWithItemRegistryHandle<ModStairBlock> WHITE_CONCRETE_STAIRS =
+            stairs("white_concrete_stairs", Blocks.WHITE_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModStairBlock> LIGHT_GRAY_CONCRETE_STAIRS =
+            stairs("light_gray_concrete_stairs", Blocks.LIGHT_GRAY_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModStairBlock> GRAY_CONCRETE_STAIRS =
+            stairs("gray_concrete_stairs", Blocks.GRAY_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModStairBlock> BLACK_CONCRETE_STAIRS =
+            stairs("black_concrete_stairs", Blocks.BLACK_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModStairBlock> BROWN_CONCRETE_STAIRS =
+            stairs("brown_concrete_stairs", Blocks.BROWN_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModStairBlock> RED_CONCRETE_STAIRS =
+            stairs("red_concrete_stairs", Blocks.RED_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModStairBlock> ORANGE_CONCRETE_STAIRS =
+            stairs("orange_concrete_stairs", Blocks.ORANGE_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModStairBlock> YELLOW_CONCRETE_STAIRS =
+            stairs("yellow_concrete_stairs", Blocks.YELLOW_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModStairBlock> LIME_CONCRETE_STAIRS =
+            stairs("lime_concrete_stairs", Blocks.LIME_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModStairBlock> GREEN_CONCRETE_STAIRS =
+            stairs("green_concrete_stairs", Blocks.GREEN_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModStairBlock> CYAN_CONCRETE_STAIRS =
+            stairs("cyan_concrete_stairs", Blocks.CYAN_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModStairBlock> LIGHT_BLUE_CONCRETE_STAIRS =
+            stairs("light_blue_concrete_stairs", Blocks.LIGHT_BLUE_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModStairBlock> BLUE_CONCRETE_STAIRS =
+            stairs("blue_concrete_stairs", Blocks.BLUE_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModStairBlock> PURPLE_CONCRETE_STAIRS =
+            stairs("purple_concrete_stairs", Blocks.PURPLE_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModStairBlock> MAGENTA_CONCRETE_STAIRS =
+            stairs("magenta_concrete_stairs", Blocks.MAGENTA_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModStairBlock> PINK_CONCRETE_STAIRS =
+            stairs("pink_concrete_stairs", Blocks.PINK_CONCRETE);
+
+    public static BlockWithItemRegistryHandle<ModSlabBlock> WHITE_CONCRETE_SLAB =
+            slab("white_concrete_slab", Blocks.WHITE_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> LIGHT_GRAY_CONCRETE_SLAB =
+            slab("light_gray_concrete_slab", Blocks.LIGHT_GRAY_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> GRAY_CONCRETE_SLAB =
+            slab("gray_concrete_slab", Blocks.GRAY_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> BLACK_CONCRETE_SLAB =
+            slab("black_concrete_slab", Blocks.BLACK_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> BROWN_CONCRETE_SLAB =
+            slab("brown_concrete_slab", Blocks.BROWN_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> RED_CONCRETE_SLAB =
+            slab("red_concrete_slab", Blocks.RED_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> ORANGE_CONCRETE_SLAB =
+            slab("orange_concrete_slab", Blocks.ORANGE_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> YELLOW_CONCRETE_SLAB =
+            slab("yellow_concrete_slab", Blocks.YELLOW_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> LIME_CONCRETE_SLAB =
+            slab("lime_concrete_slab", Blocks.LIME_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> GREEN_CONCRETE_SLAB =
+            slab("green_concrete_slab", Blocks.GREEN_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> CYAN_CONCRETE_SLAB =
+            slab("cyan_concrete_slab", Blocks.CYAN_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> LIGHT_BLUE_CONCRETE_SLAB =
+            slab("light_blue_concrete_slab", Blocks.LIGHT_BLUE_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> BLUE_CONCRETE_SLAB =
+            slab("blue_concrete_slab", Blocks.BLUE_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> PURPLE_CONCRETE_SLAB =
+            slab("purple_concrete_slab", Blocks.PURPLE_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> MAGENTA_CONCRETE_SLAB =
+            slab("magenta_concrete_slab", Blocks.MAGENTA_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> PINK_CONCRETE_SLAB =
+            slab("pink_concrete_slab", Blocks.PINK_CONCRETE);
+
+    public static BlockWithItemRegistryHandle<ModWallBlock> WHITE_CONCRETE_WALL =
+            wall("white_concrete_wall", Blocks.WHITE_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModWallBlock> LIGHT_GRAY_CONCRETE_WALL =
+            wall("light_gray_concrete_wall", Blocks.LIGHT_GRAY_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModWallBlock> GRAY_CONCRETE_WALL =
+            wall("gray_concrete_wall", Blocks.GRAY_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModWallBlock> BLACK_CONCRETE_WALL =
+            wall("black_concrete_wall", Blocks.BLACK_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModWallBlock> BROWN_CONCRETE_WALL =
+            wall("brown_concrete_wall", Blocks.BROWN_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModWallBlock> RED_CONCRETE_WALL =
+            wall("red_concrete_wall", Blocks.RED_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModWallBlock> ORANGE_CONCRETE_WALL =
+            wall("orange_concrete_wall", Blocks.ORANGE_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModWallBlock> YELLOW_CONCRETE_WALL =
+            wall("yellow_concrete_wall", Blocks.YELLOW_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModWallBlock> LIME_CONCRETE_WALL =
+            wall("lime_concrete_wall", Blocks.LIME_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModWallBlock> GREEN_CONCRETE_WALL =
+            wall("green_concrete_wall", Blocks.GREEN_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModWallBlock> CYAN_CONCRETE_WALL =
+            wall("cyan_concrete_wall", Blocks.CYAN_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModWallBlock> LIGHT_BLUE_CONCRETE_WALL =
+            wall("light_blue_concrete_wall", Blocks.LIGHT_BLUE_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModWallBlock> BLUE_CONCRETE_WALL =
+            wall("blue_concrete_wall", Blocks.BLUE_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModWallBlock> PURPLE_CONCRETE_WALL =
+            wall("purple_concrete_wall", Blocks.PURPLE_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModWallBlock> MAGENTA_CONCRETE_WALL =
+            wall("magenta_concrete_wall", Blocks.MAGENTA_CONCRETE);
+    public static BlockWithItemRegistryHandle<ModWallBlock> PINK_CONCRETE_WALL =
+            wall("pink_concrete_wall", Blocks.PINK_CONCRETE);
 }

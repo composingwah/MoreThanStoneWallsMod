@@ -221,6 +221,16 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             }
         } else if (translatedvariant.contains("stone")) {
             translatedmaterial = translatedvariant.replace("stone", "stein");
+        } else if (translatedvariant.contains("wool")) {
+            translatedmaterial = translatedvariant.replace("wool", "woll");
+        } else if (translatedvariant.contains("concrete")) {
+            translatedmaterial = translatedvariant.replace("concrete", "beton");
+        } else if (translatedvariant.contains("glazed terracotta")) {
+            translatedmaterial = translatedvariant.replace("glazed terracotta", "glasierte Keramik");
+        } else if (translatedvariant.contains("terracotta")) {
+            translatedmaterial = translatedvariant.replace("terracotta", "keramik");
+        } else if (translatedvariant.contains("glass")) {
+            translatedmaterial = translatedvariant.replace("glass", "glas");
         } else {
             translatedmaterial = translatedvariant;
         }
@@ -342,6 +352,134 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
                 translated = translatedqualifier.replace("chiseled", "gemeißeltes");
             } else {
                 translated = translatedqualifier.replace("chiseled", "gemeißelter");
+            }
+        } else if (translatedqualifier.contains("white ")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("white", "weiße");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("white", "weißes");
+            } else {
+                translated = translatedqualifier.replace("white", "weißer");
+            }
+        } else if (translatedqualifier.contains("light gray ")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("light gray", "hellgraue");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("light gray", "hellgraues");
+            } else {
+                translated = translatedqualifier.replace("light gray", "hellgrauer");
+            }
+        } else if (translatedqualifier.contains("gray ")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("gray", "graue");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("gray", "graues");
+            } else {
+                translated = translatedqualifier.replace("gray", "grauer");
+            }
+        } else if (translatedqualifier.contains("black ")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("black", "schwarze");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("black", "schwarzes");
+            } else {
+                translated = translatedqualifier.replace("black", "schwarzer");
+            }
+        } else if (translatedqualifier.contains("brown ")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("brown", "braune");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("brown", "braunes");
+            } else {
+                translated = translatedqualifier.replace("brown", "brauner");
+            }
+        } else if (translatedqualifier.contains("red ")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("red", "rote");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("red", "rotes");
+            } else {
+                translated = translatedqualifier.replace("red", "roter");
+            }
+        } else if (translatedqualifier.contains("orange ")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("orange", "orange");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("orange", "oranges");
+            } else {
+                translated = translatedqualifier.replace("orange", "oranger");
+            }
+        } else if (translatedqualifier.contains("yellow ")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("yellow", "gelbe");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("yellow", "gelbes");
+            } else {
+                translated = translatedqualifier.replace("yellow", "gelber");
+            }
+        } else if (translatedqualifier.contains("lime ")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("lime", "hellgrüne");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("lime", "hellgrünes");
+            } else {
+                translated = translatedqualifier.replace("lime", "hellgrüner");
+            }
+        } else if (translatedqualifier.contains("green ")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("green", "grüne");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("green", "grünes");
+            } else {
+                translated = translatedqualifier.replace("green", "grüner");
+            }
+        } else if (translatedqualifier.contains("cyan ")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("cyan", "türkise");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("cyan", "türkises");
+            } else {
+                translated = translatedqualifier.replace("cyan", "türkiser");
+            }
+        } else if (translatedqualifier.contains("light blue ")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("light blue", "hellblaue");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("light blue", "hellblaues");
+            } else {
+                translated = translatedqualifier.replace("light blue", "hellblauer");
+            }
+        } else if (translatedqualifier.contains("blue ")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("blue", "blaue");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("blue", "blaues");
+            } else {
+                translated = translatedqualifier.replace("blue", "blauer");
+            }
+        } else if (translatedqualifier.contains("purple ")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("purple", "violette");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("purple", "violettes");
+            } else {
+                translated = translatedqualifier.replace("purple", "violetter");
+            }
+        } else if (translatedqualifier.contains("magenta ")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("magenta", "magenta");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("magenta", "magenta");
+            } else {
+                translated = translatedqualifier.replace("magenta", "magenta");
+            }
+        } else if (translatedqualifier.contains("pink ")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("pink", "rosa");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("pink", "rosa");
+            } else {
+                translated = translatedqualifier.replace("pink", "rosa");
             }
         } else {
             translated = translatedqualifier;

@@ -2,6 +2,7 @@ package winterstern.stonewall.datagen;
 
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Item;
 import net.neoforged.neoforge.common.Tags;
@@ -68,6 +69,35 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                         if (item.getDescriptionId().contains("button")) {
                             tag(ItemTags.STONE_BUTTONS).add(item);
                         }
+                    }
+                    if (item.getDescriptionId().contains("wool")
+                            || item.getDescriptionId().contains("concrete")
+                            || item.getDescriptionId().contains("terracotta")
+                            || item.getDescriptionId().contains("glass")) {
+                        if (item.getDescriptionId().contains("wool")) {
+                            tag(ItemTags.DAMPENS_VIBRATIONS).add(item);
+                        }
+                        if (item.getDescriptionId().contains("white")) tag(Tags.Items.DYED_WHITE).add(item);
+                        else if (item.getDescriptionId().contains("light_gray")) tag(Tags.Items.DYED_LIGHT_GRAY).add(item);
+                        else if (item.getDescriptionId().contains("gray")) tag(Tags.Items.DYED_GRAY).add(item);
+                        else if (item.getDescriptionId().contains("black")) tag(Tags.Items.DYED_BLACK).add(item);
+                        else if (item.getDescriptionId().contains("brown")) tag(Tags.Items.DYED_BROWN).add(item);
+                        else if (item.getDescriptionId().contains("red")) tag(Tags.Items.DYED_RED).add(item);
+                        else if (item.getDescriptionId().contains("orange")) tag(Tags.Items.DYED_ORANGE).add(item);
+                        else if (item.getDescriptionId().contains("yellow")) tag(Tags.Items.DYED_YELLOW).add(item);
+                        else if (item.getDescriptionId().contains("lime")) tag(Tags.Items.DYED_LIME).add(item);
+                        else if (item.getDescriptionId().contains("green")) tag(Tags.Items.DYED_GREEN).add(item);
+                        else if (item.getDescriptionId().contains("cyan")) tag(Tags.Items.DYED_CYAN).add(item);
+                        else if (item.getDescriptionId().contains("light_blue")) tag(Tags.Items.DYED_LIGHT_BLUE).add(item);
+                        else if (item.getDescriptionId().contains("blue")) tag(Tags.Items.DYED_BLUE).add(item);
+                        else if (item.getDescriptionId().contains("purple")) tag(Tags.Items.DYED_PURPLE).add(item);
+                        else if (item.getDescriptionId().contains("magenta")) tag(Tags.Items.DYED_MAGENTA).add(item);
+                        else if (item.getDescriptionId().contains("pink")) tag(Tags.Items.DYED_PINK).add(item);
+
+                        tag(Tags.Items.DYED).addTags(Tags.Items.DYED_WHITE, Tags.Items.DYED_LIGHT_GRAY, Tags.Items.DYED_GRAY, Tags.Items.DYED_BLACK,
+                                Tags.Items.DYED_BROWN, Tags.Items.DYED_RED, Tags.Items.DYED_ORANGE, Tags.Items.DYED_YELLOW,
+                                Tags.Items.DYED_LIME, Tags.Items.DYED_GREEN, Tags.Items.DYED_CYAN, Tags.Items.DYED_LIGHT_BLUE,
+                                Tags.Items.DYED_BLUE, Tags.Items.DYED_PURPLE, Tags.Items.DYED_MAGENTA, Tags.Items.DYED_PINK);
                     }
                     if (item.getDescriptionId().contains("slab")) {
                         tag(ItemTags.SLABS).add(item);

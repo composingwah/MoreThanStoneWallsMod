@@ -51,6 +51,9 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 || block.getDescriptionId().contains("gold")
                 || block.getDescriptionId().contains("stone")
                 || block.getDescriptionId().contains("brick")
+                || block.getDescriptionId().contains("concrete")
+                || block.getDescriptionId().contains("terracotta")
+                || block.getDescriptionId().contains("glass")
                 || block.getDescriptionId().contains("tiles")) {
             if (!block.getDescriptionId().contains("snow")
                     && !block.getDescriptionId().contains("glow")) {
@@ -93,6 +96,37 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                         }
                     } else if (block.getDescriptionId().contains("snow")) {
                         tag(BlockTags.MINEABLE_WITH_SHOVEL).add(block);
+                    }
+
+                    if (block.getDescriptionId().contains("wool")
+                    || block.getDescriptionId().contains("concrete")
+                    || block.getDescriptionId().contains("terracotta")
+                    || block.getDescriptionId().contains("glass")) {
+                        if (block.getDescriptionId().contains("wool")) {
+                            tag(BlockTags.DAMPENS_VIBRATIONS).add(block);
+                            tag(BlockTags.OCCLUDES_VIBRATION_SIGNALS).add(block);
+                        }
+                        if (block.getDescriptionId().contains("white")) tag(Tags.Blocks.DYED_WHITE).add(block);
+                        else if (block.getDescriptionId().contains("light_gray")) tag(Tags.Blocks.DYED_LIGHT_GRAY).add(block);
+                        else if (block.getDescriptionId().contains("gray")) tag(Tags.Blocks.DYED_GRAY).add(block);
+                        else if (block.getDescriptionId().contains("black")) tag(Tags.Blocks.DYED_BLACK).add(block);
+                        else if (block.getDescriptionId().contains("brown")) tag(Tags.Blocks.DYED_BROWN).add(block);
+                        else if (block.getDescriptionId().contains("red")) tag(Tags.Blocks.DYED_RED).add(block);
+                        else if (block.getDescriptionId().contains("orange")) tag(Tags.Blocks.DYED_ORANGE).add(block);
+                        else if (block.getDescriptionId().contains("yellow")) tag(Tags.Blocks.DYED_YELLOW).add(block);
+                        else if (block.getDescriptionId().contains("lime")) tag(Tags.Blocks.DYED_LIME).add(block);
+                        else if (block.getDescriptionId().contains("green")) tag(Tags.Blocks.DYED_GREEN).add(block);
+                        else if (block.getDescriptionId().contains("cyan")) tag(Tags.Blocks.DYED_CYAN).add(block);
+                        else if (block.getDescriptionId().contains("light_blue")) tag(Tags.Blocks.DYED_LIGHT_BLUE).add(block);
+                        else if (block.getDescriptionId().contains("blue")) tag(Tags.Blocks.DYED_BLUE).add(block);
+                        else if (block.getDescriptionId().contains("purple")) tag(Tags.Blocks.DYED_PURPLE).add(block);
+                        else if (block.getDescriptionId().contains("magenta")) tag(Tags.Blocks.DYED_MAGENTA).add(block);
+                        else if (block.getDescriptionId().contains("pink")) tag(Tags.Blocks.DYED_PINK).add(block);
+
+                        tag(Tags.Blocks.DYED).addTags(Tags.Blocks.DYED_WHITE, Tags.Blocks.DYED_LIGHT_GRAY, Tags.Blocks.DYED_GRAY, Tags.Blocks.DYED_BLACK,
+                                Tags.Blocks.DYED_BROWN, Tags.Blocks.DYED_RED, Tags.Blocks.DYED_ORANGE, Tags.Blocks.DYED_YELLOW,
+                                Tags.Blocks.DYED_LIME, Tags.Blocks.DYED_GREEN, Tags.Blocks.DYED_CYAN, Tags.Blocks.DYED_LIGHT_BLUE,
+                                Tags.Blocks.DYED_BLUE, Tags.Blocks.DYED_PURPLE, Tags.Blocks.DYED_MAGENTA, Tags.Blocks.DYED_PINK);
                     }
 
                     if (block instanceof ModSlabBlock) {
