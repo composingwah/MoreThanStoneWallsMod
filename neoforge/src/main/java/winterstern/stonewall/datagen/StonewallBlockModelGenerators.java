@@ -5,11 +5,15 @@ import net.minecraft.client.data.models.ItemModelOutput;
 import net.minecraft.client.data.models.MultiVariant;
 import net.minecraft.client.data.models.blockstates.BlockModelDefinitionGenerator;
 import net.minecraft.client.data.models.model.*;
+import net.minecraft.client.renderer.block.dispatch.BlockStateModel;
+import net.minecraft.client.renderer.block.dispatch.SingleVariant;
+import net.minecraft.client.renderer.block.dispatch.Variant;
 import net.minecraft.data.BlockFamily;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import org.jspecify.annotations.NonNull;
+import org.jspecify.annotations.Nullable;
 import winterstern.stonewall.init.registry.ModBlocks;
 
 import java.lang.reflect.Field;
@@ -48,6 +52,21 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
             mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(Blocks.SNOW, ""));
             mapping.put(TextureSlot.TOP, TextureMapping.getBlockTexture(Blocks.SNOW, ""));
             mapping.put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(Blocks.SNOW, ""));
+        } else if (fullBlock == ModBlocks.SOUL_SANDSTONE.block().get()) {
+            mapping = TexturedModel.CUBE_TOP_BOTTOM.get(ModBlocks.SOUL_SANDSTONE.block().get()).getMapping();
+            mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), ""));
+            mapping.put(TextureSlot.TOP, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"));
+            mapping.put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_bottom"));
+        } else if (fullBlock == ModBlocks.CUT_SOUL_SANDSTONE.block().get()) {
+            mapping = TexturedModel.COLUMN.get(ModBlocks.CUT_SOUL_SANDSTONE.block().get()).getMapping();
+            mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(ModBlocks.CUT_SOUL_SANDSTONE.block().get(), ""));
+            mapping.put(TextureSlot.TOP, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"));
+            mapping.put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"));
+        } else if (fullBlock == ModBlocks.SMOOTH_SOUL_SANDSTONE.block().get()) {
+            mapping = TexturedModel.CUBE.get(ModBlocks.CUT_SOUL_SANDSTONE.block().get()).getMapping();
+            mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"));
+            mapping.put(TextureSlot.TOP, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"));
+            mapping.put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"));
         } else {
             TexturedModel texturedModel = BlockModelGenerators.TEXTURED_MODELS.getOrDefault(fullBlock, TexturedModel.CUBE.get(fullBlock));
             mapping = texturedModel.getMapping()
@@ -63,7 +82,10 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         } else if (fullBlock == Blocks.SMOOTH_RED_SANDSTONE) {
             mapping.put(TextureSlot.WALL, TextureMapping.getBlockTexture(Blocks.RED_SANDSTONE, "_top"));
             mapping.put(TextureSlot.TEXTURE, TextureMapping.getBlockTexture(Blocks.RED_SANDSTONE, "_top"));
-        }else if (fullBlock == Blocks.SMOOTH_QUARTZ) {
+        } else if (fullBlock == ModBlocks.SMOOTH_SOUL_SANDSTONE.block().get()) {
+            mapping.put(TextureSlot.WALL, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"));
+            mapping.put(TextureSlot.TEXTURE, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"));
+        } else if (fullBlock == Blocks.SMOOTH_QUARTZ) {
             mapping.put(TextureSlot.WALL, TextureMapping.getBlockTexture(Blocks.QUARTZ_BLOCK, "_bottom"));
             mapping.put(TextureSlot.TEXTURE, TextureMapping.getBlockTexture(Blocks.QUARTZ_BLOCK, "_bottom"));
         } else if (fullBlock == Blocks.SNOW_BLOCK) {
@@ -116,6 +138,31 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
 
         this.createTrivialCube(ModBlocks.POLISHED_NETHERRACK.block().get());
 
+        this.createTrivialBlock(ModBlocks.SOUL_SANDSTONE.block().get(), TexturedModel.CUBE_TOP_BOTTOM.updateTexture(
+                (mapping) -> mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get()))
+                        .put(TextureSlot.TOP, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"))
+                        .put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_bottom"))
+        ));
+        this.createTrivialBlock(ModBlocks.CUT_SOUL_SANDSTONE.block().get(), TexturedModel.COLUMN.updateTexture(
+                (mapping) -> mapping.put(TextureSlot.END, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"))
+                        .put(TextureSlot.SIDE, TextureMapping.getBlockTexture(ModBlocks.CUT_SOUL_SANDSTONE.block().get()))
+                        .put(TextureSlot.TOP, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"))
+                        .put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"))
+        ));
+        this.createTrivialBlock(ModBlocks.CHISELED_SOUL_SANDSTONE.block().get(), TexturedModel.COLUMN.updateTexture(
+                (mapping) -> mapping.put(TextureSlot.END, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"))
+                        .put(TextureSlot.SIDE, TextureMapping.getBlockTexture(ModBlocks.CHISELED_SOUL_SANDSTONE.block().get()))
+                        .put(TextureSlot.TOP, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"))
+                        .put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"))
+        ));
+        this.createTrivialBlock(ModBlocks.SMOOTH_SOUL_SANDSTONE.block().get(), TexturedModel.CUBE.updateTexture(
+                (mapping) -> mapping.put(TextureSlot.ALL, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"))
+                        .put(TextureSlot.SIDE, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"))
+                        .put(TextureSlot.TOP, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"))
+                        .put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"))
+        ));
+
+
         this.createTrivialCube(ModBlocks.QUARTZ_ADORNED_BRICKS.block().get());
 
         this.createTrivialCube(ModBlocks.LAPIS_ADORNED_BRICKS.block().get());
@@ -137,7 +184,12 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
                 .filter(BlockFamily::shouldGenerateModel)
                 .forEach(
                         family -> {
-                            if (family.getBaseBlock() == ModBlocks.MOSSY_SMOOTH_STONE.block().get()) {
+                            if (family.get(BlockFamily.Variant.CHISELED) == ModBlocks.CHISELED_SOUL_SANDSTONE.block().get()) {
+                                familyWithExistingFullBlock(family.getBaseBlock())
+                                        .stairs(family.get(BlockFamily.Variant.STAIRS))
+                                        .slab(family.get(BlockFamily.Variant.SLAB))
+                                        .wall(family.get(BlockFamily.Variant.WALL));
+                            } else if (family.getBaseBlock() == ModBlocks.MOSSY_SMOOTH_STONE.block().get()) {
                                 createSmoothSlab(family.getBaseBlock(), family.get(BlockFamily.Variant.SLAB));
                                 familyWithExistingFullBlock(family.getBaseBlock())
                                         .stairs(family.get(BlockFamily.Variant.STAIRS))

@@ -712,8 +712,9 @@ public final class ModBlocks {
 
     public static final BlockWithItemRegistryHandle<ModWallBlock> SMOOTH_SANDSTONE_WALL =
             wall("smooth_sandstone_wall", Blocks.SMOOTH_SANDSTONE);
+
     public static final BlockWithItemRegistryHandle<ModStairBlock> CUT_SANDSTONE_STAIRS =
-            stairs("cut_sandstone_stairs", Blocks.SMOOTH_SANDSTONE);
+            stairs("cut_sandstone_stairs", Blocks.CUT_SANDSTONE);
     public static final BlockWithItemRegistryHandle<ModWallBlock> CUT_SANDSTONE_WALL =
             wall("cut_sandstone_wall", Blocks.CUT_SANDSTONE);
     public static final BlockWithItemRegistryHandle<ModButtonBlock> CUT_SANDSTONE_BUTTON =
@@ -721,18 +722,134 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> CUT_SANDSTONE_PRESSURE_PLATE =
             pressurePlate("cut_sandstone_pressure_plate", Blocks.CUT_SANDSTONE);
 
+    public static final BlockWithItemRegistryHandle<ModBlock> SANDSTONE_BRICKS =
+            block("sandstone_bricks", Blocks.CUT_SANDSTONE);
+    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_SANDSTONE_BRICKS =
+            block("cracked_sandstone_bricks", ModBlocks.SANDSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> SANDSTONE_BRICK_STAIRS =
+            stairs("sandstone_brick_stairs", ModBlocks.SANDSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> SANDSTONE_BRICK_SLAB =
+            slab("sandstone_brick_slab", ModBlocks.SANDSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> SANDSTONE_BRICK_WALL =
+            wall("sandstone_brick_wall", ModBlocks.SANDSTONE_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> SANDSTONE_TILES =
+            block("sandstone_tiles", ModBlocks.SANDSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_SANDSTONE_TILES =
+            block("cracked_sandstone_tiles", ModBlocks.SANDSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> SANDSTONE_TILE_STAIRS =
+            stairs("sandstone_tile_stairs", ModBlocks.SANDSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> SANDSTONE_TILE_SLAB =
+            slab("sandstone_tile_slab", ModBlocks.SANDSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> SANDSTONE_TILE_WALL =
+            wall("sandstone_tile_wall", ModBlocks.SANDSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> SANDSTONE_TILE_FENCE =
+            fence("sandstone_tile_fence", ModBlocks.SANDSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> SANDSTONE_TILE_FENCE_GATE =
+            fenceGate("sandstone_tile_fence_gate", ModBlocks.SANDSTONE_TILES, ModWoodTypes.STONE);
+
     //Red Sandstone Blocks
 
     public static final BlockWithItemRegistryHandle<ModWallBlock> SMOOTH_RED_SANDSTONE_WALL =
             wall("smooth_red_sandstone_wall", Blocks.SMOOTH_RED_SANDSTONE);
+
     public static final BlockWithItemRegistryHandle<ModStairBlock> CUT_RED_SANDSTONE_STAIRS =
-            stairs("cut_red_sandstone_stairs", Blocks.SMOOTH_RED_SANDSTONE);
+            stairs("cut_red_sandstone_stairs", Blocks.CUT_RED_SANDSTONE);
     public static final BlockWithItemRegistryHandle<ModWallBlock> CUT_RED_SANDSTONE_WALL =
             wall("cut_red_sandstone_wall", Blocks.CUT_RED_SANDSTONE);
     public static final BlockWithItemRegistryHandle<ModButtonBlock> CUT_RED_SANDSTONE_BUTTON =
             button("cut_red_sandstone_button", Blocks.CUT_RED_SANDSTONE);
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> CUT_RED_SANDSTONE_PRESSURE_PLATE =
             pressurePlate("cut_red_sandstone_pressure_plate", Blocks.CUT_RED_SANDSTONE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> RED_SANDSTONE_BRICKS =
+            block("red_sandstone_bricks", Blocks.CUT_RED_SANDSTONE);
+    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_RED_SANDSTONE_BRICKS =
+            block("cracked_red_sandstone_bricks", ModBlocks.RED_SANDSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> RED_SANDSTONE_BRICK_STAIRS =
+            stairs("red_sandstone_brick_stairs", ModBlocks.RED_SANDSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> RED_SANDSTONE_BRICK_SLAB =
+            slab("red_sandstone_brick_slab", ModBlocks.RED_SANDSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> RED_SANDSTONE_BRICK_WALL =
+            wall("red_sandstone_brick_wall", ModBlocks.RED_SANDSTONE_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> RED_SANDSTONE_TILES =
+            block("red_sandstone_tiles", ModBlocks.RED_SANDSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_RED_SANDSTONE_TILES =
+            block("cracked_red_sandstone_tiles", ModBlocks.RED_SANDSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> RED_SANDSTONE_TILE_STAIRS =
+            stairs("red_sandstone_tile_stairs", ModBlocks.RED_SANDSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> RED_SANDSTONE_TILE_SLAB =
+            slab("red_sandstone_tile_slab", ModBlocks.RED_SANDSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> RED_SANDSTONE_TILE_WALL =
+            wall("red_sandstone_tile_wall", ModBlocks.RED_SANDSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> RED_SANDSTONE_TILE_FENCE =
+            fence("red_sandstone_tile_fence", ModBlocks.RED_SANDSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> RED_SANDSTONE_TILE_FENCE_GATE =
+            fenceGate("red_sandstone_tile_fence_gate", ModBlocks.RED_SANDSTONE_TILES, ModWoodTypes.STONE);
+
+    //Soul Sandstone
+
+    public static final BlockWithItemRegistryHandle<ModBlock> SOUL_SANDSTONE =
+            block("soul_sandstone", properties -> new ModBlock(properties.mapColor(MapColor.COLOR_BROWN).requiresCorrectToolForDrops()
+                    .instrument(NoteBlockInstrument.BASEDRUM).strength(0.8F)));
+    public static final BlockWithItemRegistryHandle<ModBlock> CHISELED_SOUL_SANDSTONE =
+            block("chiseled_soul_sandstone", ModBlocks.SOUL_SANDSTONE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> SOUL_SANDSTONE_STAIRS =
+            stairs("soul_sandstone_stairs", ModBlocks.SOUL_SANDSTONE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> SOUL_SANDSTONE_SLAB =
+            slab("soul_sandstone_slab", ModBlocks.SOUL_SANDSTONE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> SOUL_SANDSTONE_WALL =
+            wall("soul_sandstone_wall", ModBlocks.SOUL_SANDSTONE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> SMOOTH_SOUL_SANDSTONE =
+            block("smooth_soul_sandstone", properties -> new ModBlock(properties.mapColor(MapColor.COLOR_BROWN).requiresCorrectToolForDrops()
+                    .instrument(NoteBlockInstrument.BASEDRUM).strength(2.0F, 6.0F)));
+    public static final BlockWithItemRegistryHandle<ModStairBlock> SMOOTH_SOUL_SANDSTONE_STAIRS =
+            stairs("smooth_soul_sandstone_stairs", ModBlocks.SMOOTH_SOUL_SANDSTONE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> SMOOTH_SOUL_SANDSTONE_SLAB =
+            slab("smooth_soul_sandstone_slab", ModBlocks.SMOOTH_SOUL_SANDSTONE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> SMOOTH_SOUL_SANDSTONE_WALL =
+            wall("smooth_soul_sandstone_wall", ModBlocks.SMOOTH_SOUL_SANDSTONE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> CUT_SOUL_SANDSTONE =
+            block("cut_soul_sandstone", ModBlocks.SOUL_SANDSTONE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> CUT_SOUL_SANDSTONE_STAIRS =
+            stairs("cut_soul_sandstone_stairs", ModBlocks.CUT_SOUL_SANDSTONE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> CUT_SOUL_SANDSTONE_SLAB =
+            slab("cut_soul_sandstone_slab", ModBlocks.CUT_SOUL_SANDSTONE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> CUT_SOUL_SANDSTONE_WALL =
+            wall("cut_soul_sandstone_wall", ModBlocks.CUT_SOUL_SANDSTONE);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> CUT_SOUL_SANDSTONE_BUTTON =
+            button("cut_soul_sandstone_button", ModBlocks.CUT_SOUL_SANDSTONE);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> CUT_SOUL_SANDSTONE_PRESSURE_PLATE =
+            pressurePlate("cut_soul_sandstone_pressure_plate", ModBlocks.CUT_SOUL_SANDSTONE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> SOUL_SANDSTONE_BRICKS =
+            block("soul_sandstone_bricks", ModBlocks.CUT_SOUL_SANDSTONE);
+    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_SOUL_SANDSTONE_BRICKS =
+            block("cracked_soul_sandstone_bricks", ModBlocks.SOUL_SANDSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> SOUL_SANDSTONE_BRICK_STAIRS =
+            stairs("soul_sandstone_brick_stairs", ModBlocks.SOUL_SANDSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> SOUL_SANDSTONE_BRICK_SLAB =
+            slab("soul_sandstone_brick_slab", ModBlocks.SOUL_SANDSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> SOUL_SANDSTONE_BRICK_WALL =
+            wall("soul_sandstone_brick_wall", ModBlocks.SOUL_SANDSTONE_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> SOUL_SANDSTONE_TILES =
+            block("soul_sandstone_tiles", ModBlocks.SOUL_SANDSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_SOUL_SANDSTONE_TILES =
+            block("cracked_soul_sandstone_tiles", ModBlocks.SOUL_SANDSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> SOUL_SANDSTONE_TILE_STAIRS =
+            stairs("soul_sandstone_tile_stairs", ModBlocks.SOUL_SANDSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> SOUL_SANDSTONE_TILE_SLAB =
+            slab("soul_sandstone_tile_slab", ModBlocks.SOUL_SANDSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> SOUL_SANDSTONE_TILE_WALL =
+            wall("soul_sandstone_tile_wall", ModBlocks.SOUL_SANDSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> SOUL_SANDSTONE_TILE_FENCE =
+            fence("soul_sandstone_tile_fence", ModBlocks.SOUL_SANDSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> SOUL_SANDSTONE_TILE_FENCE_GATE =
+            fenceGate("soul_sandstone_tile_fence_gate", ModBlocks.SOUL_SANDSTONE_TILES, ModWoodTypes.STONE);
 
     //Prismarine Blocks
 

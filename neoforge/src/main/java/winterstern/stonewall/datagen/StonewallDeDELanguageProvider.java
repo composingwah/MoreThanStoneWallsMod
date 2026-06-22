@@ -109,7 +109,7 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             translatedvariant = translatedtype.replace("bricks", "ziegelsteine");
         } else if (translatedtype.contains("brick")) {
             translatedvariant = translatedtype.replace("brick", "ziegelstein");
-        } else if (translatedtype.contains(" tiles")) {
+        } else if (translatedtype.contains(" tiles") && !translatedtype.contains("stufe")) {
             translatedvariant = translatedtype.replace(" tiles", "fliesen");
         } else if (translatedtype.contains(" tile")) {
             translatedvariant = translatedtype.replace(" tile", "fliesen");

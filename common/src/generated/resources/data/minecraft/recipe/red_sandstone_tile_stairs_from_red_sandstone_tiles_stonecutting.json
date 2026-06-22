@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:red_sandstone_tiles",
+  "result": {
+    "id": "stonewall:red_sandstone_tile_stairs"
+  }
+}
