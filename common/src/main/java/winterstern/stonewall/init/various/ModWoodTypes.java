@@ -52,6 +52,10 @@ public record ModWoodTypes() {
                     "netherrack", ModBlockSetTypes.NETHERRACK, SoundType.NETHERRACK, SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
             )
     );
+    public static final WoodType MUD_BRICKS = ModWoodTypes.register(new WoodType(
+                    "mud_bricks", ModBlockSetTypes.MUD_BRICKS, SoundType.MUD_BRICKS, SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
+            )
+    );
     public static final WoodType BASALT = ModWoodTypes.register(new WoodType(
                     "basalt", ModBlockSetTypes.BASALT, SoundType.BASALT, SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
             )

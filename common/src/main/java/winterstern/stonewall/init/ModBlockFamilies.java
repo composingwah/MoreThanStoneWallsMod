@@ -291,6 +291,21 @@ public class ModBlockFamilies {
             .stairs(ModBlocks.PACKED_MUD_STAIRS.block().get())
             .wall(ModBlocks.PACKED_MUD_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily FIRED_MUD = familyBuilder(ModBlocks.FIRED_MUD_BLOCK.block().get())
+            .slab(ModBlocks.FIRED_MUD_SLAB.block().get())
+            .stairs(ModBlocks.FIRED_MUD_STAIRS.block().get())
+            .wall(ModBlocks.FIRED_MUD_WALL.block().get())
+            .button(ModBlocks.FIRED_MUD_BUTTON.block().get())
+            .pressurePlate(ModBlocks.FIRED_MUD_PRESSURE_PLATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily MUD_TILES = familyBuilder(ModBlocks.MUD_TILES.block().get())
+            .cracked(ModBlocks.CRACKED_MUD_TILES.block().get())
+            .slab(ModBlocks.MUD_TILE_SLAB.block().get())
+            .stairs(ModBlocks.MUD_TILE_STAIRS.block().get())
+            .wall(ModBlocks.MUD_TILE_WALL.block().get())
+            .fence(ModBlocks.MUD_TILE_FENCE.block().get())
+            .fenceGate(ModBlocks.MUD_TILE_FENCE_GATE.block().get())
+            .generateStonecutterRecipe().getFamily();
     public static final BlockFamily SMOOTH_BASALT = familyBuilder(Blocks.SMOOTH_BASALT)
             .slab(ModBlocks.SMOOTH_BASALT_SLAB.block().get())
             .stairs(ModBlocks.SMOOTH_BASALT_STAIRS.block().get())

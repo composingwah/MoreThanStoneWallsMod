@@ -653,6 +653,35 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> PACKED_MUD_WALL =
             wall("packed_mud_wall", Blocks.PACKED_MUD);
 
+    public static final BlockWithItemRegistryHandle<ModBlock> FIRED_MUD_BLOCK =
+            block("fired_mud_block", properties -> new ModBlock(properties.mapColor(MapColor.TERRACOTTA_LIGHT_GRAY).requiresCorrectToolForDrops()
+                    .instrument(NoteBlockInstrument.BASEDRUM).strength(1.5F, 4.0F).sound(SoundType.MUD_BRICKS)));
+    public static final BlockWithItemRegistryHandle<ModStairBlock> FIRED_MUD_STAIRS =
+            stairs("fired_mud_stairs", ModBlocks.FIRED_MUD_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> FIRED_MUD_SLAB =
+            slab("fired_mud_slab", ModBlocks.FIRED_MUD_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> FIRED_MUD_WALL =
+            wall("fired_mud_wall", ModBlocks.FIRED_MUD_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> FIRED_MUD_BUTTON =
+            button("fired_mud_button", ModBlocks.FIRED_MUD_BLOCK, ModBlockSetTypes.MUD_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> FIRED_MUD_PRESSURE_PLATE =
+            pressurePlate("fired_mud_pressure_plate", ModBlocks.FIRED_MUD_BLOCK, ModBlockSetTypes.MUD_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MUD_TILES =
+            block("mud_tiles", Blocks.MUD_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_MUD_TILES =
+            block("cracked_mud_tiles", ModBlocks.MUD_TILES);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MUD_TILE_STAIRS =
+            stairs("mud_tile_stairs", ModBlocks.MUD_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MUD_TILE_SLAB =
+            slab("mud_tile_slab", ModBlocks.MUD_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MUD_TILE_WALL =
+            wall("mud_tile_wall", ModBlocks.MUD_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> MUD_TILE_FENCE =
+            fence("mud_tile_fence", ModBlocks.MUD_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> MUD_TILE_FENCE_GATE =
+            fenceGate("mud_tile_gence_gate", ModBlocks.MUD_TILES, ModWoodTypes.MUD_BRICKS);
+
     //Basalt Blocks
 
     public static final BlockWithItemRegistryHandle<ModStairBlock> SMOOTH_BASALT_STAIRS =

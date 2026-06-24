@@ -33,6 +33,8 @@
     "stonewall:netherrack_brick_slab",
     "stonewall:netherrack_tile_slab",
     "stonewall:packed_mud_slab",
+    "stonewall:fired_mud_slab",
+    "stonewall:mud_tile_slab",
     "stonewall:smooth_basalt_slab",
     "stonewall:basalt_slab",
     "stonewall:polished_basalt_slab",

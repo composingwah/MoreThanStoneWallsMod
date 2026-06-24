@@ -165,6 +165,9 @@ public class StonewallRecipeProvider extends RecipeProvider {
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.NETHERRACK, count);
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_NETHERRACK.item().get(), count);
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.NETHERRACK_BRICKS.item().get(), count);
+                        } else if (family == ModBlockFamilies.MUD_TILES) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.PACKED_MUD, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.MUD_BRICKS, count);
                         } else if (family == ModBlockFamilies.BASALT) {
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.SMOOTH_BASALT, count);
                         } else if (family == ModBlockFamilies.POLISHED_BASALT) {
@@ -409,12 +412,19 @@ public class StonewallRecipeProvider extends RecipeProvider {
         fence(ModBlocks.NETHERRACK_TILE_FENCE.item().get(), ModBlocks.NETHERRACK_TILES.item().get(), Blocks.NETHERRACK, 6);
         fenceGate(ModBlocks.NETHERRACK_TILE_FENCE_GATE.item().get(), ModBlocks.NETHERRACK_TILES.item().get(), Blocks.NETHERRACK, 2);
 
+        //Packed Mud Set
+        smelting(ModBlocks.FIRED_MUD_BLOCK.item().get(), Blocks.PACKED_MUD, RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200);
+        polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MUD_TILES.item().get(), Blocks.MUD_BRICKS);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MUD_TILES.item().get(), Blocks.PACKED_MUD);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MUD_TILES.item().get(), Blocks.MUD_BRICKS);
+        fence(ModBlocks.MUD_TILE_FENCE.item().get(), ModBlocks.MUD_TILES.item().get(), Blocks.PACKED_MUD, 6);
+        fenceGate(ModBlocks.MUD_TILE_FENCE_GATE.item().get(), ModBlocks.MUD_TILES.item().get(), Blocks.PACKED_MUD, 2);
+
         //Basalt Set
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, Blocks.BASALT, Blocks.SMOOTH_BASALT);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, Blocks.POLISHED_BASALT, Blocks.SMOOTH_BASALT);
         fence(ModBlocks.BASALT_TILE_FENCE.item().get(), ModBlocks.BASALT_TILES.item().get(), Blocks.BASALT, 4);
         fenceGate(ModBlocks.BASALT_TILE_FENCE_GATE.item().get(), ModBlocks.BASALT_TILES.item().get(), Blocks.BASALT, 2);
-
 
         //Sandstone Set
         fence(ModBlocks.SANDSTONE_TILE_FENCE.item().get(), ModBlocks.SANDSTONE_TILES.item().get(), Blocks.SANDSTONE, 6);

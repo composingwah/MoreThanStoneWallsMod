@@ -71,6 +71,13 @@ public record ModBlockSetTypes() {
                     SoundEvents.STONE_PRESSURE_PLATE_CLICK_OFF, SoundEvents.STONE_PRESSURE_PLATE_CLICK_ON, SoundEvents.STONE_BUTTON_CLICK_OFF, SoundEvents.STONE_BUTTON_CLICK_ON
             )
     );
+    public static final BlockSetType MUD_BRICKS = ModBlockSetTypes.register(
+            new BlockSetType(
+                    "mud_bricks_", true, false, false, BlockSetType.PressurePlateSensitivity.MOBS, SoundType.MUD_BRICKS,
+                    SoundEvents.COPPER_DOOR_CLOSE, SoundEvents.COPPER_DOOR_OPEN, SoundEvents.COPPER_TRAPDOOR_CLOSE, SoundEvents.COPPER_TRAPDOOR_OPEN,
+                    SoundEvents.STONE_PRESSURE_PLATE_CLICK_OFF, SoundEvents.STONE_PRESSURE_PLATE_CLICK_ON, SoundEvents.STONE_BUTTON_CLICK_OFF, SoundEvents.STONE_BUTTON_CLICK_ON
+            )
+    );
     public static final BlockSetType BASALT = ModBlockSetTypes.register(
             new BlockSetType(
                     "basalt_", true, false, false, BlockSetType.PressurePlateSensitivity.MOBS, SoundType.BASALT,

@@ -138,6 +138,9 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
 
         this.createTrivialCube(ModBlocks.POLISHED_NETHERRACK.block().get());
 
+        this.createTrivialCube(ModBlocks.FIRED_MUD_BLOCK.block().get());
+        this.createTrivialCube(ModBlocks.MUD_TILES.block().get());
+
         this.createTrivialBlock(ModBlocks.SOUL_SANDSTONE.block().get(), TexturedModel.CUBE_TOP_BOTTOM.updateTexture(
                 (mapping) -> mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get()))
                         .put(TextureSlot.TOP, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"))

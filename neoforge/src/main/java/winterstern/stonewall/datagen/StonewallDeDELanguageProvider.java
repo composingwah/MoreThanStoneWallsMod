@@ -177,6 +177,14 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             }
         } else if (translatedvariant.contains("sandstone")) {
             translatedmaterial = translatedvariant.replace("sandstone", "sandstein");
+        } else if (translatedvariant.contains("fired mud")) {
+            if (isFeminine(translatedvariant) || isPlural(translatedvariant)) {
+                translatedmaterial = translatedvariant.replace("fired mud", "gebrannte schlamm");
+            } else if (isNeutrum(translatedvariant)){
+                translatedmaterial = translatedvariant.replace("fired mud", "gebranntes schlamm");
+            } else {
+                translatedmaterial = translatedvariant.replace("fired mud", "gebrannter schlamm");
+            }
         } else if (translatedvariant.contains("packed mud")) {
             if (isFeminine(translatedvariant) || isPlural(translatedvariant)) {
                 translatedmaterial = translatedvariant.replace("packed mud", "feste schlamm");

@@ -34,6 +34,8 @@
     "stonewall:netherrack_brick_stairs",
     "stonewall:netherrack_tile_stairs",
     "stonewall:packed_mud_stairs",
+    "stonewall:fired_mud_stairs",
+    "stonewall:mud_tile_stairs",
     "stonewall:smooth_basalt_stairs",
     "stonewall:basalt_stairs",
     "stonewall:polished_basalt_stairs",
