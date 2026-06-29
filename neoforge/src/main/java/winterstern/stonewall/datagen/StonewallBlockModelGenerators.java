@@ -12,11 +12,14 @@ import net.minecraft.data.BlockFamily;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.neoforged.neoforge.client.model.generators.template.ExtendedModelTemplateBuilder;
 import org.jspecify.annotations.NonNull;
 import org.jspecify.annotations.Nullable;
+import winterstern.stonewall.init.block.HorizontalPane;
 import winterstern.stonewall.init.registry.ModBlocks;
 
 import java.lang.reflect.Field;
+import java.util.Optional;
 import java.util.function.BiConsumer;
 import java.util.function.Consumer;
 
@@ -115,6 +118,31 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         this.blockStateOutput.accept(createSlab(slab, multiVariantBottom, multiVariantTop, multiVariantDouble));
     }
 
+    public static final ModelTemplate HORIZONTAL_GLASS_PANE = new ModelTemplate(
+            Optional.of(ModelLocationUtils.decorateBlockModelLocation("stonewall:horizontal_glass_pane_template")),
+            Optional.of(""),
+            TextureSlot.EDGE,
+            TextureSlot.PANE
+    );
+
+    public void createHorizontalGlassPane(HorizontalPane pane, Block base) {
+
+        this.blockStateOutput.accept(
+                createSimpleBlock(
+                pane,
+                        plainVariant(
+                                HORIZONTAL_GLASS_PANE.create(
+                                        pane,
+                                        new TextureMapping().forceAllTranslucent()
+                                                .put(TextureSlot.PANE, TextureMapping.getBlockTexture(base))
+                                                .put(TextureSlot.EDGE, TextureMapping.getBlockTexture(pane, "_edge")),
+                                        modelOutput
+                                )
+                        )
+                )
+        );
+    }
+
     @Override
     public void run() {
         this.createTrivialCube(ModBlocks.STONE_TILES.block().get());
@@ -182,6 +210,24 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
 
         this.createTrivialCube(ModBlocks.MALACHITE_BLOCK.block().get());
         this.createTrivialCube(ModBlocks.MALACHITE_ADORNED_BRICKS.block().get());
+
+        this.createHorizontalGlassPane(ModBlocks.HORIZONTAL_GLASS_PANE.block().get(), Blocks.GLASS);
+        this.createHorizontalGlassPane(ModBlocks.WHITE_HORIZONTAL_GLASS_PANE.block().get(), Blocks.WHITE_STAINED_GLASS);
+        this.createHorizontalGlassPane(ModBlocks.LIGHT_GRAY_HORIZONTAL_GLASS_PANE.block().get(), Blocks.LIGHT_GRAY_STAINED_GLASS);
+        this.createHorizontalGlassPane(ModBlocks.GRAY_HORIZONTAL_GLASS_PANE.block().get(), Blocks.GRAY_STAINED_GLASS);
+        this.createHorizontalGlassPane(ModBlocks.BLACK_HORIZONTAL_GLASS_PANE.block().get(), Blocks.BLACK_STAINED_GLASS);
+        this.createHorizontalGlassPane(ModBlocks.BROWN_HORIZONTAL_GLASS_PANE.block().get(), Blocks.BROWN_STAINED_GLASS);
+        this.createHorizontalGlassPane(ModBlocks.RED_HORIZONTAL_GLASS_PANE.block().get(), Blocks.RED_STAINED_GLASS);
+        this.createHorizontalGlassPane(ModBlocks.ORANGE_HORIZONTAL_GLASS_PANE.block().get(), Blocks.ORANGE_STAINED_GLASS);
+        this.createHorizontalGlassPane(ModBlocks.YELLOW_HORIZONTAL_GLASS_PANE.block().get(), Blocks.YELLOW_STAINED_GLASS);
+        this.createHorizontalGlassPane(ModBlocks.LIME_HORIZONTAL_GLASS_PANE.block().get(), Blocks.LIME_STAINED_GLASS);
+        this.createHorizontalGlassPane(ModBlocks.GREEN_HORIZONTAL_GLASS_PANE.block().get(), Blocks.GREEN_STAINED_GLASS);
+        this.createHorizontalGlassPane(ModBlocks.CYAN_HORIZONTAL_GLASS_PANE.block().get(), Blocks.CYAN_STAINED_GLASS);
+        this.createHorizontalGlassPane(ModBlocks.LIGHT_BLUE_HORIZONTAL_GLASS_PANE.block().get(), Blocks.LIGHT_BLUE_STAINED_GLASS);
+        this.createHorizontalGlassPane(ModBlocks.BLUE_HORIZONTAL_GLASS_PANE.block().get(), Blocks.BLUE_STAINED_GLASS);
+        this.createHorizontalGlassPane(ModBlocks.PURPLE_HORIZONTAL_GLASS_PANE.block().get(), Blocks.PURPLE_STAINED_GLASS);
+        this.createHorizontalGlassPane(ModBlocks.MAGENTA_HORIZONTAL_GLASS_PANE.block().get(), Blocks.MAGENTA_STAINED_GLASS);
+        this.createHorizontalGlassPane(ModBlocks.PINK_HORIZONTAL_GLASS_PANE.block().get(), Blocks.PINK_STAINED_GLASS);
 
         winterstern.stonewall.init.ModBlockFamilies.getAllFamilies()
                 .filter(BlockFamily::shouldGenerateModel)

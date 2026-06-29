@@ -7,6 +7,7 @@
     "stonewall:lime_concrete_wall",
     "stonewall:lime_terracotta_stairs",
     "stonewall:lime_terracotta_slab",
-    "stonewall:lime_terracotta_wall"
+    "stonewall:lime_terracotta_wall",
+    "stonewall:lime_horizontal_glass_pane"
   ]
 }

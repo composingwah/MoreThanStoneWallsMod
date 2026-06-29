@@ -6,6 +6,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.util.valueproviders.IntProvider;
 import net.minecraft.util.valueproviders.UniformInt;
+import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -179,6 +180,44 @@ public final class ModBlocks {
                 .explosionResistance(explosionResistance)
                 .instrument(NoteBlockInstrument.BASEDRUM)
                 .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
+    static BlockWithItemRegistryHandle<HorizontalPane> horizontalPane(String name, Block block) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ -> new HorizontalPane(BlockBehaviour.Properties.ofFullCopy(block)
+                .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
+    static BlockWithItemRegistryHandle<HorizontalPane> horizontalPane(String name, BlockWithItemRegistryHandle block) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ -> new HorizontalPane(BlockBehaviour.Properties.ofFullCopy((BlockBehaviour) block.block().get())
+                .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
+
+    static DyeColor getDyeColor(String name) {
+        DyeColor dyeColor;
+        if (name.contains("white")) dyeColor = DyeColor.WHITE;
+        else if (name.contains("light_gray_")) dyeColor = DyeColor.LIGHT_GRAY;
+        else if (name.contains("gray_")) dyeColor = DyeColor.GRAY;
+        else if (name.contains("black_")) dyeColor = DyeColor.BLACK;
+        else if (name.contains("brown_")) dyeColor = DyeColor.BROWN;
+        else if (name.contains("orange_")) dyeColor = DyeColor.ORANGE;
+        else if (name.contains("yellow_")) dyeColor = DyeColor.YELLOW;
+        else if (name.contains("lime_")) dyeColor = DyeColor.LIME;
+        else if (name.contains("green_")) dyeColor = DyeColor.GREEN;
+        else if (name.contains("cyan_")) dyeColor = DyeColor.CYAN;
+        else if (name.contains("light_blue_")) dyeColor = DyeColor.LIGHT_BLUE;
+        else if (name.contains("blue_")) dyeColor = DyeColor.BLUE;
+        else if (name.contains("purple_")) dyeColor = DyeColor.PURPLE;
+        else if (name.contains("magenta_")) dyeColor = DyeColor.MAGENTA;
+        else if (name.contains("pink_")) dyeColor = DyeColor.PINK;
+        else dyeColor = DyeColor.RED;
+        return dyeColor;
+    }
+
+    static BlockWithItemRegistryHandle<StainedHorizontalPane> stainedHorizontalPane(String name, Block block) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ -> new StainedHorizontalPane(BlockBehaviour.Properties.ofFullCopy(block)
+                .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), getDyeColor(name)));
+    }
+    static BlockWithItemRegistryHandle<StainedHorizontalPane> stainedHorizontalPane(String name, BlockWithItemRegistryHandle block) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ -> new StainedHorizontalPane(BlockBehaviour.Properties.ofFullCopy((BlockBehaviour) block.block().get())
+                .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), getDyeColor(name)));
     }
 
     //Stone Blocks
@@ -1577,4 +1616,41 @@ public final class ModBlocks {
             wall("magenta_terracotta_wall", Blocks.MAGENTA_TERRACOTTA);
     public static BlockWithItemRegistryHandle<ModWallBlock> PINK_TERRACOTTA_WALL =
             wall("pink_terracotta_wall", Blocks.PINK_TERRACOTTA);
+
+    //Horizontal Panes
+
+    public static BlockWithItemRegistryHandle<HorizontalPane> HORIZONTAL_GLASS_PANE =
+            horizontalPane("horizontal_glass_pane", Blocks.GLASS);
+    public static BlockWithItemRegistryHandle<StainedHorizontalPane> WHITE_HORIZONTAL_GLASS_PANE =
+            stainedHorizontalPane("white_horizontal_glass_pane", Blocks.WHITE_STAINED_GLASS);
+    public static BlockWithItemRegistryHandle<StainedHorizontalPane> LIGHT_GRAY_HORIZONTAL_GLASS_PANE =
+            stainedHorizontalPane("light_gray_horizontal_glass_pane", Blocks.LIGHT_GRAY_STAINED_GLASS);
+    public static BlockWithItemRegistryHandle<StainedHorizontalPane> GRAY_HORIZONTAL_GLASS_PANE =
+            stainedHorizontalPane("gray_horizontal_glass_pane", Blocks.GRAY_STAINED_GLASS);
+    public static BlockWithItemRegistryHandle<StainedHorizontalPane> BLACK_HORIZONTAL_GLASS_PANE =
+            stainedHorizontalPane("black_horizontal_glass_pane", Blocks.BLACK_STAINED_GLASS);
+    public static BlockWithItemRegistryHandle<StainedHorizontalPane> BROWN_HORIZONTAL_GLASS_PANE =
+            stainedHorizontalPane("brown_horizontal_glass_pane", Blocks.BROWN_STAINED_GLASS);
+    public static BlockWithItemRegistryHandle<StainedHorizontalPane> RED_HORIZONTAL_GLASS_PANE =
+            stainedHorizontalPane("red_horizontal_glass_pane", Blocks.RED_STAINED_GLASS);
+    public static BlockWithItemRegistryHandle<StainedHorizontalPane> ORANGE_HORIZONTAL_GLASS_PANE =
+            stainedHorizontalPane("orange_horizontal_glass_pane", Blocks.ORANGE_STAINED_GLASS);
+    public static BlockWithItemRegistryHandle<StainedHorizontalPane> YELLOW_HORIZONTAL_GLASS_PANE =
+            stainedHorizontalPane("yellow_horizontal_glass_pane", Blocks.YELLOW_STAINED_GLASS);
+    public static BlockWithItemRegistryHandle<StainedHorizontalPane> LIME_HORIZONTAL_GLASS_PANE =
+            stainedHorizontalPane("lime_horizontal_glass_pane", Blocks.LIME_STAINED_GLASS);
+    public static BlockWithItemRegistryHandle<StainedHorizontalPane> GREEN_HORIZONTAL_GLASS_PANE =
+            stainedHorizontalPane("green_horizontal_glass_pane", Blocks.GREEN_STAINED_GLASS);
+    public static BlockWithItemRegistryHandle<StainedHorizontalPane> CYAN_HORIZONTAL_GLASS_PANE =
+            stainedHorizontalPane("cyan_horizontal_glass_pane", Blocks.CYAN_STAINED_GLASS);
+    public static BlockWithItemRegistryHandle<StainedHorizontalPane> LIGHT_BLUE_HORIZONTAL_GLASS_PANE =
+            stainedHorizontalPane("light_blue_horizontal_glass_pane", Blocks.LIGHT_BLUE_STAINED_GLASS);
+    public static BlockWithItemRegistryHandle<StainedHorizontalPane> BLUE_HORIZONTAL_GLASS_PANE =
+            stainedHorizontalPane("blue_horizontal_glass_pane", Blocks.BLUE_STAINED_GLASS);
+    public static BlockWithItemRegistryHandle<StainedHorizontalPane> PURPLE_HORIZONTAL_GLASS_PANE =
+            stainedHorizontalPane("purple_horizontal_glass_pane", Blocks.PURPLE_STAINED_GLASS);
+    public static BlockWithItemRegistryHandle<StainedHorizontalPane> MAGENTA_HORIZONTAL_GLASS_PANE =
+            stainedHorizontalPane("magenta_horizontal_glass_pane", Blocks.MAGENTA_STAINED_GLASS);
+    public static BlockWithItemRegistryHandle<StainedHorizontalPane> PINK_HORIZONTAL_GLASS_PANE =
+            stainedHorizontalPane("pink_horizontal_glass_pane", Blocks.PINK_STAINED_GLASS);
 }

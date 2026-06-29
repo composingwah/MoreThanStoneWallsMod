@@ -21,11 +21,13 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
                 || string.contains("mauer")
                 || string.contains("tür")
                 || string.contains("druckplatte")
-                || string.contains("säule");
+                || string.contains("säule")
+                || string.contains("scheibe");
     }
 
     public static Boolean isNeutrum(String string) {
-        return string.contains("zauntor");
+        return string.contains("zauntor")
+                || string.contains("gitter");
     }
 
     public static Boolean isPlural(String string) {
@@ -237,6 +239,8 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             translatedmaterial = translatedvariant.replace("glazed terracotta", "glasierte Keramik");
         } else if (translatedvariant.contains("terracotta")) {
             translatedmaterial = translatedvariant.replace("terracotta", "keramik");
+        } else if (translatedvariant.contains("glass pane")) {
+            translatedmaterial = translatedvariant.replace("glass pane", "glasscheibe");
         } else if (translatedvariant.contains("glass")) {
             translatedmaterial = translatedvariant.replace("glass", "glas");
         } else {
@@ -340,6 +344,14 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
                 translatedqualifier = translatedmaterial.replace("deepslate ", "tiefenschiefer -");
             } else {
                 translatedqualifier = translatedmaterial;
+            }
+        } else if (translatedmaterial.contains("horizontal")) {
+            if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
+                translatedqualifier = translatedmaterial.replace("horizontal", "horizontale");
+            } else if (isNeutrum(translatedmaterial)){
+                translatedqualifier = translatedmaterial.replace("horizontal", "horizontales");
+            } else {
+                translatedqualifier = translatedmaterial.replace("horizontal", "horizontaler");
             }
         } else {
             translatedqualifier = translatedmaterial;

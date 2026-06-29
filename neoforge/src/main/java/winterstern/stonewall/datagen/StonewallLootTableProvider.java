@@ -21,6 +21,7 @@ import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 import org.jspecify.annotations.NonNull;
+import winterstern.stonewall.init.block.HorizontalPane;
 import winterstern.stonewall.init.block.ModDoorBlock;
 import winterstern.stonewall.init.block.ModSlabBlock;
 import winterstern.stonewall.init.registry.ModItems;
@@ -73,6 +74,8 @@ public class StonewallLootTableProvider extends LootTableProvider {
                             if (block.getDescriptionId().contains("malachite_ore")) {
                                 this.add(block, createMultipleOreDrops(block, ModItems.MALACHITE.get(), 1.0F, 4.0F));
                             }
+                        } else if (block instanceof HorizontalPane && block.getDescriptionId().contains("glass")) {
+                            this.add(block, createSilkTouchOnlyTable(block));
                         } else {
                             this.dropSelf(block);
                         }

@@ -7,6 +7,7 @@
     "stonewall:red_concrete_wall",
     "stonewall:red_terracotta_stairs",
     "stonewall:red_terracotta_slab",
-    "stonewall:red_terracotta_wall"
+    "stonewall:red_terracotta_wall",
+    "stonewall:red_horizontal_glass_pane"
   ]
 }

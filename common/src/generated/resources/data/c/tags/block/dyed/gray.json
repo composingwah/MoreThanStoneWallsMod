@@ -7,6 +7,7 @@
     "stonewall:gray_concrete_wall",
     "stonewall:gray_terracotta_stairs",
     "stonewall:gray_terracotta_slab",
-    "stonewall:gray_terracotta_wall"
+    "stonewall:gray_terracotta_wall",
+    "stonewall:gray_horizontal_glass_pane"
   ]
 }

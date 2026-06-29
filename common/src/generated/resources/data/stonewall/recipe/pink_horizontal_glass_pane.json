@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "horizontal_panes",
+  "key": {
+    "p": "minecraft:pink_stained_glass_pane"
+  },
+  "pattern": [
+    "ppp"
+  ],
+  "result": {
+    "count": 3,
+    "id": "stonewall:pink_horizontal_glass_pane"
+  }
+}

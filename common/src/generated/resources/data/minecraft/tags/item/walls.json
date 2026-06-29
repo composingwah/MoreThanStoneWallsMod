@@ -318,6 +318,23 @@
     "stonewall:purple_terracotta_wall",
     "stonewall:magenta_terracotta_wall",
     "stonewall:pink_terracotta_wall",
+    "stonewall:horizontal_glass_pane",
+    "stonewall:white_horizontal_glass_pane",
+    "stonewall:light_gray_horizontal_glass_pane",
+    "stonewall:gray_horizontal_glass_pane",
+    "stonewall:black_horizontal_glass_pane",
+    "stonewall:brown_horizontal_glass_pane",
+    "stonewall:red_horizontal_glass_pane",
+    "stonewall:orange_horizontal_glass_pane",
+    "stonewall:yellow_horizontal_glass_pane",
+    "stonewall:lime_horizontal_glass_pane",
+    "stonewall:green_horizontal_glass_pane",
+    "stonewall:cyan_horizontal_glass_pane",
+    "stonewall:light_blue_horizontal_glass_pane",
+    "stonewall:blue_horizontal_glass_pane",
+    "stonewall:purple_horizontal_glass_pane",
+    "stonewall:magenta_horizontal_glass_pane",
+    "stonewall:pink_horizontal_glass_pane",
     "stonewall:malachite"
   ]
 }

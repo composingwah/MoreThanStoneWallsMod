@@ -319,6 +319,16 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(material), this.has(material))
                 .save(this.output);
     }
+    protected void horizontalPane(ItemLike result, ItemLike pane, ItemLike unlockedBy) {
+        this.shaped(RecipeCategory.BUILDING_BLOCKS, result, 3)
+                .define('p', pane)
+                .pattern("ppp").group("horizontal_panes")
+                .unlockedBy(getHasName(unlockedBy), this.has(unlockedBy)).save(this.output);
+        this.shaped(RecipeCategory.BUILDING_BLOCKS, pane, 3)
+                .define('p', result)
+                .pattern("p").pattern("p").pattern("p").group("horizontal_panes_reverse")
+                .unlockedBy(getHasName(unlockedBy), this.has(unlockedBy)).save(this.output);
+    }
 
     protected void buildRecipes() {
 
@@ -518,6 +528,26 @@ public class StonewallRecipeProvider extends RecipeProvider {
         adornedBricks(ModBlocks.MALACHITE_ADORNED_BRICKS.item().get(), ModItemTags.C_MALACHITE);
         fence(ModBlocks.MALACHITE_ADORNED_BRICK_FENCE.item().get(), ModBlocks.MALACHITE_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
         fenceGate(ModBlocks.MALACHITE_ADORNED_BRICK_FENCE_GATE.item().get(), ModBlocks.MALACHITE_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
+
+        //Horizontal Panes
+
+        horizontalPane(ModBlocks.HORIZONTAL_GLASS_PANE.item().get(), Blocks.GLASS_PANE, Blocks.GLASS);
+        horizontalPane(ModBlocks.WHITE_HORIZONTAL_GLASS_PANE.item().get(), Blocks.WHITE_STAINED_GLASS_PANE, Blocks.GLASS);
+        horizontalPane(ModBlocks.LIGHT_GRAY_HORIZONTAL_GLASS_PANE.item().get(), Blocks.LIGHT_GRAY_STAINED_GLASS_PANE, Blocks.GLASS);
+        horizontalPane(ModBlocks.GRAY_HORIZONTAL_GLASS_PANE.item().get(), Blocks.GRAY_STAINED_GLASS_PANE, Blocks.GLASS);
+        horizontalPane(ModBlocks.BLACK_HORIZONTAL_GLASS_PANE.item().get(), Blocks.BLACK_STAINED_GLASS_PANE, Blocks.GLASS);
+        horizontalPane(ModBlocks.BROWN_HORIZONTAL_GLASS_PANE.item().get(), Blocks.BROWN_STAINED_GLASS_PANE, Blocks.GLASS);
+        horizontalPane(ModBlocks.RED_HORIZONTAL_GLASS_PANE.item().get(), Blocks.RED_STAINED_GLASS_PANE, Blocks.GLASS);
+        horizontalPane(ModBlocks.ORANGE_HORIZONTAL_GLASS_PANE.item().get(), Blocks.ORANGE_STAINED_GLASS_PANE, Blocks.GLASS);
+        horizontalPane(ModBlocks.YELLOW_HORIZONTAL_GLASS_PANE.item().get(), Blocks.YELLOW_STAINED_GLASS_PANE, Blocks.GLASS);
+        horizontalPane(ModBlocks.LIME_HORIZONTAL_GLASS_PANE.item().get(), Blocks.LIME_STAINED_GLASS_PANE, Blocks.GLASS);
+        horizontalPane(ModBlocks.GREEN_HORIZONTAL_GLASS_PANE.item().get(), Blocks.GREEN_STAINED_GLASS_PANE, Blocks.GLASS);
+        horizontalPane(ModBlocks.CYAN_HORIZONTAL_GLASS_PANE.item().get(), Blocks.CYAN_STAINED_GLASS_PANE, Blocks.GLASS);
+        horizontalPane(ModBlocks.LIGHT_BLUE_HORIZONTAL_GLASS_PANE.item().get(), Blocks.LIGHT_BLUE_STAINED_GLASS_PANE, Blocks.GLASS);
+        horizontalPane(ModBlocks.BLUE_HORIZONTAL_GLASS_PANE.item().get(), Blocks.BLUE_STAINED_GLASS_PANE, Blocks.GLASS);
+        horizontalPane(ModBlocks.PURPLE_HORIZONTAL_GLASS_PANE.item().get(), Blocks.PURPLE_STAINED_GLASS_PANE, Blocks.GLASS);
+        horizontalPane(ModBlocks.MAGENTA_HORIZONTAL_GLASS_PANE.item().get(), Blocks.MAGENTA_STAINED_GLASS_PANE, Blocks.GLASS);
+        horizontalPane(ModBlocks.PINK_HORIZONTAL_GLASS_PANE.item().get(), Blocks.PINK_STAINED_GLASS_PANE, Blocks.GLASS);
     }
 
     @Override
