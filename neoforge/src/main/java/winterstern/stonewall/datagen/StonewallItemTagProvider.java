@@ -2,9 +2,9 @@ package winterstern.stonewall.datagen;
 
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
-import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.level.block.Blocks;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.ItemTagsProvider;
 import org.jspecify.annotations.NonNull;
@@ -65,18 +65,19 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
     protected void addTags(HolderLookup.@NonNull Provider provider) {
         getKnownItems().forEach(
                 item -> {
+                    boolean isLamp = item.getDescriptionId().contains("lamp");
+                    boolean isWool = item.getDescriptionId().contains("wool");
                     if (isStone(item)) {
                         if (item.getDescriptionId().contains("button")) {
                             tag(ItemTags.STONE_BUTTONS).add(item);
                         }
                     }
-                    if (item.getDescriptionId().contains("wool")
+                    if (isWool
                             || item.getDescriptionId().contains("concrete")
                             || item.getDescriptionId().contains("terracotta")
-                            || item.getDescriptionId().contains("glass")) {
-                        if (item.getDescriptionId().contains("wool")) {
-                            tag(ItemTags.DAMPENS_VIBRATIONS).add(item);
-                        }
+                            || item.getDescriptionId().contains("glass")
+                            || isLamp) {
+                        if (isWool) tag(ItemTags.DAMPENS_VIBRATIONS).add(item);
                         if (item.getDescriptionId().contains("white")) tag(Tags.Items.DYED_WHITE).add(item);
                         else if (item.getDescriptionId().contains("light_gray")) tag(Tags.Items.DYED_LIGHT_GRAY).add(item);
                         else if (item.getDescriptionId().contains("gray")) tag(Tags.Items.DYED_GRAY).add(item);
@@ -96,8 +97,12 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                     }
                     if (item.getDescriptionId().contains("slab")) {
                         tag(ItemTags.SLABS).add(item);
+                        if (isLamp) tag(ModItemTags.LAMP_SLABS).add(item);
+                        else if (isWool) tag(ModItemTags.WOOL_SLABS).add(item);
                     } else if (item.getDescriptionId().contains("stair")) {
                         tag(ItemTags.STAIRS).add(item);
+                        if (isLamp) tag(ModItemTags.LAMP_STAIRS).add(item);
+                        else if (isWool) tag(ModItemTags.WOOL_STAIRS).add(item);
                     } else if (item.getDescriptionId().contains("wall")) {
                         tag(ItemTags.WALLS).add(item);
                     } else if (item.getDescriptionId().contains("trapdoor")) {
@@ -122,7 +127,7 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                         } else {
                             tag(Tags.Items.ORES_IN_GROUND_STONE).add(item);
                         }
-                    }
+                    } else if (isLamp) tag(ModItemTags.LAMPS).add(item);
                 }
         );
         tag(Tags.Items.DYED).addTags(Tags.Items.DYED_WHITE, Tags.Items.DYED_LIGHT_GRAY, Tags.Items.DYED_GRAY, Tags.Items.DYED_BLACK,
@@ -144,5 +149,7 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                 .add(ModItems.MALACHITE.get());
         tag(Tags.Items.GEMS)
                 .add(ModItems.MALACHITE.get());
+        tag(ModItemTags.LAMPS)
+                .add(Blocks.REDSTONE_LAMP.asItem());
     }
 }

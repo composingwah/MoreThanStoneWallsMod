@@ -5,16 +5,11 @@ import net.minecraft.client.data.models.ItemModelOutput;
 import net.minecraft.client.data.models.MultiVariant;
 import net.minecraft.client.data.models.blockstates.BlockModelDefinitionGenerator;
 import net.minecraft.client.data.models.model.*;
-import net.minecraft.client.renderer.block.dispatch.BlockStateModel;
-import net.minecraft.client.renderer.block.dispatch.SingleVariant;
-import net.minecraft.client.renderer.block.dispatch.Variant;
 import net.minecraft.data.BlockFamily;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.neoforged.neoforge.client.model.generators.template.ExtendedModelTemplateBuilder;
 import org.jspecify.annotations.NonNull;
-import org.jspecify.annotations.Nullable;
 import winterstern.stonewall.init.block.HorizontalPane;
 import winterstern.stonewall.init.registry.ModBlocks;
 
@@ -70,6 +65,11 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
             mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"));
             mapping.put(TextureSlot.TOP, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"));
             mapping.put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"));
+        } else if (fullBlock == Blocks.REDSTONE_LAMP) {
+            mapping = TexturedModel.CUBE.get(Blocks.REDSTONE_LAMP).getMapping();
+            mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(Blocks.REDSTONE_LAMP, "_on"));
+            mapping.put(TextureSlot.TOP, TextureMapping.getBlockTexture(Blocks.REDSTONE_LAMP, "_on"));
+            mapping.put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(Blocks.REDSTONE_LAMP, "_on"));
         } else {
             TexturedModel texturedModel = BlockModelGenerators.TEXTURED_MODELS.getOrDefault(fullBlock, TexturedModel.CUBE.get(fullBlock));
             mapping = texturedModel.getMapping()
@@ -94,6 +94,9 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         } else if (fullBlock == Blocks.SNOW_BLOCK) {
             mapping.put(TextureSlot.WALL, TextureMapping.getBlockTexture(Blocks.SNOW, ""));
             mapping.put(TextureSlot.TEXTURE, TextureMapping.getBlockTexture(Blocks.SNOW, ""));
+        } else if (fullBlock == Blocks.REDSTONE_LAMP) {
+            mapping.put(TextureSlot.WALL, TextureMapping.getBlockTexture(Blocks.REDSTONE_LAMP, "_on"));
+            mapping.put(TextureSlot.TEXTURE, TextureMapping.getBlockTexture(Blocks.REDSTONE_LAMP, "_on"));
         } else {
             mapping.put(TextureSlot.WALL, TextureMapping.getBlockTexture(fullBlock, ""));
             mapping.put(TextureSlot.TEXTURE, TextureMapping.getBlockTexture(fullBlock, ""));
@@ -228,6 +231,23 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         this.createHorizontalGlassPane(ModBlocks.PURPLE_HORIZONTAL_GLASS_PANE.block().get(), Blocks.PURPLE_STAINED_GLASS);
         this.createHorizontalGlassPane(ModBlocks.MAGENTA_HORIZONTAL_GLASS_PANE.block().get(), Blocks.MAGENTA_STAINED_GLASS);
         this.createHorizontalGlassPane(ModBlocks.PINK_HORIZONTAL_GLASS_PANE.block().get(), Blocks.PINK_STAINED_GLASS);
+
+        this.createTrivialCube(ModBlocks.WHITE_LAMP.block().get());
+        this.createTrivialCube(ModBlocks.LIGHT_GRAY_LAMP.block().get());
+        this.createTrivialCube(ModBlocks.GRAY_LAMP.block().get());
+        this.createTrivialCube(ModBlocks.BLACK_LAMP.block().get());
+        this.createTrivialCube(ModBlocks.BROWN_LAMP.block().get());
+        this.createTrivialCube(ModBlocks.RED_LAMP.block().get());
+        this.createTrivialCube(ModBlocks.ORANGE_LAMP.block().get());
+        this.createTrivialCube(ModBlocks.YELLOW_LAMP.block().get());
+        this.createTrivialCube(ModBlocks.LIME_LAMP.block().get());
+        this.createTrivialCube(ModBlocks.GREEN_LAMP.block().get());
+        this.createTrivialCube(ModBlocks.CYAN_LAMP.block().get());
+        this.createTrivialCube(ModBlocks.LIGHT_BLUE_LAMP.block().get());
+        this.createTrivialCube(ModBlocks.BLUE_LAMP.block().get());
+        this.createTrivialCube(ModBlocks.PURPLE_LAMP.block().get());
+        this.createTrivialCube(ModBlocks.MAGENTA_LAMP.block().get());
+        this.createTrivialCube(ModBlocks.PINK_LAMP.block().get());
 
         winterstern.stonewall.init.ModBlockFamilies.getAllFamilies()
                 .filter(BlockFamily::shouldGenerateModel)

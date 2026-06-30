@@ -8,6 +8,9 @@
     "stonewall:pink_terracotta_stairs",
     "stonewall:pink_terracotta_slab",
     "stonewall:pink_terracotta_wall",
-    "stonewall:pink_horizontal_glass_pane"
+    "stonewall:pink_horizontal_glass_pane",
+    "stonewall:pink_lamp",
+    "stonewall:pink_lamp_stairs",
+    "stonewall:pink_lamp_slab"
   ]
 }

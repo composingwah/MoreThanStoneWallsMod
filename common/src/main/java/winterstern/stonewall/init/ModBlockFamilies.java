@@ -867,4 +867,72 @@ public class ModBlockFamilies {
             .stairs(ModBlocks.PINK_TERRACOTTA_STAIRS.block().get())
             .wall(ModBlocks.PINK_TERRACOTTA_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily REDSTONE_LAMP = familyBuilder(Blocks.REDSTONE_LAMP)
+            .slab(ModBlocks.REDSTONE_LAMP_SLAB.block().get())
+            .stairs(ModBlocks.REDSTONE_LAMP_STAIRS.block().get())
+            .getFamily();
+    public static final BlockFamily WHITE_LAMP = familyBuilder(ModBlocks.WHITE_LAMP.block().get())
+            .slab(ModBlocks.WHITE_LAMP_SLAB.block().get())
+            .stairs(ModBlocks.WHITE_LAMP_STAIRS.block().get())
+            .getFamily();
+    public static final BlockFamily LIGHT_GRAY_LAMP = familyBuilder(ModBlocks.LIGHT_GRAY_LAMP.block().get())
+            .slab(ModBlocks.LIGHT_GRAY_LAMP_SLAB.block().get())
+            .stairs(ModBlocks.LIGHT_GRAY_LAMP_STAIRS.block().get())
+            .getFamily();
+    public static final BlockFamily GRAY_LAMP = familyBuilder(ModBlocks.GRAY_LAMP.block().get())
+            .slab(ModBlocks.GRAY_LAMP_SLAB.block().get())
+            .stairs(ModBlocks.GRAY_LAMP_STAIRS.block().get())
+            .getFamily();
+    public static final BlockFamily BLACK_LAMP = familyBuilder(ModBlocks.BLACK_LAMP.block().get())
+            .slab(ModBlocks.BLACK_LAMP_SLAB.block().get())
+            .stairs(ModBlocks.BLACK_LAMP_STAIRS.block().get())
+            .getFamily();
+    public static final BlockFamily BROWN_LAMP = familyBuilder(ModBlocks.BROWN_LAMP.block().get())
+            .slab(ModBlocks.BROWN_LAMP_SLAB.block().get())
+            .stairs(ModBlocks.BROWN_LAMP_STAIRS.block().get())
+            .getFamily();
+    public static final BlockFamily RED_LAMP = familyBuilder(ModBlocks.RED_LAMP.block().get())
+            .slab(ModBlocks.RED_LAMP_SLAB.block().get())
+            .stairs(ModBlocks.RED_LAMP_STAIRS.block().get())
+            .getFamily();
+    public static final BlockFamily ORANGE_LAMP = familyBuilder(ModBlocks.ORANGE_LAMP.block().get())
+            .slab(ModBlocks.ORANGE_LAMP_SLAB.block().get())
+            .stairs(ModBlocks.ORANGE_LAMP_STAIRS.block().get())
+            .getFamily();
+    public static final BlockFamily YELLOW_LAMP = familyBuilder(ModBlocks.YELLOW_LAMP.block().get())
+            .slab(ModBlocks.YELLOW_LAMP_SLAB.block().get())
+            .stairs(ModBlocks.YELLOW_LAMP_STAIRS.block().get())
+            .getFamily();
+    public static final BlockFamily LIME_LAMP = familyBuilder(ModBlocks.LIME_LAMP.block().get())
+            .slab(ModBlocks.LIME_LAMP_SLAB.block().get())
+            .stairs(ModBlocks.LIME_LAMP_STAIRS.block().get())
+            .getFamily();
+    public static final BlockFamily GREEN_LAMP = familyBuilder(ModBlocks.GREEN_LAMP.block().get())
+            .slab(ModBlocks.GREEN_LAMP_SLAB.block().get())
+            .stairs(ModBlocks.GREEN_LAMP_STAIRS.block().get())
+            .getFamily();
+    public static final BlockFamily CYAN_LAMP = familyBuilder(ModBlocks.CYAN_LAMP.block().get())
+            .slab(ModBlocks.CYAN_LAMP_SLAB.block().get())
+            .stairs(ModBlocks.CYAN_LAMP_STAIRS.block().get())
+            .getFamily();
+    public static final BlockFamily LIGHT_BLUE_LAMP = familyBuilder(ModBlocks.LIGHT_BLUE_LAMP.block().get())
+            .slab(ModBlocks.LIGHT_BLUE_LAMP_SLAB.block().get())
+            .stairs(ModBlocks.LIGHT_BLUE_LAMP_STAIRS.block().get())
+            .getFamily();
+    public static final BlockFamily BLUE_LAMP = familyBuilder(ModBlocks.BLUE_LAMP.block().get())
+            .slab(ModBlocks.BLUE_LAMP_SLAB.block().get())
+            .stairs(ModBlocks.BLUE_LAMP_STAIRS.block().get())
+            .getFamily();
+    public static final BlockFamily PURPLE_LAMP = familyBuilder(ModBlocks.PURPLE_LAMP.block().get())
+            .slab(ModBlocks.PURPLE_LAMP_SLAB.block().get())
+            .stairs(ModBlocks.PURPLE_LAMP_STAIRS.block().get())
+            .getFamily();
+    public static final BlockFamily MAGENTA_LAMP = familyBuilder(ModBlocks.MAGENTA_LAMP.block().get())
+            .slab(ModBlocks.MAGENTA_LAMP_SLAB.block().get())
+            .stairs(ModBlocks.MAGENTA_LAMP_STAIRS.block().get())
+            .getFamily();
+    public static final BlockFamily PINK_LAMP = familyBuilder(ModBlocks.PINK_LAMP.block().get())
+            .slab(ModBlocks.PINK_LAMP_SLAB.block().get())
+            .stairs(ModBlocks.PINK_LAMP_STAIRS.block().get())
+            .getFamily();
 }

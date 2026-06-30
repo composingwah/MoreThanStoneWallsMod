@@ -320,14 +320,30 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 .save(this.output);
     }
     protected void horizontalPane(ItemLike result, ItemLike pane, ItemLike unlockedBy) {
-        this.shaped(RecipeCategory.BUILDING_BLOCKS, result, 3)
+        this.shaped(RecipeCategory.DECORATIONS, result, 3)
                 .define('p', pane)
                 .pattern("ppp").group("horizontal_panes")
                 .unlockedBy(getHasName(unlockedBy), this.has(unlockedBy)).save(this.output);
-        this.shaped(RecipeCategory.BUILDING_BLOCKS, pane, 3)
+        this.shaped(RecipeCategory.DECORATIONS, pane, 3)
                 .define('p', result)
                 .pattern("p").pattern("p").pattern("p").group("horizontal_panes_reverse")
                 .unlockedBy(getHasName(unlockedBy), this.has(unlockedBy)).save(this.output);
+    }
+    protected void coloredLamps(ItemLike result, TagKey<Item> itemTag, ItemLike dye) {
+        this.shapeless(RecipeCategory.DECORATIONS, result)
+                .requires(dye)
+                .requires(itemTag)
+                .group("lamp_dyeing")
+                .unlockedBy(getHasName(Blocks.REDSTONE_LAMP), this.has(ModItemTags.LAMPS))
+                .save(this.output, result.toString() + "_from_dyeing");
+    }
+    protected void coloredWool(ItemLike result, TagKey<Item> itemTag, ItemLike dye) {
+        this.shapeless(RecipeCategory.DECORATIONS, result)
+                .requires(dye)
+                .requires(itemTag)
+                .group("wool_dyeing")
+                .unlockedBy(getHasName(Blocks.WHITE_WOOL), this.has(ItemTags.WOOL))
+                .save(this.output, result.toString() + "_from_dyeing");
     }
 
     protected void buildRecipes() {
@@ -529,6 +545,42 @@ public class StonewallRecipeProvider extends RecipeProvider {
         fence(ModBlocks.MALACHITE_ADORNED_BRICK_FENCE.item().get(), ModBlocks.MALACHITE_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
         fenceGate(ModBlocks.MALACHITE_ADORNED_BRICK_FENCE_GATE.item().get(), ModBlocks.MALACHITE_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
 
+        //Wool Stairs & Slabs
+
+        coloredWool(ModBlocks.WHITE_WOOL_STAIRS.item().get(), ModItemTags.WOOL_STAIRS, Items.WHITE_DYE);
+        coloredWool(ModBlocks.LIGHT_GRAY_WOOL_STAIRS.item().get(), ModItemTags.WOOL_STAIRS, Items.LIGHT_GRAY_DYE);
+        coloredWool(ModBlocks.GRAY_WOOL_STAIRS.item().get(), ModItemTags.WOOL_STAIRS, Items.GRAY_DYE);
+        coloredWool(ModBlocks.BLACK_WOOL_STAIRS.item().get(), ModItemTags.WOOL_STAIRS, Items.BLACK_DYE);
+        coloredWool(ModBlocks.BROWN_WOOL_STAIRS.item().get(), ModItemTags.WOOL_STAIRS, Items.BROWN_DYE);
+        coloredWool(ModBlocks.RED_WOOL_STAIRS.item().get(), ModItemTags.WOOL_STAIRS, Items.RED_DYE);
+        coloredWool(ModBlocks.ORANGE_WOOL_STAIRS.item().get(), ModItemTags.WOOL_STAIRS, Items.ORANGE_DYE);
+        coloredWool(ModBlocks.YELLOW_WOOL_STAIRS.item().get(), ModItemTags.WOOL_STAIRS, Items.YELLOW_DYE);
+        coloredWool(ModBlocks.LIME_WOOL_STAIRS.item().get(), ModItemTags.WOOL_STAIRS, Items.LIME_DYE);
+        coloredWool(ModBlocks.GREEN_WOOL_STAIRS.item().get(), ModItemTags.WOOL_STAIRS, Items.GREEN_DYE);
+        coloredWool(ModBlocks.CYAN_WOOL_STAIRS.item().get(), ModItemTags.WOOL_STAIRS, Items.CYAN_DYE);
+        coloredWool(ModBlocks.LIGHT_BLUE_WOOL_STAIRS.item().get(), ModItemTags.WOOL_STAIRS, Items.LIGHT_BLUE_DYE);
+        coloredWool(ModBlocks.BLUE_WOOL_STAIRS.item().get(), ModItemTags.WOOL_STAIRS, Items.BLUE_DYE);
+        coloredWool(ModBlocks.PURPLE_WOOL_STAIRS.item().get(), ModItemTags.WOOL_STAIRS, Items.PURPLE_DYE);
+        coloredWool(ModBlocks.MAGENTA_WOOL_STAIRS.item().get(), ModItemTags.WOOL_STAIRS, Items.MAGENTA_DYE);
+        coloredWool(ModBlocks.PINK_WOOL_STAIRS.item().get(), ModItemTags.WOOL_STAIRS, Items.PINK_DYE);
+
+        coloredWool(ModBlocks.WHITE_WOOL_SLAB.item().get(), ModItemTags.WOOL_SLABS, Items.WHITE_DYE);
+        coloredWool(ModBlocks.LIGHT_GRAY_WOOL_SLAB.item().get(), ModItemTags.WOOL_SLABS, Items.LIGHT_GRAY_DYE);
+        coloredWool(ModBlocks.GRAY_WOOL_SLAB.item().get(), ModItemTags.WOOL_SLABS, Items.GRAY_DYE);
+        coloredWool(ModBlocks.BLACK_WOOL_SLAB.item().get(), ModItemTags.WOOL_SLABS, Items.BLACK_DYE);
+        coloredWool(ModBlocks.BROWN_WOOL_SLAB.item().get(), ModItemTags.WOOL_SLABS, Items.BROWN_DYE);
+        coloredWool(ModBlocks.RED_WOOL_SLAB.item().get(), ModItemTags.WOOL_SLABS, Items.RED_DYE);
+        coloredWool(ModBlocks.ORANGE_WOOL_SLAB.item().get(), ModItemTags.WOOL_SLABS, Items.ORANGE_DYE);
+        coloredWool(ModBlocks.YELLOW_WOOL_SLAB.item().get(), ModItemTags.WOOL_SLABS, Items.YELLOW_DYE);
+        coloredWool(ModBlocks.LIME_WOOL_SLAB.item().get(), ModItemTags.WOOL_SLABS, Items.LIME_DYE);
+        coloredWool(ModBlocks.GREEN_WOOL_SLAB.item().get(), ModItemTags.WOOL_SLABS, Items.GREEN_DYE);
+        coloredWool(ModBlocks.CYAN_WOOL_SLAB.item().get(), ModItemTags.WOOL_SLABS, Items.CYAN_DYE);
+        coloredWool(ModBlocks.LIGHT_BLUE_WOOL_SLAB.item().get(), ModItemTags.WOOL_SLABS, Items.LIGHT_BLUE_DYE);
+        coloredWool(ModBlocks.BLUE_WOOL_SLAB.item().get(), ModItemTags.WOOL_SLABS, Items.BLUE_DYE);
+        coloredWool(ModBlocks.PURPLE_WOOL_SLAB.item().get(), ModItemTags.WOOL_SLABS, Items.PURPLE_DYE);
+        coloredWool(ModBlocks.MAGENTA_WOOL_SLAB.item().get(), ModItemTags.WOOL_SLABS, Items.MAGENTA_DYE);
+        coloredWool(ModBlocks.PINK_WOOL_SLAB.item().get(), ModItemTags.WOOL_SLABS, Items.PINK_DYE);
+
         //Horizontal Panes
 
         horizontalPane(ModBlocks.HORIZONTAL_GLASS_PANE.item().get(), Blocks.GLASS_PANE, Blocks.GLASS);
@@ -548,6 +600,59 @@ public class StonewallRecipeProvider extends RecipeProvider {
         horizontalPane(ModBlocks.PURPLE_HORIZONTAL_GLASS_PANE.item().get(), Blocks.PURPLE_STAINED_GLASS_PANE, Blocks.GLASS);
         horizontalPane(ModBlocks.MAGENTA_HORIZONTAL_GLASS_PANE.item().get(), Blocks.MAGENTA_STAINED_GLASS_PANE, Blocks.GLASS);
         horizontalPane(ModBlocks.PINK_HORIZONTAL_GLASS_PANE.item().get(), Blocks.PINK_STAINED_GLASS_PANE, Blocks.GLASS);
+
+        //Colored Lamps
+
+        coloredLamps(ModBlocks.WHITE_LAMP.item().get(), ModItemTags.LAMPS, Items.WHITE_DYE);
+        coloredLamps(ModBlocks.LIGHT_GRAY_LAMP.item().get(), ModItemTags.LAMPS, Items.LIGHT_GRAY_DYE);
+        coloredLamps(ModBlocks.GRAY_LAMP.item().get(), ModItemTags.LAMPS, Items.GRAY_DYE);
+        coloredLamps(ModBlocks.BLACK_LAMP.item().get(), ModItemTags.LAMPS, Items.BLACK_DYE);
+        coloredLamps(ModBlocks.BROWN_LAMP.item().get(), ModItemTags.LAMPS, Items.BROWN_DYE);
+        coloredLamps(ModBlocks.RED_LAMP.item().get(), ModItemTags.LAMPS, Items.RED_DYE);
+        coloredLamps(ModBlocks.ORANGE_LAMP.item().get(), ModItemTags.LAMPS, Items.ORANGE_DYE);
+        coloredLamps(ModBlocks.YELLOW_LAMP.item().get(), ModItemTags.LAMPS, Items.YELLOW_DYE);
+        coloredLamps(ModBlocks.LIME_LAMP.item().get(), ModItemTags.LAMPS, Items.LIME_DYE);
+        coloredLamps(ModBlocks.GREEN_LAMP.item().get(), ModItemTags.LAMPS, Items.GREEN_DYE);
+        coloredLamps(ModBlocks.CYAN_LAMP.item().get(), ModItemTags.LAMPS, Items.CYAN_DYE);
+        coloredLamps(ModBlocks.LIGHT_BLUE_LAMP.item().get(), ModItemTags.LAMPS, Items.LIGHT_BLUE_DYE);
+        coloredLamps(ModBlocks.BLUE_LAMP.item().get(), ModItemTags.LAMPS, Items.BLUE_DYE);
+        coloredLamps(ModBlocks.PURPLE_LAMP.item().get(), ModItemTags.LAMPS, Items.PURPLE_DYE);
+        coloredLamps(ModBlocks.MAGENTA_LAMP.item().get(), ModItemTags.LAMPS, Items.MAGENTA_DYE);
+        coloredLamps(ModBlocks.PINK_LAMP.item().get(), ModItemTags.LAMPS, Items.PINK_DYE);
+
+        coloredLamps(ModBlocks.WHITE_LAMP_STAIRS.item().get(), ModItemTags.LAMP_STAIRS, Items.WHITE_DYE);
+        coloredLamps(ModBlocks.LIGHT_GRAY_LAMP_STAIRS.item().get(), ModItemTags.LAMP_STAIRS, Items.LIGHT_GRAY_DYE);
+        coloredLamps(ModBlocks.GRAY_LAMP_STAIRS.item().get(), ModItemTags.LAMP_STAIRS, Items.GRAY_DYE);
+        coloredLamps(ModBlocks.BLACK_LAMP_STAIRS.item().get(), ModItemTags.LAMP_STAIRS, Items.BLACK_DYE);
+        coloredLamps(ModBlocks.BROWN_LAMP_STAIRS.item().get(), ModItemTags.LAMP_STAIRS, Items.BROWN_DYE);
+        coloredLamps(ModBlocks.RED_LAMP_STAIRS.item().get(), ModItemTags.LAMP_STAIRS, Items.RED_DYE);
+        coloredLamps(ModBlocks.ORANGE_LAMP_STAIRS.item().get(), ModItemTags.LAMP_STAIRS, Items.ORANGE_DYE);
+        coloredLamps(ModBlocks.YELLOW_LAMP_STAIRS.item().get(), ModItemTags.LAMP_STAIRS, Items.YELLOW_DYE);
+        coloredLamps(ModBlocks.LIME_LAMP_STAIRS.item().get(), ModItemTags.LAMP_STAIRS, Items.LIME_DYE);
+        coloredLamps(ModBlocks.GREEN_LAMP_STAIRS.item().get(), ModItemTags.LAMP_STAIRS, Items.GREEN_DYE);
+        coloredLamps(ModBlocks.CYAN_LAMP_STAIRS.item().get(), ModItemTags.LAMP_STAIRS, Items.CYAN_DYE);
+        coloredLamps(ModBlocks.LIGHT_BLUE_LAMP_STAIRS.item().get(), ModItemTags.LAMP_STAIRS, Items.LIGHT_BLUE_DYE);
+        coloredLamps(ModBlocks.BLUE_LAMP_STAIRS.item().get(), ModItemTags.LAMP_STAIRS, Items.BLUE_DYE);
+        coloredLamps(ModBlocks.PURPLE_LAMP_STAIRS.item().get(), ModItemTags.LAMP_STAIRS, Items.PURPLE_DYE);
+        coloredLamps(ModBlocks.MAGENTA_LAMP_STAIRS.item().get(), ModItemTags.LAMP_STAIRS, Items.MAGENTA_DYE);
+        coloredLamps(ModBlocks.PINK_LAMP_STAIRS.item().get(), ModItemTags.LAMP_STAIRS, Items.PINK_DYE);
+
+        coloredLamps(ModBlocks.WHITE_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.WHITE_DYE);
+        coloredLamps(ModBlocks.LIGHT_GRAY_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.LIGHT_GRAY_DYE);
+        coloredLamps(ModBlocks.GRAY_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.GRAY_DYE);
+        coloredLamps(ModBlocks.BLACK_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.BLACK_DYE);
+        coloredLamps(ModBlocks.BROWN_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.BROWN_DYE);
+        coloredLamps(ModBlocks.RED_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.RED_DYE);
+        coloredLamps(ModBlocks.ORANGE_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.ORANGE_DYE);
+        coloredLamps(ModBlocks.YELLOW_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.YELLOW_DYE);
+        coloredLamps(ModBlocks.LIME_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.LIME_DYE);
+        coloredLamps(ModBlocks.GREEN_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.GREEN_DYE);
+        coloredLamps(ModBlocks.CYAN_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.CYAN_DYE);
+        coloredLamps(ModBlocks.LIGHT_BLUE_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.LIGHT_BLUE_DYE);
+        coloredLamps(ModBlocks.BLUE_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.BLUE_DYE);
+        coloredLamps(ModBlocks.PURPLE_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.PURPLE_DYE);
+        coloredLamps(ModBlocks.MAGENTA_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.MAGENTA_DYE);
+        coloredLamps(ModBlocks.PINK_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.PINK_DYE);
     }
 
     @Override

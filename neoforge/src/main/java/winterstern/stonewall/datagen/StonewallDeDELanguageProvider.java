@@ -22,7 +22,8 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
                 || string.contains("tür")
                 || string.contains("druckplatte")
                 || string.contains("säule")
-                || string.contains("scheibe");
+                || string.contains("scheibe")
+                || (string.contains("lampe") && !string.contains("lampen"));
     }
 
     public static Boolean isNeutrum(String string) {
@@ -145,7 +146,7 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             translatedmaterial = translatedvariant.replace("blue ice", "blaueis");
         } else if (translatedvariant.contains("packed ice")) {
             translatedmaterial = translatedvariant.replace("packed ice", "packeis");
-        } else if (translatedvariant.contains("redstone")) {
+        } else if (translatedvariant.contains("redstone") && !translatedvariant.contains("lamp")) {
             translatedmaterial = translatedvariant.replace("redstone", "redstone -");
         } else if (translatedvariant.contains("lapis")) {
             translatedmaterial = translatedvariant.replace("lapis", "lapislazuli");
@@ -243,6 +244,14 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             translatedmaterial = translatedvariant.replace("glass pane", "glasscheibe");
         } else if (translatedvariant.contains("glass")) {
             translatedmaterial = translatedvariant.replace("glass", "glas");
+        } else if (translatedvariant.contains("lamp")) {
+            if (translatedvariant.endsWith("lamp")) {
+                translatedmaterial = translatedvariant.replace("lamp", "lampe");
+            } else if (translatedvariant.contains("redstone lamp")) {
+                translatedmaterial = translatedvariant.replace("redstone lamp", "redstonelampen");
+            } else {
+                translatedmaterial = translatedvariant.replace("lamp", "lampen");
+            }
         } else {
             translatedmaterial = translatedvariant;
         }

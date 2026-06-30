@@ -219,6 +219,14 @@ public final class ModBlocks {
         return Services.REGISTRY.registerBlockWithItem(name, _ -> new StainedHorizontalPane(BlockBehaviour.Properties.ofFullCopy((BlockBehaviour) block.block().get())
                 .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), getDyeColor(name)));
     }
+    static BlockWithItemRegistryHandle<ModBlock> coloredLamp(String name) {
+        return Services.REGISTRY.registerBlockWithItem(name, properties -> new ModBlock(properties
+                .lightLevel((statex) -> 15)
+                .strength(0.3F)
+                .sound(SoundType.GLASS)
+                .mapColor(getDyeColor(name))
+                .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
 
     //Stone Blocks
 
@@ -1653,4 +1661,113 @@ public final class ModBlocks {
             stainedHorizontalPane("magenta_horizontal_glass_pane", Blocks.MAGENTA_STAINED_GLASS);
     public static BlockWithItemRegistryHandle<StainedHorizontalPane> PINK_HORIZONTAL_GLASS_PANE =
             stainedHorizontalPane("pink_horizontal_glass_pane", Blocks.PINK_STAINED_GLASS);
+
+    //Colored Lamps
+
+    public static BlockWithItemRegistryHandle<ModBlock> WHITE_LAMP =
+            coloredLamp("white_lamp");
+    public static BlockWithItemRegistryHandle<ModBlock> LIGHT_GRAY_LAMP =
+            coloredLamp("light_gray_lamp");
+    public static BlockWithItemRegistryHandle<ModBlock> GRAY_LAMP =
+            coloredLamp("gray_lamp");
+    public static BlockWithItemRegistryHandle<ModBlock> BLACK_LAMP =
+            coloredLamp("black_lamp");
+    public static BlockWithItemRegistryHandle<ModBlock> BROWN_LAMP =
+            coloredLamp("brown_lamp");
+    public static BlockWithItemRegistryHandle<ModBlock> RED_LAMP =
+            coloredLamp("red_lamp");
+    public static BlockWithItemRegistryHandle<ModBlock> ORANGE_LAMP =
+            coloredLamp("orange_lamp");
+    public static BlockWithItemRegistryHandle<ModBlock> YELLOW_LAMP =
+            coloredLamp("yellow_lamp");
+    public static BlockWithItemRegistryHandle<ModBlock> LIME_LAMP =
+            coloredLamp("lime_lamp");
+    public static BlockWithItemRegistryHandle<ModBlock> GREEN_LAMP =
+            coloredLamp("green_lamp");
+    public static BlockWithItemRegistryHandle<ModBlock> CYAN_LAMP =
+            coloredLamp("cyan_lamp");
+    public static BlockWithItemRegistryHandle<ModBlock> LIGHT_BLUE_LAMP =
+            coloredLamp("light_blue_lamp");
+    public static BlockWithItemRegistryHandle<ModBlock> BLUE_LAMP =
+            coloredLamp("blue_lamp");
+    public static BlockWithItemRegistryHandle<ModBlock> PURPLE_LAMP =
+            coloredLamp("purple_lamp");
+    public static BlockWithItemRegistryHandle<ModBlock> MAGENTA_LAMP =
+            coloredLamp("magenta_lamp");
+    public static BlockWithItemRegistryHandle<ModBlock> PINK_LAMP =
+            coloredLamp("pink_lamp");
+
+    public static BlockWithItemRegistryHandle<ModStairBlock> REDSTONE_LAMP_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("redstone_lamp_stairs",
+                    properties -> new ModStairBlock(properties.mapColor(MapColor.TERRACOTTA_ORANGE).lightLevel((statex) -> 15)
+                            .strength(0.3F).sound(SoundType.GLASS)));
+
+    public static BlockWithItemRegistryHandle<ModStairBlock> WHITE_LAMP_STAIRS =
+            stairs("white_lamp_stairs", ModBlocks.WHITE_LAMP);
+    public static BlockWithItemRegistryHandle<ModStairBlock> LIGHT_GRAY_LAMP_STAIRS =
+            stairs("light_gray_lamp_stairs", ModBlocks.LIGHT_GRAY_LAMP);
+    public static BlockWithItemRegistryHandle<ModStairBlock> GRAY_LAMP_STAIRS =
+            stairs("gray_lamp_stairs", ModBlocks.GRAY_LAMP);
+    public static BlockWithItemRegistryHandle<ModStairBlock> BLACK_LAMP_STAIRS =
+            stairs("black_lamp_stairs", ModBlocks.BLACK_LAMP);
+    public static BlockWithItemRegistryHandle<ModStairBlock> BROWN_LAMP_STAIRS =
+            stairs("brown_lamp_stairs", ModBlocks.BROWN_LAMP);
+    public static BlockWithItemRegistryHandle<ModStairBlock> RED_LAMP_STAIRS =
+            stairs("red_lamp_stairs", ModBlocks.RED_LAMP);
+    public static BlockWithItemRegistryHandle<ModStairBlock> ORANGE_LAMP_STAIRS =
+            stairs("orange_lamp_stairs", ModBlocks.ORANGE_LAMP);
+    public static BlockWithItemRegistryHandle<ModStairBlock> YELLOW_LAMP_STAIRS =
+            stairs("yellow_lamp_stairs", ModBlocks.YELLOW_LAMP);
+    public static BlockWithItemRegistryHandle<ModStairBlock> LIME_LAMP_STAIRS =
+            stairs("lime_lamp_stairs", ModBlocks.LIME_LAMP);
+    public static BlockWithItemRegistryHandle<ModStairBlock> GREEN_LAMP_STAIRS =
+            stairs("green_lamp_stairs", ModBlocks.GREEN_LAMP);
+    public static BlockWithItemRegistryHandle<ModStairBlock> CYAN_LAMP_STAIRS =
+            stairs("cyan_lamp_stairs", ModBlocks.CYAN_LAMP);
+    public static BlockWithItemRegistryHandle<ModStairBlock> LIGHT_BLUE_LAMP_STAIRS =
+            stairs("light_blue_lamp_stairs", ModBlocks.LIGHT_BLUE_LAMP);
+    public static BlockWithItemRegistryHandle<ModStairBlock> BLUE_LAMP_STAIRS =
+            stairs("blue_lamp_stairs", ModBlocks.BLUE_LAMP);
+    public static BlockWithItemRegistryHandle<ModStairBlock> PURPLE_LAMP_STAIRS =
+            stairs("purple_lamp_stairs", ModBlocks.PURPLE_LAMP);
+    public static BlockWithItemRegistryHandle<ModStairBlock> MAGENTA_LAMP_STAIRS =
+            stairs("magenta_lamp_stairs", ModBlocks.MAGENTA_LAMP);
+    public static BlockWithItemRegistryHandle<ModStairBlock> PINK_LAMP_STAIRS =
+            stairs("pink_lamp_stairs", ModBlocks.PINK_LAMP);
+
+    public static BlockWithItemRegistryHandle<ModSlabBlock> REDSTONE_LAMP_SLAB =
+            slab("redstone_lamp_slab", ModBlocks.REDSTONE_LAMP_STAIRS);
+
+    public static BlockWithItemRegistryHandle<ModSlabBlock> WHITE_LAMP_SLAB =
+            slab("white_lamp_slab", ModBlocks.WHITE_LAMP);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> LIGHT_GRAY_LAMP_SLAB =
+            slab("light_gray_lamp_slab", ModBlocks.LIGHT_GRAY_LAMP);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> GRAY_LAMP_SLAB =
+            slab("gray_lamp_slab", ModBlocks.GRAY_LAMP);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> BLACK_LAMP_SLAB =
+            slab("black_lamp_slab", ModBlocks.BLACK_LAMP);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> BROWN_LAMP_SLAB =
+            slab("brown_lamp_slab", ModBlocks.BROWN_LAMP);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> RED_LAMP_SLAB =
+            slab("red_lamp_slab", ModBlocks.RED_LAMP);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> ORANGE_LAMP_SLAB =
+            slab("orange_lamp_slab", ModBlocks.ORANGE_LAMP);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> YELLOW_LAMP_SLAB =
+            slab("yellow_lamp_slab", ModBlocks.YELLOW_LAMP);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> LIME_LAMP_SLAB =
+            slab("lime_lamp_slab", ModBlocks.LIME_LAMP);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> GREEN_LAMP_SLAB =
+            slab("green_lamp_slab", ModBlocks.GREEN_LAMP);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> CYAN_LAMP_SLAB =
+            slab("cyan_lamp_slab", ModBlocks.CYAN_LAMP);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> LIGHT_BLUE_LAMP_SLAB =
+            slab("light_blue_lamp_slab", ModBlocks.LIGHT_BLUE_LAMP);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> BLUE_LAMP_SLAB =
+            slab("blue_lamp_slab", ModBlocks.BLUE_LAMP);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> PURPLE_LAMP_SLAB =
+            slab("purple_lamp_slab", ModBlocks.PURPLE_LAMP);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> MAGENTA_LAMP_SLAB =
+            slab("magenta_lamp_slab", ModBlocks.MAGENTA_LAMP);
+    public static BlockWithItemRegistryHandle<ModSlabBlock> PINK_LAMP_SLAB =
+            slab("pink_lamp_slab", ModBlocks.PINK_LAMP);
 }

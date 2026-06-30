@@ -5,8 +5,6 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.ButtonBlock;
-import net.minecraft.world.level.block.PressurePlateBlock;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import org.jspecify.annotations.NonNull;
@@ -56,7 +54,8 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 || block.getDescriptionId().contains("concrete")
                 || block.getDescriptionId().contains("terracotta")
                 || block.getDescriptionId().contains("glass")
-                || block.getDescriptionId().contains("tiles")) {
+                || block.getDescriptionId().contains("tiles")
+                || block.getDescriptionId().contains("lamp")) {
             if (!block.getDescriptionId().contains("snow")
                     && !block.getDescriptionId().contains("glow")) {
                 if (block.getDescriptionId().contains("resin")) {
@@ -108,10 +107,14 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                     if (block.getDescriptionId().contains("wool")
                     || block.getDescriptionId().contains("concrete")
                     || block.getDescriptionId().contains("terracotta")
-                    || block.getDescriptionId().contains("glass")) {
+                    || block.getDescriptionId().contains("glass")
+                    || block.getDescriptionId().contains("lamp")) {
                         if (block.getDescriptionId().contains("wool")) {
                             tag(BlockTags.DAMPENS_VIBRATIONS).add(block);
                             tag(BlockTags.OCCLUDES_VIBRATION_SIGNALS).add(block);
+                        }
+                        if (block.getDescriptionId().contains("lamp")) {
+                            tag(ModBlockTags.LAMPS).add(block);
                         }
                         if (block.getDescriptionId().contains("white")) tag(Tags.Blocks.DYED_WHITE).add(block);
                         else if (block.getDescriptionId().contains("light_gray")) tag(Tags.Blocks.DYED_LIGHT_GRAY).add(block);
@@ -174,5 +177,6 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 Tags.Blocks.DYED_BROWN, Tags.Blocks.DYED_RED, Tags.Blocks.DYED_ORANGE, Tags.Blocks.DYED_YELLOW,
                 Tags.Blocks.DYED_LIME, Tags.Blocks.DYED_GREEN, Tags.Blocks.DYED_CYAN, Tags.Blocks.DYED_LIGHT_BLUE,
                 Tags.Blocks.DYED_BLUE, Tags.Blocks.DYED_PURPLE, Tags.Blocks.DYED_MAGENTA, Tags.Blocks.DYED_PINK);
+        tag(ModBlockTags.LAMPS).add(Blocks.REDSTONE_LAMP);
     }
 }

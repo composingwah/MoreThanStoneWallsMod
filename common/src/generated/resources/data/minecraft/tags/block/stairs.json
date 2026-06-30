@@ -128,6 +128,23 @@
     "stonewall:blue_terracotta_stairs",
     "stonewall:purple_terracotta_stairs",
     "stonewall:magenta_terracotta_stairs",
-    "stonewall:pink_terracotta_stairs"
+    "stonewall:pink_terracotta_stairs",
+    "stonewall:redstone_lamp_stairs",
+    "stonewall:white_lamp_stairs",
+    "stonewall:light_gray_lamp_stairs",
+    "stonewall:gray_lamp_stairs",
+    "stonewall:black_lamp_stairs",
+    "stonewall:brown_lamp_stairs",
+    "stonewall:red_lamp_stairs",
+    "stonewall:orange_lamp_stairs",
+    "stonewall:yellow_lamp_stairs",
+    "stonewall:lime_lamp_stairs",
+    "stonewall:green_lamp_stairs",
+    "stonewall:cyan_lamp_stairs",
+    "stonewall:light_blue_lamp_stairs",
+    "stonewall:blue_lamp_stairs",
+    "stonewall:purple_lamp_stairs",
+    "stonewall:magenta_lamp_stairs",
+    "stonewall:pink_lamp_stairs"
   ]
 }

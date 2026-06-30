@@ -15,6 +15,13 @@ public class ModItemTags {
     public static final TagKey<Item> MALACHITE_BLOCKS = create("malachite_blocks");
     public static final TagKey<Item> C_MALACHITE = createCommon("gems/malachite");
 
+    public static final TagKey<Item> WOOL_STAIRS = create("wool_stairs");
+    public static final TagKey<Item> WOOL_SLABS = create("wool_slabs");
+
+    public static final TagKey<Item> LAMPS = create("lamps");
+    public static final TagKey<Item> LAMP_STAIRS = create("lamp_stairs");
+    public static final TagKey<Item> LAMP_SLABS = create("lamp_slabs");
+
     public static TagKey<Item> create(String name) {
         return TagKey.create(Registries.ITEM, Constants.id(name));
     }

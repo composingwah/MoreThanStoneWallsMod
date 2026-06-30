@@ -1,6 +1,6 @@
 {
   "type": "minecraft:crafting_shaped",
-  "category": "building",
+  "category": "misc",
   "group": "horizontal_panes_reverse",
   "key": {
     "p": "stonewall:red_horizontal_glass_pane"

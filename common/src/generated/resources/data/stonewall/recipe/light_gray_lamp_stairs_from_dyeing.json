@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "lamp_dyeing",
+  "ingredients": [
+    "minecraft:light_gray_dye",
+    "#stonewall:lamp_stairs"
+  ],
+  "result": {
+    "id": "stonewall:light_gray_lamp_stairs"
+  }
+}

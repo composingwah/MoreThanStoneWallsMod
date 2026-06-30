@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/red_lamp_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/red_lamp"
+    },
+    "type=top": {
+      "model": "stonewall:block/red_lamp_slab_top"
+    }
+  }
+}

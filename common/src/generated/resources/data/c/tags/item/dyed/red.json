@@ -8,6 +8,11 @@
     "stonewall:red_terracotta_stairs",
     "stonewall:red_terracotta_slab",
     "stonewall:red_terracotta_wall",
-    "stonewall:red_horizontal_glass_pane"
+    "stonewall:red_horizontal_glass_pane",
+    "stonewall:red_lamp",
+    "stonewall:redstone_lamp_stairs",
+    "stonewall:red_lamp_stairs",
+    "stonewall:redstone_lamp_slab",
+    "stonewall:red_lamp_slab"
   ]
 }
