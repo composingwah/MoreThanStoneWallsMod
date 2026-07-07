@@ -16,25 +16,25 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
     }
 
     public static Boolean isFeminine(String string) {
-        return string.contains("stufe")
-                || string.contains("treppe")
-                || string.contains("mauer")
-                || string.contains("tür")
-                || string.contains("druckplatte")
-                || string.contains("säule")
-                || string.contains("scheibe")
-                || (string.contains("lampe") && !string.contains("lampen"));
+        return string.endsWith("stufe")
+                || string.endsWith("treppe")
+                || string.endsWith("mauer")
+                || string.endsWith("tür")
+                || string.endsWith("druckplatte")
+                || string.endsWith("säule")
+                || string.endsWith("scheibe")
+                || (string.endsWith("lampe") && !string.endsWith("lampen"));
     }
 
     public static Boolean isNeutrum(String string) {
-        return string.contains("zauntor")
-                || string.contains("gitter");
+        return string.endsWith("zauntor")
+                || string.endsWith("gitter");
     }
 
     public static Boolean isPlural(String string) {
-        if (isFeminine(string) || isNeutrum(string) || string.contains("zaun")) {
+        if (isFeminine(string) || isNeutrum(string)) {
             return false;
-        } else return string.contains("ziegel") || string.contains("fliesen");
+        } else return string.endsWith("ziegel") || string.endsWith("fliesen");
     }
 
     protected Iterable<Block> getKnownBlocks() {

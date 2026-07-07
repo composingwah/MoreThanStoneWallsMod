@@ -929,8 +929,36 @@ public final class ModBlocks {
 
     //Prismarine Blocks
 
+    public static final BlockWithItemRegistryHandle<ModBlock> POLISHED_PRISMARINE =
+            block("polished_prismarine", Blocks.PRISMARINE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> POLISHED_PRISMARINE_STAIRS =
+            stairs("polished_prismarine_stairs", ModBlocks.POLISHED_PRISMARINE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> POLISHED_PRISMARINE_SLAB =
+            slab("polished_prismarine_slab", ModBlocks.POLISHED_PRISMARINE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_PRISMARINE_WALL =
+            wall("polished_prismarine_wall", ModBlocks.POLISHED_PRISMARINE);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_PRISMARINE_BUTTON =
+            button("polished_prismarine_button", ModBlocks.POLISHED_PRISMARINE, BlockSetType.STONE);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_PRISMARINE_PRESSURE_PLATE =
+            pressurePlate("polished_prismarine_pressure_plate", ModBlocks.POLISHED_PRISMARINE, BlockSetType.STONE);
+
     public static final BlockWithItemRegistryHandle<ModWallBlock>  PRISMARINE_BRICK_WALL =
             wall("prismarine_brick_wall", Blocks.PRISMARINE_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> PRISMARINE_TILES =
+            block("prismarine_tiles", Blocks.PRISMARINE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_PRISMARINE_TILES =
+            block("cracked_prismarine_tiles", ModBlocks.PRISMARINE_TILES);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> PRISMARINE_TILE_STAIRS =
+            stairs("prismarine_tile_stairs", ModBlocks.PRISMARINE_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> PRISMARINE_TILE_SLAB =
+            slab("prismarine_tile_slab", ModBlocks.PRISMARINE_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> PRISMARINE_TILE_WALL =
+            wall("prismarine_tile_wall", ModBlocks.PRISMARINE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> PRISMARINE_TILE_FENCE =
+            fence("prismarine_tile_fence", ModBlocks.PRISMARINE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> PRISMARINE_TILE_FENCE_GATE =
+            fenceGate("prismarine_tile_fence_gate", ModBlocks.PRISMARINE_TILES);
 
     //Dark Prismarine Blocks
 
@@ -1258,6 +1286,46 @@ public final class ModBlocks {
             slab("glowstone_slab", Blocks.GLOWSTONE);
     public static final BlockWithItemRegistryHandle<ModWallBlock> GLOWSTONE_WALL =
             wall("glowstone_wall", Blocks.GLOWSTONE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> POLISHED_GLOWSTONE =
+            block("polished_glowstone", properties -> new ModBlock(properties.mapColor(MapColor.SAND).instrument(NoteBlockInstrument.PLING)
+                    .strength(0.5F).sound(SoundType.GLASS).lightLevel((statex) -> 15)));
+    public static final BlockWithItemRegistryHandle<ModStairBlock> POLISHED_GLOWSTONE_STAIRS =
+            stairs("polished_glowstone_stairs", ModBlocks.POLISHED_GLOWSTONE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> POLISHED_GLOWSTONE_SLAB =
+            slab("polished_glowstone_slab", ModBlocks.POLISHED_GLOWSTONE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_GLOWSTONE_WALL =
+            wall("polished_glowstone_wall", ModBlocks.POLISHED_GLOWSTONE);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_GLOWSTONE_BUTTON =
+            button("polished_glowstone_button", ModBlocks.POLISHED_GLOWSTONE, BlockSetType.STONE);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_GLOWSTONE_PRESSURE_PLATE =
+            pressurePlate("polished_glowstone_pressure_plate", ModBlocks.POLISHED_GLOWSTONE,  BlockSetType.STONE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> GLOWSTONE_BRICKS =
+            block("glowstone_bricks", ModBlocks.POLISHED_GLOWSTONE);
+    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_GLOWSTONE_BRICKS =
+            block("cracked_glowstone_bricks", ModBlocks.GLOWSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> GLOWSTONE_BRICK_STAIRS =
+            stairs("glowstone_brick_stairs", ModBlocks.GLOWSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> GLOWSTONE_BRICK_SLAB =
+            slab("glowstone_brick_slab", ModBlocks.GLOWSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> GLOWSTONE_BRICK_WALL =
+            wall("glowstone_brick_wall", ModBlocks.GLOWSTONE_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> GLOWSTONE_TILES =
+            block("glowstone_tiles", ModBlocks.GLOWSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_GLOWSTONE_TILES =
+            block("cracked_glowstone_tiles", ModBlocks.GLOWSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> GLOWSTONE_TILE_STAIRS =
+            stairs("glowstone_tile_stairs", ModBlocks.GLOWSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> GLOWSTONE_TILE_SLAB =
+            slab("glowstone_tile_slab", ModBlocks.GLOWSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> GLOWSTONE_TILE_WALL =
+            wall("glowstone_tile_wall", ModBlocks.GLOWSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> GLOWSTONE_TILE_FENCE =
+            fence("glowstone_tile_fence", ModBlocks.GLOWSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> GLOWSTONE_TILE_FENCE_GATE =
+            fenceGate("glowstone_tile_fence_gate", ModBlocks.GLOWSTONE_TILES, ModWoodTypes.STONE);
 
     //Raw Iron
 

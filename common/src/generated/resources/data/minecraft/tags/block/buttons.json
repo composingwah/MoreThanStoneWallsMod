@@ -15,11 +15,13 @@
     "stonewall:cut_sandstone_button",
     "stonewall:cut_red_sandstone_button",
     "stonewall:cut_soul_sandstone_button",
+    "stonewall:polished_prismarine_button",
     "stonewall:quartz_button",
     "stonewall:lapis_button",
     "stonewall:redstone_button",
     "stonewall:polished_redstone_button",
     "stonewall:polished_coal_button",
+    "stonewall:polished_glowstone_button",
     "stonewall:malachite_button"
   ]
 }

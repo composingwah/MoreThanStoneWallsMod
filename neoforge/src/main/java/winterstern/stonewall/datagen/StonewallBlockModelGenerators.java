@@ -197,6 +197,9 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         ));
 
 
+        this.createTrivialCube(ModBlocks.POLISHED_PRISMARINE.block().get());
+        this.createTrivialCube(ModBlocks.PRISMARINE_TILES.block().get());
+
         this.createTrivialCube(ModBlocks.QUARTZ_ADORNED_BRICKS.block().get());
 
         this.createTrivialCube(ModBlocks.LAPIS_ADORNED_BRICKS.block().get());
@@ -206,6 +209,8 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
 
         this.createTrivialCube(ModBlocks.POLISHED_REDSTONE_BLOCK.block().get());
         this.createTrivialCube(ModBlocks.REDSTONE_ADORNED_BRICKS.block().get());
+
+        this.createTrivialCube(ModBlocks.POLISHED_GLOWSTONE.block().get());
 
         this.createTrivialCube(ModBlocks.MALACHITE_ORE.block().get());
         this.createTrivialCube(ModBlocks.DEEPSLATE_MALACHITE_ORE.block().get());

@@ -215,6 +215,11 @@ public class StonewallRecipeProvider extends RecipeProvider {
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.CUT_SOUL_SANDSTONE.item().get(), count);
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.SMOOTH_SOUL_SANDSTONE.item().get(), count);
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.SOUL_SANDSTONE_BRICKS.item().get(), count);
+                        } else if (family == ModBlockFamilies.POLISHED_PRISMARINE) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.PRISMARINE, count);
+                        } else if (family == ModBlockFamilies.PRISMARINE_TILES) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.PRISMARINE, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_PRISMARINE.block().get(), count);
                         } else if (family == ModBlockFamilies.QUARTZ_BRICKS) {
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.QUARTZ_BLOCK, count);
                         } else if (family == ModBlockFamilies.LAPIS_BRICKS) {
@@ -470,6 +475,12 @@ public class StonewallRecipeProvider extends RecipeProvider {
         fence(ModBlocks.SOUL_SANDSTONE_TILE_FENCE.item().get(), ModBlocks.SOUL_SANDSTONE_TILES.item().get(), ModBlocks.SOUL_SANDSTONE.item().get(), 6);
         fenceGate(ModBlocks.SOUL_SANDSTONE_TILE_FENCE_GATE.item().get(), ModBlocks.SOUL_SANDSTONE_TILES.item().get(), ModBlocks.SOUL_SANDSTONE.item().get(), 2);
 
+        //Prismarine
+        polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_PRISMARINE.item().get(), Blocks.PRISMARINE);
+        polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.PRISMARINE_TILES.item().get(), ModBlocks.POLISHED_PRISMARINE.item().get());
+        fence(ModBlocks.PRISMARINE_TILE_FENCE.item().get(), ModBlocks.PRISMARINE_TILES.item().get(), Items.PRISMARINE_SHARD, 6);
+        fenceGate(ModBlocks.PRISMARINE_TILE_FENCE_GATE.item().get(), ModBlocks.PRISMARINE_TILES.item().get(), Items.PRISMARINE_SHARD, 2);
+
         //Bricks Set
         fence(ModBlocks.BRICK_FENCE.item().get(), Blocks.BRICKS, Tags.Items.BRICKS_NORMAL, 6);
         fenceGate(ModBlocks.BRICK_FENCE_GATE.item().get(), Blocks.BRICKS, Tags.Items.BRICKS_NORMAL, 2);
@@ -524,6 +535,11 @@ public class StonewallRecipeProvider extends RecipeProvider {
         adornedBricks(ModBlocks.COAL_ADORNED_BRICKS.item().get(), ItemTags.COALS);
         fence(ModBlocks.COAL_ADORNED_BRICK_FENCE.item().get(), ModBlocks.COAL_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
         fenceGate(ModBlocks.COAL_ADORNED_BRICK_FENCE_GATE.item().get(), ModBlocks.COAL_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
+
+        //Glowstone Set
+        polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_GLOWSTONE.item().get(), Blocks.GLOWSTONE);
+        fence(ModBlocks.GLOWSTONE_TILE_FENCE.item().get(), ModBlocks.GLOWSTONE_TILES.item().get(), Tags.Items.DUSTS_GLOWSTONE, 6);
+        fenceGate(ModBlocks.GLOWSTONE_TILE_FENCE_GATE.item().get(), ModBlocks.GLOWSTONE_TILES.item().get(), Tags.Items.DUSTS_GLOWSTONE, 2);
 
         //Malachite Set
         List<ItemLike> malachiteOres = List.of(ModBlocks.MALACHITE_ORE.item().get(), ModBlocks.DEEPSLATE_MALACHITE_ORE.item().get());

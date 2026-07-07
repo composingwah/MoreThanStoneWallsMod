@@ -424,8 +424,23 @@ public class ModBlockFamilies {
             .fence(ModBlocks.SOUL_SANDSTONE_TILE_FENCE.block().get())
             .fenceGate(ModBlocks.SOUL_SANDSTONE_TILE_FENCE_GATE.block().get())
             .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily POLISHED_PRISMARINE = familyBuilder(ModBlocks.POLISHED_PRISMARINE.block().get())
+            .stairs(ModBlocks.POLISHED_PRISMARINE_STAIRS.block().get())
+            .slab(ModBlocks.POLISHED_PRISMARINE_SLAB.block().get())
+            .wall(ModBlocks.POLISHED_PRISMARINE_WALL.block().get())
+            .button(ModBlocks.POLISHED_PRISMARINE_BUTTON.block().get())
+            .pressurePlate(ModBlocks.POLISHED_PRISMARINE_PRESSURE_PLATE.block().get())
+            .generateStonecutterRecipe().getFamily();
     public static final BlockFamily PRISMARINE_BRICKS = familyBuilder(Blocks.PRISMARINE_BRICKS)
             .wall(ModBlocks.PRISMARINE_BRICK_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily PRISMARINE_TILES = familyBuilder(ModBlocks.PRISMARINE_TILES.block().get())
+            .cracked(ModBlocks.CRACKED_PRISMARINE_TILES.block().get())
+            .stairs(ModBlocks.PRISMARINE_TILE_STAIRS.block().get())
+            .slab(ModBlocks.PRISMARINE_TILE_SLAB.block().get())
+            .wall(ModBlocks.PRISMARINE_TILE_WALL.block().get())
+            .fence(ModBlocks.PRISMARINE_TILE_FENCE.block().get())
+            .fenceGate(ModBlocks.PRISMARINE_TILE_FENCE_GATE.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily DARK_PRISMARINE = familyBuilder(Blocks.DARK_PRISMARINE)
             .wall(ModBlocks.DARK_PRISMARINE_WALL.block().get())
@@ -597,6 +612,29 @@ public class ModBlockFamilies {
             .slab(ModBlocks.GLOWSTONE_SLAB.block().get())
             .stairs(ModBlocks.GLOWSTONE_STAIRS.block().get())
             .wall(ModBlocks.GLOWSTONE_WALL.block().get())
+            .getFamily();
+    public static final BlockFamily POLISHED_GLOWSTONE = familyBuilder(ModBlocks.POLISHED_GLOWSTONE.block().get())
+            .bricks(ModBlocks.GLOWSTONE_BRICKS.block().get())
+            .stairs(ModBlocks.POLISHED_GLOWSTONE_STAIRS.block().get())
+            .slab(ModBlocks.POLISHED_GLOWSTONE_SLAB.block().get())
+            .wall(ModBlocks.POLISHED_GLOWSTONE_WALL.block().get())
+            .button(ModBlocks.POLISHED_GLOWSTONE_BUTTON.block().get())
+            .pressurePlate(ModBlocks.POLISHED_GLOWSTONE_PRESSURE_PLATE.block().get())
+            .getFamily();
+    public static final BlockFamily GLOWSTONE_BRICKS = familyBuilder(ModBlocks.GLOWSTONE_BRICKS.block().get())
+            .bricks(ModBlocks.GLOWSTONE_TILES.block().get())
+            .cracked(ModBlocks.CRACKED_GLOWSTONE_BRICKS.block().get())
+            .stairs(ModBlocks.GLOWSTONE_BRICK_STAIRS.block().get())
+            .slab(ModBlocks.GLOWSTONE_BRICK_SLAB.block().get())
+            .wall(ModBlocks.GLOWSTONE_BRICK_WALL.block().get())
+            .getFamily();
+    public static final BlockFamily GLOWSTONE_TILES = familyBuilder(ModBlocks.GLOWSTONE_TILES.block().get())
+            .cracked(ModBlocks.CRACKED_GLOWSTONE_TILES.block().get())
+            .stairs(ModBlocks.GLOWSTONE_TILE_STAIRS.block().get())
+            .slab(ModBlocks.GLOWSTONE_TILE_SLAB.block().get())
+            .wall(ModBlocks.GLOWSTONE_TILE_WALL.block().get())
+            .fence(ModBlocks.GLOWSTONE_TILE_FENCE.block().get())
+            .fenceGate(ModBlocks.GLOWSTONE_TILE_FENCE_GATE.block().get())
             .getFamily();
     public static final BlockFamily RAW_IRON = familyBuilder(Blocks.RAW_IRON_BLOCK)
             .slab(ModBlocks.RAW_IRON_SLAB.block().get())

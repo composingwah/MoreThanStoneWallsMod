@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/polished_prismarine_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/polished_prismarine"
+    },
+    "type=top": {
+      "model": "stonewall:block/polished_prismarine_slab_top"
+    }
+  }
+}
