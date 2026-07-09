@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "e": "minecraft:ender_pearl",
+    "l": "#minecraft:leaves",
+    "o": "#c:obsidians/normal"
+  },
+  "pattern": [
+    "lol",
+    "oeo",
+    "lol"
+  ],
+  "result": {
+    "id": "stonewall:biome_crystal"
+  }
+}

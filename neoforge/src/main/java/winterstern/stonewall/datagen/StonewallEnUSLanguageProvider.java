@@ -87,5 +87,9 @@ public class StonewallEnUSLanguageProvider extends LanguageProvider {
         );
 
         add(ModTabs.STONEWALL_TAB.get().getDisplayName(), "Stonewall");
+
+        add("stonewall.biomeStaff.hoverTextStart", "Saved Biome: ");
+        add("stonewall.biomeStaff.noBiomeCatalystFound", "No Biome Catalyst found!");
+        add("stonewall.biomeStaff.sameBiome", "Saved Biome and current Biome are the same!");
     }
 }

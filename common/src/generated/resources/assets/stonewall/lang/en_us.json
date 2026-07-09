@@ -696,6 +696,10 @@
   "item.stonewall.basalt_tile_wall": "Basalt Tile Wall",
   "item.stonewall.basalt_tiles": "Basalt Tiles",
   "item.stonewall.basalt_wall": "Basalt Wall",
+  "item.stonewall.biome_catalyst": "Biome Catalyst",
+  "item.stonewall.biome_crystal": "Biome Crystal",
+  "item.stonewall.biome_staff": "Biome Staff",
+  "item.stonewall.biome_staff_base": "Biome Staff Base",
   "item.stonewall.black_concrete_slab": "Black Concrete Slab",
   "item.stonewall.black_concrete_stairs": "Black Concrete Stairs",
   "item.stonewall.black_concrete_wall": "Black Concrete Wall",
@@ -1168,6 +1172,7 @@
   "item.stonewall.polished_redstone_wall": "Polished Redstone Wall",
   "item.stonewall.polished_tuff_button": "Polished Tuff Button",
   "item.stonewall.polished_tuff_pressure_plate": "Polished Tuff Pressure Plate",
+  "item.stonewall.powdered_biome_catalyst": "Powdered Biome Catalyst",
   "item.stonewall.prismarine_brick_wall": "Prismarine Brick Wall",
   "item.stonewall.prismarine_tile_fence": "Prismarine Tile Fence",
   "item.stonewall.prismarine_tile_fence_gate": "Prismarine Tile Fence Gate",
@@ -1342,5 +1347,8 @@
   "item.stonewall.yellow_terracotta_wall": "Yellow Terracotta Wall",
   "item.stonewall.yellow_wool_slab": "Yellow Wool Slab",
   "item.stonewall.yellow_wool_stairs": "Yellow Wool Stairs",
-  "itemGroup.stonewallstonewall_tab": "Stonewall"
+  "itemGroup.stonewallstonewall_tab": "Stonewall",
+  "stonewall.biomeStaff.hoverTextStart": "Saved Biome: ",
+  "stonewall.biomeStaff.noBiomeCatalystFound": "No Biome Catalyst found!",
+  "stonewall.biomeStaff.sameBiome": "Saved Biome and current Biome are the same!"
 }

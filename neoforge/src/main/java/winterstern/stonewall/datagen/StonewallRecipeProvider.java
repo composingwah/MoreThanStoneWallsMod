@@ -318,6 +318,12 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(material), this.has(material))
                 .save(this.output);
     }
+    protected void smelting(ItemLike result, ItemLike material, RecipeCategory category, CookingBookCategory cookingCategory, float experience, int cookingTime, ItemLike unlockedBy) {
+        SimpleCookingRecipeBuilder.smelting(Ingredient.of(material), category, cookingCategory, result, experience, cookingTime)
+                .group("misc")
+                .unlockedBy(getHasName(unlockedBy), this.has(unlockedBy))
+                .save(this.output);
+    }
     protected void blasting(ItemLike result, ItemLike material, RecipeCategory category, CookingBookCategory cookingCategory, float experience, int cookingTime) {
         SimpleCookingRecipeBuilder.blasting(Ingredient.of(material), category, cookingCategory, result, experience, cookingTime)
                 .group("misc")
@@ -669,6 +675,35 @@ public class StonewallRecipeProvider extends RecipeProvider {
         coloredLamps(ModBlocks.PURPLE_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.PURPLE_DYE);
         coloredLamps(ModBlocks.MAGENTA_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.MAGENTA_DYE);
         coloredLamps(ModBlocks.PINK_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.PINK_DYE);
+
+        //Biome Staff
+        shaped(RecipeCategory.TOOLS, ModItems.BIOME_STAFF_BASE.get())
+                .define('n', Tags.Items.INGOTS_NETHERITE).define('a', Tags.Items.GEMS_AMETHYST)
+                .pattern(" an")
+                .pattern(" na")
+                .pattern("n  ")
+                .unlockedBy(getHasName(Items.NETHERITE_INGOT), this.has(Items.NETHERITE_INGOT))
+                .save(output);
+        shaped(RecipeCategory.TOOLS, ModItems.BIOME_CRYSTAL.get())
+                .define('e', Items.ENDER_PEARL).define('o', Tags.Items.OBSIDIANS_NORMAL).define('l', ItemTags.LEAVES)
+                .pattern("lol")
+                .pattern("oeo")
+                .pattern("lol")
+                .unlockedBy(getHasName(Items.NETHERITE_INGOT), this.has(Items.NETHERITE_INGOT))
+                .save(output);
+        shaped(RecipeCategory.TOOLS, ModItems.BIOME_STAFF.get())
+                .define('b', ModItems.BIOME_STAFF_BASE.get()).define('c', ModItems.BIOME_CRYSTAL.get())
+                .pattern(" c")
+                .pattern("b ")
+                .unlockedBy(getHasName(Items.NETHERITE_INGOT), this.has(Items.NETHERITE_INGOT))
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.POWDERED_BIOME_CATALYST.get())
+                .requires(Items.CLAY_BALL)
+                .requires(ModItems.MALACHITE.get(), 4)
+                .requires(Items.POPPED_CHORUS_FRUIT, 4)
+                .unlockedBy(getHasName(Items.NETHERITE_INGOT), this.has(Items.NETHERITE_INGOT))
+                .save(output);
+        smelting(ModItems.BIOME_CATALYST.get(), ModItems.POWDERED_BIOME_CATALYST.get(), RecipeCategory.MISC, CookingBookCategory.MISC, 1.0F, 200, Items.NETHERITE_INGOT);
     }
 
     @Override

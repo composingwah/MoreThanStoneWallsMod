@@ -1,5 +1,7 @@
 package winterstern.stonewall.services.types;
 
+import net.minecraft.core.Holder;
+import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.sounds.SoundEvent;
@@ -14,10 +16,7 @@ import winterstern.stonewall.Constants;
 import winterstern.stonewall.services.util.BlockWithItemRegistryHandle;
 import winterstern.stonewall.services.util.RegistryHandle;
 
-import java.util.function.BiFunction;
-import java.util.function.Consumer;
-import java.util.function.Function;
-import java.util.function.Supplier;
+import java.util.function.*;
 
 
 public interface IRegistryHelper {
@@ -40,6 +39,8 @@ public interface IRegistryHelper {
     RegistryHandle<CreativeModeTab> registerCreativeTab(String name, Supplier<ItemStack> icon, Consumer<CreativeTabOutput> entries);
 
     RegistryHandle<SoundEvent> registerSoundEvent(String name);
+
+    <T extends Holder<?>> RegistryHandle<DataComponentType<T>> registerDataComponentType(String name, UnaryOperator<DataComponentType.Builder<T>> builder);
 
     static ResourceKey<Block> blockKey(String name) {
         return ResourceKey.create(Registries.BLOCK, Constants.id(name));

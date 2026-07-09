@@ -1,7 +1,9 @@
 package winterstern.stonewall.services;
 
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
+import net.minecraft.core.Holder;
 import net.minecraft.core.Registry;
+import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
@@ -11,16 +13,14 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.services.types.IRegistryHelper;
 import winterstern.stonewall.services.util.RegistryHandle;
 
-import java.util.function.BiFunction;
-import java.util.function.Consumer;
-import java.util.function.Function;
-import java.util.function.Supplier;
+import java.util.function.*;
 
 public class FabricRegistryHelper implements IRegistryHelper {
     @Override
@@ -101,6 +101,26 @@ public class FabricRegistryHelper implements IRegistryHelper {
 
             @Override
             public SoundEvent get() {
+                return registered;
+            }
+        };
+    }
+
+    @Override
+    public <T extends Holder<?>> RegistryHandle<DataComponentType<T>> registerDataComponentType(
+            String name, UnaryOperator<DataComponentType.Builder<T>> builder) {
+        Identifier id = Constants.id(name);
+        DataComponentType<T> registered = Registry.register(BuiltInRegistries.DATA_COMPONENT_TYPE, id,
+                builder.apply(DataComponentType.builder()).build());
+
+        return new RegistryHandle<>() {
+            @Override
+            public Identifier id() {
+                return id;
+            }
+
+            @Override
+            public DataComponentType<T> get() {
                 return registered;
             }
         };

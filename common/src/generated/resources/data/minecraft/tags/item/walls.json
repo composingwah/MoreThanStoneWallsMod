@@ -372,6 +372,11 @@
     "stonewall:purple_lamp",
     "stonewall:magenta_lamp",
     "stonewall:pink_lamp",
-    "stonewall:malachite"
+    "stonewall:malachite",
+    "stonewall:biome_staff",
+    "stonewall:biome_staff_base",
+    "stonewall:biome_crystal",
+    "stonewall:powdered_biome_catalyst",
+    "stonewall:biome_catalyst"
   ]
 }

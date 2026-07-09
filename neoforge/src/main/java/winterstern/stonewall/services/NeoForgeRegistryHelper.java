@@ -1,5 +1,7 @@
 package winterstern.stonewall.services;
 
+import net.minecraft.core.Holder;
+import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
@@ -19,22 +21,21 @@ import winterstern.stonewall.Constants;
 import winterstern.stonewall.services.types.IRegistryHelper;
 import winterstern.stonewall.services.util.RegistryHandle;
 
-import java.util.function.BiFunction;
-import java.util.function.Consumer;
-import java.util.function.Function;
-import java.util.function.Supplier;
+import java.util.function.*;
 
 public class NeoForgeRegistryHelper implements IRegistryHelper {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(Constants.MOD_ID);
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(Constants.MOD_ID);
     private static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, Constants.MOD_ID);
     public static final DeferredRegister<SoundEvent> SOUND_EVENTS = DeferredRegister.create(Registries.SOUND_EVENT , Constants.MOD_ID);
+    public static final DeferredRegister<DataComponentType<?>> DATA_COMPONENTS = DeferredRegister.createDataComponents(Registries.DATA_COMPONENT_TYPE, Constants.MOD_ID);
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);
         ITEMS.register(eventBus);
         CREATIVE_MODE_TABS.register(eventBus);
         SOUND_EVENTS.register(eventBus);
+        DATA_COMPONENTS.register(eventBus);
     }
 
     @Override
@@ -117,5 +118,21 @@ public class NeoForgeRegistryHelper implements IRegistryHelper {
      };
     }
 
+    @Override
+    public <T extends Holder<?>> RegistryHandle<DataComponentType<T>> registerDataComponentType(String name,
+                                                                                                UnaryOperator<DataComponentType.Builder<T>> builder) {
+        DeferredHolder<DataComponentType<?>, DataComponentType<T>> deferredDataComponentType= DATA_COMPONENTS.register(name, () -> builder.apply(DataComponentType.builder()).build());
+        Identifier id = Constants.id(name);
+        return new RegistryHandle<>() {
+            @Override
+            public Identifier id() {
+                return id;
+            }
 
+            @Override
+            public DataComponentType<T> get() {
+                return deferredDataComponentType.get();
+            }
+        };
+    }
 }

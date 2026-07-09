@@ -696,6 +696,10 @@
   "item.stonewall.basalt_tile_wall": "Basaltfliesenmauer",
   "item.stonewall.basalt_tiles": "Basaltfliesen",
   "item.stonewall.basalt_wall": "Basaltmauer",
+  "item.stonewall.biome_catalyst": "Biomkatalysator",
+  "item.stonewall.biome_crystal": "Biomkristall",
+  "item.stonewall.biome_staff": "Biomwandler",
+  "item.stonewall.biome_staff_base": "Biomwandlergriff",
   "item.stonewall.black_concrete_slab": "Schwarze Betonstufe",
   "item.stonewall.black_concrete_stairs": "Schwarze Betontreppe",
   "item.stonewall.black_concrete_wall": "Schwarze Betonmauer",
@@ -1168,6 +1172,7 @@
   "item.stonewall.polished_redstone_wall": "Polierte Redstone-Mauer",
   "item.stonewall.polished_tuff_button": "Polierter Tuffsteinknopf",
   "item.stonewall.polished_tuff_pressure_plate": "Polierte Tuffsteindruckplatte",
+  "item.stonewall.powdered_biome_catalyst": "Biomkatalysatorpulver",
   "item.stonewall.prismarine_brick_wall": "Prismarinziegelmauer",
   "item.stonewall.prismarine_tile_fence": "Prismarinfliesenzaun",
   "item.stonewall.prismarine_tile_fence_gate": "Prismarinfliesenzauntor",
@@ -1342,5 +1347,8 @@
   "item.stonewall.yellow_terracotta_wall": "Gelbe Keramikmauer",
   "item.stonewall.yellow_wool_slab": "Gelbe Wollstufe",
   "item.stonewall.yellow_wool_stairs": "Gelbe Wolltreppe",
-  "itemGroup.stonewallstonewall_tab": "Stonewall"
+  "itemGroup.stonewallstonewall_tab": "Stonewall",
+  "stonewall.biomeStaff.hoverTextStart": "Gespeichertes Biom: ",
+  "stonewall.biomeStaff.noBiomeCatalystFound": "Kein Biomkatalysator vorhanden!",
+  "stonewall.biomeStaff.sameBiome": "Gespeichertes und aktuelles Biom sind dieselben"
 }

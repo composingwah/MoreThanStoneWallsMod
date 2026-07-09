@@ -7,6 +7,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.LanguageProvider;
 import winterstern.stonewall.Constants;
+import winterstern.stonewall.init.registry.ModItems;
 import winterstern.stonewall.init.registry.ModTabs;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
 
@@ -550,10 +551,22 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
         );
         getKnownItems().forEach(
                 item -> {
-                    this.add(item, formatString(item.getDescriptionId()));
+                    if (item.getDescriptionId().contains("biome")) {
+                        if (item == ModItems.BIOME_STAFF.get()) this.add(item, "Biomwandler");
+                        if (item == ModItems.BIOME_STAFF_BASE.get()) this.add(item, "Biomwandlergriff");
+                        if (item == ModItems.BIOME_CRYSTAL.get()) this.add(item, "Biomkristall");
+                        if (item == ModItems.POWDERED_BIOME_CATALYST.get()) this.add(item, "Biomkatalysatorpulver");
+                        if (item == ModItems.BIOME_CATALYST.get()) this.add(item, "Biomkatalysator");
+                    } else {
+                        this.add(item, formatString(item.getDescriptionId()));
+                    }
                 }
         );
 
         add(ModTabs.STONEWALL_TAB.get().getDisplayName(), "Stonewall");
+
+        add("stonewall.biomeStaff.hoverTextStart", "Gespeichertes Biom: ");
+        add("stonewall.biomeStaff.noBiomeCatalystFound", "Kein Biomkatalysator vorhanden!");
+        add("stonewall.biomeStaff.sameBiome", "Gespeichertes und aktuelles Biom sind dieselben");
     }
 }

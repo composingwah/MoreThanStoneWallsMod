@@ -1,5 +1,6 @@
 package winterstern.stonewall;
 
+import winterstern.stonewall.init.data.ModDataComponents;
 import winterstern.stonewall.init.registry.ModBlocks;
 import winterstern.stonewall.init.registry.ModItems;
 import winterstern.stonewall.init.registry.ModSoundEvents;
@@ -38,5 +39,6 @@ public class CommonClass {
         ModItems.load();
         ModTabs.load();
         ModWorldGen.load();
+        ModDataComponents.load();
     }
 }
