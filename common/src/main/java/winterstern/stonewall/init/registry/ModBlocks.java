@@ -982,6 +982,8 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> RESIN_WALL =
             wall("resin_wall", Blocks.RESIN_BLOCK);
 
+    //TODO: Add fired Resin Blocks and fired Resin Bricks
+
     public static final BlockWithItemRegistryHandle<ModFenceBlock> RESIN_BRICK_FENCE =
             fence("resin_brick_fence", Blocks.RESIN_BRICKS);
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> RESIN_BRICK_FENCE_GATE =
@@ -1224,6 +1226,8 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> PACKED_ICE_WALL =
             wall("packed_ice_wall", Blocks.PACKED_ICE);
 
+    //TODO: Add Ice Bricks
+
     //Blue Ice
 
     public static final BlockWithItemRegistryHandle<ModStairBlock> BLUE_ICE_STAIRS =
@@ -1232,6 +1236,8 @@ public final class ModBlocks {
             slab("blue_ice_slab", Blocks.BLUE_ICE);
     public static final BlockWithItemRegistryHandle<ModWallBlock> BLUE_ICE_WALL =
             wall("blue_ice_wall", Blocks.BLUE_ICE);
+
+    //TODO: Add Ice Bricks
 
     //Snow
 
@@ -1242,6 +1248,8 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> SNOW_WALL =
             wall("snow_wall", Blocks.SNOW_BLOCK);
 
+    //TODO: Add Snow Bricks
+
     //Obsidian
 
     public static final BlockWithItemRegistryHandle<ModStairBlock> OBSIDIAN_STAIRS =
@@ -1250,6 +1258,8 @@ public final class ModBlocks {
             slab("obsidian_slab", Blocks.OBSIDIAN);
     public static final BlockWithItemRegistryHandle<ModWallBlock> OBSIDIAN_WALL =
             wall("obsidian_wall", Blocks.OBSIDIAN);
+
+    //TODO: Add Polished, Bricks, Tiles
 
     //Crying Obsidian
 
@@ -1260,6 +1270,8 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModCryingObsidianWallBlock> CRYING_OBSIDIAN_WALL =
             Services.REGISTRY.registerBlockWithItem("crying_obsidian_wall", ModCryingObsidianWallBlock::new);
 
+    //TODO: Add Polished, Bricks, Tiles
+
     //Bone
 
     public static final BlockWithItemRegistryHandle<ModStairBlock> BONE_STAIRS =
@@ -1269,6 +1281,8 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> BONE_WALL =
             wall("bone_wall", Blocks.BONE_BLOCK);
 
+    //TODO: Add Bricks
+
     //Amethyst
 
     public static final BlockWithItemRegistryHandle<ModAmethystStairBlock> AMETHYST_STAIRS =
@@ -1277,6 +1291,8 @@ public final class ModBlocks {
             Services.REGISTRY.registerBlockWithItem("amethyst_slab", ModAmethystSlabBlock::new);
     public static final BlockWithItemRegistryHandle<ModAmethystWallBlock> AMETHYST_WALL =
             Services.REGISTRY.registerBlockWithItem("amethyst_wall", ModAmethystWallBlock::new);
+
+    //TODO: Add Polished, Bricks, Tiles
 
     //Glowstone
 

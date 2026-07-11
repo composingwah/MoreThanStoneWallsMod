@@ -95,10 +95,12 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                         } else if (block.getDescriptionId().contains("end")
                                 || block.getDescriptionId().contains("purpur")) {
                             tag(BlockTags.DRAGON_IMMUNE).add(block);
-                        } else if (block.getDescriptionId().contains("netherrack") && (block instanceof ModButtonBlock || block instanceof ModPressurePlateBlock)) {
+                        } else if (block.getDescriptionId().contains("netherrack") && !(block instanceof ModButtonBlock || block instanceof ModPressurePlateBlock)) {
                             tag(BlockTags.INFINIBURN_OVERWORLD).add(block);
                             tag(BlockTags.INFINIBURN_NETHER).add(block);
                             tag(BlockTags.INFINIBURN_END).add(block);
+                        } else if (block.getDescriptionId().contains("soul_sandstone") && !(block instanceof ModButtonBlock || block instanceof ModPressurePlateBlock)) {
+                            tag(BlockTags.SOUL_FIRE_BASE_BLOCKS).add(block);
                         }
                     } else if (block.getDescriptionId().contains("snow")) {
                         tag(BlockTags.MINEABLE_WITH_SHOVEL).add(block);
