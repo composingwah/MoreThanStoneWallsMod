@@ -4,11 +4,22 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.level.block.Block;
 import winterstern.stonewall.Constants;
 
 public class ModItemTags {
     private ModItemTags() {
     }
+
+    public static final TagKey<Item> SANDSTONE_WALLS = createCommon("sanstone/walls");
+    public static final TagKey<Item> UNCOLORED_SANDSTONE_WALLS = createCommon("sanstone/uncolored_walls");
+    public static final TagKey<Item> RED_SANDSTONE_WALLS = createCommon("sanstone/red_walls");
+
+
+    public static final TagKey<Item> SOULSANDSTONE_BLOCKS = createCommon("sandstone/soul_blocks");
+    public static final TagKey<Item> SOULSANDSTONE_STAIRS = createCommon("sandstone/soul_stairs");
+    public static final TagKey<Item> SOULSANDSTONE_SLABS = createCommon("sandstone/soul_slabs");
+    public static final TagKey<Item> SOULSANDSTONE_WALLS = createCommon("sandstone/soul_walls");
 
     public static final TagKey<Item> MALACHITE_ORES = create("malachite_ores");
     public static final TagKey<Item> C_MALACHITE_ORES = createCommon("ores/malachite");

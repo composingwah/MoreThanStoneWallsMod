@@ -10,6 +10,16 @@ public class ModBlockTags {
     private ModBlockTags() {
     }
 
+    public static final TagKey<Block> SANDSTONE_WALLS = createCommon("sanstone/walls");
+    public static final TagKey<Block> UNCOLORED_SANDSTONE_WALLS = createCommon("sanstone/uncolored_walls");
+    public static final TagKey<Block> RED_SANDSTONE_WALLS = createCommon("sanstone/red_walls");
+
+
+    public static final TagKey<Block> SOULSANDSTONE_BLOCKS = createCommon("sandstone/soul_blocks");
+    public static final TagKey<Block> SOULSANDSTONE_STAIRS = createCommon("sandstone/soul_stairs");
+    public static final TagKey<Block> SOULSANDSTONE_SLABS = createCommon("sandstone/soul_slabs");
+    public static final TagKey<Block> SOULSANDSTONE_WALLS = createCommon("sandstone/soul_walls");
+
     public static final TagKey<Block> MALACHITE_ORES = create("malachite_ores");
     public static final TagKey<Block> C_MALACHITE_ORES = createCommon("ores/malachite");
     public static final TagKey<Block> MALACHITE_BLOCKS = create("malachite_blocks");

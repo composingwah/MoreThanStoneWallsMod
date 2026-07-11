@@ -9,6 +9,8 @@ import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.ItemTagsProvider;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.Constants;
+import winterstern.stonewall.init.block.ModBlock;
+import winterstern.stonewall.init.registry.ModBlockTags;
 import winterstern.stonewall.init.registry.ModBlocks;
 import winterstern.stonewall.init.registry.ModItemTags;
 import winterstern.stonewall.init.registry.ModItems;
@@ -99,12 +101,30 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                         tag(ItemTags.SLABS).add(item);
                         if (isLamp) tag(ModItemTags.LAMP_SLABS).add(item);
                         else if (isWool) tag(ModItemTags.WOOL_SLABS).add(item);
+                        else if (item.getDescriptionId().contains("sandstone")) {
+                            tag(Tags.Items.SANDSTONE_SLABS);
+                            if (item.getDescriptionId().contains("red_sandstone")) tag(Tags.Items.SANDSTONE_RED_SLABS);
+                            else if (item.getDescriptionId().contains("soul_sandstone")) tag(ModItemTags.SOULSANDSTONE_SLABS);
+                            else tag(Tags.Items.SANDSTONE_UNCOLORED_SLABS);
+                        }
                     } else if (item.getDescriptionId().contains("stair")) {
                         tag(ItemTags.STAIRS).add(item);
                         if (isLamp) tag(ModItemTags.LAMP_STAIRS).add(item);
                         else if (isWool) tag(ModItemTags.WOOL_STAIRS).add(item);
+                        else if (item.getDescriptionId().contains("sandstone")) {
+                            tag(Tags.Items.SANDSTONE_STAIRS);
+                            if (item.getDescriptionId().contains("red_sandstone")) tag(Tags.Items.SANDSTONE_RED_STAIRS);
+                            else if (item.getDescriptionId().contains("soul_sandstone")) tag(ModItemTags.SOULSANDSTONE_STAIRS);
+                            else tag(Tags.Items.SANDSTONE_UNCOLORED_STAIRS);
+                        }
                     } else if (item.getDescriptionId().contains("wall")) {
                         tag(ItemTags.WALLS).add(item);
+                        if (item.getDescriptionId().contains("sandstone")) {
+                            tag(ModItemTags.SANDSTONE_WALLS);
+                            if (item.getDescriptionId().contains("red_sandstone")) tag(ModItemTags.RED_SANDSTONE_WALLS);
+                            else if (item.getDescriptionId().contains("soul_sandstone")) tag(ModItemTags.SOULSANDSTONE_WALLS);
+                            else tag(ModItemTags.UNCOLORED_SANDSTONE_WALLS);
+                        }
                     } else if (item.getDescriptionId().contains("trapdoor")) {
                         tag(ItemTags.TRAPDOORS).add(item);
                     } else if (item.getDescriptionId().contains("door")) {
@@ -127,9 +147,18 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                         } else {
                             tag(Tags.Items.ORES_IN_GROUND_STONE).add(item);
                         }
+
+                    } else if (item.getDescriptionId().contains("sandstone")) {
+                            tag(Tags.Items.SANDSTONE_BLOCKS);
+                            if (item.getDescriptionId().contains("red_sandstone")) tag(Tags.Items.SANDSTONE_RED_BLOCKS);
+                            else if (item.getDescriptionId().contains("soul_sandstone")) tag(ModItemTags.SOULSANDSTONE_BLOCKS);
+                            else tag(Tags.Items.SANDSTONE_UNCOLORED_BLOCKS);
                     } else if (isLamp) tag(ModItemTags.LAMPS).add(item);
                 }
         );
+        tag(ModItemTags.SANDSTONE_WALLS).add(Blocks.SANDSTONE_WALL.asItem(), Blocks.RED_SANDSTONE_WALL.asItem());
+        tag(ModItemTags.UNCOLORED_SANDSTONE_WALLS).add(Blocks.SANDSTONE_WALL.asItem());
+        tag(ModItemTags.RED_SANDSTONE_WALLS).add(Blocks.RED_SANDSTONE_WALL.asItem());
         tag(Tags.Items.DYED).addTags(Tags.Items.DYED_WHITE, Tags.Items.DYED_LIGHT_GRAY, Tags.Items.DYED_GRAY, Tags.Items.DYED_BLACK,
                 Tags.Items.DYED_BROWN, Tags.Items.DYED_RED, Tags.Items.DYED_ORANGE, Tags.Items.DYED_YELLOW,
                 Tags.Items.DYED_LIME, Tags.Items.DYED_GREEN, Tags.Items.DYED_CYAN, Tags.Items.DYED_LIGHT_BLUE,
