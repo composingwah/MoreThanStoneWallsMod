@@ -6,6 +6,14 @@ dependencies {
     minecraft "com.mojang:minecraft:${minecraft_version}"
     implementation "net.fabricmc:fabric-loader:${fabric_loader_version}"
     implementation "net.fabricmc.fabric-api:fabric-api:${fabric_version}"
+
+    // Dependencies
+    implementation("com.terraformersmc:modmenu:${modmenu_version}")
+    implementation("me.fzzyhmstrs:fzzy_config:${fzzy_config_version}") {
+        // Excluded because 0.7.0-SNAPSHOT doesn't exist as of this commit
+        // It only impacts dev testing and shouldn't be an issue for a release
+        exclude group: "me.lucko", module: "fabric-permissions-api"
+    }
 }
 
 loom {
@@ -45,5 +53,15 @@ sourceSets.configureEach {
                 attribute(loaderAttribute, 'fabric')
             }
         }
+    }
+}
+repositories {
+    maven {
+        name = "FzzyMaven"
+        url = uri("https://maven.fzzyhmstrs.me/")
+    }
+    maven {
+        name = "Terraformers"
+        url = "https://maven.terraformersmc.com/"
     }
 }

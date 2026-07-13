@@ -568,5 +568,16 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
         add("stonewall.biomeStaff.hoverTextStart", "Gespeichertes Biom: ");
         add("stonewall.biomeStaff.noBiomeCatalystFound", "Kein Biomkatalysator vorhanden!");
         add("stonewall.biomeStaff.sameBiome", "Gespeichertes und aktuelles Biom sind dieselben");
+        add("stonewall.biomeStaffCatalyst.useless", "Ohne Nutzen mit aktueller Modkonfiguration");
+
+        add("stonewall.stonewallConfig", "Konfigurierung für Stonewall");
+        add("stonewall.stonewallConfig.biomeStaffRange", "Biomstabreichweite");
+        add("stonewall.stonewallConfig.biomeStaffRange.desc", "Definiert den Radius des Biomstabs");
+        add("stonewall.stonewallConfig.biomeStaffTopToBottom", "Komplette Säule");
+        add("stonewall.stonewallConfig.biomeStaffTopToBottom.desc", "Legt fest, ob der Biomstab von der minimalen bis zur maximalen Bauhöhe wirken soll");
+        add("stonewall.stonewallConfig.biomeStaffRestrictedToOverworld", "Nur Oberwelt");
+        add("stonewall.stonewallConfig.biomeStaffRestrictedToOverworld.desc", "Legt fest, ob der Biomstab nur mit Oberweltbiomen funktionieren soll");
+        add("stonewall.stonewallConfig.biomeStaffRequiresCatalyst", "Katalysator benötigt");
+        add("stonewall.stonewallConfig.biomeStaffRequiresCatalyst.desc", "Legt fest, ob der Biomkatalysator benötigt wird");
     }
 }

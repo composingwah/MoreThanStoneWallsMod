@@ -4,10 +4,14 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.QuartPos;
 import net.minecraft.core.SectionPos;
+import net.minecraft.core.particles.ColorParticleOption;
+import net.minecraft.core.particles.ParticleOptions;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
+import net.minecraft.tags.BiomeTags;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
@@ -25,9 +29,9 @@ import net.minecraft.world.level.levelgen.structure.BoundingBox;
 import org.apache.commons.lang3.mutable.MutableInt;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.init.data.ModDataComponents;
+import winterstern.stonewall.init.registry.ModConfigs;
 import winterstern.stonewall.init.registry.ModItems;
 
-import java.awt.*;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
@@ -44,12 +48,21 @@ public class BiomeStaffItem extends Item {
         Holder<Biome> currentBiome = level.getBiome(blockPos);
         ItemStack stack = player.getItemInHand(hand);
 
-        if (!stack.has(ModDataComponents.SAVED_BIOME.get())) {
+        if (ModConfigs.stonewallConfig.biomeStaffRestrictedToOverworld.get() && !currentBiome.is(BiomeTags.IS_OVERWORLD)) {
+            String wrongBiome = "stonewall.biomeStaff.wrongBiome";
+
+            player.playSound(SoundEvents.FIRE_EXTINGUISH, 0.4F, 0.8F);
+            player.sendOverlayMessage(Component.translatableWithFallback(wrongBiome, "The Biome Staff only works in the Overworld"));
+
+            return InteractionResult.FAIL;
+        } else if (!stack.has(ModDataComponents.SAVED_BIOME.get())) {
             player.swing(hand);
             stack.set(ModDataComponents.SAVED_BIOME.get(), currentBiome);
             player.playSound(SoundEvents.AMETHYST_BLOCK_CHIME);
             player.playSound(SoundEvents.ILLUSIONER_PREPARE_MIRROR);
             player.playSound(SoundEvents.EVOKER_PREPARE_SUMMON);
+
+            spawnParticles(level, blockPos, 20, ParticleTypes.HAPPY_VILLAGER);
 
             return InteractionResult.SUCCESS;
         } else if (player.isShiftKeyDown()) {
@@ -60,9 +73,15 @@ public class BiomeStaffItem extends Item {
                 player.playSound(SoundEvents.ILLUSIONER_PREPARE_MIRROR);
                 player.playSound(SoundEvents.EVOKER_PREPARE_SUMMON);
 
+
+                spawnParticles(level, blockPos, 15, ParticleTypes.HAPPY_VILLAGER);
+                spawnParticles(level, blockPos, 15, ParticleTypes.FALLING_OBSIDIAN_TEAR);
+
             } else {
                 stack.remove(ModDataComponents.SAVED_BIOME.get());
                 player.playSound(SoundEvents.ILLUSIONER_PREPARE_MIRROR);
+
+                spawnParticles(level, blockPos, 15, ParticleTypes.FALLING_OBSIDIAN_TEAR);
 
             }
             return InteractionResult.SUCCESS;
@@ -76,7 +95,7 @@ public class BiomeStaffItem extends Item {
         } else {
             player.swing(hand);
             ItemStack biomeCatalyst = null;
-            if (!player.isCreative()) {
+            if (!player.isCreative() && ModConfigs.stonewallConfig.biomeStaffRequiresCatalyst.get()) {
                 for (int inventorySlot = 0; inventorySlot <= player.getInventory().getContainerSize(); inventorySlot++) {
                     if (player.getInventory().getItem(inventorySlot).getItem().equals(ModItems.BIOME_CATALYST.get())) {
                         biomeCatalyst = player.getInventory().getItem(inventorySlot);
@@ -99,15 +118,18 @@ public class BiomeStaffItem extends Item {
                     Holder<Biome> savedBiome = stack.get(ModDataComponents.SAVED_BIOME.get());
                     changeBiome(player, level, blockPos, currentBiome, savedBiome, radius);
 
+                    spawnParticles(level, blockPos, 25, ParticleTypes.PORTAL);
+
                     return InteractionResult.SUCCESS;
                 }
             } else {
-                int radius = 10;
                 player.playSound(SoundEvents.ENDER_DRAGON_FLAP, 0.8F, 0.8F);
                 player.playSound(SoundEvents.EVOKER_CAST_SPELL, 1, 0.8F);
                 player.playSound(SoundEvents.AMETHYST_BLOCK_CHIME);
                 Holder<Biome> savedBiome = stack.get(ModDataComponents.SAVED_BIOME.get());
-                changeBiome(player, level, blockPos, currentBiome, savedBiome, radius);
+                changeBiome(player, level, blockPos, currentBiome, savedBiome, ModConfigs.stonewallConfig.biomeStaffRange);
+
+                spawnParticles(level, blockPos, 25, ParticleTypes.PORTAL);
 
                 return InteractionResult.SUCCESS;
             }
@@ -144,8 +166,15 @@ public class BiomeStaffItem extends Item {
         if (targetBiome == null) return;
         ServerLevel serverLevel = (ServerLevel) level;
 
-        BlockPos from = pos.offset(-radius, 0, -radius).atY(serverLevel.getMinY());
-        BlockPos to = pos.offset(radius, 0, radius).atY(serverLevel.getMaxY());
+        BlockPos from;
+        BlockPos to;
+        if (ModConfigs.stonewallConfig.biomeStaffTopToBottom.get()) {
+            from = pos.offset(-radius, 0, -radius).atY(serverLevel.getMinY());
+            to = pos.offset(radius, 0, radius).atY(serverLevel.getMaxY());
+        } else {
+            from = pos.offset(-radius, -radius, -radius);
+            to = pos.offset(radius, radius, radius);
+        }
         BoundingBox region = BoundingBox.fromCorners(from, to);
 
         List<ChunkAccess> chunks = new ArrayList();
@@ -201,5 +230,15 @@ public class BiomeStaffItem extends Item {
             }
         }
         return result.toString().trim();
+    }
+
+    private static void spawnParticles(Level level, BlockPos pos, int particleAmount, ParticleOptions type) {
+        for (int particles = 1; particles <= particleAmount; particles++) {
+            double x = pos.getX() + (Math.random() * 2 - 1) * 2;
+            double y = pos.getY() + (Math.random() * 2 - 1) * 2 + 1.5;
+            double z = pos.getZ() + (Math.random() * 2 - 1) * 2;
+            double drift = (Math.random() * 2 - 1) / 2;
+            level.addParticle(type, x, y, z, drift, drift, drift);
+        }
     }
 }

@@ -1,6 +1,21 @@
 {
   "values": [
-    "stonewall:polished_netherrack_button",
-    "stonewall:polished_netherrack_pressure_plate"
+    "stonewall:netherrack_stairs",
+    "stonewall:netherrack_slab",
+    "stonewall:netherrack_wall",
+    "stonewall:polished_netherrack",
+    "stonewall:polished_netherrack_stairs",
+    "stonewall:polished_netherrack_slab",
+    "stonewall:polished_netherrack_wall",
+    "stonewall:netherrack_bricks",
+    "stonewall:netherrack_brick_stairs",
+    "stonewall:netherrack_brick_slab",
+    "stonewall:netherrack_brick_wall",
+    "stonewall:netherrack_tiles",
+    "stonewall:netherrack_tile_stairs",
+    "stonewall:netherrack_tile_slab",
+    "stonewall:netherrack_tile_wall",
+    "stonewall:netherrack_tile_fence",
+    "stonewall:netherrack_tile_fence_gate"
   ]
 }

@@ -8,7 +8,7 @@
         "${mod_author}"
     ],
     "license": "${license}",
-    "icon": "${mod_id}.png",
+    "icon": "${icon}",
     "environment": "*",
     "entrypoints": {
         "main": [
@@ -20,6 +20,11 @@
         "fabric-api": "*",
         "minecraft": "~${minecraft_version}",
         "java": ">=${java_version}"
+    },
+    "custom": {
+        "fzzy_config": [
+            "${mod_id}"
+        ]
     }
 }
   

@@ -1350,5 +1350,6 @@
   "itemGroup.stonewallstonewall_tab": "Stonewall",
   "stonewall.biomeStaff.hoverTextStart": "Saved Biome: ",
   "stonewall.biomeStaff.noBiomeCatalystFound": "No Biome Catalyst found!",
-  "stonewall.biomeStaff.sameBiome": "Saved Biome and current Biome are the same!"
+  "stonewall.biomeStaff.sameBiome": "Saved Biome and current Biome are the same!",
+  "stonewall.biomeStaffCatalyst.useless": "Useless with current mod config"
 }

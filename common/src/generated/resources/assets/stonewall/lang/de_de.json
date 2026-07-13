@@ -1350,5 +1350,15 @@
   "itemGroup.stonewallstonewall_tab": "Stonewall",
   "stonewall.biomeStaff.hoverTextStart": "Gespeichertes Biom: ",
   "stonewall.biomeStaff.noBiomeCatalystFound": "Kein Biomkatalysator vorhanden!",
-  "stonewall.biomeStaff.sameBiome": "Gespeichertes und aktuelles Biom sind dieselben"
+  "stonewall.biomeStaff.sameBiome": "Gespeichertes und aktuelles Biom sind dieselben",
+  "stonewall.biomeStaffCatalyst.useless": "Ohne Nutzen mit aktueller Modkonfiguration",
+  "stonewall.stonewallConfig": "Konfigurierung für Stonewall",
+  "stonewall.stonewallConfig.biomeStaffRange": "Biomstabreichweite",
+  "stonewall.stonewallConfig.biomeStaffRange.desc": "Definiert den Radius des Biomstabs",
+  "stonewall.stonewallConfig.biomeStaffRequiresCatalyst": "Katalysator benötigt",
+  "stonewall.stonewallConfig.biomeStaffRequiresCatalyst.desc": "Legt fest, ob der Biomkatalysator benötigt wird",
+  "stonewall.stonewallConfig.biomeStaffRestrictedToOverworld": "Nur Oberweld",
+  "stonewall.stonewallConfig.biomeStaffRestrictedToOverworld.desc": "Legt fest, ob der Biomstab nur mit Oberweltbiomen funktionieren soll",
+  "stonewall.stonewallConfig.biomeStaffTopToBottom": "Komplette Säule",
+  "stonewall.stonewallConfig.biomeStaffTopToBottom.desc": "Legt fest, ob der Biomstab von der minimalen bis zur maximalen Bauhöhe wirken soll"
 }
