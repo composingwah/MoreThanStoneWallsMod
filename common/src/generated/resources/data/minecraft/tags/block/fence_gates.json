@@ -19,7 +19,11 @@
     "stonewall:red_sandstone_tile_fence_gate",
     "stonewall:soul_sandstone_tile_fence_gate",
     "stonewall:prismarine_tile_fence_gate",
+    "stonewall:obsidian_tile_fence_gate",
+    "stonewall:crying_obsidian_tile_fence_gate",
+    "stonewall:glowstone_tile_fence_gate",
     "stonewall:brick_fence_gate",
+    "stonewall:pride_brick_fence_gate",
     "stonewall:resin_brick_fence_gate",
     "stonewall:nether_brick_fence_gate",
     "stonewall:red_nether_brick_fence_gate",
@@ -32,7 +36,6 @@
     "stonewall:redstone_adorned_brick_fence_gate",
     "stonewall:polished_coal_fence_gate",
     "stonewall:coal_adorned_brick_fence_gate",
-    "stonewall:glowstone_tile_fence_gate",
     "stonewall:malachite_fence_gate",
     "stonewall:malachite_adorned_brick_fence_gate"
   ]

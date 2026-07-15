@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_crying_obsidian_tiles": {
+      "conditions": {
+        "items": [
+          {
+            "items": "stonewall:crying_obsidian_tiles"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "stonewall:crying_obsidian_tile_fence"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_crying_obsidian_tiles"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "stonewall:crying_obsidian_tile_fence"
+    ]
+  }
+}

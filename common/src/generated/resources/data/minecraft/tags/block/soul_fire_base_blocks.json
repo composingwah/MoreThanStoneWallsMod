@@ -22,8 +22,6 @@
     "stonewall:cracked_soul_sandstone_tiles",
     "stonewall:soul_sandstone_tile_stairs",
     "stonewall:soul_sandstone_tile_slab",
-    "stonewall:soul_sandstone_tile_wall",
-    "stonewall:soul_sandstone_tile_fence",
-    "stonewall:soul_sandstone_tile_fence_gate"
+    "stonewall:soul_sandstone_tile_wall"
   ]
 }

@@ -965,6 +965,139 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> DARK_PRISMARINE_WALL =
             wall("dark_prismarine_wall", Blocks.DARK_PRISMARINE);
 
+    //Obsidian
+
+    public static final BlockWithItemRegistryHandle<ModStairBlock> OBSIDIAN_STAIRS =
+            stairs("obsidian_stairs", Blocks.OBSIDIAN);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> OBSIDIAN_SLAB =
+            slab("obsidian_slab", Blocks.OBSIDIAN);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> OBSIDIAN_WALL =
+            wall("obsidian_wall", Blocks.OBSIDIAN);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> POLISHED_OBSIDIAN =
+            block("polished_obsidian", Blocks.OBSIDIAN);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> POLISHED_OBSIDIAN_STAIRS =
+            stairs("polished_obsidian_stairs", ModBlocks.POLISHED_OBSIDIAN);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> POLISHED_OBSIDIAN_SLAB =
+            slab("polished_obsidian_slab", ModBlocks.POLISHED_OBSIDIAN);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_OBSIDIAN_WALL =
+            wall("polished_obsidian_wall", ModBlocks.POLISHED_OBSIDIAN);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_OBSIDIAN_BUTTON =
+            button("polished_obsidian_button", ModBlocks.POLISHED_OBSIDIAN, ModBlockSetTypes.OBSIDIAN, 40);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_OBSIDIAN_PRESSURE_PLATE =
+            pressurePlate("polished_obsidian_pressure_plate", ModBlocks.POLISHED_OBSIDIAN, ModBlockSetTypes.OBSIDIAN, 40);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> OBSIDIAN_BRICKS =
+            block("obsidian_bricks", ModBlocks.POLISHED_OBSIDIAN);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> OBSIDIAN_BRICK_STAIRS =
+            stairs("obsidian_brick_stairs", ModBlocks.OBSIDIAN_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> OBSIDIAN_BRICK_SLAB =
+            slab("obsidian_brick_slab", ModBlocks.OBSIDIAN_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> OBSIDIAN_BRICK_WALL =
+            wall("obsidian_brick_wall", ModBlocks.OBSIDIAN_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> OBSIDIAN_TILES =
+            block("obsidian_tiles", ModBlocks.OBSIDIAN_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> OBSIDIAN_TILE_STAIRS =
+            stairs("obsidian_tile_stairs", ModBlocks.OBSIDIAN_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> OBSIDIAN_TILE_SLAB =
+            slab("obsidian_tile_slab", ModBlocks.OBSIDIAN_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> OBSIDIAN_TILE_WALL =
+            wall("obsidian_tile_wall", ModBlocks.OBSIDIAN_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> OBSIDIAN_TILE_FENCE =
+            fence("obsidian_tile_fence", ModBlocks.OBSIDIAN_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> OBSIDIAN_TILE_FENCE_GATE =
+            fenceGate("obsidian_tile_fence_gate", ModBlocks.OBSIDIAN_TILES, ModWoodTypes.OBSIDIAN);
+
+    //Crying Obsidian
+
+    public static final BlockWithItemRegistryHandle<ModCryingObsidianStairBlock> CRYING_OBSIDIAN_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("crying_obsidian_stairs", ModCryingObsidianStairBlock::new);
+    public static final BlockWithItemRegistryHandle<ModCryingObsidianSlabBlock> CRYING_OBSIDIAN_SLAB =
+            Services.REGISTRY.registerBlockWithItem("crying_obsidian_slab", ModCryingObsidianSlabBlock::new);
+    public static final BlockWithItemRegistryHandle<ModCryingObsidianWallBlock> CRYING_OBSIDIAN_WALL =
+            Services.REGISTRY.registerBlockWithItem("crying_obsidian_wall", ModCryingObsidianWallBlock::new);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> POLISHED_CRYING_OBSIDIAN =
+            block("polished_crying_obsidian", Blocks.CRYING_OBSIDIAN);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> POLISHED_CRYING_OBSIDIAN_STAIRS =
+            stairs("polished_crying_obsidian_stairs", ModBlocks.POLISHED_CRYING_OBSIDIAN);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> POLISHED_CRYING_OBSIDIAN_SLAB =
+            slab("polished_crying_obsidian_slab", ModBlocks.POLISHED_CRYING_OBSIDIAN);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_CRYING_OBSIDIAN_WALL =
+            wall("polished_crying_obsidian_wall", ModBlocks.POLISHED_CRYING_OBSIDIAN);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> CRYING_OBSIDIAN_BRICKS =
+            block("crying_obsidian_bricks", ModBlocks.POLISHED_CRYING_OBSIDIAN);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> CRYING_OBSIDIAN_BRICK_STAIRS =
+            stairs("crying_obsidian_brick_stairs", ModBlocks.CRYING_OBSIDIAN_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> CRYING_OBSIDIAN_BRICK_SLAB =
+            slab("crying_obsidian_brick_slab", ModBlocks.CRYING_OBSIDIAN_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> CRYING_OBSIDIAN_BRICK_WALL =
+            wall("crying_obsidian_brick_wall", ModBlocks.CRYING_OBSIDIAN_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> CRYING_OBSIDIAN_TILES =
+            block("crying_obsidian_tiles", ModBlocks.CRYING_OBSIDIAN_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> CRYING_OBSIDIAN_TILE_STAIRS =
+            stairs("crying_obsidian_tile_stairs", ModBlocks.CRYING_OBSIDIAN_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> CRYING_OBSIDIAN_TILE_SLAB =
+            slab("crying_obsidian_tile_slab", ModBlocks.CRYING_OBSIDIAN_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> CRYING_OBSIDIAN_TILE_WALL =
+            wall("crying_obsidian_tile_wall", ModBlocks.CRYING_OBSIDIAN_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> CRYING_OBSIDIAN_TILE_FENCE =
+            fence("crying_obsidian_tile_fence", ModBlocks.CRYING_OBSIDIAN_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> CRYING_OBSIDIAN_TILE_FENCE_GATE =
+            fenceGate("crying_obsidian_tile_fence_gate", ModBlocks.CRYING_OBSIDIAN_TILES, ModWoodTypes.OBSIDIAN);
+
+    //Glowstone
+
+    public static final BlockWithItemRegistryHandle<ModStairBlock> GLOWSTONE_STAIRS =
+            stairs("glowstone_stairs", Blocks.GLOWSTONE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> GLOWSTONE_SLAB =
+            slab("glowstone_slab", Blocks.GLOWSTONE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> GLOWSTONE_WALL =
+            wall("glowstone_wall", Blocks.GLOWSTONE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> POLISHED_GLOWSTONE =
+            block("polished_glowstone", properties -> new ModBlock(properties.mapColor(MapColor.SAND).instrument(NoteBlockInstrument.PLING)
+                    .strength(0.5F).sound(SoundType.GLASS).lightLevel((statex) -> 15)));
+    public static final BlockWithItemRegistryHandle<ModStairBlock> POLISHED_GLOWSTONE_STAIRS =
+            stairs("polished_glowstone_stairs", ModBlocks.POLISHED_GLOWSTONE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> POLISHED_GLOWSTONE_SLAB =
+            slab("polished_glowstone_slab", ModBlocks.POLISHED_GLOWSTONE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_GLOWSTONE_WALL =
+            wall("polished_glowstone_wall", ModBlocks.POLISHED_GLOWSTONE);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_GLOWSTONE_BUTTON =
+            button("polished_glowstone_button", ModBlocks.POLISHED_GLOWSTONE, BlockSetType.STONE);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_GLOWSTONE_PRESSURE_PLATE =
+            pressurePlate("polished_glowstone_pressure_plate", ModBlocks.POLISHED_GLOWSTONE,  BlockSetType.STONE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> GLOWSTONE_BRICKS =
+            block("glowstone_bricks", ModBlocks.POLISHED_GLOWSTONE);
+    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_GLOWSTONE_BRICKS =
+            block("cracked_glowstone_bricks", ModBlocks.GLOWSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> GLOWSTONE_BRICK_STAIRS =
+            stairs("glowstone_brick_stairs", ModBlocks.GLOWSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> GLOWSTONE_BRICK_SLAB =
+            slab("glowstone_brick_slab", ModBlocks.GLOWSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> GLOWSTONE_BRICK_WALL =
+            wall("glowstone_brick_wall", ModBlocks.GLOWSTONE_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> GLOWSTONE_TILES =
+            block("glowstone_tiles", ModBlocks.GLOWSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_GLOWSTONE_TILES =
+            block("cracked_glowstone_tiles", ModBlocks.GLOWSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> GLOWSTONE_TILE_STAIRS =
+            stairs("glowstone_tile_stairs", ModBlocks.GLOWSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> GLOWSTONE_TILE_SLAB =
+            slab("glowstone_tile_slab", ModBlocks.GLOWSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> GLOWSTONE_TILE_WALL =
+            wall("glowstone_tile_wall", ModBlocks.GLOWSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> GLOWSTONE_TILE_FENCE =
+            fence("glowstone_tile_fence", ModBlocks.GLOWSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> GLOWSTONE_TILE_FENCE_GATE =
+            fenceGate("glowstone_tile_fence_gate", ModBlocks.GLOWSTONE_TILES, ModWoodTypes.STONE);
+
     //Brick Blocks
 
     public static final BlockWithItemRegistryHandle<ModFenceBlock> BRICK_FENCE =
@@ -972,6 +1105,20 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> BRICK_FENCE_GATE =
             fenceGate("brick_fence_gate", Blocks.BRICKS, ModWoodTypes.STONE);
 
+    //Pride Brick Blocks
+
+    public static final BlockWithItemRegistryHandle<ModBlock> PRIDE_BRICKS =
+            block("pride_bricks", Blocks.BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> PRIDE_BRICK_STAIRS =
+            stairs("pride_brick_stairs", ModBlocks.PRIDE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> PRIDE_BRICK_SLAB =
+            slab("pride_brick_slab", ModBlocks.PRIDE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> PRIDE_BRICK_WALL =
+            wall("pride_brick_wall", ModBlocks.PRIDE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> PRIDE_BRICK_FENCE =
+            fence("pride_brick_fence", ModBlocks.PRIDE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> PRIDE_BRICK_FENCE_GATE =
+            fenceGate("pride_brick_fence_gate", ModBlocks.PRIDE_BRICKS, ModWoodTypes.STONE);
 
     //Resin Blocks
 
@@ -1188,7 +1335,6 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_COAL_PRESSURE_PLATE =
             pressurePlate("polished_coal_pressure_plate", ModBlocks.POLISHED_COAL_BLOCK);
 
-
     public static final BlockWithItemRegistryHandle<ModBlock> POLISHED_COAL_BRICKS =
             block("polished_coal_bricks",
                     properties -> new ModBlock(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
@@ -1199,7 +1345,6 @@ public final class ModBlocks {
             slab("polished_coal_brick_slab", ModBlocks.POLISHED_COAL_BRICKS);
     public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_COAL_BRICK_WALL =
             wall("polished_coal_brick_wall", ModBlocks.POLISHED_COAL_BRICKS);
-
 
     public static final BlockWithItemRegistryHandle<ModBlock> COAL_ADORNED_BRICKS =
             block("coal_adorned_bricks",
@@ -1215,160 +1360,6 @@ public final class ModBlocks {
             fence("coal_adorned_brick_fence", ModBlocks.COAL_ADORNED_BRICKS);
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> COAL_ADORNED_BRICK_FENCE_GATE =
             fenceGate("coal_adorned_brick_fence_gate", ModBlocks.COAL_ADORNED_BRICKS, ModWoodTypes.NETHER_BRICKS);
-
-
-    //Packed Ice
-
-    public static final BlockWithItemRegistryHandle<ModStairBlock> PACKED_ICE_STAIRS =
-            stairs("packed_ice_stairs", Blocks.PACKED_ICE);
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> PACKED_ICE_SLAB =
-            slab("packed_ice_slab", Blocks.PACKED_ICE);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> PACKED_ICE_WALL =
-            wall("packed_ice_wall", Blocks.PACKED_ICE);
-
-    //TODO: Add Ice Bricks
-
-    //Blue Ice
-
-    public static final BlockWithItemRegistryHandle<ModStairBlock> BLUE_ICE_STAIRS =
-            stairs("blue_ice_stairs", Blocks.BLUE_ICE);
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> BLUE_ICE_SLAB =
-            slab("blue_ice_slab", Blocks.BLUE_ICE);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> BLUE_ICE_WALL =
-            wall("blue_ice_wall", Blocks.BLUE_ICE);
-
-    //TODO: Add Ice Bricks
-
-    //Snow
-
-    public static final BlockWithItemRegistryHandle<ModStairBlock> SNOW_STAIRS =
-            stairs("snow_stairs", Blocks.SNOW_BLOCK);
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> SNOW_SLAB =
-            slab("snow_slab", Blocks.SNOW_BLOCK);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> SNOW_WALL =
-            wall("snow_wall", Blocks.SNOW_BLOCK);
-
-    //TODO: Add Snow Bricks
-
-    //Obsidian
-
-    public static final BlockWithItemRegistryHandle<ModStairBlock> OBSIDIAN_STAIRS =
-            stairs("obsidian_stairs", Blocks.OBSIDIAN);
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> OBSIDIAN_SLAB =
-            slab("obsidian_slab", Blocks.OBSIDIAN);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> OBSIDIAN_WALL =
-            wall("obsidian_wall", Blocks.OBSIDIAN);
-
-    //TODO: Add Polished, Bricks, Tiles
-
-    //Crying Obsidian
-
-    public static final BlockWithItemRegistryHandle<ModCryingObsidianStairBlock> CRYING_OBSIDIAN_STAIRS =
-            Services.REGISTRY.registerBlockWithItem("crying_obsidian_stairs", ModCryingObsidianStairBlock::new);
-    public static final BlockWithItemRegistryHandle<ModCryingObsidianSlabBlock> CRYING_OBSIDIAN_SLAB =
-            Services.REGISTRY.registerBlockWithItem("crying_obsidian_slab", ModCryingObsidianSlabBlock::new);
-    public static final BlockWithItemRegistryHandle<ModCryingObsidianWallBlock> CRYING_OBSIDIAN_WALL =
-            Services.REGISTRY.registerBlockWithItem("crying_obsidian_wall", ModCryingObsidianWallBlock::new);
-
-    //TODO: Add Polished, Bricks, Tiles
-
-    //Bone
-
-    public static final BlockWithItemRegistryHandle<ModStairBlock> BONE_STAIRS =
-            stairs("bone_stairs", Blocks.BONE_BLOCK);
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> BONE_SLAB =
-            slab("bone_slab", Blocks.BONE_BLOCK);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> BONE_WALL =
-            wall("bone_wall", Blocks.BONE_BLOCK);
-
-    //TODO: Add Bricks
-
-    //Amethyst
-
-    public static final BlockWithItemRegistryHandle<ModAmethystStairBlock> AMETHYST_STAIRS =
-            Services.REGISTRY.registerBlockWithItem("amethyst_stairs", ModAmethystStairBlock::new);
-    public static final BlockWithItemRegistryHandle<ModAmethystSlabBlock> AMETHYST_SLAB =
-            Services.REGISTRY.registerBlockWithItem("amethyst_slab", ModAmethystSlabBlock::new);
-    public static final BlockWithItemRegistryHandle<ModAmethystWallBlock> AMETHYST_WALL =
-            Services.REGISTRY.registerBlockWithItem("amethyst_wall", ModAmethystWallBlock::new);
-
-    //TODO: Add Polished, Bricks, Tiles
-
-    //Glowstone
-
-    public static final BlockWithItemRegistryHandle<ModStairBlock> GLOWSTONE_STAIRS =
-            stairs("glowstone_stairs", Blocks.GLOWSTONE);
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> GLOWSTONE_SLAB =
-            slab("glowstone_slab", Blocks.GLOWSTONE);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> GLOWSTONE_WALL =
-            wall("glowstone_wall", Blocks.GLOWSTONE);
-
-    public static final BlockWithItemRegistryHandle<ModBlock> POLISHED_GLOWSTONE =
-            block("polished_glowstone", properties -> new ModBlock(properties.mapColor(MapColor.SAND).instrument(NoteBlockInstrument.PLING)
-                    .strength(0.5F).sound(SoundType.GLASS).lightLevel((statex) -> 15)));
-    public static final BlockWithItemRegistryHandle<ModStairBlock> POLISHED_GLOWSTONE_STAIRS =
-            stairs("polished_glowstone_stairs", ModBlocks.POLISHED_GLOWSTONE);
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> POLISHED_GLOWSTONE_SLAB =
-            slab("polished_glowstone_slab", ModBlocks.POLISHED_GLOWSTONE);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_GLOWSTONE_WALL =
-            wall("polished_glowstone_wall", ModBlocks.POLISHED_GLOWSTONE);
-    public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_GLOWSTONE_BUTTON =
-            button("polished_glowstone_button", ModBlocks.POLISHED_GLOWSTONE, BlockSetType.STONE);
-    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_GLOWSTONE_PRESSURE_PLATE =
-            pressurePlate("polished_glowstone_pressure_plate", ModBlocks.POLISHED_GLOWSTONE,  BlockSetType.STONE);
-
-    public static final BlockWithItemRegistryHandle<ModBlock> GLOWSTONE_BRICKS =
-            block("glowstone_bricks", ModBlocks.POLISHED_GLOWSTONE);
-    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_GLOWSTONE_BRICKS =
-            block("cracked_glowstone_bricks", ModBlocks.GLOWSTONE_BRICKS);
-    public static final BlockWithItemRegistryHandle<ModStairBlock> GLOWSTONE_BRICK_STAIRS =
-            stairs("glowstone_brick_stairs", ModBlocks.GLOWSTONE_BRICKS);
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> GLOWSTONE_BRICK_SLAB =
-            slab("glowstone_brick_slab", ModBlocks.GLOWSTONE_BRICKS);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> GLOWSTONE_BRICK_WALL =
-            wall("glowstone_brick_wall", ModBlocks.GLOWSTONE_BRICKS);
-
-    public static final BlockWithItemRegistryHandle<ModBlock> GLOWSTONE_TILES =
-            block("glowstone_tiles", ModBlocks.GLOWSTONE_BRICKS);
-    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_GLOWSTONE_TILES =
-            block("cracked_glowstone_tiles", ModBlocks.GLOWSTONE_TILES);
-    public static final BlockWithItemRegistryHandle<ModStairBlock> GLOWSTONE_TILE_STAIRS =
-            stairs("glowstone_tile_stairs", ModBlocks.GLOWSTONE_TILES);
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> GLOWSTONE_TILE_SLAB =
-            slab("glowstone_tile_slab", ModBlocks.GLOWSTONE_TILES);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> GLOWSTONE_TILE_WALL =
-            wall("glowstone_tile_wall", ModBlocks.GLOWSTONE_TILES);
-    public static final BlockWithItemRegistryHandle<ModFenceBlock> GLOWSTONE_TILE_FENCE =
-            fence("glowstone_tile_fence", ModBlocks.GLOWSTONE_TILES);
-    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> GLOWSTONE_TILE_FENCE_GATE =
-            fenceGate("glowstone_tile_fence_gate", ModBlocks.GLOWSTONE_TILES, ModWoodTypes.STONE);
-
-    //Raw Iron
-
-    public static final BlockWithItemRegistryHandle<ModStairBlock> RAW_IRON_STAIRS =
-            stairs("raw_iron_stairs", Blocks.RAW_IRON_BLOCK);
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> RAW_IRON_SLAB =
-            slab("raw_iron_slab", Blocks.RAW_IRON_BLOCK);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> RAW_IRON_WALL =
-            wall("raw_iron_wall", Blocks.RAW_IRON_BLOCK);
-
-    //Raw Copper
-
-    public static final BlockWithItemRegistryHandle<ModStairBlock> RAW_COPPER_STAIRS =
-            stairs("raw_copper_stairs", Blocks.RAW_COPPER_BLOCK);
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> RAW_COPPER_SLAB =
-            slab("raw_copper_slab", Blocks.RAW_COPPER_BLOCK);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> RAW_COPPER_WALL =
-            wall("raw_copper_wall", Blocks.RAW_COPPER_BLOCK);
-
-    //Raw Gold
-
-    public static final BlockWithItemRegistryHandle<ModStairBlock> RAW_GOLD_STAIRS =
-            stairs("raw_gold_stairs", Blocks.RAW_GOLD_BLOCK);
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> RAW_GOLD_SLAB =
-            slab("raw_gold_slab", Blocks.RAW_GOLD_BLOCK);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> RAW_GOLD_WALL =
-            wall("raw_gold_wall", Blocks.RAW_GOLD_BLOCK);
 
     //Malachite Blocks
 
@@ -1431,6 +1422,88 @@ public final class ModBlocks {
             fence("malachite_adorned_brick_fence", ModBlocks.MALACHITE_ADORNED_BRICKS);
     public static BlockWithItemRegistryHandle<ModFenceGateBlock> MALACHITE_ADORNED_BRICK_FENCE_GATE =
             fenceGate("malachite_adorned_brick_fence_gate", ModBlocks.MALACHITE_ADORNED_BRICKS);
+
+    //Bone
+
+    public static final BlockWithItemRegistryHandle<ModStairBlock> BONE_STAIRS =
+            stairs("bone_stairs", Blocks.BONE_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> BONE_SLAB =
+            slab("bone_slab", Blocks.BONE_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> BONE_WALL =
+            wall("bone_wall", Blocks.BONE_BLOCK);
+
+    //TODO: Add Bricks
+
+    //Amethyst
+
+    public static final BlockWithItemRegistryHandle<ModAmethystStairBlock> AMETHYST_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("amethyst_stairs", ModAmethystStairBlock::new);
+    public static final BlockWithItemRegistryHandle<ModAmethystSlabBlock> AMETHYST_SLAB =
+            Services.REGISTRY.registerBlockWithItem("amethyst_slab", ModAmethystSlabBlock::new);
+    public static final BlockWithItemRegistryHandle<ModAmethystWallBlock> AMETHYST_WALL =
+            Services.REGISTRY.registerBlockWithItem("amethyst_wall", ModAmethystWallBlock::new);
+
+    //TODO: Add Polished, Bricks, Tiles
+
+    //Raw Iron
+
+    public static final BlockWithItemRegistryHandle<ModStairBlock> RAW_IRON_STAIRS =
+            stairs("raw_iron_stairs", Blocks.RAW_IRON_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> RAW_IRON_SLAB =
+            slab("raw_iron_slab", Blocks.RAW_IRON_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> RAW_IRON_WALL =
+            wall("raw_iron_wall", Blocks.RAW_IRON_BLOCK);
+
+    //Raw Copper
+
+    public static final BlockWithItemRegistryHandle<ModStairBlock> RAW_COPPER_STAIRS =
+            stairs("raw_copper_stairs", Blocks.RAW_COPPER_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> RAW_COPPER_SLAB =
+            slab("raw_copper_slab", Blocks.RAW_COPPER_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> RAW_COPPER_WALL =
+            wall("raw_copper_wall", Blocks.RAW_COPPER_BLOCK);
+
+    //Raw Gold
+
+    public static final BlockWithItemRegistryHandle<ModStairBlock> RAW_GOLD_STAIRS =
+            stairs("raw_gold_stairs", Blocks.RAW_GOLD_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> RAW_GOLD_SLAB =
+            slab("raw_gold_slab", Blocks.RAW_GOLD_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> RAW_GOLD_WALL =
+            wall("raw_gold_wall", Blocks.RAW_GOLD_BLOCK);
+
+    //Packed Ice
+
+    public static final BlockWithItemRegistryHandle<ModStairBlock> PACKED_ICE_STAIRS =
+            stairs("packed_ice_stairs", Blocks.PACKED_ICE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> PACKED_ICE_SLAB =
+            slab("packed_ice_slab", Blocks.PACKED_ICE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> PACKED_ICE_WALL =
+            wall("packed_ice_wall", Blocks.PACKED_ICE);
+
+    //TODO: Add Ice Bricks
+
+    //Blue Ice
+
+    public static final BlockWithItemRegistryHandle<ModStairBlock> BLUE_ICE_STAIRS =
+            stairs("blue_ice_stairs", Blocks.BLUE_ICE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> BLUE_ICE_SLAB =
+            slab("blue_ice_slab", Blocks.BLUE_ICE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> BLUE_ICE_WALL =
+            wall("blue_ice_wall", Blocks.BLUE_ICE);
+
+    //TODO: Add Ice Bricks
+
+    //Snow
+
+    public static final BlockWithItemRegistryHandle<ModStairBlock> SNOW_STAIRS =
+            stairs("snow_stairs", Blocks.SNOW_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> SNOW_SLAB =
+            slab("snow_slab", Blocks.SNOW_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> SNOW_WALL =
+            wall("snow_wall", Blocks.SNOW_BLOCK);
+
+    //TODO: Add Snow Bricks
 
     //Colored Blocks:
     //Wool:

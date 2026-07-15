@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:polished_crying_obsidian",
+  "result": {
+    "id": "stonewall:crying_obsidian_tiles"
+  }
+}

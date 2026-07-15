@@ -220,6 +220,24 @@ public class StonewallRecipeProvider extends RecipeProvider {
                         } else if (family == ModBlockFamilies.PRISMARINE_TILES) {
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.PRISMARINE, count);
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_PRISMARINE.block().get(), count);
+                        } else if (family == ModBlockFamilies.POLISHED_OBSIDIAN) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.OBSIDIAN, count);
+                        } else if (family == ModBlockFamilies.OBSIDIAN_BRICKS) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.OBSIDIAN, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_OBSIDIAN.item().get(), count);
+                        } else if (family == ModBlockFamilies.OBSIDIAN_TILES) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.OBSIDIAN, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_OBSIDIAN.item().get(), count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.OBSIDIAN_BRICKS.item().get(), count);
+                        } else if (family == ModBlockFamilies.POLISHED_CRYING_OBSIDIAN) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.CRYING_OBSIDIAN, count);
+                        } else if (family == ModBlockFamilies.CRYING_OBSIDIAN_BRICKS) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.CRYING_OBSIDIAN, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_CRYING_OBSIDIAN.item().get(), count);
+                        } else if (family == ModBlockFamilies.CRYING_OBSIDIAN_TILES) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.CRYING_OBSIDIAN, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_CRYING_OBSIDIAN.item().get(), count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.CRYING_OBSIDIAN_BRICKS.item().get(), count);
                         } else if (family == ModBlockFamilies.QUARTZ_BRICKS) {
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.QUARTZ_BLOCK, count);
                         } else if (family == ModBlockFamilies.LAPIS_BRICKS) {
@@ -356,6 +374,22 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(Blocks.WHITE_WOOL), this.has(ItemTags.WOOL))
                 .save(this.output, result.toString() + "_from_dyeing");
     }
+    protected void prideColor(ItemLike result, ItemLike uncolored) {
+        this.shaped(RecipeCategory.DECORATIONS, result)
+                .define('p', Items.PINK_DYE)
+                .define('r', Items.RED_DYE)
+                .define('o', Items.ORANGE_DYE)
+                .define('y', Items.YELLOW_DYE)
+                .define('g', Items.GREEN_DYE)
+                .define('c', Items.CYAN_DYE)
+                .define('b', Items.BLUE_DYE)
+                .define('v', Items.PURPLE_DYE)
+                .define('a', uncolored)
+                .pattern("roy")
+                .pattern("pag")
+                .pattern("vbc")
+                .unlockedBy(getHasName(Blocks.BRICKS), this.has(Blocks.BRICKS)).save(this.output, result.toString() + "_from_coloring");
+    }
 
     protected void buildRecipes() {
 
@@ -487,9 +521,30 @@ public class StonewallRecipeProvider extends RecipeProvider {
         fence(ModBlocks.PRISMARINE_TILE_FENCE.item().get(), ModBlocks.PRISMARINE_TILES.item().get(), Items.PRISMARINE_SHARD, 6);
         fenceGate(ModBlocks.PRISMARINE_TILE_FENCE_GATE.item().get(), ModBlocks.PRISMARINE_TILES.item().get(), Items.PRISMARINE_SHARD, 2);
 
+        //Obsidian
+        polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_OBSIDIAN.item().get(), Blocks.OBSIDIAN);
+        fence(ModBlocks.OBSIDIAN_TILE_FENCE.item().get(), ModBlocks.OBSIDIAN_TILES.item().get(), Blocks.OBSIDIAN, 6);
+        fenceGate(ModBlocks.OBSIDIAN_TILE_FENCE_GATE.item().get(), ModBlocks.OBSIDIAN_TILES.item().get(), Blocks.OBSIDIAN, 2);
+
+        //Crying Obsidian
+        polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_CRYING_OBSIDIAN.item().get(), Blocks.CRYING_OBSIDIAN);
+        fence(ModBlocks.CRYING_OBSIDIAN_TILE_FENCE.item().get(), ModBlocks.CRYING_OBSIDIAN_TILES.item().get(), Blocks.CRYING_OBSIDIAN, 6);
+        fenceGate(ModBlocks.CRYING_OBSIDIAN_TILE_FENCE_GATE.item().get(), ModBlocks.CRYING_OBSIDIAN_TILES.item().get(), Blocks.CRYING_OBSIDIAN, 2);
+
+
         //Bricks Set
         fence(ModBlocks.BRICK_FENCE.item().get(), Blocks.BRICKS, Tags.Items.BRICKS_NORMAL, 6);
         fenceGate(ModBlocks.BRICK_FENCE_GATE.item().get(), Blocks.BRICKS, Tags.Items.BRICKS_NORMAL, 2);
+
+        //Pride Bricks Set
+        prideColor(ModBlocks.PRIDE_BRICKS.item().get(), Blocks.BRICKS);
+        prideColor(ModBlocks.PRIDE_BRICK_SLAB.item().get(), Blocks.BRICK_SLAB);
+        prideColor(ModBlocks.PRIDE_BRICK_STAIRS.item().get(), Blocks.BRICK_STAIRS);
+        prideColor(ModBlocks.PRIDE_BRICK_WALL.item().get(), Blocks.BRICK_WALL);
+        prideColor(ModBlocks.PRIDE_BRICK_FENCE.item().get(), ModBlocks.BRICK_FENCE.item().get());
+        prideColor(ModBlocks.PRIDE_BRICK_FENCE_GATE.item().get(), ModBlocks.BRICK_FENCE_GATE.item().get());
+        fence(ModBlocks.PRIDE_BRICK_FENCE.item().get(), ModBlocks.PRIDE_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
+        fenceGate(ModBlocks.PRIDE_BRICK_FENCE_GATE.item().get(), ModBlocks.PRIDE_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
 
         //Resin Bricks Set
         fence(ModBlocks.RESIN_BRICK_FENCE.item().get(), Blocks.RESIN_BRICKS, Tags.Items.BRICKS_RESIN, 6);

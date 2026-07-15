@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_obsidian_tiles": {
+      "conditions": {
+        "items": [
+          {
+            "items": "stonewall:obsidian_tiles"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "stonewall:obsidian_tile_wall"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_obsidian_tiles"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "stonewall:obsidian_tile_wall"
+    ]
+  }
+}

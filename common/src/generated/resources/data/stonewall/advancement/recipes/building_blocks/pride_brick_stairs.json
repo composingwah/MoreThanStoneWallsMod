@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_pride_bricks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "stonewall:pride_bricks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "stonewall:pride_brick_stairs"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_pride_bricks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "stonewall:pride_brick_stairs"
+    ]
+  }
+}

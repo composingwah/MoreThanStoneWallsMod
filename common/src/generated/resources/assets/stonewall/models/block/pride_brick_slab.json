@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "stonewall:block/pride_bricks",
+    "side": "stonewall:block/pride_bricks",
+    "top": "stonewall:block/pride_bricks"
+  }
+}
