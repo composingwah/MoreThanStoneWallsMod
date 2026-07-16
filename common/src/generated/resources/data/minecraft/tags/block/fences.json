@@ -36,6 +36,8 @@
     "stonewall:polished_coal_fence",
     "stonewall:coal_adorned_brick_fence",
     "stonewall:malachite_fence",
-    "stonewall:malachite_adorned_brick_fence"
+    "stonewall:malachite_adorned_brick_fence",
+    "stonewall:polished_amethyst_fence",
+    "stonewall:amethyst_adorned_brick_fence"
   ]
 }

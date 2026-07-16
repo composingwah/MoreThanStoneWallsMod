@@ -683,6 +683,34 @@ public class ModBlockFamilies {
             .fence(ModBlocks.MALACHITE_ADORNED_BRICK_FENCE.block().get())
             .fenceGate(ModBlocks.MALACHITE_ADORNED_BRICK_FENCE_GATE.block().get())
             .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily AMETHYST = familyBuilder(Blocks.AMETHYST_BLOCK)
+            .slab(ModBlocks.AMETHYST_SLAB.block().get())
+            .stairs(ModBlocks.AMETHYST_STAIRS.block().get())
+            .wall(ModBlocks.AMETHYST_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily POLISHED_AMETHYST = familyBuilder(ModBlocks.POLISHED_AMETHYST_BLOCK.block().get())
+            .bricks(ModBlocks.POLISHED_AMETHYST_BRICKS.block().get())
+            .chiseled(ModBlocks.CHISELED_AMETHYST_BLOCK.block().get())
+            .slab(ModBlocks.POLISHED_AMETHYST_SLAB.block().get())
+            .stairs(ModBlocks.POLISHED_AMETHYST_STAIRS.block().get())
+            .wall(ModBlocks.POLISHED_AMETHYST_WALL.block().get())
+            .fence(ModBlocks.POLISHED_AMETHYST_FENCE.block().get())
+            .fenceGate(ModBlocks.POLISHED_AMETHYST_FENCE_GATE.block().get())
+            .button(ModBlocks.POLISHED_AMETHYST_BUTTON.block().get())
+            .pressurePlate(ModBlocks.POLISHED_AMETHYST_PRESSURE_PLATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily POLISHED_AMETHYST_BRICKS = familyBuilder(ModBlocks.POLISHED_AMETHYST_BRICKS.block().get())
+            .stairs(ModBlocks.POLISHED_AMETHYST_BRICK_STAIRS.block().get())
+            .slab(ModBlocks.POLISHED_AMETHYST_BRICK_SLAB.block().get())
+            .wall(ModBlocks.POLISHED_AMETHYST_BRICK_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily AMETHYST_ADORNED_BRICKS = familyBuilder(ModBlocks.AMETHYST_ADORNED_BRICKS.block().get())
+            .slab(ModBlocks.AMETHYST_ADORNED_BRICK_SLAB.block().get())
+            .stairs(ModBlocks.AMETHYST_ADORNED_BRICK_STAIRS.block().get())
+            .wall(ModBlocks.AMETHYST_ADORNED_BRICK_WALL.block().get())
+            .fence(ModBlocks.AMETHYST_ADORNED_BRICK_FENCE.block().get())
+            .fenceGate(ModBlocks.AMETHYST_ADORNED_BRICK_FENCE_GATE.block().get())
+            .generateStonecutterRecipe().getFamily();
     public static final BlockFamily PACKED_ICE = familyBuilder(Blocks.PACKED_ICE)
             .slab(ModBlocks.PACKED_ICE_SLAB.block().get())
             .stairs(ModBlocks.PACKED_ICE_STAIRS.block().get())
@@ -702,11 +730,6 @@ public class ModBlockFamilies {
             .slab(ModBlocks.BONE_SLAB.block().get())
             .stairs(ModBlocks.BONE_STAIRS.block().get())
             .wall(ModBlocks.BONE_WALL.block().get())
-            .generateStonecutterRecipe().getFamily();
-    public static final BlockFamily AMETHYST = familyBuilder(Blocks.AMETHYST_BLOCK)
-            .slab(ModBlocks.AMETHYST_SLAB.block().get())
-            .stairs(ModBlocks.AMETHYST_STAIRS.block().get())
-            .wall(ModBlocks.AMETHYST_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily RAW_IRON = familyBuilder(Blocks.RAW_IRON_BLOCK)
             .slab(ModBlocks.RAW_IRON_SLAB.block().get())

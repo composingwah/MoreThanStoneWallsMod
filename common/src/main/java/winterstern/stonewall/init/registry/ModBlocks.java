@@ -17,9 +17,7 @@ import net.minecraft.world.level.block.state.properties.WoodType;
 import net.minecraft.world.level.material.MapColor;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.block.*;
-import winterstern.stonewall.init.block.amethyst.ModAmethystSlabBlock;
-import winterstern.stonewall.init.block.amethyst.ModAmethystStairBlock;
-import winterstern.stonewall.init.block.amethyst.ModAmethystWallBlock;
+import winterstern.stonewall.init.block.amethyst.*;
 import winterstern.stonewall.init.block.cryingObsidian.ModCryingObsidianSlabBlock;
 import winterstern.stonewall.init.block.cryingObsidian.ModCryingObsidianStairBlock;
 import winterstern.stonewall.init.block.cryingObsidian.ModCryingObsidianWallBlock;
@@ -1443,7 +1441,49 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModAmethystWallBlock> AMETHYST_WALL =
             Services.REGISTRY.registerBlockWithItem("amethyst_wall", ModAmethystWallBlock::new);
 
-    //TODO: Add Polished, Bricks, Tiles
+    public static final BlockWithItemRegistryHandle<ModAmethystBlock> POLISHED_AMETHYST_BLOCK =
+            Services.REGISTRY.registerBlockWithItem("polished_amethyst_block", ModAmethystBlock::new);
+    public static final BlockWithItemRegistryHandle<ModAmethystBlock> CHISELED_AMETHYST_BLOCK =
+            Services.REGISTRY.registerBlockWithItem("chiseled_amethyst_block", ModAmethystBlock::new);
+    public static final BlockWithItemRegistryHandle<ModAmethystStairBlock> POLISHED_AMETHYST_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("polished_amethyst_stairs", ModAmethystStairBlock::new);
+    public static final BlockWithItemRegistryHandle<ModAmethystSlabBlock> POLISHED_AMETHYST_SLAB =
+            Services.REGISTRY.registerBlockWithItem("polished_amethyst_slab", ModAmethystSlabBlock::new);
+    public static final BlockWithItemRegistryHandle<ModAmethystWallBlock> POLISHED_AMETHYST_WALL =
+            Services.REGISTRY.registerBlockWithItem("polished_amethyst_wall", ModAmethystWallBlock::new);
+    public static final BlockWithItemRegistryHandle<ModAmethystFenceBlock> POLISHED_AMETHYST_FENCE =
+            Services.REGISTRY.registerBlockWithItem("polished_amethyst_fence", ModAmethystFenceBlock::new);
+    public static final BlockWithItemRegistryHandle<ModAmethystFenceGateBlock> POLISHED_AMETHYST_FENCE_GATE =
+            Services.REGISTRY.registerBlockWithItem("polished_amethyst_fence_gate", ModAmethystFenceGateBlock::new);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_AMETHYST_BUTTON =
+            button("polished_amethyst_button", ModBlocks.POLISHED_AMETHYST_BLOCK, ModBlockSetTypes.AMETHYST);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_AMETHYST_PRESSURE_PLATE =
+            pressurePlate("polished_amethyst_pressure_plate", ModBlocks.POLISHED_AMETHYST_BLOCK, ModBlockSetTypes.AMETHYST);
+
+    public static final BlockWithItemRegistryHandle<ModAmethystBlock> POLISHED_AMETHYST_BRICKS =
+            Services.REGISTRY.registerBlockWithItem("polished_amethyst_bricks", ModAmethystBlock::new);
+    public static final BlockWithItemRegistryHandle<ModAmethystStairBlock> POLISHED_AMETHYST_BRICK_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("polished_amethyst_brick_stairs", ModAmethystStairBlock::new);
+    public static final BlockWithItemRegistryHandle<ModAmethystSlabBlock> POLISHED_AMETHYST_BRICK_SLAB =
+            Services.REGISTRY.registerBlockWithItem("polished_amethyst_brick_slab", ModAmethystSlabBlock::new);
+    public static final BlockWithItemRegistryHandle<ModAmethystWallBlock> POLISHED_AMETHYST_BRICK_WALL =
+            Services.REGISTRY.registerBlockWithItem("polished_amethyst_brick_wall", ModAmethystWallBlock::new);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> AMETHYST_ADORNED_BRICKS =
+            block("amethyst_adorned_bricks",
+                    properties -> new ModBlock(properties.mapColor(MapColor.COLOR_PURPLE)
+                            .instrument(NoteBlockInstrument.BASEDRUM).sound(SoundType.AMETHYST)
+                            .requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+    public static final BlockWithItemRegistryHandle<ModStairBlock> AMETHYST_ADORNED_BRICK_STAIRS =
+            stairs("amethyst_adorned_brick_stairs", ModBlocks.AMETHYST_ADORNED_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> AMETHYST_ADORNED_BRICK_SLAB =
+            slab("amethyst_adorned_brick_slab", ModBlocks.AMETHYST_ADORNED_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> AMETHYST_ADORNED_BRICK_WALL =
+            wall("amethyst_adorned_brick_wall", ModBlocks.AMETHYST_ADORNED_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> AMETHYST_ADORNED_BRICK_FENCE =
+            fence("amethyst_adorned_brick_fence", ModBlocks.AMETHYST_ADORNED_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> AMETHYST_ADORNED_BRICK_FENCE_GATE =
+            fenceGate("amethyst_adorned_brick_fence_gate", ModBlocks.AMETHYST_ADORNED_BRICKS, ModWoodTypes.AMETHYST);
 
     //Raw Iron
 

@@ -22,6 +22,7 @@
     "stonewall:redstone_button",
     "stonewall:polished_redstone_button",
     "stonewall:polished_coal_button",
-    "stonewall:malachite_button"
+    "stonewall:malachite_button",
+    "stonewall:polished_amethyst_button"
   ]
 }

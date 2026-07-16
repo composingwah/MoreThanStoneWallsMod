@@ -365,11 +365,11 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             }
         } else if (translatedmaterial.contains("pride")) {
             if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
-                translatedqualifier = translatedmaterial.replace("pride", "bunte");
+                translatedqualifier = translatedmaterial.replace("pride", "bunte ");
             } else if (isNeutrum(translatedmaterial)){
-                translatedqualifier = translatedmaterial.replace("pride", "buntes");
+                translatedqualifier = translatedmaterial.replace("pride", "buntes ");
             } else {
-                translatedqualifier = translatedmaterial.replace("pride", "bunter");
+                translatedqualifier = translatedmaterial.replace("pride", "bunter ");
             }
         } else {
             translatedqualifier = translatedmaterial;

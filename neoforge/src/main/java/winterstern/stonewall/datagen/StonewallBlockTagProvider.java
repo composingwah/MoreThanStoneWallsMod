@@ -10,6 +10,7 @@ import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.block.*;
+import winterstern.stonewall.init.block.amethyst.ModAmethystBlock;
 import winterstern.stonewall.init.registry.ModBlockTags;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
 
@@ -107,6 +108,11 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                                 tag(BlockTags.SOUL_FIRE_BASE_BLOCKS).add(block);
                             }
 
+                        } else if (block.getDescriptionId().contains("amethyst") && !block.getDescriptionId().contains("adorned")) {
+                            tag(BlockTags.CRYSTAL_SOUND_BLOCKS).add(block);
+                            if (!(block instanceof ModButtonBlock || block instanceof ModPressurePlateBlock)) {
+                                tag(BlockTags.VIBRATION_RESONATORS).add(block);
+                            }
                         }
                     } else if (block.getDescriptionId().contains("snow")) {
                         tag(BlockTags.MINEABLE_WITH_SHOVEL).add(block);

@@ -254,6 +254,11 @@ public class StonewallRecipeProvider extends RecipeProvider {
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_REDSTONE_BLOCK.item().get(), count);
                         } else if (family == ModBlockFamilies.MALACHITE_BRICKS) {
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MALACHITE_BLOCK.item().get(), count);
+                        } else if (family == ModBlockFamilies.POLISHED_AMETHYST) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.AMETHYST_BLOCK, count);
+                        } else if (family == ModBlockFamilies.POLISHED_AMETHYST_BRICKS) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.AMETHYST_BLOCK, count);
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_AMETHYST_BLOCK.item().get(), count);
                         }
                     } else if (variant == Variant.CHISELED) {
                         this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, this.getBaseBlockForCrafting(family, Variant.SLAB));
@@ -531,7 +536,6 @@ public class StonewallRecipeProvider extends RecipeProvider {
         fence(ModBlocks.CRYING_OBSIDIAN_TILE_FENCE.item().get(), ModBlocks.CRYING_OBSIDIAN_TILES.item().get(), Blocks.CRYING_OBSIDIAN, 6);
         fenceGate(ModBlocks.CRYING_OBSIDIAN_TILE_FENCE_GATE.item().get(), ModBlocks.CRYING_OBSIDIAN_TILES.item().get(), Blocks.CRYING_OBSIDIAN, 2);
 
-
         //Bricks Set
         fence(ModBlocks.BRICK_FENCE.item().get(), Blocks.BRICKS, Tags.Items.BRICKS_NORMAL, 6);
         fenceGate(ModBlocks.BRICK_FENCE_GATE.item().get(), Blocks.BRICKS, Tags.Items.BRICKS_NORMAL, 2);
@@ -596,6 +600,16 @@ public class StonewallRecipeProvider extends RecipeProvider {
         adornedBricks(ModBlocks.COAL_ADORNED_BRICKS.item().get(), ItemTags.COALS);
         fence(ModBlocks.COAL_ADORNED_BRICK_FENCE.item().get(), ModBlocks.COAL_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
         fenceGate(ModBlocks.COAL_ADORNED_BRICK_FENCE_GATE.item().get(), ModBlocks.COAL_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
+
+        //Amethyst Set
+        polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_AMETHYST_BLOCK.item().get(), Blocks.AMETHYST_BLOCK);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_AMETHYST_BLOCK.item().get(), Blocks.AMETHYST_BLOCK);
+        fence(ModBlocks.POLISHED_AMETHYST_FENCE.item().get(), ModBlocks.POLISHED_AMETHYST_BLOCK.item().get(), Tags.Items.GEMS_AMETHYST, 6);
+        fenceGate(ModBlocks.POLISHED_AMETHYST_FENCE_GATE.item().get(), ModBlocks.POLISHED_AMETHYST_BLOCK.item().get(), Tags.Items.GEMS_AMETHYST, 2);
+
+        adornedBricks(ModBlocks.AMETHYST_ADORNED_BRICKS.item().get(), Tags.Items.GEMS_AMETHYST);
+        fence(ModBlocks.AMETHYST_ADORNED_BRICK_FENCE.item().get(), ModBlocks.AMETHYST_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
+        fenceGate(ModBlocks.AMETHYST_ADORNED_BRICK_FENCE_GATE.item().get(), ModBlocks.AMETHYST_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
 
         //Glowstone Set
         polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_GLOWSTONE.item().get(), Blocks.GLOWSTONE);

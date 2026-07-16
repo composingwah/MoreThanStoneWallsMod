@@ -7,6 +7,7 @@ import net.minecraft.data.loot.BlockLootSubProvider;
 import net.minecraft.data.loot.LootTableProvider;
 import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.block.Block;
@@ -66,7 +67,13 @@ public class StonewallLootTableProvider extends LootTableProvider {
         protected void generate() {
             getKnownBlocks().forEach(
                     block -> {
-                        if (block instanceof SlabBlock || block instanceof ModSlabBlock) {
+                        if (block.getDescriptionId().startsWith("glowstone")) {
+                            if (block instanceof SlabBlock) {
+                                this.add(block, createMultipleOreDrops(block, Items.GLOWSTONE_DUST, 1, 2));
+                            } else {
+                                this.add(block, createMultipleOreDrops(block, Items.GLOWSTONE_DUST, 1, 4));
+                            }
+                        } else if (block instanceof SlabBlock || block instanceof ModSlabBlock) {
                             this.add(block, createSlabItemTable(block));
                         } else if (block instanceof DoorBlock || block instanceof ModDoorBlock) {
                             this.add(block, createDoorTable(block));

@@ -22,6 +22,7 @@
     "stonewall:redstone_pressure_plate",
     "stonewall:polished_redstone_pressure_plate",
     "stonewall:polished_coal_pressure_plate",
-    "stonewall:malachite_pressure_plate"
+    "stonewall:malachite_pressure_plate",
+    "stonewall:polished_amethyst_pressure_plate"
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/polished_amethyst_brick_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/polished_amethyst_bricks"
+    },
+    "type=top": {
+      "model": "stonewall:block/polished_amethyst_brick_slab_top"
+    }
+  }
+}
