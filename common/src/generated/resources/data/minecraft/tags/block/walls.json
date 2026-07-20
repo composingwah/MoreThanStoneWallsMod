@@ -76,6 +76,8 @@
     "stonewall:glowstone_tile_wall",
     "stonewall:pride_brick_wall",
     "stonewall:resin_wall",
+    "stonewall:hardened_resin_wall",
+    "stonewall:hardened_resin_brick_wall",
     "stonewall:purpur_wall",
     "stonewall:smooth_quartz_wall",
     "stonewall:quartz_wall",

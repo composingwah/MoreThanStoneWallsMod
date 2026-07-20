@@ -539,6 +539,21 @@ public class ModBlockFamilies {
             .stairs(ModBlocks.RESIN_STAIRS.block().get())
             .wall(ModBlocks.RESIN_WALL.block().get())
             .getFamily();
+    public static final BlockFamily HARDENED_RESIN = familyBuilder(ModBlocks.HARDENED_RESIN_BLOCK.block().get())
+            .bricks(ModBlocks.HARDENED_RESIN_BRICKS.block().get())
+            .stairs(ModBlocks.HARDENED_RESIN_STAIRS.block().get())
+            .slab(ModBlocks.HARDENED_RESIN_SLAB.block().get())
+            .wall(ModBlocks.HARDENED_RESIN_WALL.block().get())
+            .fence(ModBlocks.HARDENED_RESIN_FENCE.block().get())
+            .fenceGate(ModBlocks.HARDENED_RESIN_FENCE_GATE.block().get())
+            .button(ModBlocks.HARDENED_RESIN_BUTTON.block().get())
+            .pressurePlate(ModBlocks.HARDENED_RESIN_PRESSURE_PLATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily HARDENED_RESIN_BRICKS = familyBuilder(ModBlocks.HARDENED_RESIN_BRICKS.block().get())
+            .stairs(ModBlocks.HARDENED_RESIN_BRICK_STAIRS.block().get())
+            .slab(ModBlocks.HARDENED_RESIN_BRICK_SLAB.block().get())
+            .wall(ModBlocks.HARDENED_RESIN_BRICK_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
     public static final BlockFamily RESIN_BRICKS = familyBuilder(Blocks.RESIN_BRICKS)
             .fence(ModBlocks.RESIN_BRICK_FENCE.block().get())
             .fenceGate(ModBlocks.RESIN_BRICK_FENCE_GATE.block().get())

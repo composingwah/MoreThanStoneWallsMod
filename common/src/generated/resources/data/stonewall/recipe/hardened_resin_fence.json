@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "fences",
+  "key": {
+    "m": "stonewall:hardened_resin_block",
+    "s": "minecraft:resin_clump"
+  },
+  "pattern": [
+    "msm",
+    "msm"
+  ],
+  "result": {
+    "count": 6,
+    "id": "stonewall:hardened_resin_fence"
+  }
+}

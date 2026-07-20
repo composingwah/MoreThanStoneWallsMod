@@ -227,6 +227,8 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         this.createTrivialCube(ModBlocks.POLISHED_AMETHYST_BLOCK.block().get());
         this.createTrivialCube(ModBlocks.AMETHYST_ADORNED_BRICKS.block().get());
 
+        this.createTrivialCube(ModBlocks.HARDENED_RESIN_BLOCK.block().get());
+
         this.createHorizontalGlassPane(ModBlocks.HORIZONTAL_GLASS_PANE.block().get(), Blocks.GLASS);
         this.createHorizontalGlassPane(ModBlocks.WHITE_HORIZONTAL_GLASS_PANE.block().get(), Blocks.WHITE_STAINED_GLASS);
         this.createHorizontalGlassPane(ModBlocks.LIGHT_GRAY_HORIZONTAL_GLASS_PANE.block().get(), Blocks.LIGHT_GRAY_STAINED_GLASS);

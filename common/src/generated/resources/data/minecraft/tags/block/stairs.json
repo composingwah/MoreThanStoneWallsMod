@@ -68,6 +68,8 @@
     "stonewall:glowstone_tile_stairs",
     "stonewall:pride_brick_stairs",
     "stonewall:resin_stairs",
+    "stonewall:hardened_resin_stairs",
+    "stonewall:hardened_resin_brick_stairs",
     "stonewall:quartz_brick_stairs",
     "stonewall:quartz_adorned_brick_stairs",
     "stonewall:lapis_stairs",

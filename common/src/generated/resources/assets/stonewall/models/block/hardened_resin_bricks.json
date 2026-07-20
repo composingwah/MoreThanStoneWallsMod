@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "stonewall:block/hardened_resin_bricks"
+  }
+}

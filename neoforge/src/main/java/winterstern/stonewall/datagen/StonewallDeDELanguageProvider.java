@@ -371,6 +371,14 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             } else {
                 translatedqualifier = translatedmaterial.replace("pride", "bunter ");
             }
+        } else if (translatedmaterial.contains("hardened")) {
+            if (isFeminine(translatedmaterial) || isPlural(translatedmaterial)) {
+                translatedqualifier = translatedmaterial.replace("hardened", "gehärtete");
+            } else if (isNeutrum(translatedmaterial)){
+                translatedqualifier = translatedmaterial.replace("hardened", "gehärtetes");
+            } else {
+                translatedqualifier = translatedmaterial.replace("hardened", "gehärteter");
+            }
         } else {
             translatedqualifier = translatedmaterial;
         }

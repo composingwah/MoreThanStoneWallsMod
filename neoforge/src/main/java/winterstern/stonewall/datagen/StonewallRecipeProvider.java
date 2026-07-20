@@ -259,6 +259,8 @@ public class StonewallRecipeProvider extends RecipeProvider {
                         } else if (family == ModBlockFamilies.POLISHED_AMETHYST_BRICKS) {
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.AMETHYST_BLOCK, count);
                             this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_AMETHYST_BLOCK.item().get(), count);
+                        } else if (family == ModBlockFamilies.HARDENED_RESIN_BRICKS) {
+                            this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.HARDENED_RESIN_BLOCK.item().get(), count);
                         }
                     } else if (variant == Variant.CHISELED) {
                         this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, this.getBaseBlockForCrafting(family, Variant.SLAB));
@@ -550,7 +552,13 @@ public class StonewallRecipeProvider extends RecipeProvider {
         fence(ModBlocks.PRIDE_BRICK_FENCE.item().get(), ModBlocks.PRIDE_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
         fenceGate(ModBlocks.PRIDE_BRICK_FENCE_GATE.item().get(), ModBlocks.PRIDE_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
 
-        //Resin Bricks Set
+        //Resin Set
+
+        smelting(ModBlocks.HARDENED_RESIN_BLOCK.item().get(), Blocks.RESIN_BLOCK, RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200);
+
+        fence(ModBlocks.HARDENED_RESIN_FENCE.item().get(), ModBlocks.HARDENED_RESIN_BLOCK.item().get(), Items.RESIN_CLUMP, 6);
+        fence(ModBlocks.HARDENED_RESIN_FENCE_GATE.item().get(), ModBlocks.HARDENED_RESIN_BLOCK.item().get(), Items.RESIN_CLUMP, 2);
+
         fence(ModBlocks.RESIN_BRICK_FENCE.item().get(), Blocks.RESIN_BRICKS, Tags.Items.BRICKS_RESIN, 6);
         fenceGate(ModBlocks.RESIN_BRICK_FENCE_GATE.item().get(), Blocks.RESIN_BRICKS, Tags.Items.BRICKS_RESIN, 2);
 

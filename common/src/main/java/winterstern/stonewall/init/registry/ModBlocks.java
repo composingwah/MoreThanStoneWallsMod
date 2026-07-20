@@ -1127,7 +1127,31 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> RESIN_WALL =
             wall("resin_wall", Blocks.RESIN_BLOCK);
 
-    //TODO: Add fired Resin Blocks and fired Resin Bricks
+    public static final BlockWithItemRegistryHandle<ModBlock> HARDENED_RESIN_BLOCK =
+            block("hardened_resin_block", Blocks.RESIN_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> HARDENED_RESIN_STAIRS =
+            stairs("hardened_resin_stairs", ModBlocks.HARDENED_RESIN_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> HARDENED_RESIN_SLAB =
+            slab("hardened_resin_slab", ModBlocks.HARDENED_RESIN_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> HARDENED_RESIN_WALL =
+            wall("hardened_resin_wall", ModBlocks.HARDENED_RESIN_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> HARDENED_RESIN_FENCE =
+            fence("hardened_resin_fence", ModBlocks.HARDENED_RESIN_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> HARDENED_RESIN_FENCE_GATE =
+            fenceGate("hardened_resin_fence_gate", ModBlocks.HARDENED_RESIN_BLOCK, ModWoodTypes.RESIN);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> HARDENED_RESIN_BUTTON =
+            button("hardened_resin_button", ModBlocks.HARDENED_RESIN_BLOCK, ModBlockSetTypes.RESIN);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> HARDENED_RESIN_PRESSURE_PLATE =
+            pressurePlate("hardened_resin_pressure_plate", ModBlocks.HARDENED_RESIN_BLOCK, ModBlockSetTypes.RESIN);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> HARDENED_RESIN_BRICKS =
+            block("hardened_resin_bricks", ModBlocks.HARDENED_RESIN_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> HARDENED_RESIN_BRICK_STAIRS =
+            stairs("hardened_resin_brick_stairs", ModBlocks.HARDENED_RESIN_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> HARDENED_RESIN_BRICK_SLAB =
+            slab("hardened_resin_brick_slab", ModBlocks.HARDENED_RESIN_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> HARDENED_RESIN_BRICK_WALL =
+            wall("hardened_resin_brick_wall", ModBlocks.HARDENED_RESIN_BRICKS);
 
     public static final BlockWithItemRegistryHandle<ModFenceBlock> RESIN_BRICK_FENCE =
             fence("resin_brick_fence", Blocks.RESIN_BRICKS);

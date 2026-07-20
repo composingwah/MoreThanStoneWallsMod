@@ -65,6 +65,8 @@
     "stonewall:glowstone_tile_slab",
     "stonewall:pride_brick_slab",
     "stonewall:resin_slab",
+    "stonewall:hardened_resin_slab",
+    "stonewall:hardened_resin_brick_slab",
     "stonewall:quartz_brick_slab",
     "stonewall:quartz_adorned_brick_slab",
     "stonewall:lapis_slab",

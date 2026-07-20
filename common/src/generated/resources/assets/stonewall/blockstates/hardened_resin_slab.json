@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/hardened_resin_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/hardened_resin_block"
+    },
+    "type=top": {
+      "model": "stonewall:block/hardened_resin_slab_top"
+    }
+  }
+}
