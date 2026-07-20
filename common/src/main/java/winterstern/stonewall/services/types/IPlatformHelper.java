@@ -17,6 +17,8 @@ public interface IPlatformHelper {
      */
     boolean isModLoaded(String modId);
 
+    boolean isInitialized();
+
     /**
      * Check if the game is currently in a development environment.
      *

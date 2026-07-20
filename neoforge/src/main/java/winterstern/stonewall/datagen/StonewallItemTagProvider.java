@@ -137,13 +137,57 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                         tag(ItemTags.BUTTONS).add(item);
                     } else if (item.getDescriptionId().contains("ore")) {
                         tag(Tags.Items.ORES).add(item);
-                        if (item.getDescriptionId().contains("malachite")) {
+                        if (item.getDescriptionId().contains("coal")) {
+                            tag(ItemTags.COAL_ORES).add(item);
+                            tag(Tags.Items.ORES_COAL).add(item);
+                            tag(Tags.Items.ORE_RATES_SINGULAR).add(item);
+                        } else if (item.getDescriptionId().contains("iron")) {
+                            tag(ItemTags.IRON_ORES).add(item);
+                            tag(Tags.Items.ORES_IRON).add(item);
+                            tag(Tags.Items.ORE_RATES_SINGULAR).add(item);
+                        } else if (item.getDescriptionId().contains("copper")) {
+                            tag(ItemTags.COPPER_ORES).add(item);
+                            tag(Tags.Items.ORES_COPPER).add(item);
+                            tag(Tags.Items.ORE_RATES_DENSE).add(item);
+                        } else if (item.getDescriptionId().contains("gold")) {
+                            tag(ItemTags.GOLD_ORES).add(item);
+                            tag(Tags.Items.ORES_GOLD).add(item);
+                            tag(Tags.Items.ORE_RATES_SINGULAR).add(item);
+                        } else if (item.getDescriptionId().contains("redstone")) {
+                            tag(ItemTags.REDSTONE_ORES).add(item);
+                            tag(Tags.Items.ORES_REDSTONE).add(item);
+                            tag(Tags.Items.ORE_RATES_DENSE).add(item);
+                        } else if (item.getDescriptionId().contains("emerald")) {
+                            tag(ItemTags.EMERALD_ORES).add(item);
+                            tag(Tags.Items.ORES_EMERALD).add(item);
+                            tag(Tags.Items.ORE_RATES_SINGULAR).add(item);
+                        } else if (item.getDescriptionId().contains("lapis")) {
+                            tag(ItemTags.LAPIS_ORES).add(item);
+                            tag(Tags.Items.ORES_LAPIS).add(item);
+                            tag(Tags.Items.ORE_RATES_DENSE).add(item);
+                        } else if (item.getDescriptionId().contains("diamond")) {
+                            tag(ItemTags.DIAMOND_ORES).add(item);
+                            tag(Tags.Items.ORES_DIAMOND).add(item);
+                            tag(Tags.Items.ORE_RATES_SINGULAR).add(item);
+                        } else if (item.getDescriptionId().contains("malachite")) {
                             tag(ModItemTags.MALACHITE_ORES).add(item);
                             tag(ModItemTags.C_MALACHITE_ORES).add(item);
                             tag(Tags.Items.ORE_RATES_DENSE).add(item);
                         }
                         if (item.getDescriptionId().contains("deepslate")) {
                             tag(Tags.Items.ORES_IN_GROUND_DEEPSLATE).add(item);
+                        } else if (item.getDescriptionId().contains("tuff")) {
+                            tag(ModItemTags.ORES_IN_GROUND_TUFF).add(item);
+                        } else if (item.getDescriptionId().contains("granite")) {
+                            tag(ModItemTags.ORES_IN_GROUND_GRANITE).add(item);
+                        } else if (item.getDescriptionId().contains("diorite")) {
+                            tag(ModItemTags.ORES_IN_GROUND_DIORITE).add(item);
+                        } else if (item.getDescriptionId().contains("andesite")) {
+                            tag(ModItemTags.ORES_IN_GROUND_ANDESITE).add(item);
+                        } else if (item.getDescriptionId().contains("dripstone")) {
+                            tag(ModItemTags.ORES_IN_GROUND_DRIPSTONE).add(item);
+                        } else if (item.getDescriptionId().contains("calcite")) {
+                            tag(ModItemTags.ORES_IN_GROUND_CALCITE).add(item);
                         } else {
                             tag(Tags.Items.ORES_IN_GROUND_STONE).add(item);
                         }

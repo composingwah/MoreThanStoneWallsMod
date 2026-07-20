@@ -1,0 +1,10 @@
+{
+  "values": [
+    "stonewall:tuff_coal_ore",
+    "stonewall:granite_coal_ore",
+    "stonewall:diorite_coal_ore",
+    "stonewall:andesite_coal_ore",
+    "stonewall:dripstone_coal_ore",
+    "stonewall:calcite_coal_ore"
+  ]
+}

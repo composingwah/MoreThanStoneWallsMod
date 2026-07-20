@@ -624,12 +624,46 @@ public class StonewallRecipeProvider extends RecipeProvider {
         fence(ModBlocks.GLOWSTONE_TILE_FENCE.item().get(), ModBlocks.GLOWSTONE_TILES.item().get(), Tags.Items.DUSTS_GLOWSTONE, 6);
         fenceGate(ModBlocks.GLOWSTONE_TILE_FENCE_GATE.item().get(), ModBlocks.GLOWSTONE_TILES.item().get(), Tags.Items.DUSTS_GLOWSTONE, 2);
 
+        //Ore Smelting
+        List<ItemLike> coalOres = List.of(ModBlocks.TUFF_COAL_ORE.item().get(), ModBlocks.GRANITE_COAL_ORE.item().get(), ModBlocks.DIORITE_COAL_ORE.item().get(),
+                ModBlocks.ANDESITE_COAL_ORE.item().get(), ModBlocks.DRIPSTONE_COAL_ORE.item().get(), ModBlocks.CALCITE_COAL_ORE.item().get());
+        oreSmelting(coalOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, Items.COAL, 0.1F, 200, "coal_ores_smelting");
+        oreBlasting(coalOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, Items.COAL, 0.1F, 100, "coal_ores_blasting");
+        List<ItemLike> ironOres = List.of(ModBlocks.TUFF_IRON_ORE.item().get(), ModBlocks.GRANITE_IRON_ORE.item().get(), ModBlocks.DIORITE_IRON_ORE.item().get(),
+                ModBlocks.ANDESITE_IRON_ORE.item().get(), ModBlocks.DRIPSTONE_IRON_ORE.item().get(), ModBlocks.CALCITE_IRON_ORE.item().get());
+        oreSmelting(ironOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, Items.IRON_INGOT, 0.7F, 200, "iron_ores_smelting");
+        oreBlasting(ironOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, Items.IRON_INGOT, 0.7F, 100, "iron_ores_blasting");
+        List<ItemLike> copperOres = List.of(ModBlocks.TUFF_COPPER_ORE.item().get(), ModBlocks.GRANITE_COPPER_ORE.item().get(), ModBlocks.DIORITE_COPPER_ORE.item().get(),
+                ModBlocks.ANDESITE_COPPER_ORE.item().get(), ModBlocks.DRIPSTONE_COPPER_ORE.item().get(), ModBlocks.CALCITE_COPPER_ORE.item().get());
+        oreSmelting(copperOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, Items.COPPER_INGOT, 0.7F, 200, "copper_ores_smelting");
+        oreBlasting(copperOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, Items.COPPER_INGOT, 0.7F, 100, "copper_ores_blasting");
+        List<ItemLike> goldOres = List.of(ModBlocks.TUFF_GOLD_ORE.item().get(), ModBlocks.GRANITE_GOLD_ORE.item().get(), ModBlocks.DIORITE_GOLD_ORE.item().get(),
+                ModBlocks.ANDESITE_GOLD_ORE.item().get(), ModBlocks.DRIPSTONE_GOLD_ORE.item().get(), ModBlocks.CALCITE_GOLD_ORE.item().get());
+        oreSmelting(goldOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, Items.GOLD_INGOT, 1F, 200, "gold_ores_smelting");
+        oreBlasting(goldOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, Items.GOLD_INGOT, 1F, 100, "gold_ores_blasting");
+        List<ItemLike> redstoneOres = List.of(ModBlocks.TUFF_REDSTONE_ORE.item().get(), ModBlocks.GRANITE_REDSTONE_ORE.item().get(), ModBlocks.DIORITE_REDSTONE_ORE.item().get(),
+                ModBlocks.ANDESITE_REDSTONE_ORE.item().get(), ModBlocks.DRIPSTONE_REDSTONE_ORE.item().get(), ModBlocks.CALCITE_REDSTONE_ORE.item().get());
+        oreSmelting(redstoneOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, Items.REDSTONE, 0.7F, 200, "redstone_ores_smelting");
+        oreBlasting(redstoneOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, Items.REDSTONE, 0.7F, 100, "redstone_ores_blasting");
+        List<ItemLike> emeraldOres = List.of(ModBlocks.TUFF_EMERALD_ORE.item().get(), ModBlocks.GRANITE_EMERALD_ORE.item().get(), ModBlocks.DIORITE_EMERALD_ORE.item().get(),
+                ModBlocks.ANDESITE_EMERALD_ORE.item().get(), ModBlocks.DRIPSTONE_EMERALD_ORE.item().get(), ModBlocks.CALCITE_EMERALD_ORE.item().get());
+        oreSmelting(emeraldOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, Items.EMERALD, 1F, 200, "emerald_ores_smelting");
+        oreBlasting(emeraldOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, Items.EMERALD, 1F, 100, "emerald_ores_blasting");
+        List<ItemLike> lapisOres = List.of(ModBlocks.TUFF_LAPIS_ORE.item().get(), ModBlocks.GRANITE_LAPIS_ORE.item().get(), ModBlocks.DIORITE_LAPIS_ORE.item().get(),
+                ModBlocks.ANDESITE_LAPIS_ORE.item().get(), ModBlocks.DRIPSTONE_LAPIS_ORE.item().get(), ModBlocks.CALCITE_LAPIS_ORE.item().get());
+        oreSmelting(lapisOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, Items.LAPIS_LAZULI, 0F, 200, "lapis_ores_smelting");
+        oreBlasting(lapisOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, Items.LAPIS_LAZULI, 0F, 100, "lapis_ores_blasting");
+        List<ItemLike> diamondOres = List.of(ModBlocks.TUFF_DIAMOND_ORE.item().get(), ModBlocks.GRANITE_DIAMOND_ORE.item().get(), ModBlocks.DIORITE_DIAMOND_ORE.item().get(),
+                ModBlocks.ANDESITE_DIAMOND_ORE.item().get(), ModBlocks.DRIPSTONE_DIAMOND_ORE.item().get(), ModBlocks.CALCITE_DIAMOND_ORE.item().get());
+        oreSmelting(diamondOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, Items.DIAMOND, 1F, 200, "diamond_ores_smelting");
+        oreBlasting(diamondOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, Items.DIAMOND, 1F, 100, "diamond_ores_blasting");
+        List<ItemLike> malachiteOres = List.of(ModBlocks.MALACHITE_ORE.item().get(), ModBlocks.DEEPSLATE_MALACHITE_ORE.item().get(),
+                ModBlocks.TUFF_MALACHITE_ORE.item().get(), ModBlocks.GRANITE_MALACHITE_ORE.item().get(), ModBlocks.DIORITE_MALACHITE_ORE.item().get(),
+                ModBlocks.ANDESITE_MALACHITE_ORE.item().get(), ModBlocks.DRIPSTONE_MALACHITE_ORE.item().get(), ModBlocks.CALCITE_MALACHITE_ORE.item().get());
+        oreSmelting(malachiteOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.MALACHITE.get(), 0.1F, 200, "malachite_ores_smelting");
+        oreBlasting(malachiteOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.MALACHITE.get(), 0.1F, 100, "malachite_ores_blasting");
+
         //Malachite Set
-        List<ItemLike> malachiteOres = List.of(ModBlocks.MALACHITE_ORE.item().get(), ModBlocks.DEEPSLATE_MALACHITE_ORE.item().get());
-        oreSmelting(malachiteOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.MALACHITE.get(),
-                1.0F, 200, "malachite");
-        oreBlasting(malachiteOres, RecipeCategory.MISC, CookingBookCategory.BLOCKS, ModItems.MALACHITE.get(),
-                1.0F, 100, "malachite");
         oreSmelting(List.of(ModItems.MALACHITE.get()), RecipeCategory.MISC, CookingBookCategory.MISC, Items.COPPER_NUGGET,
                 0.2F, 100, "malachite");
         oreBlasting(List.of(ModItems.MALACHITE.get()), RecipeCategory.MISC, CookingBookCategory.MISC, Items.COPPER_NUGGET,

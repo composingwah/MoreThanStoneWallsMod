@@ -1,0 +1,118 @@
+package winterstern.stonewall.worldgen;
+
+import com.google.common.collect.ImmutableList;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.levelgen.feature.configurations.OreConfiguration;
+import net.minecraft.world.level.levelgen.structure.templatesystem.RuleTest;
+import net.minecraft.world.level.levelgen.structure.templatesystem.TagMatchTest;
+import org.jspecify.annotations.Nullable;
+import winterstern.stonewall.init.registry.ModBlockTags;
+import winterstern.stonewall.init.registry.ModBlocks;
+import winterstern.stonewall.services.types.IPlatformHelper;
+
+import java.util.List;
+
+public class OreGenUtils {
+    public static final RuleTest TUFF_ORE_GENERATE = new TagMatchTest(ModBlockTags.TUFF_ORE_REPLACEABLE);
+    public static final RuleTest GRANITE_ORE_GENERATE = new TagMatchTest(ModBlockTags.GRANITE_ORE_REPLACEABLE);
+    public static final RuleTest DIORITE_ORE_GENERATE = new TagMatchTest(ModBlockTags.DIORITE_ORE_REPLACEABLE);
+    public static final RuleTest ANDESITE_ORE_GENERATE = new TagMatchTest(ModBlockTags.ANDESITE_ORE_REPLACEABLE);
+    public static final RuleTest DRIPSTONE_ORE_GENERATE = new TagMatchTest(ModBlockTags.DRIPSTONE_ORE_REPLACEABLE);
+    public static final RuleTest CALCITE_ORE_GENERATE = new TagMatchTest(ModBlockTags.CALCITE_ORE_REPLACEABLE);
+
+    @Nullable
+    public static ImmutableList<OreConfiguration.TargetBlockState> getNewTargets(List<OreConfiguration.TargetBlockState> targets) {
+        List<OreConfiguration.TargetBlockState> newTargets = null;
+        for (var target : targets) {
+            newTargets = getNewTargetsByBlock(target.state.getBlock());
+            if (newTargets != null) {
+                break;
+            }
+        }
+        if (newTargets == null) {
+            return null;
+        }
+
+        var list = ImmutableList.<OreConfiguration.TargetBlockState>builder()
+                .addAll(newTargets)
+                .addAll(targets);
+        return list.build();
+    }
+
+    private static List<OreConfiguration.TargetBlockState> getNewTargetsByBlock(Block block) {
+        if (block == Blocks.COAL_ORE) {
+            return List.of(
+                    OreConfiguration.target(TUFF_ORE_GENERATE, ModBlocks.TUFF_COAL_ORE.defaultBlockState()),
+                    OreConfiguration.target(GRANITE_ORE_GENERATE, ModBlocks.GRANITE_COAL_ORE.defaultBlockState()),
+                    OreConfiguration.target(DIORITE_ORE_GENERATE, ModBlocks.DIORITE_COAL_ORE.defaultBlockState()),
+                    OreConfiguration.target(ANDESITE_ORE_GENERATE, ModBlocks.ANDESITE_COAL_ORE.defaultBlockState()),
+                    OreConfiguration.target(DRIPSTONE_ORE_GENERATE, ModBlocks.DRIPSTONE_COAL_ORE.defaultBlockState()),
+                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_COAL_ORE.defaultBlockState()));
+        }
+        if (block == Blocks.IRON_ORE) {
+            return List.of(
+                    OreConfiguration.target(TUFF_ORE_GENERATE, ModBlocks.TUFF_IRON_ORE.defaultBlockState()),
+                    OreConfiguration.target(GRANITE_ORE_GENERATE, ModBlocks.GRANITE_IRON_ORE.defaultBlockState()),
+                    OreConfiguration.target(DIORITE_ORE_GENERATE, ModBlocks.DIORITE_IRON_ORE.defaultBlockState()),
+                    OreConfiguration.target(ANDESITE_ORE_GENERATE, ModBlocks.ANDESITE_IRON_ORE.defaultBlockState()),
+                    OreConfiguration.target(DRIPSTONE_ORE_GENERATE, ModBlocks.DRIPSTONE_IRON_ORE.defaultBlockState()),
+                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_IRON_ORE.defaultBlockState()));
+        }
+        if (block == Blocks.GOLD_ORE) {
+            return List.of(
+                    OreConfiguration.target(TUFF_ORE_GENERATE, ModBlocks.TUFF_GOLD_ORE.defaultBlockState()),
+                    OreConfiguration.target(GRANITE_ORE_GENERATE, ModBlocks.GRANITE_GOLD_ORE.defaultBlockState()),
+                    OreConfiguration.target(DIORITE_ORE_GENERATE, ModBlocks.DIORITE_GOLD_ORE.defaultBlockState()),
+                    OreConfiguration.target(ANDESITE_ORE_GENERATE, ModBlocks.ANDESITE_GOLD_ORE.defaultBlockState()),
+                    OreConfiguration.target(DRIPSTONE_ORE_GENERATE, ModBlocks.DRIPSTONE_GOLD_ORE.defaultBlockState()),
+                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_GOLD_ORE.defaultBlockState()));
+        }
+        if (block == Blocks.COPPER_ORE) {
+            return List.of(
+                    OreConfiguration.target(TUFF_ORE_GENERATE, ModBlocks.TUFF_COPPER_ORE.defaultBlockState()),
+                    OreConfiguration.target(GRANITE_ORE_GENERATE, ModBlocks.GRANITE_COPPER_ORE.defaultBlockState()),
+                    OreConfiguration.target(DIORITE_ORE_GENERATE, ModBlocks.DIORITE_COPPER_ORE.defaultBlockState()),
+                    OreConfiguration.target(ANDESITE_ORE_GENERATE, ModBlocks.ANDESITE_COPPER_ORE.defaultBlockState()),
+                    OreConfiguration.target(DRIPSTONE_ORE_GENERATE, ModBlocks.DRIPSTONE_COPPER_ORE.defaultBlockState()),
+                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_COPPER_ORE.defaultBlockState()));
+        }
+        if (block == Blocks.REDSTONE_ORE) {
+            return List.of(
+                    OreConfiguration.target(TUFF_ORE_GENERATE, ModBlocks.TUFF_REDSTONE_ORE.defaultBlockState()),
+                    OreConfiguration.target(GRANITE_ORE_GENERATE, ModBlocks.GRANITE_REDSTONE_ORE.defaultBlockState()),
+                    OreConfiguration.target(DIORITE_ORE_GENERATE, ModBlocks.DIORITE_REDSTONE_ORE.defaultBlockState()),
+                    OreConfiguration.target(ANDESITE_ORE_GENERATE, ModBlocks.ANDESITE_REDSTONE_ORE.defaultBlockState()),
+                    OreConfiguration.target(DRIPSTONE_ORE_GENERATE, ModBlocks.DRIPSTONE_REDSTONE_ORE.defaultBlockState()),
+                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_REDSTONE_ORE.defaultBlockState()));
+        }
+        if (block == Blocks.LAPIS_ORE) {
+            return List.of(
+                    OreConfiguration.target(TUFF_ORE_GENERATE, ModBlocks.TUFF_LAPIS_ORE.defaultBlockState()),
+                    OreConfiguration.target(GRANITE_ORE_GENERATE, ModBlocks.GRANITE_LAPIS_ORE.defaultBlockState()),
+                    OreConfiguration.target(DIORITE_ORE_GENERATE, ModBlocks.DIORITE_LAPIS_ORE.defaultBlockState()),
+                    OreConfiguration.target(ANDESITE_ORE_GENERATE, ModBlocks.ANDESITE_LAPIS_ORE.defaultBlockState()),
+                    OreConfiguration.target(DRIPSTONE_ORE_GENERATE, ModBlocks.DRIPSTONE_LAPIS_ORE.defaultBlockState()),
+                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_LAPIS_ORE.defaultBlockState()));
+        }
+        if (block == Blocks.DIAMOND_ORE) {
+            return List.of(
+                    OreConfiguration.target(TUFF_ORE_GENERATE, ModBlocks.TUFF_DIAMOND_ORE.defaultBlockState()),
+                    OreConfiguration.target(GRANITE_ORE_GENERATE, ModBlocks.GRANITE_DIAMOND_ORE.defaultBlockState()),
+                    OreConfiguration.target(DIORITE_ORE_GENERATE, ModBlocks.DIORITE_DIAMOND_ORE.defaultBlockState()),
+                    OreConfiguration.target(ANDESITE_ORE_GENERATE, ModBlocks.ANDESITE_DIAMOND_ORE.defaultBlockState()),
+                    OreConfiguration.target(DRIPSTONE_ORE_GENERATE, ModBlocks.DRIPSTONE_DIAMOND_ORE.defaultBlockState()),
+                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_DIAMOND_ORE.defaultBlockState()));
+        }
+        if (block == Blocks.EMERALD_ORE) {
+            return List.of(
+                    OreConfiguration.target(TUFF_ORE_GENERATE, ModBlocks.TUFF_EMERALD_ORE.defaultBlockState()),
+                    OreConfiguration.target(GRANITE_ORE_GENERATE, ModBlocks.GRANITE_EMERALD_ORE.defaultBlockState()),
+                    OreConfiguration.target(DIORITE_ORE_GENERATE, ModBlocks.DIORITE_EMERALD_ORE.defaultBlockState()),
+                    OreConfiguration.target(ANDESITE_ORE_GENERATE, ModBlocks.ANDESITE_EMERALD_ORE.defaultBlockState()),
+                    OreConfiguration.target(DRIPSTONE_ORE_GENERATE, ModBlocks.DRIPSTONE_EMERALD_ORE.defaultBlockState()),
+                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_EMERALD_ORE.defaultBlockState()));
+        }
+        return null;
+    }
+}

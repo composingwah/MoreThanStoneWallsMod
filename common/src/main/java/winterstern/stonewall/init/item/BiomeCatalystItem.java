@@ -18,7 +18,7 @@ public class BiomeCatalystItem extends Item {
     public void appendHoverText(ItemStack itemStack, TooltipContext context, TooltipDisplay display,
                                 Consumer<Component> builder, TooltipFlag tooltipFlag) {
         String messageTranslationKey = "stonewall.biomeStaffCatalyst.useless";
-        if (!ModConfigs.stonewallConfig.biomeStaffRequiresCatalyst.get()) {
+        if (!ModConfigs.STONEWALL_CONFIG.biomeStaffRequiresCatalyst.get()) {
             builder.accept(Component.translatableWithFallback(messageTranslationKey, "Useless with current mod config").withColor(11184810));
         }
     }

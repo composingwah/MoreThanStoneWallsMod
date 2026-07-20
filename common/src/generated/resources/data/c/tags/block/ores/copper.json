@@ -1,0 +1,10 @@
+{
+  "values": [
+    "stonewall:tuff_copper_ore",
+    "stonewall:granite_copper_ore",
+    "stonewall:diorite_copper_ore",
+    "stonewall:andesite_copper_ore",
+    "stonewall:dripstone_copper_ore",
+    "stonewall:calcite_copper_ore"
+  ]
+}

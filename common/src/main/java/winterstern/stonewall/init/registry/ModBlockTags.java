@@ -24,8 +24,19 @@ public class ModBlockTags {
     public static final TagKey<Block> C_MALACHITE_ORES = createCommon("ores/malachite");
     public static final TagKey<Block> MALACHITE_BLOCKS = create("malachite_blocks");
 
+    public static final TagKey<Block> ORES_IN_GROUND_TUFF = createCommon("ores_in_ground/tuff");
+    public static final TagKey<Block> ORES_IN_GROUND_GRANITE = createCommon("ores_in_ground/granite");
+    public static final TagKey<Block> ORES_IN_GROUND_DIORITE = createCommon("ores_in_ground/diorite");
+    public static final TagKey<Block> ORES_IN_GROUND_ANDESITE = createCommon("ores_in_ground/andesite");
     public static final TagKey<Block> ORES_IN_GROUND_DRIPSTONE = createCommon("ores_in_ground/dripstone");
+    public static final TagKey<Block> ORES_IN_GROUND_CALCITE = createCommon("ores_in_ground/calcite");
+
+    public static final TagKey<Block> TUFF_ORE_REPLACEABLE = createCommon("tuff_ore_replaceable");
+    public static final TagKey<Block> GRANITE_ORE_REPLACEABLE = createCommon("granite_ore_replaceable");
+    public static final TagKey<Block> DIORITE_ORE_REPLACEABLE = createCommon("diorite_ore_replaceable");
+    public static final TagKey<Block> ANDESITE_ORE_REPLACEABLE = createCommon("andesite_ore_replaceable");
     public static final TagKey<Block> DRIPSTONE_ORE_REPLACEABLE = createCommon("dripstone_ore_replaceable");
+    public static final TagKey<Block> CALCITE_ORE_REPLACEABLE = createCommon("calcite_ore_replaceable");
 
     public static final TagKey<Block> LAMPS = create("lamps");
 

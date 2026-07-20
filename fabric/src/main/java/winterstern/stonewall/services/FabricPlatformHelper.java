@@ -12,8 +12,16 @@ public class FabricPlatformHelper implements IPlatformHelper {
 
     @Override
     public boolean isModLoaded(String modId) {
+        if (FabricLoader.getInstance() != null) {
+            return FabricLoader.getInstance().isModLoaded(modId);
+        } else {
+            return false;
+        }
+    }
 
-        return FabricLoader.getInstance().isModLoaded(modId);
+    @Override
+    public boolean isInitialized() {
+        return (FabricLoader.getInstance() != null);
     }
 
     @Override

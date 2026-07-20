@@ -217,9 +217,70 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         this.createTrivialCube(ModBlocks.POLISHED_REDSTONE_BLOCK.block().get());
         this.createTrivialCube(ModBlocks.REDSTONE_ADORNED_BRICKS.block().get());
 
+        this.createTrivialCube(ModBlocks.TUFF_COAL_ORE.block().get());
+        this.createTrivialCube(ModBlocks.GRANITE_COAL_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DIORITE_COAL_ORE.block().get());
+        this.createTrivialCube(ModBlocks.ANDESITE_COAL_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DRIPSTONE_COAL_ORE.block().get());
+        this.createTrivialCube(ModBlocks.CALCITE_COAL_ORE.block().get());
+
+        this.createTrivialCube(ModBlocks.TUFF_IRON_ORE.block().get());
+        this.createTrivialCube(ModBlocks.GRANITE_IRON_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DIORITE_IRON_ORE.block().get());
+        this.createTrivialCube(ModBlocks.ANDESITE_IRON_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DRIPSTONE_IRON_ORE.block().get());
+        this.createTrivialCube(ModBlocks.CALCITE_IRON_ORE.block().get());
+
+        this.createTrivialCube(ModBlocks.TUFF_COPPER_ORE.block().get());
+        this.createTrivialCube(ModBlocks.GRANITE_COPPER_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DIORITE_COPPER_ORE.block().get());
+        this.createTrivialCube(ModBlocks.ANDESITE_COPPER_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DRIPSTONE_COPPER_ORE.block().get());
+        this.createTrivialCube(ModBlocks.CALCITE_COPPER_ORE.block().get());
+
+        this.createTrivialCube(ModBlocks.TUFF_GOLD_ORE.block().get());
+        this.createTrivialCube(ModBlocks.GRANITE_GOLD_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DIORITE_GOLD_ORE.block().get());
+        this.createTrivialCube(ModBlocks.ANDESITE_GOLD_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DRIPSTONE_GOLD_ORE.block().get());
+        this.createTrivialCube(ModBlocks.CALCITE_GOLD_ORE.block().get());
+
+        this.createTrivialCube(ModBlocks.TUFF_REDSTONE_ORE.block().get());
+        this.createTrivialCube(ModBlocks.GRANITE_REDSTONE_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DIORITE_REDSTONE_ORE.block().get());
+        this.createTrivialCube(ModBlocks.ANDESITE_REDSTONE_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DRIPSTONE_REDSTONE_ORE.block().get());
+        this.createTrivialCube(ModBlocks.CALCITE_REDSTONE_ORE.block().get());
+
+        this.createTrivialCube(ModBlocks.TUFF_EMERALD_ORE.block().get());
+        this.createTrivialCube(ModBlocks.GRANITE_EMERALD_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DIORITE_EMERALD_ORE.block().get());
+        this.createTrivialCube(ModBlocks.ANDESITE_EMERALD_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DRIPSTONE_EMERALD_ORE.block().get());
+        this.createTrivialCube(ModBlocks.CALCITE_EMERALD_ORE.block().get());
+
+        this.createTrivialCube(ModBlocks.TUFF_LAPIS_ORE.block().get());
+        this.createTrivialCube(ModBlocks.GRANITE_LAPIS_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DIORITE_LAPIS_ORE.block().get());
+        this.createTrivialCube(ModBlocks.ANDESITE_LAPIS_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DRIPSTONE_LAPIS_ORE.block().get());
+        this.createTrivialCube(ModBlocks.CALCITE_LAPIS_ORE.block().get());
+
+        this.createTrivialCube(ModBlocks.TUFF_DIAMOND_ORE.block().get());
+        this.createTrivialCube(ModBlocks.GRANITE_DIAMOND_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DIORITE_DIAMOND_ORE.block().get());
+        this.createTrivialCube(ModBlocks.ANDESITE_DIAMOND_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DRIPSTONE_DIAMOND_ORE.block().get());
+        this.createTrivialCube(ModBlocks.CALCITE_DIAMOND_ORE.block().get());
+
         this.createTrivialCube(ModBlocks.MALACHITE_ORE.block().get());
         this.createTrivialCube(ModBlocks.DEEPSLATE_MALACHITE_ORE.block().get());
+        this.createTrivialCube(ModBlocks.TUFF_MALACHITE_ORE.block().get());
+        this.createTrivialCube(ModBlocks.GRANITE_MALACHITE_ORE.block().get());
+        this.createTrivialCube(ModBlocks.DIORITE_MALACHITE_ORE.block().get());
+        this.createTrivialCube(ModBlocks.ANDESITE_MALACHITE_ORE.block().get());
         this.createTrivialCube(ModBlocks.DRIPSTONE_MALACHITE_ORE.block().get());
+        this.createTrivialCube(ModBlocks.CALCITE_MALACHITE_ORE.block().get());
 
         this.createTrivialCube(ModBlocks.MALACHITE_BLOCK.block().get());
         this.createTrivialCube(ModBlocks.MALACHITE_ADORNED_BRICKS.block().get());

@@ -6,6 +6,60 @@
     "targets": [
       {
         "state": {
+          "Name": "stonewall:tuff_malachite_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "c:tuff_ore_replaceable"
+        }
+      },
+      {
+        "state": {
+          "Name": "stonewall:granite_malachite_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "c:granite_ore_replaceable"
+        }
+      },
+      {
+        "state": {
+          "Name": "stonewall:diorite_malachite_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "c:diorite_ore_replaceable"
+        }
+      },
+      {
+        "state": {
+          "Name": "stonewall:andesite_malachite_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "c:andesite_ore_replaceable"
+        }
+      },
+      {
+        "state": {
+          "Name": "stonewall:dripstone_malachite_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "c:dripstone_ore_replaceable"
+        }
+      },
+      {
+        "state": {
+          "Name": "stonewall:calcite_malachite_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "c:calcite_ore_replaceable"
+        }
+      },
+      {
+        "state": {
           "Name": "stonewall:malachite_ore"
         },
         "target": {
@@ -20,15 +74,6 @@
         "target": {
           "predicate_type": "minecraft:tag_match",
           "tag": "minecraft:deepslate_ore_replaceables"
-        }
-      },
-      {
-        "state": {
-          "Name": "stonewall:dripstone_malachite_ore"
-        },
-        "target": {
-          "predicate_type": "minecraft:tag_match",
-          "tag": "c:dripstone_ore_replaceable"
         }
       }
     ]

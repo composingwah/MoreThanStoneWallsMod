@@ -4,7 +4,6 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.QuartPos;
 import net.minecraft.core.SectionPos;
-import net.minecraft.core.particles.ColorParticleOption;
 import net.minecraft.core.particles.ParticleOptions;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
@@ -48,7 +47,7 @@ public class BiomeStaffItem extends Item {
         Holder<Biome> currentBiome = level.getBiome(blockPos);
         ItemStack stack = player.getItemInHand(hand);
 
-        if (ModConfigs.stonewallConfig.biomeStaffRestrictedToOverworld.get() && !currentBiome.is(BiomeTags.IS_OVERWORLD)) {
+        if (ModConfigs.STONEWALL_CONFIG.biomeStaffRestrictedToOverworld.get() && !currentBiome.is(BiomeTags.IS_OVERWORLD)) {
             String wrongBiome = "stonewall.biomeStaff.wrongBiome";
 
             player.playSound(SoundEvents.FIRE_EXTINGUISH, 0.4F, 0.8F);
@@ -95,7 +94,7 @@ public class BiomeStaffItem extends Item {
         } else {
             player.swing(hand);
             ItemStack biomeCatalyst = null;
-            if (!player.isCreative() && ModConfigs.stonewallConfig.biomeStaffRequiresCatalyst.get()) {
+            if (!player.isCreative() && ModConfigs.STONEWALL_CONFIG.biomeStaffRequiresCatalyst.get()) {
                 for (int inventorySlot = 0; inventorySlot <= player.getInventory().getContainerSize(); inventorySlot++) {
                     if (player.getInventory().getItem(inventorySlot).getItem().equals(ModItems.BIOME_CATALYST.get())) {
                         biomeCatalyst = player.getInventory().getItem(inventorySlot);
@@ -127,7 +126,7 @@ public class BiomeStaffItem extends Item {
                 player.playSound(SoundEvents.EVOKER_CAST_SPELL, 1, 0.8F);
                 player.playSound(SoundEvents.AMETHYST_BLOCK_CHIME);
                 Holder<Biome> savedBiome = stack.get(ModDataComponents.SAVED_BIOME.get());
-                changeBiome(player, level, blockPos, currentBiome, savedBiome, ModConfigs.stonewallConfig.biomeStaffRange);
+                changeBiome(player, level, blockPos, currentBiome, savedBiome, ModConfigs.STONEWALL_CONFIG.biomeStaffRange);
 
                 spawnParticles(level, blockPos, 25, ParticleTypes.PORTAL);
 
@@ -168,7 +167,7 @@ public class BiomeStaffItem extends Item {
 
         BlockPos from;
         BlockPos to;
-        if (ModConfigs.stonewallConfig.biomeStaffTopToBottom.get()) {
+        if (ModConfigs.STONEWALL_CONFIG.biomeStaffTopToBottom.get()) {
             from = pos.offset(-radius, 0, -radius).atY(serverLevel.getMinY());
             to = pos.offset(radius, 0, radius).atY(serverLevel.getMaxY());
         } else {

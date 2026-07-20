@@ -4,6 +4,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.util.valueproviders.ConstantInt;
 import net.minecraft.util.valueproviders.IntProvider;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.item.DyeColor;
@@ -157,20 +158,100 @@ public final class ModBlocks {
         if (name.contains("deepslate")) {
             soundType = SoundType.DEEPSLATE;
             mapColor = MapColor.DEEPSLATE;
-            destroyTime = strength * 1.1F;
-            explosionResistance = strength * 1.1F * 5;
+            destroyTime = strength * 1.5F;
+            explosionResistance = strength;
+        } else if (name.contains("tuff")){
+            soundType = SoundType.TUFF;
+            mapColor = MapColor.TERRACOTTA_GRAY;
+            destroyTime = strength;
+            explosionResistance = strength;
+        } else if (name.contains("granite")){
+            soundType = SoundType.STONE;
+            mapColor = MapColor.DIRT;
+            destroyTime = strength;
+            explosionResistance = strength;
+        } else if (name.contains("diorite")){
+            soundType = SoundType.STONE;
+            mapColor = MapColor.QUARTZ;
+            destroyTime = strength;
+            explosionResistance = strength;
+        } else if (name.contains("andesite")){
+            soundType = SoundType.STONE;
+            mapColor = MapColor.TERRACOTTA_GRAY;
+            destroyTime = strength;
+            explosionResistance = strength;
         } else if (name.contains("dripstone")){
             soundType = SoundType.DRIPSTONE_BLOCK;
             mapColor = MapColor.TERRACOTTA_BROWN;
             destroyTime = strength;
-            explosionResistance = strength * 5;
+            explosionResistance = strength;
+        } else if (name.contains("calcite")){
+            soundType = SoundType.CALCITE;
+            mapColor = MapColor.TERRACOTTA_WHITE;
+            destroyTime = strength * 0.75F;
+            explosionResistance = strength;
         } else {
             soundType = SoundType.STONE;
             mapColor = MapColor.STONE;
             destroyTime = strength;
-            explosionResistance = strength * 5;
+            explosionResistance = strength;
         }
         return Services.REGISTRY.registerBlockWithItem(name, _ -> new ModExperienceBlock(intProvider, BlockBehaviour.Properties.ofFullCopy(Blocks.STONE)
+                .requiresCorrectToolForDrops()
+                .sound(soundType)
+                .mapColor(mapColor)
+                .destroyTime(destroyTime)
+                .explosionResistance(explosionResistance)
+                .instrument(NoteBlockInstrument.BASEDRUM)
+                .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
+    static BlockWithItemRegistryHandle<ModRedstoneOreBlock> redstoneOres(String name, IntProvider intProvider, float strength) {
+        SoundType soundType;
+        MapColor mapColor;
+        float destroyTime;
+        float explosionResistance;
+        if (name.contains("deepslate")) {
+            soundType = SoundType.DEEPSLATE;
+            mapColor = MapColor.DEEPSLATE;
+            destroyTime = strength * 1.5F;
+            explosionResistance = strength;
+        } else if (name.contains("tuff")){
+            soundType = SoundType.TUFF;
+            mapColor = MapColor.TERRACOTTA_GRAY;
+            destroyTime = strength;
+            explosionResistance = strength;
+        } else if (name.contains("granite")){
+            soundType = SoundType.STONE;
+            mapColor = MapColor.DIRT;
+            destroyTime = strength;
+            explosionResistance = strength;
+        } else if (name.contains("diorite")){
+            soundType = SoundType.STONE;
+            mapColor = MapColor.QUARTZ;
+            destroyTime = strength;
+            explosionResistance = strength;
+        } else if (name.contains("andesite")){
+            soundType = SoundType.STONE;
+            mapColor = MapColor.TERRACOTTA_GRAY;
+            destroyTime = strength;
+            explosionResistance = strength;
+        } else if (name.contains("dripstone")){
+            soundType = SoundType.DRIPSTONE_BLOCK;
+            mapColor = MapColor.TERRACOTTA_BROWN;
+            destroyTime = strength;
+            explosionResistance = strength;
+        } else if (name.contains("calcite")){
+            soundType = SoundType.CALCITE;
+            mapColor = MapColor.TERRACOTTA_WHITE;
+            destroyTime = strength * 0.75F;
+            explosionResistance = strength;
+        } else {
+            soundType = SoundType.STONE;
+            mapColor = MapColor.STONE;
+            destroyTime = strength;
+            explosionResistance = strength;
+        }
+        return Services.REGISTRY.registerBlockWithItem(name, _ -> new ModRedstoneOreBlock(intProvider, BlockBehaviour.Properties.ofFullCopy(Blocks.REDSTONE_ORE)
                 .requiresCorrectToolForDrops()
                 .sound(soundType)
                 .mapColor(mapColor)
@@ -1388,14 +1469,6 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModBlock> MALACHITE_BLOCK =
             block("malachite_block", properties -> new ModBlock(properties.mapColor(MapColor.COLOR_GREEN)
                             .instrument(NoteBlockInstrument.CHIME).requiresCorrectToolForDrops().strength(1.5F, 6.0F)));
-
-    public static final BlockWithItemRegistryHandle<ModExperienceBlock> MALACHITE_ORE =
-            ores("malachite_ore", UniformInt.of(0, 3), 1.7F);
-    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DEEPSLATE_MALACHITE_ORE =
-            ores("deepslate_malachite_ore", UniformInt.of(0, 3), 1.7F);
-    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DRIPSTONE_MALACHITE_ORE =
-            ores("dripstone_malachite_ore", UniformInt.of(0, 3), 1.7F);
-
     public static final BlockWithItemRegistryHandle<ModBlock> CHISELED_MALACHITE_BLOCK =
             block("chiseled_malachite_block", ModBlocks.MALACHITE_BLOCK);
     public static BlockWithItemRegistryHandle<ModStairBlock> MAlACHITE_STAIRS =
@@ -1568,6 +1641,175 @@ public final class ModBlocks {
             wall("snow_wall", Blocks.SNOW_BLOCK);
 
     //TODO: Add Snow Bricks
+
+    //Ore Variants:
+
+    //Coal:
+
+    static IntProvider coalProvider = UniformInt.of(0, 2);
+    static float coalStrength = 3.0F;
+
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> TUFF_COAL_ORE =
+            ores("tuff_coal_ore", coalProvider, coalStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> GRANITE_COAL_ORE =
+            ores("granite_coal_ore", coalProvider, coalStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DIORITE_COAL_ORE =
+            ores("diorite_coal_ore", coalProvider, coalStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> ANDESITE_COAL_ORE =
+            ores("andesite_coal_ore", coalProvider, coalStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DRIPSTONE_COAL_ORE =
+            ores("dripstone_coal_ore", coalProvider, coalStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> CALCITE_COAL_ORE =
+            ores("calcite_coal_ore", coalProvider, coalStrength);
+
+    //Iron:
+
+    static IntProvider ironProvider = ConstantInt.of(0);
+    static float ironStrength = 3.0F;
+
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> TUFF_IRON_ORE =
+            ores("tuff_iron_ore", ironProvider, ironStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> GRANITE_IRON_ORE =
+            ores("granite_iron_ore", ironProvider, ironStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DIORITE_IRON_ORE =
+            ores("diorite_iron_ore", ironProvider, ironStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> ANDESITE_IRON_ORE =
+            ores("andesite_iron_ore", ironProvider, ironStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DRIPSTONE_IRON_ORE =
+            ores("dripstone_iron_ore", ironProvider, ironStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> CALCITE_IRON_ORE =
+            ores("calcite_iron_ore", ironProvider, ironStrength);
+
+    //Copper:
+
+    static IntProvider copperProvider = ConstantInt.of(0);
+    static float copperStrength = 3.0F;
+
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> TUFF_COPPER_ORE =
+            ores("tuff_copper_ore", copperProvider, copperStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> GRANITE_COPPER_ORE =
+            ores("granite_copper_ore", copperProvider, copperStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DIORITE_COPPER_ORE =
+            ores("diorite_copper_ore", copperProvider, copperStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> ANDESITE_COPPER_ORE =
+            ores("andesite_copper_ore", copperProvider, copperStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DRIPSTONE_COPPER_ORE =
+            ores("dripstone_copper_ore", copperProvider, copperStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> CALCITE_COPPER_ORE =
+            ores("calcite_copper_ore", copperProvider, copperStrength);
+
+    //Gold:
+
+    static IntProvider goldProvider = ConstantInt.of(0);
+    static float goldStrength = 3.0F;
+
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> TUFF_GOLD_ORE =
+            ores("tuff_gold_ore", goldProvider, goldStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> GRANITE_GOLD_ORE =
+            ores("granite_gold_ore", goldProvider, goldStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DIORITE_GOLD_ORE =
+            ores("diorite_gold_ore", goldProvider, goldStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> ANDESITE_GOLD_ORE =
+            ores("andesite_gold_ore", goldProvider, goldStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DRIPSTONE_GOLD_ORE =
+            ores("dripstone_gold_ore", goldProvider, goldStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> CALCITE_GOLD_ORE =
+            ores("calcite_gold_ore", goldProvider, goldStrength);
+
+    //Redstone:
+
+    static IntProvider redstoneProvider = UniformInt.of(1, 5);
+    static float redstoneStrength = 3.0F;
+
+    public static final BlockWithItemRegistryHandle<ModRedstoneOreBlock> TUFF_REDSTONE_ORE =
+            redstoneOres("tuff_redstone_ore", redstoneProvider, redstoneStrength);
+    public static final BlockWithItemRegistryHandle<ModRedstoneOreBlock> GRANITE_REDSTONE_ORE =
+            redstoneOres("granite_redstone_ore", redstoneProvider, redstoneStrength);
+    public static final BlockWithItemRegistryHandle<ModRedstoneOreBlock> DIORITE_REDSTONE_ORE =
+            redstoneOres("diorite_redstone_ore", redstoneProvider, redstoneStrength);
+    public static final BlockWithItemRegistryHandle<ModRedstoneOreBlock> ANDESITE_REDSTONE_ORE =
+            redstoneOres("andesite_redstone_ore", redstoneProvider, redstoneStrength);
+    public static final BlockWithItemRegistryHandle<ModRedstoneOreBlock> DRIPSTONE_REDSTONE_ORE =
+            redstoneOres("dripstone_redstone_ore", redstoneProvider, redstoneStrength);
+    public static final BlockWithItemRegistryHandle<ModRedstoneOreBlock> CALCITE_REDSTONE_ORE =
+            redstoneOres("calcite_redstone_ore", redstoneProvider, redstoneStrength);
+
+    //Emerald:
+
+    static IntProvider emeraldProvider = UniformInt.of(3, 7);
+    static float emeraldStrength = 3.0F;
+
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> TUFF_EMERALD_ORE =
+            ores("tuff_emerald_ore", emeraldProvider, emeraldStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> GRANITE_EMERALD_ORE =
+            ores("granite_emerald_ore", emeraldProvider, emeraldStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DIORITE_EMERALD_ORE =
+            ores("diorite_emerald_ore", emeraldProvider, emeraldStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> ANDESITE_EMERALD_ORE =
+            ores("andesite_emerald_ore", emeraldProvider, emeraldStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DRIPSTONE_EMERALD_ORE =
+            ores("dripstone_emerald_ore", emeraldProvider, emeraldStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> CALCITE_EMERALD_ORE =
+            ores("calcite_emerald_ore", emeraldProvider, emeraldStrength);
+
+    //Lapis:
+
+    static IntProvider lapisProvider = UniformInt.of(2, 5);
+    static float lapisStrength = 3.0F;
+
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> TUFF_LAPIS_ORE =
+            ores("tuff_lapis_ore", lapisProvider, lapisStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> GRANITE_LAPIS_ORE =
+            ores("granite_lapis_ore", lapisProvider, lapisStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DIORITE_LAPIS_ORE =
+            ores("diorite_lapis_ore", lapisProvider, lapisStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> ANDESITE_LAPIS_ORE =
+            ores("andesite_lapis_ore", lapisProvider, lapisStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DRIPSTONE_LAPIS_ORE =
+            ores("dripstone_lapis_ore", lapisProvider, lapisStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> CALCITE_LAPIS_ORE =
+            ores("calcite_lapis_ore", lapisProvider, lapisStrength);
+
+    //Diamond:
+
+    static IntProvider diamondProvider = UniformInt.of(3, 7);
+    static float diamondStrength = 3.0F;
+
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> TUFF_DIAMOND_ORE =
+            ores("tuff_diamond_ore", diamondProvider, diamondStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> GRANITE_DIAMOND_ORE =
+            ores("granite_diamond_ore", diamondProvider, diamondStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DIORITE_DIAMOND_ORE =
+            ores("diorite_diamond_ore", diamondProvider, diamondStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> ANDESITE_DIAMOND_ORE =
+            ores("andesite_diamond_ore", diamondProvider, diamondStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DRIPSTONE_DIAMOND_ORE =
+            ores("dripstone_diamond_ore", diamondProvider, diamondStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> CALCITE_DIAMOND_ORE =
+            ores("calcite_diamond_ore", diamondProvider, diamondStrength);
+
+    //Malachite:
+
+    static IntProvider malachiteProvider = UniformInt.of(0, 3);
+    static float malachiteStrength = 3.0F;
+
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> MALACHITE_ORE =
+            ores("malachite_ore", malachiteProvider, malachiteStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DEEPSLATE_MALACHITE_ORE =
+            ores("deepslate_malachite_ore", malachiteProvider, malachiteStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> TUFF_MALACHITE_ORE =
+            ores("tuff_malachite_ore", malachiteProvider, malachiteStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> GRANITE_MALACHITE_ORE =
+            ores("granite_malachite_ore", malachiteProvider, malachiteStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DIORITE_MALACHITE_ORE =
+            ores("diorite_malachite_ore", malachiteProvider, malachiteStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> ANDESITE_MALACHITE_ORE =
+            ores("andesite_malachite_ore", malachiteProvider, malachiteStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> DRIPSTONE_MALACHITE_ORE =
+            ores("dripstone_malachite_ore", malachiteProvider, malachiteStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> CALCITE_MALACHITE_ORE =
+            ores("calcite_malachite_ore", malachiteProvider, malachiteStrength);
+
 
     //Colored Blocks:
     //Wool:

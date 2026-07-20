@@ -1,0 +1,13 @@
+{
+  "values": [
+    "stonewall:diorite_coal_ore",
+    "stonewall:diorite_iron_ore",
+    "stonewall:diorite_copper_ore",
+    "stonewall:diorite_gold_ore",
+    "stonewall:diorite_redstone_ore",
+    "stonewall:diorite_emerald_ore",
+    "stonewall:diorite_lapis_ore",
+    "stonewall:diorite_diamond_ore",
+    "stonewall:diorite_malachite_ore"
+  ]
+}

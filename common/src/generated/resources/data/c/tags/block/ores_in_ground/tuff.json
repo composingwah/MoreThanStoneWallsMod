@@ -1,0 +1,13 @@
+{
+  "values": [
+    "stonewall:tuff_coal_ore",
+    "stonewall:tuff_iron_ore",
+    "stonewall:tuff_copper_ore",
+    "stonewall:tuff_gold_ore",
+    "stonewall:tuff_redstone_ore",
+    "stonewall:tuff_emerald_ore",
+    "stonewall:tuff_lapis_ore",
+    "stonewall:tuff_diamond_ore",
+    "stonewall:tuff_malachite_ore"
+  ]
+}

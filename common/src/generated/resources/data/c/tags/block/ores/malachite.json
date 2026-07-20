@@ -2,6 +2,11 @@
   "values": [
     "stonewall:malachite_ore",
     "stonewall:deepslate_malachite_ore",
-    "stonewall:dripstone_malachite_ore"
+    "stonewall:tuff_malachite_ore",
+    "stonewall:granite_malachite_ore",
+    "stonewall:diorite_malachite_ore",
+    "stonewall:andesite_malachite_ore",
+    "stonewall:dripstone_malachite_ore",
+    "stonewall:calcite_malachite_ore"
   ]
 }

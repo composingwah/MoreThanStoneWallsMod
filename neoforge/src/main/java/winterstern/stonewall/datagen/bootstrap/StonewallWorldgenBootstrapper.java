@@ -22,24 +22,21 @@ public final class StonewallWorldgenBootstrapper {
     }
 
     public static void bootstrapConfiguredFeatures(BootstrapContext<ConfiguredFeature<?, ?>> context) {
+        List<OreConfiguration.TargetBlockState> malachiteList = List.of(
+                OreConfiguration.target(new TagMatchTest(ModBlockTags.TUFF_ORE_REPLACEABLE), ModBlocks.TUFF_MALACHITE_ORE.block().get().defaultBlockState()),
+                OreConfiguration.target(new TagMatchTest(ModBlockTags.GRANITE_ORE_REPLACEABLE), ModBlocks.GRANITE_MALACHITE_ORE.block().get().defaultBlockState()),
+                OreConfiguration.target(new TagMatchTest(ModBlockTags.DIORITE_ORE_REPLACEABLE), ModBlocks.DIORITE_MALACHITE_ORE.block().get().defaultBlockState()),
+                OreConfiguration.target(new TagMatchTest(ModBlockTags.ANDESITE_ORE_REPLACEABLE), ModBlocks.ANDESITE_MALACHITE_ORE.block().get().defaultBlockState()),
+                OreConfiguration.target(new TagMatchTest(ModBlockTags.DRIPSTONE_ORE_REPLACEABLE), ModBlocks.DRIPSTONE_MALACHITE_ORE.block().get().defaultBlockState()),
+                OreConfiguration.target(new TagMatchTest(ModBlockTags.CALCITE_ORE_REPLACEABLE), ModBlocks.CALCITE_MALACHITE_ORE.block().get().defaultBlockState()),
+                OreConfiguration.target(new TagMatchTest(BlockTags.STONE_ORE_REPLACEABLES), ModBlocks.MALACHITE_ORE.block().get().defaultBlockState()),
+                OreConfiguration.target(new TagMatchTest(BlockTags.DEEPSLATE_ORE_REPLACEABLES), ModBlocks.DEEPSLATE_MALACHITE_ORE.block().get().defaultBlockState()));
         context.register(ModWorldGen.MALACHITE_ORE,
-                new ConfiguredFeature<>(Feature.ORE, new OreConfiguration(List.of(
-                        OreConfiguration.target(new TagMatchTest(BlockTags.STONE_ORE_REPLACEABLES), ModBlocks.MALACHITE_ORE.block().get().defaultBlockState()),
-                        OreConfiguration.target(new TagMatchTest(BlockTags.DEEPSLATE_ORE_REPLACEABLES), ModBlocks.DEEPSLATE_MALACHITE_ORE.block().get().defaultBlockState()),
-                        OreConfiguration.target(new TagMatchTest(ModBlockTags.DRIPSTONE_ORE_REPLACEABLE), ModBlocks.DRIPSTONE_MALACHITE_ORE.block().get().defaultBlockState())
-                ), 11)));
+                new ConfiguredFeature<>(Feature.ORE, new OreConfiguration(malachiteList, 11)));
         context.register(ModWorldGen.MALACHITE_ORE_DRIPSTONE_CAVE,
-                new ConfiguredFeature<>(Feature.SCATTERED_ORE, new OreConfiguration(List.of(
-                        OreConfiguration.target(new TagMatchTest(BlockTags.STONE_ORE_REPLACEABLES), ModBlocks.MALACHITE_ORE.block().get().defaultBlockState()),
-                        OreConfiguration.target(new TagMatchTest(BlockTags.DEEPSLATE_ORE_REPLACEABLES), ModBlocks.DEEPSLATE_MALACHITE_ORE.block().get().defaultBlockState()),
-                        OreConfiguration.target(new TagMatchTest(ModBlockTags.DRIPSTONE_ORE_REPLACEABLE), ModBlocks.DRIPSTONE_MALACHITE_ORE.block().get().defaultBlockState())
-                ), 25)));
+                new ConfiguredFeature<>(Feature.SCATTERED_ORE, new OreConfiguration(malachiteList, 25)));
         context.register(ModWorldGen.MALACHITE_ORE_SWAMPS,
-                new ConfiguredFeature<>(Feature.ORE, new OreConfiguration(List.of(
-                        OreConfiguration.target(new TagMatchTest(BlockTags.STONE_ORE_REPLACEABLES), ModBlocks.MALACHITE_ORE.block().get().defaultBlockState()),
-                        OreConfiguration.target(new TagMatchTest(BlockTags.DEEPSLATE_ORE_REPLACEABLES), ModBlocks.DEEPSLATE_MALACHITE_ORE.block().get().defaultBlockState()),
-                        OreConfiguration.target(new TagMatchTest(ModBlockTags.DRIPSTONE_ORE_REPLACEABLE), ModBlocks.DRIPSTONE_MALACHITE_ORE.block().get().defaultBlockState())
-                ), 12)));
+                new ConfiguredFeature<>(Feature.ORE, new OreConfiguration(malachiteList, 12)));
     }
 
     public static void bootstrapPlacedFeatures(BootstrapContext<PlacedFeature> context) {

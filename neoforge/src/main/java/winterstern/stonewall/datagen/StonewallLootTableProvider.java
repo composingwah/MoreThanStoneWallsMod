@@ -10,10 +10,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.DoorBlock;
-import net.minecraft.world.level.block.DropExperienceBlock;
-import net.minecraft.world.level.block.SlabBlock;
+import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer;
@@ -77,8 +74,24 @@ public class StonewallLootTableProvider extends LootTableProvider {
                             this.add(block, createSlabItemTable(block));
                         } else if (block instanceof DoorBlock || block instanceof ModDoorBlock) {
                             this.add(block, createDoorTable(block));
-                        } else if (block instanceof DropExperienceBlock) {
-                            if (block.getDescriptionId().contains("malachite_ore")) {
+                        } else if (block instanceof DropExperienceBlock || block instanceof RedStoneOreBlock) {
+                            if (block.getDescriptionId().contains("coal_ore")) {
+                                this.add(block, createOreDrop(block, Items.COAL));
+                            } else if (block.getDescriptionId().contains("iron_ore")) {
+                                this.add(block, createOreDrop(block, Items.RAW_IRON));
+                            } else if (block.getDescriptionId().contains("copper_ore")) {
+                                this.add(block, createCopperOreDrops(block));
+                            } else if (block.getDescriptionId().contains("gold_ore")) {
+                                this.add(block, createOreDrop(block, Items.RAW_GOLD));
+                            } else if (block.getDescriptionId().contains("redstone_ore")) {
+                                this.add(block, createRedstoneOreDrops(block));
+                            } else if (block.getDescriptionId().contains("emerald_ore")) {
+                                this.add(block, createOreDrop(block, Items.EMERALD));
+                            } else if (block.getDescriptionId().contains("lapis_ore")) {
+                                this.add(block, createLapisOreDrops(block));
+                            } else if (block.getDescriptionId().contains("diamond_ore")) {
+                                this.add(block, createOreDrop(block, Items.DIAMOND));
+                            } else if (block.getDescriptionId().contains("malachite_ore")) {
                                 this.add(block, createMultipleOreDrops(block, ModItems.MALACHITE.get(), 1.0F, 4.0F));
                             }
                         } else if (block instanceof HorizontalPane && block.getDescriptionId().contains("glass")) {

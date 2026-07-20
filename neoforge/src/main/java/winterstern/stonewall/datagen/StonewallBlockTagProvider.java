@@ -92,7 +92,9 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                                 || block.getDescriptionId().contains("lapis")
                                 || block.getDescriptionId().contains("copper")
                                 || block.getDescriptionId().contains("iron")) {
-                            tag(BlockTags.NEEDS_STONE_TOOL).add(block);
+                            if (!block.getDescriptionId().contains("_ore")) {
+                                tag(BlockTags.NEEDS_STONE_TOOL).add(block);
+                            }
                         } else if (block.getDescriptionId().contains("end")
                                 || block.getDescriptionId().contains("purpur")) {
                             tag(BlockTags.DRAGON_IMMUNE).add(block);
@@ -189,13 +191,63 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                         tag(Tags.Blocks.ORES).add(block);
                         if (block.getDescriptionId().contains("deepslate")) {
                             tag(Tags.Blocks.ORES_IN_GROUND_DEEPSLATE).add(block);
+                        } else if (block.getDescriptionId().contains("tuff")){
+                            tag(ModBlockTags.ORES_IN_GROUND_TUFF).add(block);
+                        } else if (block.getDescriptionId().contains("granite")){
+                            tag(ModBlockTags.ORES_IN_GROUND_GRANITE).add(block);
+                        } else if (block.getDescriptionId().contains("diorite")){
+                            tag(ModBlockTags.ORES_IN_GROUND_DIORITE).add(block);
+                        } else if (block.getDescriptionId().contains("andesite")){
+                            tag(ModBlockTags.ORES_IN_GROUND_ANDESITE).add(block);
                         } else if (block.getDescriptionId().contains("dripstone")){
                             tag(ModBlockTags.ORES_IN_GROUND_DRIPSTONE).add(block);
+                        } else if (block.getDescriptionId().contains("calcite")){
+                            tag(ModBlockTags.ORES_IN_GROUND_CALCITE).add(block);
                         } else {
                             tag(Tags.Blocks.ORES_IN_GROUND_STONE).add(block);
                         }
-                        if (block.getDescriptionId().contains("malachite")) {
+                        if (block.getDescriptionId().contains("coal")) {
+                            tag(BlockTags.COAL_ORES).add(block);
+                            tag(Tags.Blocks.ORE_RATES_SINGULAR).add(block);
+                            tag(Tags.Blocks.ORES_COAL).add(block);
+                        } else if (block.getDescriptionId().contains("iron")) {
+                            tag(BlockTags.NEEDS_STONE_TOOL).add(block);
+                            tag(BlockTags.IRON_ORES).add(block);
+                            tag(Tags.Blocks.ORE_RATES_SINGULAR).add(block);
+                            tag(Tags.Blocks.ORES_IRON).add(block);
+                        } else if (block.getDescriptionId().contains("copper")) {
+                            tag(BlockTags.NEEDS_STONE_TOOL).add(block);
+                            tag(BlockTags.COPPER_ORES).add(block);
+                            tag(Tags.Blocks.ORE_RATES_DENSE).add(block);
+                            tag(Tags.Blocks.ORES_COPPER).add(block);
+                        } else if (block.getDescriptionId().contains("gold")) {
                             tag(BlockTags.NEEDS_IRON_TOOL).add(block);
+                            tag(BlockTags.GOLD_ORES).add(block);
+                            tag(Tags.Blocks.ORE_RATES_SINGULAR).add(block);
+                            tag(Tags.Blocks.ORES_GOLD).add(block);
+                            tag(BlockTags.GUARDED_BY_PIGLINS).add(block);
+                        } else if (block.getDescriptionId().contains("redstone")) {
+                            tag(BlockTags.NEEDS_IRON_TOOL).add(block);
+                            tag(BlockTags.REDSTONE_ORES).add(block);
+                            tag(Tags.Blocks.ORE_RATES_DENSE).add(block);
+                            tag(Tags.Blocks.ORES_REDSTONE).add(block);
+                        } else if (block.getDescriptionId().contains("emerald")) {
+                            tag(BlockTags.NEEDS_IRON_TOOL).add(block);
+                            tag(BlockTags.EMERALD_ORES).add(block);
+                            tag(Tags.Blocks.ORE_RATES_SINGULAR).add(block);
+                            tag(Tags.Blocks.ORES_EMERALD).add(block);
+                        } else if (block.getDescriptionId().contains("lapis")) {
+                            tag(BlockTags.NEEDS_IRON_TOOL).add(block);
+                            tag(BlockTags.LAPIS_ORES).add(block);
+                            tag(Tags.Blocks.ORE_RATES_DENSE).add(block);
+                            tag(Tags.Blocks.ORES_LAPIS).add(block);
+                        } else if (block.getDescriptionId().contains("diamond")) {
+                            tag(BlockTags.NEEDS_IRON_TOOL).add(block);
+                            tag(BlockTags.DIAMOND_ORES).add(block);
+                            tag(Tags.Blocks.ORE_RATES_SINGULAR).add(block);
+                            tag(Tags.Blocks.ORES_DIAMOND).add(block);
+                        } else if (block.getDescriptionId().contains("malachite")) {
+                            tag(BlockTags.NEEDS_STONE_TOOL).add(block);
                             tag(ModBlockTags.C_MALACHITE_ORES).add(block);
                             tag(ModBlockTags.MALACHITE_ORES).add(block);
                             tag(Tags.Blocks.ORE_RATES_DENSE).add(block);
@@ -220,5 +272,12 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 Tags.Blocks.DYED_LIME, Tags.Blocks.DYED_GREEN, Tags.Blocks.DYED_CYAN, Tags.Blocks.DYED_LIGHT_BLUE,
                 Tags.Blocks.DYED_BLUE, Tags.Blocks.DYED_PURPLE, Tags.Blocks.DYED_MAGENTA, Tags.Blocks.DYED_PINK);
         tag(ModBlockTags.LAMPS).add(Blocks.REDSTONE_LAMP);
+
+        tag(ModBlockTags.TUFF_ORE_REPLACEABLE).add(Blocks.TUFF);
+        tag(ModBlockTags.GRANITE_ORE_REPLACEABLE).add(Blocks.GRANITE);
+        tag(ModBlockTags.DIORITE_ORE_REPLACEABLE).add(Blocks.DIORITE);
+        tag(ModBlockTags.ANDESITE_ORE_REPLACEABLE).add(Blocks.ANDESITE);
+        tag(ModBlockTags.DRIPSTONE_ORE_REPLACEABLE).add(Blocks.DRIPSTONE_BLOCK);
+        tag(ModBlockTags.CALCITE_ORE_REPLACEABLE).add(Blocks.CALCITE);
     }
 }

@@ -123,10 +123,20 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
 
         if (translatedvariant.contains("raw gold")) {
             translatedmaterial = translatedvariant.replace("raw gold", "rohgold");
+        } else if (translatedvariant.contains("gold")) {
+            translatedmaterial = translatedvariant.replace("gold", "gold");
         } else if (translatedvariant.contains("raw copper")) {
             translatedmaterial = translatedvariant.replace("raw copper", "rohkupfer");
+        } else if (translatedvariant.contains("copper")) {
+            translatedmaterial = translatedvariant.replace("copper", "kupfer");
         } else if (translatedvariant.contains("raw iron")) {
             translatedmaterial = translatedvariant.replace("raw iron", "roheisen");
+        } else if (translatedvariant.contains("iron")) {
+            translatedmaterial = translatedvariant.replace("iron", "eisen");
+        } else if (translatedvariant.contains("emerald")) {
+            translatedmaterial = translatedvariant.replace("emerald", "smaragd");
+        } else if (translatedvariant.contains("diamond")) {
+            translatedmaterial = translatedvariant.replace("diamond", "diamant");
         } else if (translatedvariant.contains("glowstone")) {
             translatedmaterial = translatedvariant.replace("glowstone", "leuchtstein");
         } else if (translatedvariant.contains("bone")) {
@@ -140,7 +150,11 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
                 translatedmaterial = translatedvariant.replace("crying obsidian", "weinender obsidian");
             }
         } else if (translatedvariant.contains("coal")) {
-            translatedmaterial = translatedvariant.replace("coal", "kohle");
+            if (translatedvariant.contains("coalerz")) {
+                translatedmaterial = translatedvariant.replace("coalerz", "steinkohle");
+            } else {
+                translatedmaterial = translatedvariant.replace("coal", "kohle");
+            }
         } else if (translatedvariant.contains("snow")) {
             translatedmaterial = translatedvariant.replace("snow", "schnee");
         } else if (translatedvariant.contains("blue ice")) {
@@ -226,11 +240,7 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
         } else if (translatedvariant.contains("blackstone")) {
             translatedmaterial = translatedvariant.replace("blackstone", "schwarzstein");
         } else if (translatedvariant.contains("deepslate")) {
-            if (translatedvariant.contains("erz")) {
-                translatedmaterial = translatedvariant.replace("deepslate ", "tiefenschiefer -");
-            } else {
                 translatedmaterial = translatedvariant.replace("deepslate", "tiefenschiefer");
-            }
         } else if (translatedvariant.contains("stone")) {
             translatedmaterial = translatedvariant.replace("stone", "stein");
         } else if (translatedvariant.contains("wool")) {
@@ -349,9 +359,21 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             } else {
                 translatedqualifier = translatedmaterial.replace("polished", "polierter");
             }
-        } else if (translatedmaterial.contains("erz")) {
-            if (translatedmaterial.contains("deepslate")) {
+        } else if (translatedmaterial.contains("erz") || translatedmaterial.contains("steinkohle")) {
+            if (translatedmaterial.contains("deepslate ")) {
                 translatedqualifier = translatedmaterial.replace("deepslate ", "tiefenschiefer -");
+            } else if (translatedmaterial.contains("tuff ")) {
+                translatedqualifier = translatedmaterial.replace("tuff ", "tuff -");
+            } else if (translatedmaterial.contains("granite ")) {
+                translatedqualifier = translatedmaterial.replace("granite ", "granit -");
+            } else if (translatedmaterial.contains("diorite ")) {
+                translatedqualifier = translatedmaterial.replace("diorite ", "diorit -");
+            } else if (translatedmaterial.contains("andesite ")) {
+                translatedqualifier = translatedmaterial.replace("andesite ", "andesit -");
+            } else if (translatedmaterial.contains("dripstone ")) {
+                translatedqualifier = translatedmaterial.replace("dripstone ", "tropfstein -");
+            } else if (translatedmaterial.contains("calcite ")) {
+                translatedqualifier = translatedmaterial.replace("calcite ", "calcit -");
             } else {
                 translatedqualifier = translatedmaterial;
             }
@@ -586,14 +608,14 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
         add("stonewall.biomeStaff.sameBiome", "Gespeichertes und aktuelles Biom sind dieselben");
         add("stonewall.biomeStaffCatalyst.useless", "Ohne Nutzen mit aktueller Modkonfiguration");
 
-        add("stonewall.stonewallConfig", "Konfigurierung für Stonewall");
-        add("stonewall.stonewallConfig.biomeStaffRange", "Biomstabreichweite");
-        add("stonewall.stonewallConfig.biomeStaffRange.desc", "Definiert den Radius des Biomstabs");
-        add("stonewall.stonewallConfig.biomeStaffTopToBottom", "Komplette Säule");
-        add("stonewall.stonewallConfig.biomeStaffTopToBottom.desc", "Legt fest, ob der Biomstab von der minimalen bis zur maximalen Bauhöhe wirken soll");
-        add("stonewall.stonewallConfig.biomeStaffRestrictedToOverworld", "Nur Oberwelt");
-        add("stonewall.stonewallConfig.biomeStaffRestrictedToOverworld.desc", "Legt fest, ob der Biomstab nur mit Oberweltbiomen funktionieren soll");
-        add("stonewall.stonewallConfig.biomeStaffRequiresCatalyst", "Katalysator benötigt");
-        add("stonewall.stonewallConfig.biomeStaffRequiresCatalyst.desc", "Legt fest, ob der Biomkatalysator benötigt wird");
+        add("stonewall.STONEWALL_CONFIG", "Konfigurierung für Stonewall");
+        add("stonewall.STONEWALL_CONFIG.biomeStaffRange", "Biomstabreichweite");
+        add("stonewall.STONEWALL_CONFIG.biomeStaffRange.desc", "Definiert den Radius des Biomstabs");
+        add("stonewall.STONEWALL_CONFIG.biomeStaffTopToBottom", "Komplette Säule");
+        add("stonewall.STONEWALL_CONFIG.biomeStaffTopToBottom.desc", "Legt fest, ob der Biomstab von der minimalen bis zur maximalen Bauhöhe wirken soll");
+        add("stonewall.STONEWALL_CONFIG.biomeStaffRestrictedToOverworld", "Nur Oberwelt");
+        add("stonewall.STONEWALL_CONFIG.biomeStaffRestrictedToOverworld.desc", "Legt fest, ob der Biomstab nur mit Oberweltbiomen funktionieren soll");
+        add("stonewall.STONEWALL_CONFIG.biomeStaffRequiresCatalyst", "Katalysator benötigt");
+        add("stonewall.STONEWALL_CONFIG.biomeStaffRequiresCatalyst.desc", "Legt fest, ob der Biomkatalysator benötigt wird");
     }
 }

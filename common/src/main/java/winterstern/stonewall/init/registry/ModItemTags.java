@@ -21,6 +21,13 @@ public class ModItemTags {
     public static final TagKey<Item> SOULSANDSTONE_SLABS = createCommon("sandstone/soul_slabs");
     public static final TagKey<Item> SOULSANDSTONE_WALLS = createCommon("sandstone/soul_walls");
 
+    public static final TagKey<Item> ORES_IN_GROUND_TUFF = createCommon("ores_in_ground/tuff");
+    public static final TagKey<Item> ORES_IN_GROUND_GRANITE = createCommon("ores_in_ground/granite");
+    public static final TagKey<Item> ORES_IN_GROUND_DIORITE = createCommon("ores_in_ground/diorite");
+    public static final TagKey<Item> ORES_IN_GROUND_ANDESITE = createCommon("ores_in_ground/andesite");
+    public static final TagKey<Item> ORES_IN_GROUND_DRIPSTONE = createCommon("ores_in_ground/dripstone");
+    public static final TagKey<Item> ORES_IN_GROUND_CALCITE = createCommon("ores_in_ground/calcite");
+
     public static final TagKey<Item> MALACHITE_ORES = create("malachite_ores");
     public static final TagKey<Item> C_MALACHITE_ORES = createCommon("ores/malachite");
     public static final TagKey<Item> MALACHITE_BLOCKS = create("malachite_blocks");
