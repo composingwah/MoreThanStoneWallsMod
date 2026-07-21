@@ -13,10 +13,13 @@ import java.util.List;
 @Mixin(OreConfiguration.class)
 public class OreConfigurationMixin {
 
-    @ModifyVariable(method = "<init>(Ljava/util/List;IF)V", at = @At("HEAD"), argsOnly = true, name = "targetBlockStates")
+    @ModifyVariable(
+            method = "<init>(Ljava/util/List;IF)V",
+            at = @At("HEAD"), argsOnly = true, name = "targetBlockStates"
+    )
     private static List<OreConfiguration.TargetBlockState> modifyTargets(List<OreConfiguration.TargetBlockState> targetBlockStates) {
-        if (Services.PLATFORM.isInitialized()) {
-            if (ModConfigs.STONEWALL_CONFIG.generateMoreOreVariants.get()) {
+        if (Services.PLATFORM.isInitialized()) { // Prevents errors if mod is not yet initialized
+            if (ModConfigs.STONEWALL_CONFIG.generateMoreOreVariants.get()) { // if vanilla Ore generation should be touched
                 var newTargets = OreGenUtils.getNewTargets(targetBlockStates);
                 if (newTargets != null) {
                     Constants.LOG.info("Sucessfully changed Ore generation for {}", targetBlockStates.getFirst().state.getBlock().getDescriptionId());

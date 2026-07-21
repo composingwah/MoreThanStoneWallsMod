@@ -9,7 +9,6 @@ import net.minecraft.world.level.levelgen.structure.templatesystem.TagMatchTest;
 import org.jspecify.annotations.Nullable;
 import winterstern.stonewall.init.registry.ModBlockTags;
 import winterstern.stonewall.init.registry.ModBlocks;
-import winterstern.stonewall.services.types.IPlatformHelper;
 
 import java.util.List;
 
@@ -40,7 +39,7 @@ public class OreGenUtils {
         return list.build();
     }
 
-    private static List<OreConfiguration.TargetBlockState> getNewTargetsByBlock(Block block) {
+    private static List<OreConfiguration.TargetBlockState> getNewTargetsByBlock(Block block) { // Expands Ore Configuration rules for each block
         if (block == Blocks.COAL_ORE) {
             return List.of(
                     OreConfiguration.target(TUFF_ORE_GENERATE, ModBlocks.TUFF_COAL_ORE.defaultBlockState()),

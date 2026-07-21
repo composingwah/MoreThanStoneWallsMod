@@ -4,7 +4,8 @@
   "package": "winterstern.stonewall.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
-    "OreConfigurationMixin"
+    "OreConfigurationMixin",
+    "OreVeinifierMixin"
   ],
   "client": [
     "MixinMinecraft"
