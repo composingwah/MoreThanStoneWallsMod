@@ -1,9 +1,11 @@
 {
-  "feature": "stonewall:malachite_ore_swamps",
+  "feature": "stonewall:calcite_coal_veins",
   "placement": [
     {
-      "type": "minecraft:count",
-      "count": 30
+      "type": "minecraft:noise_based_count",
+      "noise_factor": 50.0,
+      "noise_offset": 0.7,
+      "noise_to_count_ratio": 6
     },
     {
       "type": "minecraft:in_square"
@@ -11,12 +13,12 @@
     {
       "type": "minecraft:height_range",
       "height": {
-        "type": "minecraft:uniform",
+        "type": "minecraft:trapezoid",
         "max_inclusive": {
-          "absolute": 80
+          "absolute": 220
         },
         "min_inclusive": {
-          "absolute": 20
+          "absolute": -20
         }
       }
     },

@@ -1,4 +1,4 @@
-package winterstern.stonewall.datagen;
+package winterstern.stonewall.worldgen;
 
 import net.minecraft.core.HolderGetter;
 import net.minecraft.core.HolderLookup;
@@ -17,24 +17,26 @@ import net.neoforged.neoforge.common.world.BiomeModifier;
 import net.neoforged.neoforge.common.world.BiomeModifiers;
 import net.neoforged.neoforge.registries.NeoForgeRegistries;
 import winterstern.stonewall.Constants;
-import winterstern.stonewall.datagen.bootstrap.StonewallWorldgenBootstrapper;
+import winterstern.stonewall.datagen.worldgen.StonewallFeatureProvider;
 import winterstern.stonewall.init.registry.ModBiomeTags;
-import winterstern.stonewall.worldgen.ModWorldGen;
 
 import java.util.Set;
 import java.util.concurrent.CompletableFuture;
 
-public final class StonewallWorldgenProvider extends DatapackBuiltinEntriesProvider {
+public final class StonewallNeoForgeBiomModifiers extends DatapackBuiltinEntriesProvider {
     private static final RegistrySetBuilder BUILDER = new RegistrySetBuilder()
-            .add(Registries.CONFIGURED_FEATURE, StonewallWorldgenBootstrapper::bootstrapConfiguredFeatures)
-            .add(Registries.PLACED_FEATURE, StonewallWorldgenBootstrapper::bootstrapPlacedFeatures)
-            .add(NeoForgeRegistries.Keys.BIOME_MODIFIERS, StonewallWorldgenProvider::bootstrapBiomeModifiers);
+            .add(Registries.CONFIGURED_FEATURE, StonewallFeatureProvider::bootstrapConfiguredFeatures)
+            .add(Registries.PLACED_FEATURE, StonewallFeatureProvider::bootstrapPlacedFeatures)
+            .add(NeoForgeRegistries.Keys.BIOME_MODIFIERS, StonewallNeoForgeBiomModifiers::bootstrapBiomeModifiers);
 
     private static final ResourceKey<BiomeModifier> MALACHITE_ORE_MODIFIER = biomeModifierKey("malachite_ore");
     private static final ResourceKey<BiomeModifier> MALACHITE_ORE_MODIFIER_DRIPSTONE_CAVE = biomeModifierKey("malachite_ore_dripstone_cave");
-    private static final ResourceKey<BiomeModifier> MALACHITE_ORE_MODIFIER_SWAMPS = biomeModifierKey("malachite_ore_swamps");
 
-    public StonewallWorldgenProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> registries) {
+    private static final ResourceKey<BiomeModifier> CALCITE_MALACHITE_VEIN_MODIFIER = biomeModifierKey("calcite_malachite_vein");
+    private static final ResourceKey<BiomeModifier> CALCITE_COAL_VEIN_MODIFIER = biomeModifierKey("calcite_coal_vein");
+    private static final ResourceKey<BiomeModifier> DRIPSTONE_VEIN_MODIFIER = biomeModifierKey("dripstone_vein");
+
+    public StonewallNeoForgeBiomModifiers(PackOutput output, CompletableFuture<HolderLookup.Provider> registries) {
         super(output, registries, BUILDER, Set.of(Constants.MOD_ID));
     }
 
@@ -52,10 +54,20 @@ public final class StonewallWorldgenProvider extends DatapackBuiltinEntriesProvi
                 HolderSet.direct(placedFeatures.getOrThrow(ModWorldGen.MALACHITE_ORE_PLACED_DRIPSTONE_CAVE)),
                 GenerationStep.Decoration.UNDERGROUND_ORES
         ));
-        context.register(MALACHITE_ORE_MODIFIER_SWAMPS, new BiomeModifiers.AddFeaturesBiomeModifier(
-                biomes.getOrThrow(ModBiomeTags.GENERATES_SWAMP_MALACHITE),
-                HolderSet.direct(placedFeatures.getOrThrow(ModWorldGen.MALACHITE_ORE_PLACED_SWAMPS)),
-                GenerationStep.Decoration.UNDERGROUND_ORES
+        context.register(CALCITE_MALACHITE_VEIN_MODIFIER, new BiomeModifiers.AddFeaturesBiomeModifier(
+                biomes.getOrThrow(ModBiomeTags.GENERATES_CALCITE_MALACHITE_VEINS),
+                HolderSet.direct(placedFeatures.getOrThrow(ModWorldGen.CALCITE_MALACHITE_VEINS_PLACED)),
+                GenerationStep.Decoration.LOCAL_MODIFICATIONS
+        ));
+        context.register(CALCITE_COAL_VEIN_MODIFIER, new BiomeModifiers.AddFeaturesBiomeModifier(
+                biomes.getOrThrow(ModBiomeTags.GENERATES_CALCITE_COAL_VEINS),
+                HolderSet.direct(placedFeatures.getOrThrow(ModWorldGen.CALCITE_COAL_VEINS_PLACED)),
+                GenerationStep.Decoration.LOCAL_MODIFICATIONS
+        ));
+        context.register(DRIPSTONE_VEIN_MODIFIER, new BiomeModifiers.AddFeaturesBiomeModifier(
+                biomes.getOrThrow(ModBiomeTags.GENERATES_DRIPSTONE_VEINS),
+                HolderSet.direct(placedFeatures.getOrThrow(ModWorldGen.DRIPSTONE_VEINS_PLACED)),
+                GenerationStep.Decoration.LOCAL_MODIFICATIONS
         ));
     }
 

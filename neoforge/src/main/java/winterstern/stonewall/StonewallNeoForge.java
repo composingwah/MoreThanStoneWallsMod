@@ -1,12 +1,25 @@
 package winterstern.stonewall;
 
 
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.world.level.levelgen.feature.Feature;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.registries.DeferredRegister;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
+import winterstern.stonewall.worldgen.SmallNoiseVeinConfig;
+import winterstern.stonewall.worldgen.SmallNoiseVeinFeature;
 
 @Mod(Constants.MOD_ID)
 public class StonewallNeoForge {
+
+    public static final DeferredRegister<Feature<?>> FEATURES =
+            DeferredRegister.create(BuiltInRegistries.FEATURE, Constants.MOD_ID);
+
+    public static final DeferredHolder<Feature<?>, SmallNoiseVeinFeature> NOISE_VEIN_FEATURE =
+            FEATURES.register("small_noise_vein_feature",
+                    () -> new SmallNoiseVeinFeature(SmallNoiseVeinConfig.CODEC));
 
     public StonewallNeoForge(IEventBus eventBus) {
 
@@ -21,5 +34,6 @@ public class StonewallNeoForge {
         eventBus.addListener(StonewallDatagen::onGatherServerData);
         NeoForgeRegistryHelper.register(eventBus);
 
+        FEATURES.register(eventBus);
     }
 }

@@ -1,0 +1,7 @@
+{
+  "values": [
+    "minecraft:desert",
+    "minecraft:stony_peaks",
+    "#c:is_swamp"
+  ]
+}

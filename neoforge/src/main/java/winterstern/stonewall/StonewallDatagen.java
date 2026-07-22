@@ -2,6 +2,8 @@ package winterstern.stonewall;
 
 import net.neoforged.neoforge.data.event.GatherDataEvent;
 import winterstern.stonewall.datagen.*;
+import winterstern.stonewall.datagen.worldgen.StonewallBiomeTagProvider;
+import winterstern.stonewall.worldgen.StonewallNeoForgeBiomModifiers;
 
 public final class StonewallDatagen {
     private StonewallDatagen() {
@@ -17,7 +19,7 @@ public final class StonewallDatagen {
         event.createProvider(StonewallModelProvider::new);
         event.createProvider(StonewallLootTableProvider::new);
         event.createProvider(StonewallSoundDefinitionsProvider::new);
-        event.createProvider(StonewallWorldgenProvider::new);
+        event.createProvider(StonewallNeoForgeBiomModifiers::new);
     }
 
     public static void onGatherServerData(GatherDataEvent.Server event) {

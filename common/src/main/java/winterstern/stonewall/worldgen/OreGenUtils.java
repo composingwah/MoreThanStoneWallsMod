@@ -1,14 +1,17 @@
 package winterstern.stonewall.worldgen;
 
 import com.google.common.collect.ImmutableList;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.feature.configurations.OreConfiguration;
 import net.minecraft.world.level.levelgen.structure.templatesystem.RuleTest;
 import net.minecraft.world.level.levelgen.structure.templatesystem.TagMatchTest;
 import org.jspecify.annotations.Nullable;
 import winterstern.stonewall.init.registry.ModBlockTags;
 import winterstern.stonewall.init.registry.ModBlocks;
+import winterstern.stonewall.init.registry.ModConfigs;
 
 import java.util.List;
 
@@ -113,5 +116,40 @@ public class OreGenUtils {
                     OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_EMERALD_ORE.defaultBlockState()));
         }
         return null;
+    }
+
+
+    public static BlockState withCustomOresFiltered(BlockState ore) {
+        if (ModConfigs.STONEWALL_CONFIG.generateMoreOreVariants.get()) {
+            return ore;
+        } else {
+            if (ore.is(ModBlockTags.ORES_IN_GROUND_ANDESITE) || ore.is(ModBlockTags.ORES_IN_GROUND_DIORITE) || ore.is(ModBlockTags.ORES_IN_GROUND_GRANITE)) {
+                if (ore.is(BlockTags.COAL_ORES)) return Blocks.COAL_ORE.defaultBlockState();
+                else if (ore.is(BlockTags.IRON_ORES)) return Blocks.IRON_ORE.defaultBlockState();
+                else if (ore.is(BlockTags.COPPER_ORES)) return Blocks.COPPER_ORE.defaultBlockState();
+                else if (ore.is(BlockTags.GOLD_ORES)) return Blocks.GOLD_ORE.defaultBlockState();
+                else if (ore.is(BlockTags.REDSTONE_ORES)) return Blocks.REDSTONE_ORE.defaultBlockState();
+                else if (ore.is(BlockTags.EMERALD_ORES)) return Blocks.EMERALD_ORE.defaultBlockState();
+                else if (ore.is(BlockTags.LAPIS_ORES)) return Blocks.LAPIS_ORE.defaultBlockState();
+                else if (ore.is(BlockTags.DIAMOND_ORES)) return Blocks.DIAMOND_ORE.defaultBlockState();
+                else if (ore.is(ModBlockTags.MALACHITE_ORES)) return ModBlocks.MALACHITE_ORE.defaultBlockState();
+                else return ore;
+            }
+            else if (ore.is(ModBlockTags.ORES_IN_GROUND_DRIPSTONE)) return Blocks.DRIPSTONE_BLOCK.defaultBlockState();
+            else if (ore.is(ModBlockTags.ORES_IN_GROUND_CALCITE)) return Blocks.CALCITE.defaultBlockState();
+            else if (ore.is(ModBlockTags.ORES_IN_GROUND_TUFF)) {
+                if (ore.is(BlockTags.COAL_ORES)) return Blocks.DEEPSLATE_COAL_ORE.defaultBlockState();
+                else if (ore.is(BlockTags.IRON_ORES)) return Blocks.DEEPSLATE_IRON_ORE.defaultBlockState();
+                else if (ore.is(BlockTags.COPPER_ORES)) return Blocks.DEEPSLATE_COPPER_ORE.defaultBlockState();
+                else if (ore.is(BlockTags.GOLD_ORES)) return Blocks.DEEPSLATE_GOLD_ORE.defaultBlockState();
+                else if (ore.is(BlockTags.REDSTONE_ORES)) return Blocks.DEEPSLATE_REDSTONE_ORE.defaultBlockState();
+                else if (ore.is(BlockTags.EMERALD_ORES)) return Blocks.DEEPSLATE_EMERALD_ORE.defaultBlockState();
+                else if (ore.is(BlockTags.LAPIS_ORES)) return Blocks.DEEPSLATE_LAPIS_ORE.defaultBlockState();
+                else if (ore.is(BlockTags.DIAMOND_ORES)) return Blocks.DEEPSLATE_DIAMOND_ORE.defaultBlockState();
+                else if (ore.is(ModBlockTags.MALACHITE_ORES)) return ModBlocks.DEEPSLATE_MALACHITE_ORE.defaultBlockState();
+                else return ore;
+            }
+            else return ore;
+        }
     }
 }

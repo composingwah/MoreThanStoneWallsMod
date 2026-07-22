@@ -41,6 +41,10 @@ public class StonewallConfig extends Config {
     @Desc("Wether other variants of vanilla ores in different stones should generate:")
     public ValidatedBoolean generateMoreOreVariants = new ValidatedBoolean(true);
 
+    @Name("Custom Ore Veins")
+    @Desc("Wether any custom ore vein should generate")
+    public ValidatedBoolean generateCustomOreVeins = new ValidatedBoolean(true);
+
     @Override
     public @NonNull SaveType saveType() {
         return SaveType.SEPARATE;

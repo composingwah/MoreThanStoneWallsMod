@@ -10,8 +10,10 @@ public class ModBiomeTags {
     private ModBiomeTags() {
 }
 
-    public static final TagKey<Biome> GENERATES_SWAMP_MALACHITE = create("generates_swamp_malachite");
+    public static final TagKey<Biome> GENERATES_CALCITE_MALACHITE_VEINS = create("generates_calcite_malachite_veins");
     public static final TagKey<Biome> GENERATES_DRIPSTONE_MALACHITE = create("generates_dripstone_malachite");
+    public static final TagKey<Biome> GENERATES_CALCITE_COAL_VEINS = create("generates_calcite_coal_veins");
+    public static final TagKey<Biome> GENERATES_DRIPSTONE_VEINS = create("generates_dripstone_veins");
 
     public static TagKey<Biome> create(String name) {
         return TagKey.create(Registries.BIOME, Constants.id(name));

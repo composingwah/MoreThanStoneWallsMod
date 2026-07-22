@@ -5,8 +5,8 @@ import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import winterstern.stonewall.init.registry.ModBiomeTags;
 
-public final class StonewallFabricWorldgen {
-    private StonewallFabricWorldgen() {
+public final class StonewallFabricBiomeModifiers {
+    private StonewallFabricBiomeModifiers() {
     }
 
     public static void load() {
@@ -21,9 +21,19 @@ public final class StonewallFabricWorldgen {
                 ModWorldGen.MALACHITE_ORE_PLACED_DRIPSTONE_CAVE
         );
         BiomeModifications.addFeature(
-                BiomeSelectors.tag(ModBiomeTags.GENERATES_SWAMP_MALACHITE),
-                GenerationStep.Decoration.UNDERGROUND_ORES,
-                ModWorldGen.MALACHITE_ORE_PLACED_DRIPSTONE_CAVE
+                BiomeSelectors.tag(ModBiomeTags.GENERATES_CALCITE_MALACHITE_VEINS),
+                GenerationStep.Decoration.LOCAL_MODIFICATIONS,
+                ModWorldGen.CALCITE_MALACHITE_VEINS_PLACED
+        );
+        BiomeModifications.addFeature(
+                BiomeSelectors.tag(ModBiomeTags.GENERATES_CALCITE_COAL_VEINS),
+                GenerationStep.Decoration.LOCAL_MODIFICATIONS,
+                ModWorldGen.CALCITE_COAL_VEINS_PLACED
+        );
+        BiomeModifications.addFeature(
+                BiomeSelectors.tag(ModBiomeTags.GENERATES_DRIPSTONE_VEINS),
+                GenerationStep.Decoration.LOCAL_MODIFICATIONS,
+                ModWorldGen.DRIPSTONE_VEINS_PLACED
         );
     }
 }

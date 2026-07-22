@@ -1,7 +1,11 @@
 package winterstern.stonewall;
 
 import net.fabricmc.api.ModInitializer;
-import winterstern.stonewall.worldgen.StonewallFabricWorldgen;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import winterstern.stonewall.worldgen.SmallNoiseVeinConfig;
+import winterstern.stonewall.worldgen.SmallNoiseVeinFeature;
+import winterstern.stonewall.worldgen.StonewallFabricBiomeModifiers;
 
 public class StonewallFabric implements ModInitializer {
     
@@ -15,6 +19,10 @@ public class StonewallFabric implements ModInitializer {
         // Use Fabric to bootstrap the Common mod.
         Constants.LOG.info("Hello Fabric world!");
         CommonClass.init();
-        StonewallFabricWorldgen.load();
+        Registry.register(BuiltInRegistries.FEATURE,
+                Constants.id("small_noise_vein_feature"),
+                new SmallNoiseVeinFeature(SmallNoiseVeinConfig.CODEC)
+        );
+        StonewallFabricBiomeModifiers.load();
     }
 }

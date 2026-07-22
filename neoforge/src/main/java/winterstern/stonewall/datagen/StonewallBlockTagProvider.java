@@ -279,5 +279,12 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
         tag(ModBlockTags.ANDESITE_ORE_REPLACEABLE).add(Blocks.ANDESITE);
         tag(ModBlockTags.DRIPSTONE_ORE_REPLACEABLE).add(Blocks.DRIPSTONE_BLOCK);
         tag(ModBlockTags.CALCITE_ORE_REPLACEABLE).add(Blocks.CALCITE);
+        tag(BlockTags.DRIPSTONE_REPLACEABLE).add(Blocks.CALCITE, Blocks.DRIPSTONE_BLOCK)
+                .addTag(ModBlockTags.ORES_IN_GROUND_DRIPSTONE)
+                .addTag(ModBlockTags.ORES_IN_GROUND_CALCITE);
+        tag(BlockTags.LUSH_GROUND_REPLACEABLE).add(Blocks.CALCITE, Blocks.DRIPSTONE_BLOCK)
+                .addTag(ModBlockTags.ORES_IN_GROUND_DRIPSTONE)
+                .addTag(ModBlockTags.ORES_IN_GROUND_CALCITE);
+        tag(BlockTags.BATS_SPAWNABLE_ON).add(Blocks.CALCITE, Blocks.DRIPSTONE_BLOCK);
     }
 }
