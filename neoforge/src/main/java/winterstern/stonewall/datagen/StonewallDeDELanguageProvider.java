@@ -29,13 +29,15 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
 
     public static Boolean isNeutrum(String string) {
         return string.endsWith("zauntor")
-                || string.endsWith("gitter");
+                || string.endsWith("gitter")
+                || string.endsWith("mosaik");
     }
 
     public static Boolean isPlural(String string) {
         if (isFeminine(string) || isNeutrum(string)) {
             return false;
-        } else return string.endsWith("ziegel") || string.endsWith("fliesen");
+        } else return string.endsWith("ziegel")
+                || string.endsWith("fliesen");
     }
 
     protected Iterable<Block> getKnownBlocks() {
@@ -117,6 +119,8 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             translatedvariant = translatedtype.replace(" tiles", "fliesen");
         } else if (translatedtype.contains(" tile")) {
             translatedvariant = translatedtype.replace(" tile", "fliesen");
+        } else if (translatedtype.contains(" mosaic")) {
+            translatedvariant = translatedtype.replace(" mosaic", "mosaik");
         } else {
             translatedvariant = translatedtype;
         }
@@ -161,6 +165,8 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             translatedmaterial = translatedvariant.replace("blue ice", "blaueis");
         } else if (translatedvariant.contains("packed ice")) {
             translatedmaterial = translatedvariant.replace("packed ice", "packeis");
+        } else if (translatedvariant.contains("packed snow")) {
+            translatedmaterial = translatedvariant.replace("packed snow", "firn");
         } else if (translatedvariant.contains("redstone") && !translatedvariant.contains("lamp")) {
             translatedmaterial = translatedvariant.replace("redstone", "redstone -");
         } else if (translatedvariant.contains("lapis")) {

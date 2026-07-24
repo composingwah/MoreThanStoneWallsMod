@@ -2,6 +2,18 @@
   "values": [
     "stonewall:snow_stairs",
     "stonewall:snow_slab",
-    "stonewall:snow_wall"
+    "stonewall:snow_wall",
+    "stonewall:packed_snow",
+    "stonewall:packed_snow_stairs",
+    "stonewall:packed_snow_slab",
+    "stonewall:packed_snow_wall",
+    "stonewall:cut_packed_snow",
+    "stonewall:cut_packed_snow_stairs",
+    "stonewall:cut_packed_snow_slab",
+    "stonewall:cut_packed_snow_wall",
+    "stonewall:packed_snow_bricks",
+    "stonewall:packed_snow_brick_stairs",
+    "stonewall:packed_snow_brick_slab",
+    "stonewall:packed_snow_brick_wall"
   ]
 }

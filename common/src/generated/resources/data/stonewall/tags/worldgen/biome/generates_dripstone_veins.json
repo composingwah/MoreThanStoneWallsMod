@@ -1,5 +1,5 @@
 {
   "values": [
-    "minecraft:dripstone_caves"
+    "#minecraft:is_ocean"
   ]
 }

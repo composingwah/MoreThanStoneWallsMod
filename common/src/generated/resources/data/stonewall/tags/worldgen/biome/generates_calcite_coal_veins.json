@@ -1,7 +1,6 @@
 {
   "values": [
     "minecraft:lush_caves",
-    "minecraft:meadow",
     "#c:is_birch_forest",
     "#minecraft:is_jungle"
   ]

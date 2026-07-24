@@ -19,7 +19,7 @@
     "replaceable": "#minecraft:stone_ore_replaceables",
     "squishFactorXZ": 0.02,
     "squishFactorY": 0.01,
-    "threshold": 0.09,
+    "threshold": 0.1,
     "verticalStretch": 40
   }
 }

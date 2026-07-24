@@ -76,4 +76,7 @@ public record ModWoodTypes() {
             "amethyst", ModBlockSetTypes.AMETHYST, SoundType.AMETHYST, SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
             )
     );
+    public static final WoodType BONE = ModWoodTypes.register(new WoodType(
+            "bone", ModBlockSetTypes.BONE, SoundType.BONE_BLOCK, SoundType.BAMBOO_WOOD_HANGING_SIGN, SoundEvents.BAMBOO_WOOD_FENCE_GATE_CLOSE, SoundEvents.BAMBOO_WOOD_FENCE_GATE_OPEN
+    ));
 }

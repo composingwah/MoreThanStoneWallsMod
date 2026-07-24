@@ -10,6 +10,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import org.jspecify.annotations.NonNull;
+import winterstern.stonewall.init.ModBlockFamilies;
 import winterstern.stonewall.init.block.HorizontalPane;
 import winterstern.stonewall.init.registry.ModBlocks;
 
@@ -196,7 +197,6 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
                         .put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(ModBlocks.SOUL_SANDSTONE.block().get(), "_top"))
         ));
 
-
         this.createTrivialCube(ModBlocks.POLISHED_PRISMARINE.block().get());
         this.createTrivialCube(ModBlocks.PRISMARINE_TILES.block().get());
 
@@ -216,6 +216,21 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
 
         this.createTrivialCube(ModBlocks.POLISHED_REDSTONE_BLOCK.block().get());
         this.createTrivialCube(ModBlocks.REDSTONE_ADORNED_BRICKS.block().get());
+
+        this.createTrivialCube(ModBlocks.BONE_BRICKS.block().get());
+
+        this.createTrivialCube(ModBlocks.CUT_PACKED_ICE.block().get());
+        this.createTrivialCube(ModBlocks.CUT_BLUE_ICE.block().get());
+        this.createTrivialCube(ModBlocks.PACKED_SNOW.block().get());
+        this.createTrivialCube(ModBlocks.CUT_PACKED_SNOW.block().get());
+
+        this.createTrivialCube(ModBlocks.MALACHITE_BLOCK.block().get());
+        this.createTrivialCube(ModBlocks.MALACHITE_ADORNED_BRICKS.block().get());
+
+        this.createTrivialCube(ModBlocks.POLISHED_AMETHYST_BLOCK.block().get());
+        this.createTrivialCube(ModBlocks.AMETHYST_ADORNED_BRICKS.block().get());
+
+        this.createTrivialCube(ModBlocks.HARDENED_RESIN_BLOCK.block().get());
 
         this.createTrivialCube(ModBlocks.TUFF_COAL_ORE.block().get());
         this.createTrivialCube(ModBlocks.GRANITE_COAL_ORE.block().get());
@@ -282,14 +297,6 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         this.createTrivialCube(ModBlocks.DRIPSTONE_MALACHITE_ORE.block().get());
         this.createTrivialCube(ModBlocks.CALCITE_MALACHITE_ORE.block().get());
 
-        this.createTrivialCube(ModBlocks.MALACHITE_BLOCK.block().get());
-        this.createTrivialCube(ModBlocks.MALACHITE_ADORNED_BRICKS.block().get());
-
-        this.createTrivialCube(ModBlocks.POLISHED_AMETHYST_BLOCK.block().get());
-        this.createTrivialCube(ModBlocks.AMETHYST_ADORNED_BRICKS.block().get());
-
-        this.createTrivialCube(ModBlocks.HARDENED_RESIN_BLOCK.block().get());
-
         this.createHorizontalGlassPane(ModBlocks.HORIZONTAL_GLASS_PANE.block().get(), Blocks.GLASS);
         this.createHorizontalGlassPane(ModBlocks.WHITE_HORIZONTAL_GLASS_PANE.block().get(), Blocks.WHITE_STAINED_GLASS);
         this.createHorizontalGlassPane(ModBlocks.LIGHT_GRAY_HORIZONTAL_GLASS_PANE.block().get(), Blocks.LIGHT_GRAY_STAINED_GLASS);
@@ -334,12 +341,12 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
                                         .stairs(family.get(BlockFamily.Variant.STAIRS))
                                         .slab(family.get(BlockFamily.Variant.SLAB))
                                         .wall(family.get(BlockFamily.Variant.WALL));
-                            } else if (family.getBaseBlock() == ModBlocks.MOSSY_SMOOTH_STONE.block().get()) {
+                            } else if (family == ModBlockFamilies.MOSSY_SMOOTH_STONE || family == ModBlockFamilies.PACKED_SNOW) {
                                 createSmoothSlab(family.getBaseBlock(), family.get(BlockFamily.Variant.SLAB));
                                 familyWithExistingFullBlock(family.getBaseBlock())
                                         .stairs(family.get(BlockFamily.Variant.STAIRS))
                                         .wall(family.get(BlockFamily.Variant.WALL));
-                            } else if (family.getBaseBlock() == ModBlocks.SMOOTH_END_STONE.block().get()) {
+                            } else if (family == ModBlockFamilies.SMOOTH_END_STONE) {
                                 createSmoothSlab(family.getBaseBlock(), family.get(BlockFamily.Variant.SLAB));
                                 familyWithExistingFullBlock(family.getBaseBlock())
                                         .stairs(family.get(BlockFamily.Variant.STAIRS))

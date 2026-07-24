@@ -1527,7 +1527,31 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> BONE_WALL =
             wall("bone_wall", Blocks.BONE_BLOCK);
 
-    //TODO: Add Bricks
+    public static final BlockWithItemRegistryHandle<ModBlock> BONE_BRICKS =
+            block("bone_bricks", Blocks.BONE_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> BONE_BRICK_STAIRS =
+            stairs("bone_brick_stairs", ModBlocks.BONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> BONE_BRICK_SLAB =
+            slab("bone_brick_slab", ModBlocks.BONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> BONE_BRICK_WALL =
+            wall("bone_brick_wall", ModBlocks.BONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> BONE_FENCE =
+            fence("bone_fence", ModBlocks.BONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> BONE_FENCE_GATE =
+            fenceGate("bone_fence_gate", ModBlocks.BONE_BRICKS, ModWoodTypes.BONE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> BONE_MOSAIC =
+            block("bone_mosaic", ModBlocks.BONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> BONE_MOSAIC_STAIRS =
+            stairs("bone_mosaic_stairs", ModBlocks.BONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> BONE_MOSAIC_SLAB =
+            slab("bone_mosaic_slab", ModBlocks.BONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> BONE_MOSAIC_WALL =
+            wall("bone_mosaic_wall", ModBlocks.BONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> BONE_MOSAIC_PRESSURE_PLATE =
+            pressurePlate("bone_mosaic_pressure_plate", ModBlocks.BONE_BRICKS, ModBlockSetTypes.BONE);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> BONE_MOSAIC_BUTTON =
+            button("bone_mosaic_button", ModBlocks.BONE_BRICKS, ModBlockSetTypes.BONE);
 
     //Amethyst
 
@@ -1618,7 +1642,23 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> PACKED_ICE_WALL =
             wall("packed_ice_wall", Blocks.PACKED_ICE);
 
-    //TODO: Add Ice Bricks
+    public static final BlockWithItemRegistryHandle<ModBlock> CUT_PACKED_ICE =
+            block("cut_packed_ice", Blocks.PACKED_ICE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> CUT_PACKED_ICE_STAIRS =
+            stairs("cut_packed_ice_stairs", ModBlocks.CUT_PACKED_ICE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> CUT_PACKED_ICE_SLAB =
+            slab("cut_packed_ice_slab", ModBlocks.CUT_PACKED_ICE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> CUT_PACKED_ICE_WALL =
+            wall("cut_packed_ice_wall", ModBlocks.CUT_PACKED_ICE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> PACKED_ICE_BRICKS =
+            block("packed_ice_bricks", ModBlocks.CUT_PACKED_ICE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> PACKED_ICE_BRICK_STAIRS =
+            stairs("packed_ice_brick_stairs", ModBlocks.PACKED_ICE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> PACKED_ICE_BRICK_SLAB =
+            slab("packed_ice_brick_slab", ModBlocks.PACKED_ICE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> PACKED_ICE_BRICK_WALL =
+            wall("packed_ice_brick_wall", ModBlocks.PACKED_ICE_BRICKS);
 
     //Blue Ice
 
@@ -1629,7 +1669,23 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> BLUE_ICE_WALL =
             wall("blue_ice_wall", Blocks.BLUE_ICE);
 
-    //TODO: Add Ice Bricks
+    public static final BlockWithItemRegistryHandle<ModBlock> CUT_BLUE_ICE =
+            block("cut_blue_ice", Blocks.BLUE_ICE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> CUT_BLUE_ICE_STAIRS =
+            stairs("cut_blue_ice_stairs", ModBlocks.CUT_BLUE_ICE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> CUT_BLUE_ICE_SLAB =
+            slab("cut_blue_ice_slab", ModBlocks.CUT_BLUE_ICE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> CUT_BLUE_ICE_WALL =
+            wall("cut_blue_ice_wall", ModBlocks.CUT_BLUE_ICE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> BLUE_ICE_BRICKS =
+            block("blue_ice_bricks", ModBlocks.CUT_BLUE_ICE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> BLUE_ICE_BRICK_STAIRS =
+            stairs("blue_ice_brick_stairs", ModBlocks.BLUE_ICE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> BLUE_ICE_BRICK_SLAB =
+            slab("blue_ice_brick_slab", ModBlocks.BLUE_ICE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> BLUE_ICE_BRICK_WALL =
+            wall("blue_ice_brick_wall", ModBlocks.BLUE_ICE_BRICKS);
 
     //Snow
 
@@ -1639,6 +1695,38 @@ public final class ModBlocks {
             slab("snow_slab", Blocks.SNOW_BLOCK);
     public static final BlockWithItemRegistryHandle<ModWallBlock> SNOW_WALL =
             wall("snow_wall", Blocks.SNOW_BLOCK);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> PACKED_SNOW =
+            block("packed_snow", properties -> new ModBlock(
+                    properties
+                            .mapColor(MapColor.SNOW)
+                            .requiresCorrectToolForDrops()
+                            .strength(0.8F)
+                            .sound(SoundType.SNOW)));
+    public static final BlockWithItemRegistryHandle<ModStairBlock> PACKED_SNOW_STAIRS =
+            stairs("packed_snow_stairs", ModBlocks.PACKED_SNOW);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> PACKED_SNOW_SLAB =
+            slab("packed_snow_slab", ModBlocks.PACKED_SNOW);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> PACKED_SNOW_WALL =
+            wall("packed_snow_wall", ModBlocks.PACKED_SNOW);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> CUT_PACKED_SNOW =
+            block("cut_packed_snow", ModBlocks.PACKED_SNOW);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> CUT_PACKED_SNOW_STAIRS =
+            stairs("cut_packed_snow_stairs", ModBlocks.CUT_PACKED_SNOW);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> CUT_PACKED_SNOW_SLAB =
+            slab("cut_packed_snow_slab", ModBlocks.CUT_PACKED_SNOW);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> CUT_PACKED_SNOW_WALL =
+            wall("cut_packed_snow_wall", ModBlocks.CUT_PACKED_SNOW);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> PACKED_SNOW_BRICKS =
+            block("packed_snow_bricks", ModBlocks.CUT_PACKED_SNOW);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> PACKED_SNOW_BRICK_STAIRS =
+            stairs("packed_snow_brick_stairs", ModBlocks.PACKED_SNOW_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> PACKED_SNOW_BRICK_SLAB =
+            slab("packed_snow_brick_slab", ModBlocks.PACKED_SNOW_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> PACKED_SNOW_BRICK_WALL =
+            wall("packed_snow_brick_wall", ModBlocks.PACKED_SNOW_BRICKS);
 
     //TODO: Add Snow Bricks
 

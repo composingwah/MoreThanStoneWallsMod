@@ -10,7 +10,6 @@ import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.block.*;
-import winterstern.stonewall.init.block.amethyst.ModAmethystBlock;
 import winterstern.stonewall.init.registry.ModBlockTags;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
 
@@ -45,7 +44,6 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 || block.getDescriptionId().contains("ice")
                 || block.getDescriptionId().contains("coal")
                 || block.getDescriptionId().contains("obsidian")
-                || block.getDescriptionId().contains("bone")
                 || block.getDescriptionId().contains("amethyst")
                 || block.getDescriptionId().contains("iron")
                 || block.getDescriptionId().contains("copper")
@@ -118,6 +116,11 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                         }
                     } else if (block.getDescriptionId().contains("snow")) {
                         tag(BlockTags.MINEABLE_WITH_SHOVEL).add(block);
+                        if (block.getDescriptionId().contains("packed_snow")) {
+                            tag(BlockTags.MINEABLE_WITH_PICKAXE).add(block);
+                        }
+                    } else if (block.getDescriptionId().contains("bone")) {
+                        tag(BlockTags.MINEABLE_WITH_PICKAXE).add(block);
                     }
 
                     if (block.getDescriptionId().contains("wool")

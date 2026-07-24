@@ -731,20 +731,73 @@ public class ModBlockFamilies {
             .stairs(ModBlocks.PACKED_ICE_STAIRS.block().get())
             .wall(ModBlocks.PACKED_ICE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily CUT_PACKED_ICE = familyBuilder(ModBlocks.CUT_PACKED_ICE.block().get())
+            .bricks(ModBlocks.PACKED_ICE_BRICKS.block().get())
+            .stairs(ModBlocks.CUT_PACKED_ICE_STAIRS.block().get())
+            .slab(ModBlocks.CUT_PACKED_ICE_SLAB.block().get())
+            .wall(ModBlocks.CUT_PACKED_ICE_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily PACKED_ICE_BRICKS = familyBuilder(ModBlocks.PACKED_ICE_BRICKS.block().get())
+            .stairs(ModBlocks.PACKED_ICE_BRICK_STAIRS.block().get())
+            .slab(ModBlocks.PACKED_ICE_BRICK_SLAB.block().get())
+            .wall(ModBlocks.PACKED_ICE_BRICK_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
     public static final BlockFamily BLUE_ICE = familyBuilder(Blocks.BLUE_ICE)
             .slab(ModBlocks.BLUE_ICE_SLAB.block().get())
             .stairs(ModBlocks.BLUE_ICE_STAIRS.block().get())
             .wall(ModBlocks.BLUE_ICE_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily CUT_BLUE_ICE = familyBuilder(ModBlocks.CUT_BLUE_ICE.block().get())
+            .bricks(ModBlocks.BLUE_ICE_BRICKS.block().get())
+            .stairs(ModBlocks.CUT_BLUE_ICE_STAIRS.block().get())
+            .slab(ModBlocks.CUT_BLUE_ICE_SLAB.block().get())
+            .wall(ModBlocks.CUT_BLUE_ICE_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily BLUE_ICE_BRICKS = familyBuilder(ModBlocks.BLUE_ICE_BRICKS.block().get())
+            .stairs(ModBlocks.BLUE_ICE_BRICK_STAIRS.block().get())
+            .slab(ModBlocks.BLUE_ICE_BRICK_SLAB.block().get())
+            .wall(ModBlocks.BLUE_ICE_BRICK_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily SNOW = familyBuilder(Blocks.SNOW_BLOCK)
             .slab(ModBlocks.SNOW_SLAB.block().get())
             .stairs(ModBlocks.SNOW_STAIRS.block().get())
             .wall(ModBlocks.SNOW_WALL.block().get())
             .getFamily();
+    public static final BlockFamily PACKED_SNOW = familyBuilder(ModBlocks.PACKED_SNOW.block().get())
+            .stairs(ModBlocks.PACKED_SNOW_STAIRS.block().get())
+            .slab(ModBlocks.PACKED_SNOW_SLAB.block().get())
+            .wall(ModBlocks.PACKED_SNOW_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily CUT_PACKED_SNOW = familyBuilder(ModBlocks.CUT_PACKED_SNOW.block().get())
+            .bricks(ModBlocks.PACKED_SNOW_BRICKS.block().get())
+            .stairs(ModBlocks.CUT_PACKED_SNOW_STAIRS.block().get())
+            .slab(ModBlocks.CUT_PACKED_SNOW_SLAB.block().get())
+            .wall(ModBlocks.CUT_PACKED_SNOW_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily PACKED_SNOW_BRICKS = familyBuilder(ModBlocks.PACKED_SNOW_BRICKS.block().get())
+            .stairs(ModBlocks.PACKED_SNOW_BRICK_STAIRS.block().get())
+            .slab(ModBlocks.PACKED_SNOW_BRICK_SLAB.block().get())
+            .wall(ModBlocks.PACKED_SNOW_BRICK_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
     public static final BlockFamily BONE_BLOCK = familyBuilder(Blocks.BONE_BLOCK)
             .slab(ModBlocks.BONE_SLAB.block().get())
             .stairs(ModBlocks.BONE_STAIRS.block().get())
             .wall(ModBlocks.BONE_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily BONE_BRICKS = familyBuilder(ModBlocks.BONE_BRICKS.block().get())
+            .bricks(ModBlocks.BONE_MOSAIC.block().get())
+            .stairs(ModBlocks.BONE_BRICK_STAIRS.block().get())
+            .slab(ModBlocks.BONE_BRICK_SLAB.block().get())
+            .wall(ModBlocks.BONE_BRICK_WALL.block().get())
+            .customFence(ModBlocks.BONE_FENCE.block().get())
+            .customFenceGate(ModBlocks.BONE_FENCE_GATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily BONE_MOSAIC = familyBuilder(ModBlocks.BONE_MOSAIC.block().get())
+            .stairs(ModBlocks.BONE_MOSAIC_STAIRS.block().get())
+            .slab(ModBlocks.BONE_MOSAIC_SLAB.block().get())
+            .wall(ModBlocks.BONE_MOSAIC_WALL.block().get())
+            .button(ModBlocks.BONE_MOSAIC_BUTTON.block().get())
+            .pressurePlate(ModBlocks.BONE_MOSAIC_PRESSURE_PLATE.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily RAW_IRON = familyBuilder(Blocks.RAW_IRON_BLOCK)
             .slab(ModBlocks.RAW_IRON_SLAB.block().get())

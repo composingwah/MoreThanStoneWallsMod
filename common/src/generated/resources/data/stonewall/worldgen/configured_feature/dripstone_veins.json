@@ -17,7 +17,7 @@
     "replaceable": "#minecraft:base_stone_overworld",
     "squishFactorXZ": 0.03,
     "squishFactorY": 0.01,
-    "threshold": 0.11,
+    "threshold": 0.15,
     "verticalStretch": 40
   }
 }
