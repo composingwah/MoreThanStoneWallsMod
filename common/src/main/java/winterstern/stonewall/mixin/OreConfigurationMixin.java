@@ -1,6 +1,7 @@
 package winterstern.stonewall.mixin;
 
 
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.levelgen.feature.configurations.OreConfiguration;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -19,12 +20,9 @@ public class OreConfigurationMixin {
     )
     private static List<OreConfiguration.TargetBlockState> modifyTargets(List<OreConfiguration.TargetBlockState> targetBlockStates) {
         if (Services.PLATFORM.isInitialized()) { // Prevents errors if mod is not yet initialized
-            if (ModConfigs.STONEWALL_CONFIG.generateMoreOreVariants.get()) { // if vanilla Ore generation should be touched
+            if (OreGenUtils.generateMoreOreVariants()) { // if vanilla Ore generation should be touched
                 var newTargets = OreGenUtils.getNewTargets(targetBlockStates);
-                if (newTargets != null) {
-                    Constants.LOG.info("Sucessfully changed Ore generation for {}", targetBlockStates.getFirst().state.getBlock().getDescriptionId());
-                    return newTargets;
-                }
+                if (newTargets != null) return newTargets;
             }
         }
         return targetBlockStates;

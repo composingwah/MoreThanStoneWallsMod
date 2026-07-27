@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "stonewall:block/smooth_end_stone",
+    "side": "stonewall:block/smooth_end_stone_slab_side"
+  }
+}

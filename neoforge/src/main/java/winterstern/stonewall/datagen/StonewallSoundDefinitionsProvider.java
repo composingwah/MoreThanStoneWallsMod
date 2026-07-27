@@ -12,7 +12,7 @@ public class StonewallSoundDefinitionsProvider extends SoundDefinitionsProvider 
     }
 
     @Override
-    public void registerSounds() {
+    public void registerSounds() { // Currently unused
         add(ModSoundEvents.BRICK_DOOR_CLOSE.get(), SoundDefinition.definition()
                 .with(sound("stonewall:blocks/brick_door/close", SoundDefinition.SoundType.SOUND))
                 .subtitle("subtitles.block.door_close"));

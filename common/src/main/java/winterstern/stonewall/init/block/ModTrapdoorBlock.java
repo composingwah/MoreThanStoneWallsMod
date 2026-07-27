@@ -7,7 +7,4 @@ public class ModTrapdoorBlock extends TrapDoorBlock {
     public ModTrapdoorBlock(BlockSetType type, Properties properties) {
         super(type, properties.noOcclusion());
     }
-    public ModTrapdoorBlock(Properties properties) {
-        super(BlockSetType.CHERRY, properties.noOcclusion());
-    }
 }

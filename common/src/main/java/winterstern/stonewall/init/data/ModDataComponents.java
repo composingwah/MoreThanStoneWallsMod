@@ -11,6 +11,7 @@ public class ModDataComponents {
     public static void load() {
     }
 
-    public static final RegistryHandle<DataComponentType<Holder<Biome>>> SAVED_BIOME = Services.REGISTRY.registerDataComponentType("saved_biome",
+    public static final RegistryHandle<DataComponentType<Holder<Biome>>> SAVED_BIOME =
+            Services.REGISTRY.registerDataComponentType("saved_biome",
             (b) -> b.persistent(Biome.CODEC));
 }

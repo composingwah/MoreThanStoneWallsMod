@@ -27,6 +27,7 @@ import net.minecraft.world.level.chunk.status.ChunkStatus;
 import net.minecraft.world.level.levelgen.structure.BoundingBox;
 import org.apache.commons.lang3.mutable.MutableInt;
 import org.jspecify.annotations.NonNull;
+import winterstern.stonewall.CommonClass;
 import winterstern.stonewall.init.data.ModDataComponents;
 import winterstern.stonewall.init.registry.ModConfigs;
 import winterstern.stonewall.init.registry.ModItems;
@@ -38,7 +39,31 @@ import java.util.function.Consumer;
 
 public class BiomeStaffItem extends Item {
     public BiomeStaffItem(Properties properties) {
-        super(properties.rarity(Rarity.RARE).stacksTo(1).useCooldown(1.5F).fireResistant());
+        super(properties
+                .stacksTo(1)
+                .useCooldown(1.5F));
+    }
+
+    public static boolean biomeStaffDisabled() {
+        if (CommonClass.fzzyConfigLoaded()) return !ModConfigs.STONEWALL_CONFIG.biomeStaffEnabled.get();
+        else return false;
+    }
+
+    public static boolean biomeStaffRestrictedToOverworld() {
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.STONEWALL_CONFIG.biomeStaffRestrictedToOverworld.get();
+        else return true;
+    }
+    public static boolean biomeStaffRequiresCatalyst() {
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.STONEWALL_CONFIG.biomeStaffRequiresCatalyst.get();
+        else return true;
+    }
+    public static int biomeStaffRange() {
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.STONEWALL_CONFIG.biomeStaffRange;
+        else return 10;
+    }
+    public static boolean biomeStaffTopToBottom() {
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.STONEWALL_CONFIG.biomeStaffTopToBottom.get();
+        else return true;
     }
 
     @Override
@@ -47,14 +72,21 @@ public class BiomeStaffItem extends Item {
         Holder<Biome> currentBiome = level.getBiome(blockPos);
         ItemStack stack = player.getItemInHand(hand);
 
-        if (ModConfigs.STONEWALL_CONFIG.biomeStaffRestrictedToOverworld.get() && !currentBiome.is(BiomeTags.IS_OVERWORLD)) {
+
+        if (biomeStaffDisabled()) {
+            return InteractionResult.FAIL;
+        }
+
+        if (biomeStaffRestrictedToOverworld() && !currentBiome.is(BiomeTags.IS_OVERWORLD)) {
             String wrongBiome = "stonewall.biomeStaff.wrongBiome";
 
             player.playSound(SoundEvents.FIRE_EXTINGUISH, 0.4F, 0.8F);
             player.sendOverlayMessage(Component.translatableWithFallback(wrongBiome, "The Biome Staff only works in the Overworld"));
 
             return InteractionResult.FAIL;
-        } else if (!stack.has(ModDataComponents.SAVED_BIOME.get())) {
+        }
+
+        if (!stack.has(ModDataComponents.SAVED_BIOME.get())) { // When the biome staff is empty, save current biome
             player.swing(hand);
             stack.set(ModDataComponents.SAVED_BIOME.get(), currentBiome);
             player.playSound(SoundEvents.AMETHYST_BLOCK_CHIME);
@@ -64,75 +96,76 @@ public class BiomeStaffItem extends Item {
             spawnParticles(level, blockPos, 20, ParticleTypes.HAPPY_VILLAGER);
 
             return InteractionResult.SUCCESS;
-        } else if (player.isShiftKeyDown()) {
-            if (!Objects.equals(stack.get(ModDataComponents.SAVED_BIOME.get()), currentBiome)) {
-                player.swing(hand);
-                stack.set(ModDataComponents.SAVED_BIOME.get(), currentBiome);
-                player.playSound(SoundEvents.AMETHYST_BLOCK_CHIME);
-                player.playSound(SoundEvents.ILLUSIONER_PREPARE_MIRROR);
-                player.playSound(SoundEvents.EVOKER_PREPARE_SUMMON);
+        }
 
+        if (player.isShiftKeyDown()) { // When pressing shift, override saved biome, or remove it if saved and current biomes are the same
+            player.swing(hand);
 
-                spawnParticles(level, blockPos, 15, ParticleTypes.HAPPY_VILLAGER);
-                spawnParticles(level, blockPos, 15, ParticleTypes.FALLING_OBSIDIAN_TEAR);
+            if (Objects.equals(stack.get(ModDataComponents.SAVED_BIOME.get()), currentBiome)) { // Remove saved biome if saved and current biomes are the same
 
-            } else {
                 stack.remove(ModDataComponents.SAVED_BIOME.get());
                 player.playSound(SoundEvents.ILLUSIONER_PREPARE_MIRROR);
-
                 spawnParticles(level, blockPos, 15, ParticleTypes.FALLING_OBSIDIAN_TEAR);
 
+                return InteractionResult.SUCCESS;
             }
+
+            stack.set(ModDataComponents.SAVED_BIOME.get(), currentBiome);
+            player.playSound(SoundEvents.AMETHYST_BLOCK_CHIME);
+            player.playSound(SoundEvents.ILLUSIONER_PREPARE_MIRROR);
+            player.playSound(SoundEvents.EVOKER_PREPARE_SUMMON);
+
+
+            spawnParticles(level, blockPos, 15, ParticleTypes.HAPPY_VILLAGER);
+            spawnParticles(level, blockPos, 15, ParticleTypes.FALLING_OBSIDIAN_TEAR);
+
             return InteractionResult.SUCCESS;
-        } else if (Objects.equals(stack.get(ModDataComponents.SAVED_BIOME.get()), currentBiome)) {
+        }
+
+        if (Objects.equals(stack.get(ModDataComponents.SAVED_BIOME.get()), currentBiome)) { // Do nothing when the current and saved biomes are the same
             String sameBiome = "stonewall.biomeStaff.sameBiome";
 
             player.playSound(SoundEvents.DISPENSER_FAIL, 0.4F, 1);
             player.sendOverlayMessage(Component.translatableWithFallback(sameBiome, "Saved Biome and current Biome are the same!"));
 
             return InteractionResult.FAIL;
-        } else {
-            player.swing(hand);
-            ItemStack biomeCatalyst = null;
-            if (!player.isCreative() && ModConfigs.STONEWALL_CONFIG.biomeStaffRequiresCatalyst.get()) {
-                for (int inventorySlot = 0; inventorySlot <= player.getInventory().getContainerSize(); inventorySlot++) {
-                    if (player.getInventory().getItem(inventorySlot).getItem().equals(ModItems.BIOME_CATALYST.get())) {
-                        biomeCatalyst = player.getInventory().getItem(inventorySlot);
-                        break;
-                    }
-                }
-                if ((biomeCatalyst == null)) {
-                    String noCatalystFound = "stonewall.biomeStaff.noBiomeCatalystFound";
-
-                    player.playSound(SoundEvents.DISPENSER_FAIL, 0.4F, 1);
-                    player.sendOverlayMessage(Component.translatableWithFallback(noCatalystFound, "No Biome Catalyst found!"));
-
-                    return InteractionResult.FAIL;
-                } else {
-                    biomeCatalyst.shrink(1);
-                    int radius = 10;
-                    player.playSound(SoundEvents.ENDER_DRAGON_FLAP, 0.8F, 0.8F);
-                    player.playSound(SoundEvents.EVOKER_CAST_SPELL, 1, 0.8F);
-                    player.playSound(SoundEvents.AMETHYST_BLOCK_CHIME);
-                    Holder<Biome> savedBiome = stack.get(ModDataComponents.SAVED_BIOME.get());
-                    changeBiome(player, level, blockPos, currentBiome, savedBiome, radius);
-
-                    spawnParticles(level, blockPos, 25, ParticleTypes.PORTAL);
-
-                    return InteractionResult.SUCCESS;
-                }
-            } else {
-                player.playSound(SoundEvents.ENDER_DRAGON_FLAP, 0.8F, 0.8F);
-                player.playSound(SoundEvents.EVOKER_CAST_SPELL, 1, 0.8F);
-                player.playSound(SoundEvents.AMETHYST_BLOCK_CHIME);
-                Holder<Biome> savedBiome = stack.get(ModDataComponents.SAVED_BIOME.get());
-                changeBiome(player, level, blockPos, currentBiome, savedBiome, ModConfigs.STONEWALL_CONFIG.biomeStaffRange);
-
-                spawnParticles(level, blockPos, 25, ParticleTypes.PORTAL);
-
-                return InteractionResult.SUCCESS;
-            }
         }
+
+        player.swing(hand);
+
+        if (!player.isCreative() && biomeStaffRequiresCatalyst()) { // If the use of Biome Catalysts is required, check if the player has one in his inventory
+            ItemStack biomeCatalyst = null;
+            for (int inventorySlot = 0; inventorySlot <= player.getInventory().getContainerSize(); inventorySlot++) {
+                if (player.getInventory().getItem(inventorySlot).getItem().equals(ModItems.BIOME_CATALYST.get())) {
+                    biomeCatalyst = player.getInventory().getItem(inventorySlot);
+                    break;
+                }
+            }
+
+            if ((biomeCatalyst == null)) { // If the player has no biome catalyst, do nothing
+                String noCatalystFound = "stonewall.biomeStaff.noBiomeCatalystFound";
+
+                player.playSound(SoundEvents.DISPENSER_FAIL, 0.4F, 1);
+                player.sendOverlayMessage(Component.translatableWithFallback(noCatalystFound, "No Biome Catalyst found!"));
+
+                return InteractionResult.FAIL;
+            }
+
+            biomeCatalyst.shrink(1);
+        }
+
+        // Change the biome with all the effects
+
+        player.playSound(SoundEvents.ENDER_DRAGON_FLAP, 0.8F, 0.8F);
+        player.playSound(SoundEvents.EVOKER_CAST_SPELL, 1, 0.8F);
+        player.playSound(SoundEvents.AMETHYST_BLOCK_CHIME);
+        Holder<Biome> savedBiome = stack.get(ModDataComponents.SAVED_BIOME.get());
+        changeBiome(player, level, blockPos, currentBiome, savedBiome, biomeStaffRange());
+
+        spawnParticles(level, blockPos, 25, ParticleTypes.PORTAL);
+
+        return InteractionResult.SUCCESS;
+
     }
 
     @Override
@@ -143,19 +176,28 @@ public class BiomeStaffItem extends Item {
     @Override
     public void appendHoverText(ItemStack itemStack, TooltipContext context, TooltipDisplay display,
                                 Consumer<Component> builder, TooltipFlag tooltipFlag) {
+        if (biomeStaffDisabled()) {
+            String biomeStaffDisabledKey = "stonewall.biomeStaff.biomeStaffDisabled";
+            String biomeStaffDisabled = "The Biome Staff features are currently disabled";
+            builder.accept(Component.translatableWithFallback(biomeStaffDisabledKey, biomeStaffDisabled).withColor(13114900));
+        }
         if (itemStack.has(ModDataComponents.SAVED_BIOME.get())) {
             Holder<Biome> savedBiome = itemStack.get(ModDataComponents.SAVED_BIOME.get());
-            String biomeString = savedBiome != null ? savedBiome.getRegisteredName() : "no Biome saved";
-            int indexOf = biomeString.indexOf(":");
-            String biomeSource = biomeString.substring(0, indexOf);
-            String biomeName = biomeString.substring(indexOf + 1);
-            String biomeTranslationKey = "biome." + biomeSource + "." + biomeName;
-            String messageTranslationKey = "stonewall.biomeStaff.hoverTextStart";
+            if (savedBiome == null) {
+                builder.accept(Component.literal("Error, saved biome is Null!"));
+            } else {
+                String biomeString = savedBiome.getRegisteredName();
+                int indexOf = biomeString.indexOf(":");
+                String biomeSource = biomeString.substring(0, indexOf);
+                String biomeName = biomeString.substring(indexOf + 1);
+                String biomeTranslationKey = "biome." + biomeSource + "." + biomeName;
+                String messageTranslationKey = "stonewall.biomeStaff.hoverTextStart";
 
-            int biomeColor = savedBiome.value().getFoliageColor();
+                int biomeColor = savedBiome.value().getFoliageColor();
 
-            builder.accept(Component.translatableWithFallback(messageTranslationKey, "Saved Biome:").withColor(11184810));
-            builder.accept(Component.literal(biomeSourceFormatted(biomeSource) + ":").append(Component.translatableWithFallback(biomeTranslationKey, biomeString)).withColor(biomeColor));
+                builder.accept(Component.translatableWithFallback(messageTranslationKey, "Saved Biome:").withColor(11184810));
+                builder.accept(Component.literal(biomeSourceFormatted(biomeSource) + ":").append(Component.translatableWithFallback(biomeTranslationKey, biomeString)).withColor(biomeColor));
+            }
         }
     }
 
@@ -163,11 +205,12 @@ public class BiomeStaffItem extends Item {
         if (!(player instanceof ServerPlayer)) return;
         if (level.isClientSide()) return;
         if (targetBiome == null) return;
+
         ServerLevel serverLevel = (ServerLevel) level;
 
         BlockPos from;
         BlockPos to;
-        if (ModConfigs.STONEWALL_CONFIG.biomeStaffTopToBottom.get()) {
+        if (biomeStaffTopToBottom()) {
             from = pos.offset(-radius, 0, -radius).atY(serverLevel.getMinY());
             to = pos.offset(radius, 0, radius).atY(serverLevel.getMaxY());
         } else {
@@ -188,8 +231,10 @@ public class BiomeStaffItem extends Item {
 
         MutableInt changedCount = new MutableInt(0);
 
-        for (ChunkAccess chunk : chunks) {
-            chunk.fillBiomesFromNoise(makeResolver(changedCount, chunk, region, targetBiome, currentBiome), serverLevel.getChunkSource().randomState().sampler());
+        for (ChunkAccess chunk : chunks) { // Updates the biome data of all chunks that need to be accessed
+            chunk.fillBiomesFromNoise(
+                    makeResolver(changedCount, chunk, region, targetBiome, currentBiome),
+                    serverLevel.getChunkSource().randomState().sampler());
             chunk.markUnsaved();
         }
 
@@ -197,7 +242,7 @@ public class BiomeStaffItem extends Item {
     }
 
     private static BiomeResolver makeResolver(MutableInt count, ChunkAccess chunk, BoundingBox region, Holder<Biome> toFill, Holder<Biome> filter) {
-        return (quartX, quartY, quartZ, sampler) -> {
+        return (quartX, quartY, quartZ, sampler) -> { // returns the updated biome for each position
             int blockX = QuartPos.toBlock(quartX);
             int blockY = QuartPos.toBlock(quartY);
             int blockZ = QuartPos.toBlock(quartZ);
@@ -211,7 +256,7 @@ public class BiomeStaffItem extends Item {
         };
     }
 
-    private static String biomeSourceFormatted(String input) {
+    private static String biomeSourceFormatted(String input) { //Tries to format the Biome Source in a more readable way
         String readjusted = input.replace('_', ' ');
         String[] words = readjusted.split(" ");
 

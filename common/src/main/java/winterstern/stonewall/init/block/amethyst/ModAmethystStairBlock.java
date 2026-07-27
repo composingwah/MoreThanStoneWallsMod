@@ -14,13 +14,23 @@ import winterstern.stonewall.init.block.ModStairBlock;
 
 public class ModAmethystStairBlock extends ModStairBlock {
     public ModAmethystStairBlock(Properties properties) {
-        super(properties.mapColor(MapColor.COLOR_PURPLE).strength(1.5F).sound(SoundType.AMETHYST).requiresCorrectToolForDrops());
+        super(properties
+                .mapColor(MapColor.COLOR_PURPLE)
+                .strength(1.5F)
+                .sound(SoundType.AMETHYST)
+                .requiresCorrectToolForDrops()
+        );
     }
 
     protected void onProjectileHit(final Level level, final BlockState state, final BlockHitResult hitResult, final Projectile projectile) {
         if (!level.isClientSide()) {
             BlockPos hitPos = hitResult.getBlockPos();
-            level.playSound((Entity)null, hitPos, SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.BLOCKS, 1.0F, 0.5F + level.getRandom().nextFloat() * 1.2F);
+            level.playSound((Entity)null,
+                    hitPos,
+                    SoundEvents.AMETHYST_BLOCK_CHIME,
+                    SoundSource.BLOCKS,
+                    1.0F,
+                    0.5F + level.getRandom().nextFloat() * 1.2F);
         }
     }
 }

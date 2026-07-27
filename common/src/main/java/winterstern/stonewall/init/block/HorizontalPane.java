@@ -29,7 +29,12 @@ public class HorizontalPane extends Block implements SimpleWaterloggedBlock {
     protected static final VoxelShape SHAPE = Block.box(0.0F, 7.0F, 0.0F, 16.0F, 9.0F, 16.0F);
 
     public HorizontalPane(Properties properties) {
-        super(properties.noOcclusion().isViewBlocking(HorizontalPane::never).isSuffocating(HorizontalPane::never).isValidSpawn(HorizontalPane::never).isRedstoneConductor(HorizontalPane::never));
+        super(properties
+                .noOcclusion()
+                .isViewBlocking(HorizontalPane::never)
+                .isSuffocating(HorizontalPane::never)
+                .isValidSpawn(HorizontalPane::never)
+                .isRedstoneConductor(HorizontalPane::never));
         this.registerDefaultState(this.getStateDefinition().any().setValue(WATERLOGGED, false));
     }
 
@@ -60,7 +65,7 @@ public class HorizontalPane extends Block implements SimpleWaterloggedBlock {
     }
 
     protected BlockState updateShape(final BlockState state, final LevelReader level, final ScheduledTickAccess ticks, final BlockPos pos, final Direction directionToNeighbour, final BlockPos neighbourPos, final BlockState neighbourState, final RandomSource random) {
-        if ((Boolean)state.getValue(WATERLOGGED)) {
+        if (state.getValue(WATERLOGGED)) {
             ticks.scheduleTick(pos, Fluids.WATER, Fluids.WATER.getTickDelay(level));
         }
 
@@ -68,15 +73,15 @@ public class HorizontalPane extends Block implements SimpleWaterloggedBlock {
     }
 
     protected FluidState getFluidState(final BlockState state) {
-        return (Boolean)state.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(state);
+        return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(state);
     }
 
     public @Nullable BlockState getStateForPlacement(final BlockPlaceContext context) {
-        return (BlockState)this.defaultBlockState().setValue(WATERLOGGED, context.getLevel().getFluidState(context.getClickedPos()).is(Fluids.WATER));
+        return this.defaultBlockState().setValue(WATERLOGGED, context.getLevel().getFluidState(context.getClickedPos()).is(Fluids.WATER));
     }
 
     protected void createBlockStateDefinition(final StateDefinition.Builder<Block, BlockState> builder) {
-        builder.add(new Property[]{WATERLOGGED});
+        builder.add(WATERLOGGED);
     }
 
     static {
@@ -85,7 +90,4 @@ public class HorizontalPane extends Block implements SimpleWaterloggedBlock {
 
     private static Boolean never(BlockState blockState, BlockGetter blockView, BlockPos blockPos, EntityType<?> entityType) { return false; }
     private static boolean never(BlockState blockState, BlockGetter blockView, BlockPos blockPos) { return false; }
-
-    private static Boolean always(BlockState blockState, BlockGetter blockView, BlockPos blockPos, EntityType<?> entityType) { return true; }
-    private static boolean always(BlockState blockState, BlockGetter blockView, BlockPos blockPos) { return true; }
 }

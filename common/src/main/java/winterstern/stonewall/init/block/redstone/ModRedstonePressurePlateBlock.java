@@ -9,15 +9,29 @@ import net.minecraft.world.level.material.MapColor;
 import winterstern.stonewall.init.block.ModPressurePlateBlock;
 
 public class ModRedstonePressurePlateBlock extends ModPressurePlateBlock {
+
+    private final int pressedTime;
+
+    public ModRedstonePressurePlateBlock(Properties properties, int ticksToStayPressed) {
+        super(properties
+                .mapColor(MapColor.FIRE)
+                .sound(SoundType.METAL)
+        );
+        pressedTime = ticksToStayPressed;
+    }
     public ModRedstonePressurePlateBlock(Properties properties) {
-        super(properties.mapColor(MapColor.FIRE).sound(SoundType.METAL));
+        super(properties
+                .mapColor(MapColor.FIRE)
+                .sound(SoundType.METAL)
+        );
+        pressedTime = 1;
     }
 
     protected int getSignal(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
-        return ((int) 15 - this.getSignalForState(state));
+        return (15 - this.getSignalForState(state));
     }
 
     protected int getPressedTime() {
-        return 1;
+        return pressedTime;
     }
 }

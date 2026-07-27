@@ -22,7 +22,6 @@ public class ModBlockTags {
 
     public static final TagKey<Block> MALACHITE_ORES = create("malachite_ores");
     public static final TagKey<Block> C_MALACHITE_ORES = createCommon("ores/malachite");
-    public static final TagKey<Block> MALACHITE_BLOCKS = create("malachite_blocks");
 
     public static final TagKey<Block> ORES_IN_GROUND_TUFF = createCommon("ores_in_ground/tuff");
     public static final TagKey<Block> ORES_IN_GROUND_GRANITE = createCommon("ores_in_ground/granite");

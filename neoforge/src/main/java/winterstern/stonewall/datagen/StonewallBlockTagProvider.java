@@ -20,14 +20,14 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
         super(output, lookupProvider, Constants.MOD_ID);
     }
 
-    protected @NonNull Iterable<Block> getKnownBlocks() {
+    protected @NonNull Iterable<Block> getKnownBlocks() { // gets every new block from Stonewall
         return NeoForgeRegistryHelper.BLOCKS.getEntries()
                 .stream()
                 .map(entry ->(Block) entry.value())
                 .toList();
     }
 
-    protected Boolean isStone(Block block) {
+    protected Boolean isStone(Block block) { // Checks if the block is from a stonelike material
         boolean isStone = false;
         if (block.getDescriptionId().contains("deepslate")
                 || block.getDescriptionId().contains("granite")
@@ -71,6 +71,7 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.@NonNull Provider provider) {
+        // provides each block with reasonable tags
         tag(ModBlockTags.DRIPSTONE_ORE_REPLACEABLE).add(Blocks.DRIPSTONE_BLOCK);
         getKnownBlocks().forEach(
                 block -> {
@@ -265,6 +266,8 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                     }
                 }
         );
+
+        // Adds blocks to tags manually
         tag(ModBlockTags.SANDSTONE_WALLS).add(Blocks.SANDSTONE_WALL, Blocks.RED_SANDSTONE_WALL);
         tag(ModBlockTags.UNCOLORED_SANDSTONE_WALLS).add(Blocks.SANDSTONE_WALL);
         tag(ModBlockTags.RED_SANDSTONE_WALLS).add(Blocks.RED_SANDSTONE_WALL);

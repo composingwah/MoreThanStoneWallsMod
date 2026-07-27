@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:packed_snow",
+  "result": {
+    "id": "stonewall:packed_snow_wall"
+  }
+}

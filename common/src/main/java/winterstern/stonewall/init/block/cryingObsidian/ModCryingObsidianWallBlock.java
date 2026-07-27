@@ -11,15 +11,15 @@ import net.minecraft.world.level.material.MapColor;
 import winterstern.stonewall.init.block.ModWallBlock;
 
 public class ModCryingObsidianWallBlock extends ModWallBlock {
-    /*public static final MapCodec<ModCryingObsidianWallBlock> CODEC = simpleCodec(ModCryingObsidianWallBlock::new);
-
-    public MapCodec<ModCryingObsidianWallBlock> codec() {
-        return CODEC;
-    }*/
 
     public ModCryingObsidianWallBlock(Properties properties) {
-        super(properties.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM)
-                .requiresCorrectToolForDrops().strength(50.0F, 1200.F).lightLevel((statex) -> 10));
+        super(properties
+                .mapColor(MapColor.COLOR_BLACK)
+                .instrument(NoteBlockInstrument.BASEDRUM)
+                .requiresCorrectToolForDrops()
+                .strength(50.0F, 1200.F)
+                .lightLevel((statex) -> 10)
+        );
     }
 
     public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random) {

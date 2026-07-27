@@ -5,7 +5,9 @@
     "filler_block": {
       "Name": "minecraft:dripstone_block"
     },
-    "maxRichness": 0.4,
+    "maxRichness": 0.2,
+    "minRichness": 0.0,
+    "min_y": -5,
     "ore_block": {
       "Name": "stonewall:dripstone_copper_ore"
     },
@@ -14,10 +16,10 @@
       "Name": "stonewall:dripstone_iron_ore"
     },
     "raw_ore_chance": 0.4,
-    "replaceable": "#minecraft:base_stone_overworld",
-    "squishFactorXZ": 0.03,
-    "squishFactorY": 0.01,
-    "threshold": 0.15,
-    "verticalStretch": 40
+    "replaceable": "#minecraft:stone_ore_replaceables",
+    "stretchFactorXZ": 6.0,
+    "stretchFactorY": 3.0,
+    "threshold": 0.3,
+    "verticalStretch": 12
   }
 }

@@ -8,7 +8,4 @@ public class ModStairBlock extends StairBlock {
     public ModStairBlock(Properties properties) {
         super(Blocks.STONE_STAIRS.defaultBlockState(), properties);
     }
-    public ModStairBlock(BlockState defaultBlockState, Properties properties) {
-        super(defaultBlockState, properties);
-    }
 }

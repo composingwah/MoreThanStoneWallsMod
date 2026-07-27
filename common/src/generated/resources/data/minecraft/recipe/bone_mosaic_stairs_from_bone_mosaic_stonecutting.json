@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:bone_mosaic",
+  "result": {
+    "id": "stonewall:bone_mosaic_stairs"
+  }
+}

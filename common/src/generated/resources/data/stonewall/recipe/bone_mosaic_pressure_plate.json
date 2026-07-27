@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "stonewall:bone_mosaic"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "stonewall:bone_mosaic_pressure_plate"
+  }
+}

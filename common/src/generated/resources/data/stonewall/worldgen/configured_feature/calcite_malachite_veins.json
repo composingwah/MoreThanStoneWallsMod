@@ -15,11 +15,11 @@
     "raw_ore_block": {
       "Name": "stonewall:calcite_gold_ore"
     },
-    "raw_ore_chance": 0.1,
+    "raw_ore_chance": 0.3,
     "replaceable": "#minecraft:stone_ore_replaceables",
-    "squishFactorXZ": 0.02,
-    "squishFactorY": 0.01,
-    "threshold": 0.1,
-    "verticalStretch": 40
+    "stretchFactorXZ": 2.0,
+    "stretchFactorY": 10.0,
+    "threshold": 0.2,
+    "verticalStretch": 25
   }
 }

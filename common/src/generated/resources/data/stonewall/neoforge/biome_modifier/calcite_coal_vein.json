@@ -1,4 +1,9 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "stonewall:enable_custom_ore_veins"
+    }
+  ],
   "type": "neoforge:add_features",
   "biomes": "#stonewall:generates_calcite_coal_veins",
   "features": "stonewall:calcite_coal_veins_placed",

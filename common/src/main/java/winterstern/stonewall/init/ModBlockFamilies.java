@@ -10,7 +10,7 @@ import winterstern.stonewall.init.registry.ModBlocks;
 import java.util.Map;
 import java.util.stream.Stream;
 
-public class ModBlockFamilies {
+public class ModBlockFamilies { // Basically only used for Datagen
     public static final Map<Block, BlockFamily> BLOCK_BLOCK_FAMILY_MAP = Maps.<Block, BlockFamily>newHashMap();
 
     private static BlockFamily.Builder familyBuilder(Block baseBlock) {

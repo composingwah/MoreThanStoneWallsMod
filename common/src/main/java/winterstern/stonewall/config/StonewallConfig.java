@@ -20,6 +20,10 @@ public class StonewallConfig extends Config {
         super(Identifier.fromNamespaceAndPath(Constants.MOD_ID, "stonewall_config"));
     }
 
+    @Name("Biome Staff enabled")
+    @Name("If the biome Staff should be functional, does not disable the associated items themself")
+    public ValidatedBoolean biomeStaffEnabled = new ValidatedBoolean(true);
+
     @Name("Biome Staff Range")
     @Desc("Defines the radius of the Biome Staff:")
     @ValidatedInt.Restrict(min = 3, max = 128, type = ValidatedNumber.WidgetType.SLIDER)
@@ -44,6 +48,14 @@ public class StonewallConfig extends Config {
     @Name("Custom Ore Veins")
     @Desc("Wether any custom ore vein should generate")
     public ValidatedBoolean generateCustomOreVeins = new ValidatedBoolean(true);
+
+    @Name("Disable stone blobs")
+    @Desc("If true, removes generation of vanilla blobs of andesite, diorite, granite, tuff")
+    public ValidatedBoolean disableVanillaStoneBlobs = new ValidatedBoolean(true);
+
+    @Name("Disable dirt blobs")
+    @Desc("If true, removes generation of vanilla blobs of dirt and gravel in the underground")
+    public ValidatedBoolean disableVanillaDirtBlobs = new ValidatedBoolean(true);
 
     @Override
     public @NonNull SaveType saveType() {

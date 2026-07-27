@@ -13,18 +13,16 @@ public class ModRedstoneBlock extends PoweredBlock {
         return false;
     }
 
-    private int signalStrength = 15;
+    private final int signalStrength;
 
     public ModRedstoneBlock(Properties properties, int signal) {
-        super(properties.mapColor(MapColor.FIRE)
-                .sound(SoundType.METAL).isRedstoneConductor(ModRedstoneBlock::never)
-                .requiresCorrectToolForDrops().strength(5.0F, 6.0F));
+        super(properties
+                .mapColor(MapColor.FIRE)
+                .sound(SoundType.METAL)
+                .isRedstoneConductor(ModRedstoneBlock::never)
+                .requiresCorrectToolForDrops()
+                .strength(5.0F, 6.0F));
         signalStrength = signal;
-    }
-    public ModRedstoneBlock(Properties properties) {
-        super(properties.mapColor(MapColor.FIRE)
-                .sound(SoundType.METAL).isRedstoneConductor(ModRedstoneBlock::never)
-                .requiresCorrectToolForDrops().strength(5.0F, 6.0F));
     }
 
     protected int getSignal(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {

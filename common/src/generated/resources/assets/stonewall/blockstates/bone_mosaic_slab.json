@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/bone_mosaic_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/bone_mosaic"
+    },
+    "type=top": {
+      "model": "stonewall:block/bone_mosaic_slab_top"
+    }
+  }
+}

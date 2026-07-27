@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:cut_blue_ice",
+  "result": {
+    "count": 2,
+    "id": "stonewall:cut_blue_ice_slab"
+  }
+}

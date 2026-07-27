@@ -24,7 +24,7 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
                 || string.endsWith("druckplatte")
                 || string.endsWith("säule")
                 || string.endsWith("scheibe")
-                || (string.endsWith("lampe") && !string.endsWith("lampen"));
+                || string.endsWith("lampe");
     }
 
     public static Boolean isNeutrum(String string) {
@@ -40,21 +40,21 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
                 || string.endsWith("fliesen");
     }
 
-    protected Iterable<Block> getKnownBlocks() {
+    protected Iterable<Block> getKnownBlocks() { // gets every new block from Stonewall
         return NeoForgeRegistryHelper.BLOCKS.getEntries()
                 .stream()
                 .map(entry ->(Block) entry.value())
                 .toList();
     }
 
-    protected Iterable<Item> getKnownItems() {
+    protected Iterable<Item> getKnownItems() { // gets every new item from Stonewall
         return NeoForgeRegistryHelper.ITEMS.getEntries()
                 .stream()
                 .map(entry ->(Item) entry.value())
                 .toList();
     }
 
-    public static String formatString(String input) {
+    public static String translateString(String input) { // Translates the input to a reasonable output bit by bit
         String replaced = input.replace('_', ' ');
         String reformatted = "";
         String translatedtype = "";
@@ -159,14 +159,14 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             } else {
                 translatedmaterial = translatedvariant.replace("coal", "kohle");
             }
+        } else if (translatedvariant.contains("packed snow")) {
+            translatedmaterial = translatedvariant.replace("packed snow", "firn");
         } else if (translatedvariant.contains("snow")) {
             translatedmaterial = translatedvariant.replace("snow", "schnee");
         } else if (translatedvariant.contains("blue ice")) {
             translatedmaterial = translatedvariant.replace("blue ice", "blaueis");
         } else if (translatedvariant.contains("packed ice")) {
             translatedmaterial = translatedvariant.replace("packed ice", "packeis");
-        } else if (translatedvariant.contains("packed snow")) {
-            translatedmaterial = translatedvariant.replace("packed snow", "firn");
         } else if (translatedvariant.contains("redstone") && !translatedvariant.contains("lamp")) {
             translatedmaterial = translatedvariant.replace("redstone", "redstone -");
         } else if (translatedvariant.contains("lapis")) {
@@ -587,11 +587,9 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
 
 
     @Override
-    protected void addTranslations() {
+    protected void addTranslations() { // Provides reasonable translations vor every new Block and Item
         getKnownBlocks().forEach(
-                block -> {
-                    this.add(block, formatString(block.getDescriptionId()));
-                }
+                block -> this.add(block, translateString(block.getDescriptionId()))
         );
         getKnownItems().forEach(
                 item -> {
@@ -602,7 +600,7 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
                         if (item == ModItems.POWDERED_BIOME_CATALYST.get()) this.add(item, "Biomkatalysatorpulver");
                         if (item == ModItems.BIOME_CATALYST.get()) this.add(item, "Biomkatalysator");
                     } else {
-                        this.add(item, formatString(item.getDescriptionId()));
+                        this.add(item, translateString(item.getDescriptionId()));
                     }
                 }
         );
