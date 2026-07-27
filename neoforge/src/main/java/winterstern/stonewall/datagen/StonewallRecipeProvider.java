@@ -2,10 +2,13 @@ package winterstern.stonewall.datagen;
 
 import com.google.common.collect.ImmutableMap;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.data.BlockFamily;
 import net.minecraft.data.BlockFamily.Variant;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.*;
+import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.flag.FeatureFlagSet;
@@ -39,30 +42,46 @@ public class StonewallRecipeProvider extends RecipeProvider {
     }
 
     private static final Map<Variant, ModFamilyRecipeProvider> SHAPE_BUILDERS = ImmutableMap.<Variant, ModFamilyRecipeProvider>builder()
-            .put(Variant.BUTTON, (ModFamilyRecipeProvider) (context, result, base) -> context.buttonBuilder(result, Ingredient.of(base)))
-            .put(Variant.CHISELED, (ModFamilyRecipeProvider) (context, result, base) -> context.chiseledBuilder(RecipeCategory.BUILDING_BLOCKS, result, Ingredient.of(base)))
-            .put(Variant.CUT, (ModFamilyRecipeProvider) (context, result, base) -> context.cutBuilder(RecipeCategory.BUILDING_BLOCKS, result, Ingredient.of(base)))
-            .put(Variant.DOOR, (ModFamilyRecipeProvider) (context, result, base) -> context.doorBuilder(result, Ingredient.of(base)))
-            .put(Variant.CUSTOM_FENCE, (ModFamilyRecipeProvider) (context, result, base) -> context.fenceBuilder(result, Ingredient.of(base)))
-            .put(Variant.FENCE, (ModFamilyRecipeProvider) (context, result, base) -> context.fenceBuilder(result, Ingredient.of(base)))
-            .put(Variant.CUSTOM_FENCE_GATE, (ModFamilyRecipeProvider) (context, result, base) -> context.fenceGateBuilder(result, Ingredient.of(base)))
-            .put(Variant.FENCE_GATE, (ModFamilyRecipeProvider) (context, result, base) -> context.fenceGateBuilder(result, Ingredient.of(base)))
-            .put(Variant.SIGN, (ModFamilyRecipeProvider) (context, result, base) -> context.signBuilder(result, Ingredient.of(base)))
-            .put(Variant.SLAB, (ModFamilyRecipeProvider) (context, result, base) -> context.slabBuilder(RecipeCategory.BUILDING_BLOCKS, result, Ingredient.of(base)))
-            .put(Variant.STAIRS, (ModFamilyRecipeProvider) (context, result, base) -> context.stairBuilder(result, Ingredient.of(base)))
-            .put(Variant.PRESSURE_PLATE, (ModFamilyRecipeProvider) (context, result, base) -> context.pressurePlateBuilder(RecipeCategory.REDSTONE, result, Ingredient.of(base)))
-            .put(Variant.POLISHED, (ModFamilyRecipeProvider) (context, result, base) -> context.polishedBuilder(RecipeCategory.BUILDING_BLOCKS, result, Ingredient.of(base)))
-            .put(Variant.TRAPDOOR, (ModFamilyRecipeProvider) (context, result, base) -> context.trapdoorBuilder(result, Ingredient.of(base)))
-            .put(Variant.WALL, (ModFamilyRecipeProvider) (context, result, base) -> context.wallBuilder(RecipeCategory.DECORATIONS, result, Ingredient.of(base)))
+            .put(Variant.BUTTON, (ModFamilyRecipeProvider) (context, result, base) ->
+                    context.buttonBuilder(result, Ingredient.of(base)))
+            .put(Variant.CHISELED, (ModFamilyRecipeProvider) (context, result, base) ->
+                    context.chiseledBuilder(RecipeCategory.BUILDING_BLOCKS, result, Ingredient.of(base)))
+            .put(Variant.CUT, (ModFamilyRecipeProvider) (context, result, base) ->
+                    context.cutBuilder(RecipeCategory.BUILDING_BLOCKS, result, Ingredient.of(base)))
+            .put(Variant.DOOR, (ModFamilyRecipeProvider) (context, result, base) ->
+                    context.doorBuilder(result, Ingredient.of(base)))
+            .put(Variant.CUSTOM_FENCE, (ModFamilyRecipeProvider) (context, result, base) ->
+                    context.fenceBuilder(result, Ingredient.of(base)))
+            .put(Variant.FENCE, (ModFamilyRecipeProvider) (context, result, base) ->
+                    context.fenceBuilder(result, Ingredient.of(base)))
+            .put(Variant.CUSTOM_FENCE_GATE, (ModFamilyRecipeProvider) (context, result, base) ->
+                    context.fenceGateBuilder(result, Ingredient.of(base)))
+            .put(Variant.FENCE_GATE, (ModFamilyRecipeProvider) (context, result, base) ->
+                    context.fenceGateBuilder(result, Ingredient.of(base)))
+            .put(Variant.SIGN, (ModFamilyRecipeProvider) (context, result, base) ->
+                    context.signBuilder(result, Ingredient.of(base)))
+            .put(Variant.SLAB, (ModFamilyRecipeProvider) (context, result, base) ->
+                    context.slabBuilder(RecipeCategory.BUILDING_BLOCKS, result, Ingredient.of(base)))
+            .put(Variant.STAIRS, (ModFamilyRecipeProvider) (context, result, base) ->
+                    context.stairBuilder(result, Ingredient.of(base)))
+            .put(Variant.PRESSURE_PLATE, (ModFamilyRecipeProvider) (context, result, base) ->
+                    context.pressurePlateBuilder(RecipeCategory.REDSTONE, result, Ingredient.of(base)))
+            .put(Variant.POLISHED, (ModFamilyRecipeProvider) (context, result, base) ->
+                    context.polishedBuilder(RecipeCategory.BUILDING_BLOCKS, result, Ingredient.of(base)))
+            .put(Variant.TRAPDOOR, (ModFamilyRecipeProvider) (context, result, base) ->
+                    context.trapdoorBuilder(result, Ingredient.of(base)))
+            .put(Variant.WALL, (ModFamilyRecipeProvider) (context, result, base) ->
+                    context.wallBuilder(RecipeCategory.DECORATIONS, result, Ingredient.of(base)))
             .build();
 
     @Override
-    protected void generateRecipes(final BlockFamily family, final @NonNull FeatureFlagSet flagSet) {
+    protected void generateRecipes(final BlockFamily family, final @NonNull FeatureFlagSet flagSet) { // Generates reasonable recipes for each block in all blockFamilies
         family.getVariants().forEach((variant, result) -> {
                     if (result.requiredFeatures().isSubsetOf(flagSet)) {
                         ModFamilyRecipeProvider recipeFunction = (ModFamilyRecipeProvider) SHAPE_BUILDERS.get(variant);
                         ItemLike base = this.getBaseBlockForCrafting(family, variant);
                         if (variant != Variant.FENCE && variant != Variant.FENCE_GATE && variant != Variant.CUSTOM_FENCE && variant != Variant.CUSTOM_FENCE_GATE) {
+                            // Fence and Fence Gate Recipes are generated manually
                             if (recipeFunction != null) {
                                 RecipeBuilder builder = recipeFunction.create(this, result, base);
                                 family.getRecipeGroupPrefix().ifPresent(prefix -> builder.group(prefix + (variant == Variant.CUT ? "" : "_" + variant.getRecipeGroup())));
@@ -78,6 +97,7 @@ public class StonewallRecipeProvider extends RecipeProvider {
                             this.polished(RecipeCategory.BUILDING_BLOCKS, result, base);
                         }
                         if (family.shouldGenerateStonecutterRecipe()) {
+                            // Generates Stonecutter Recipes for reasonable variants
                             if (variant == Variant.SLAB
                                     || variant == Variant.STAIRS
                                     || variant == Variant.WALL
@@ -94,6 +114,7 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                 } else {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base, count);
                                 }
+                                // Generates stonecutter recipes also from other, less pricessed materials
                                 if (family == ModBlockFamilies.STONE_TILES) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.STONE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.COBBLESTONE, count);
@@ -293,7 +314,7 @@ public class StonewallRecipeProvider extends RecipeProvider {
         );
     }
 
-    protected void mossy(ItemLike result, ItemLike base) {
+    protected void mossy(ItemLike result, ItemLike base) { // Crafting recipe for mossy blocks like mossy cobblestone
         this.shapeless(RecipeCategory.BUILDING_BLOCKS, result)
                 .requires(Blocks.STONE).requires(Ingredient.of(Blocks.MOSS_BLOCK, Blocks.VINE))
                 .unlockedBy(getHasName(base), this.has(base)).save(this.output);
@@ -413,7 +434,7 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 .save(this.output, result.toString() + "_from_dyeing");
     }
 
-    protected void prideColor(ItemLike result, ItemLike uncolored) {
+    protected void prideColor(ItemLike result, ItemLike uncolored) { // Custom crafting Recipe for blocks like pride bricks
         this.shaped(RecipeCategory.DECORATIONS, result)
                 .define('p', Items.PINK_DYE)
                 .define('r', Items.RED_DYE)
@@ -432,7 +453,9 @@ public class StonewallRecipeProvider extends RecipeProvider {
 
     protected void buildRecipes() {
 
-        generateForEnabledBlockFamilies(FeatureFlagSet.of(FeatureFlags.VANILLA));
+        generateForEnabledBlockFamilies(FeatureFlagSet.of(FeatureFlags.VANILLA)); // Auto-generate crafting recipes for blocks in blockfamilies
+
+        // Manually generate custom crafting recipes:
 
         //Stone Set
         polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_TILES.item().get(), Blocks.COBBLESTONE);
@@ -830,31 +853,66 @@ public class StonewallRecipeProvider extends RecipeProvider {
         coloredLamps(ModBlocks.PINK_LAMP_SLAB.item().get(), ModItemTags.LAMP_SLABS, Items.PINK_DYE);
 
         //Biome Staff
-        shaped(RecipeCategory.TOOLS, ModItems.BIOME_STAFF_BASE.get())
-                .define('n', Tags.Items.INGOTS_NETHERITE).define('a', Tags.Items.GEMS_AMETHYST)
-                .pattern(" an")
-                .pattern(" na")
-                .pattern("n  ")
-                .unlockedBy(getHasName(Items.NETHERITE_INGOT), this.has(Items.NETHERITE_INGOT))
-                .save(output);
         shaped(RecipeCategory.TOOLS, ModItems.BIOME_CRYSTAL.get())
                 .define('e', Items.ENDER_PEARL).define('o', Tags.Items.OBSIDIANS_NORMAL).define('l', ItemTags.LEAVES)
                 .pattern("lol")
                 .pattern("oeo")
                 .pattern("lol")
-                .unlockedBy(getHasName(Items.NETHERITE_INGOT), this.has(Items.NETHERITE_INGOT))
+                .unlockedBy(getHasName(Items.ENDER_PEARL), this.has(Items.ENDER_PEARL))
                 .save(output);
-        shaped(RecipeCategory.TOOLS, ModItems.BIOME_STAFF.get())
-                .define('b', ModItems.BIOME_STAFF_BASE.get()).define('c', ModItems.BIOME_CRYSTAL.get())
+        shaped(RecipeCategory.TOOLS, ModItems.BASIC_BIOME_STAFF_BASE.get())
+                .define('n', Tags.Items.INGOTS_IRON).define('a', Tags.Items.GEMS_LAPIS)
+                .pattern(" an")
+                .pattern(" na")
+                .pattern("n  ")
+                .unlockedBy(getHasName(Items.ENDER_PEARL), this.has(Items.ENDER_PEARL))
+                .save(output);
+        shaped(RecipeCategory.TOOLS, ModItems.BASIC_BIOME_STAFF.get())
+                .define('b', ModItems.BASIC_BIOME_STAFF_BASE.get()).define('c', ModItems.BIOME_CRYSTAL.get())
                 .pattern(" c")
                 .pattern("b ")
-                .unlockedBy(getHasName(Items.NETHERITE_INGOT), this.has(Items.NETHERITE_INGOT))
+                .unlockedBy(getHasName(Items.ENDER_PEARL), this.has(Items.ENDER_PEARL))
                 .save(output);
+        shaped(RecipeCategory.TOOLS, ModItems.ADVANCED_BIOME_STAFF_BASE.get())
+                .define('n', Tags.Items.INGOTS_GOLD).define('a', Tags.Items.GEMS_EMERALD)
+                .pattern(" an")
+                .pattern(" na")
+                .pattern("n  ")
+                .unlockedBy(getHasName(Items.ENDER_PEARL), this.has(Items.ENDER_PEARL))
+                .save(output);
+        shaped(RecipeCategory.TOOLS, ModItems.ADVANCED_BIOME_STAFF.get())
+                .define('b', ModItems.ADVANCED_BIOME_STAFF_BASE.get()).define('c', ModItems.BIOME_CRYSTAL.get())
+                .pattern(" c")
+                .pattern("b ")
+                .unlockedBy(getHasName(Items.ENDER_PEARL), this.has(Items.ENDER_PEARL))
+                .save(output);
+        shaped(RecipeCategory.TOOLS, ModItems.GREATER_BIOME_STAFF_BASE.get())
+                .define('n', Tags.Items.INGOTS_NETHERITE).define('a', Tags.Items.GEMS_AMETHYST)
+                .pattern(" an")
+                .pattern(" na")
+                .pattern("n  ")
+                .unlockedBy(getHasName(Items.ENDER_PEARL), this.has(Items.ENDER_PEARL))
+                .save(output);
+        shaped(RecipeCategory.TOOLS, ModItems.GREATER_BIOME_STAFF.get())
+                .define('b', ModItems.GREATER_BIOME_STAFF_BASE.get()).define('c', ModItems.BIOME_CRYSTAL.get())
+                .pattern(" c")
+                .pattern("b ")
+                .unlockedBy(getHasName(Items.NETHERITE_INGOT), this.has(Tags.Items.INGOTS_NETHERITE))
+                .save(output);
+        SmithingTransformRecipeBuilder.smithing(
+                Ingredient.of(Blocks.CRYING_OBSIDIAN.asItem()),
+                Ingredient.of(ModItems.GREATER_BIOME_STAFF.get()),
+                Ingredient.of(Items.AMETHYST_SHARD),
+                RecipeCategory.TOOLS,
+                ModItems.LEGENDARY_BIOME_STAFF.get())
+                .unlocks(getHasName(ModItems.GREATER_BIOME_STAFF.get()), this.has(ModItems.GREATER_BIOME_STAFF.get()))
+                .save(output, ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath(
+                        Constants.MOD_ID, ModItems.GREATER_BIOME_STAFF.get().getDescriptionId() + "_from_smithing")));
         shapeless(RecipeCategory.MISC, ModItems.POWDERED_BIOME_CATALYST.get())
                 .requires(Items.CLAY_BALL)
                 .requires(ModItems.MALACHITE.get(), 4)
-                .requires(Items.POPPED_CHORUS_FRUIT, 4)
-                .unlockedBy(getHasName(Items.NETHERITE_INGOT), this.has(Items.NETHERITE_INGOT))
+                .requires(Items.CHORUS_FRUIT, 4)
+                .unlockedBy(getHasName(Items.CHORUS_FRUIT), this.has(Items.CHORUS_FRUIT))
                 .save(output);
         smelting(ModItems.BIOME_CATALYST.get(), ModItems.POWDERED_BIOME_CATALYST.get(), RecipeCategory.MISC, CookingBookCategory.MISC, 1.0F, 200, Items.NETHERITE_INGOT);
     }

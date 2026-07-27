@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:lapis_adorned_bricks",
-  "result": {
-    "id": "stonewall:lapis_adorned_brick_stairs"
-  }
-}

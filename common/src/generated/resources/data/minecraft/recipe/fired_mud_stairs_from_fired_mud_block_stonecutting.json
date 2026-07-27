@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:fired_mud_block",
-  "result": {
-    "id": "stonewall:fired_mud_stairs"
-  }
-}

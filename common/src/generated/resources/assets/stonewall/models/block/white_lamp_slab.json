@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "stonewall:block/white_lamp",
-    "side": "stonewall:block/white_lamp",
-    "top": "stonewall:block/white_lamp"
-  }
-}

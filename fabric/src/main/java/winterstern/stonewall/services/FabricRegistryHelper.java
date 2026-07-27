@@ -124,4 +124,24 @@ public class FabricRegistryHelper implements IRegistryHelper {
             }
         };
     }
+
+    @Override
+    public RegistryHandle<DataComponentType<Integer>> registerIntegerDataComponentType(
+            String name, UnaryOperator<DataComponentType.Builder<Integer>> builder) {
+        Identifier id = Constants.id(name);
+        DataComponentType<Integer> registered = Registry.register(BuiltInRegistries.DATA_COMPONENT_TYPE, id,
+                builder.apply(DataComponentType.builder()).build());
+
+        return new RegistryHandle<>() {
+            @Override
+            public Identifier id() {
+                return id;
+            }
+
+            @Override
+            public DataComponentType<Integer> get() {
+                return registered;
+            }
+        };
+    }
 }

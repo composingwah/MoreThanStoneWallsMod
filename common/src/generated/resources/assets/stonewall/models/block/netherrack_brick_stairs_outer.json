@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/outer_stairs",
-  "textures": {
-    "bottom": "stonewall:block/netherrack_bricks",
-    "side": "stonewall:block/netherrack_bricks",
-    "top": "stonewall:block/netherrack_bricks"
-  }
-}

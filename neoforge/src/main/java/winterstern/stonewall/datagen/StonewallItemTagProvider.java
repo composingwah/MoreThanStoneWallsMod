@@ -23,14 +23,14 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
         super(output, lookupProvider, Constants.MOD_ID);
     }
 
-    protected @NonNull Iterable<Item> getKnownItems() {
+    protected @NonNull Iterable<Item> getKnownItems() { // gets every new item from Stonewall
         return NeoForgeRegistryHelper.ITEMS.getEntries()
                 .stream()
                 .map(entry ->(Item) entry.value())
                 .toList();
     }
 
-    protected Boolean isStone(Item item) {
+    protected Boolean isStone(Item item) { // Checks if the item is from a stonelike material
         boolean isStone = false;
         if (item.getDescriptionId().contains("deepslate")
                 || item.getDescriptionId().contains("granite")
@@ -65,6 +65,7 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.@NonNull Provider provider) {
+        // provides each item with reasonable tags
         getKnownItems().forEach(
                 item -> {
                     boolean isLamp = item.getDescriptionId().contains("lamp");
@@ -200,6 +201,7 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                     } else if (isLamp) tag(ModItemTags.LAMPS).add(item);
                 }
         );
+        // Adds items to tags manually
         tag(ModItemTags.SANDSTONE_WALLS).add(Blocks.SANDSTONE_WALL.asItem(), Blocks.RED_SANDSTONE_WALL.asItem());
         tag(ModItemTags.UNCOLORED_SANDSTONE_WALLS).add(Blocks.SANDSTONE_WALL.asItem());
         tag(ModItemTags.RED_SANDSTONE_WALLS).add(Blocks.RED_SANDSTONE_WALL.asItem());

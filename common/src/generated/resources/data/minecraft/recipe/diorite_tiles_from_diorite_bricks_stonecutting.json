@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:diorite_bricks",
-  "result": {
-    "id": "stonewall:diorite_tiles"
-  }
-}

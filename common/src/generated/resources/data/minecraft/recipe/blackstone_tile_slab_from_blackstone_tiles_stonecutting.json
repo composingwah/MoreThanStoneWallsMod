@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:blackstone_tiles",
-  "result": {
-    "count": 2,
-    "id": "stonewall:blackstone_tile_slab"
-  }
-}

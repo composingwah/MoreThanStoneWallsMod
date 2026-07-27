@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:netherrack_tiles",
-  "result": {
-    "count": 2,
-    "id": "stonewall:netherrack_tile_slab"
-  }
-}

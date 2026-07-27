@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:mossy_smooth_stone",
-  "result": {
-    "id": "stonewall:mossy_smooth_stone_stairs"
-  }
-}

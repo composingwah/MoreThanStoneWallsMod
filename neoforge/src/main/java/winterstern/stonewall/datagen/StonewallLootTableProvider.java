@@ -47,7 +47,7 @@ public class StonewallLootTableProvider extends LootTableProvider {
         }
 
         @Override
-        protected @NonNull Iterable<Block> getKnownBlocks() {
+        protected @NonNull Iterable<Block> getKnownBlocks() { // gets every new block from Stonewall
             return NeoForgeRegistryHelper.BLOCKS.getEntries()
                     .stream()
                     .map(entry ->(Block) entry.value())
@@ -56,15 +56,15 @@ public class StonewallLootTableProvider extends LootTableProvider {
 
         protected LootTable.Builder createMultipleOreDrops (Block block, Item item, float min, float max) {
             HolderLookup.RegistryLookup<Enchantment> registryLookup = this.registries.lookupOrThrow(Registries.ENCHANTMENT);
-            return this.createSilkTouchDispatchTable(block, (LootPoolEntryContainer.Builder)
+            return this.createSilkTouchDispatchTable(block,
                     this.applyExplosionDecay(block, LootItem.lootTableItem(item).apply(SetItemCountFunction.setCount(UniformGenerator.between(min, max)))
-                            .apply(ApplyBonusCount.addOreBonusCount(registryLookup.getOrThrow(Enchantments.FORTUNE)))));
+                    .apply(ApplyBonusCount.addOreBonusCount(registryLookup.getOrThrow(Enchantments.FORTUNE)))));
         }
 
-        protected void generate() {
+        protected void generate() { // generates reasonable BlockLootTables for every block
             getKnownBlocks().forEach(
                     block -> {
-                        if (block.getDescriptionId().startsWith("glowstone")) {
+                        if (block.getDescriptionId().startsWith("glowstone")) { // glowstoneblocks should drop glowstone dust
                             if (block instanceof SlabBlock) {
                                 this.add(block, createMultipleOreDrops(block, Items.GLOWSTONE_DUST, 1, 2));
                             } else {
@@ -74,7 +74,7 @@ public class StonewallLootTableProvider extends LootTableProvider {
                             this.add(block, createSlabItemTable(block));
                         } else if (block instanceof DoorBlock || block instanceof ModDoorBlock) {
                             this.add(block, createDoorTable(block));
-                        } else if (block instanceof DropExperienceBlock || block instanceof RedStoneOreBlock) {
+                        } else if (block instanceof DropExperienceBlock || block instanceof RedStoneOreBlock) { // Adds the Ore drops
                             if (block.getDescriptionId().contains("coal_ore")) {
                                 this.add(block, createOreDrop(block, Items.COAL));
                             } else if (block.getDescriptionId().contains("iron_ore")) {
@@ -97,7 +97,7 @@ public class StonewallLootTableProvider extends LootTableProvider {
                         } else if (block instanceof HorizontalPane && block.getDescriptionId().contains("glass")) {
                             this.add(block, createSilkTouchOnlyTable(block));
                         } else {
-                            this.dropSelf(block);
+                            this.dropSelf(block); // most blocks drop themselves
                         }
                     }
             );

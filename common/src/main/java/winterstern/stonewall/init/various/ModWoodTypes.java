@@ -4,7 +4,6 @@ import it.unimi.dsi.fastutil.objects.Object2ObjectArrayMap;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.properties.WoodType;
-import winterstern.stonewall.init.registry.ModSoundEvents;
 
 import java.util.Map;
 import java.util.stream.Stream;

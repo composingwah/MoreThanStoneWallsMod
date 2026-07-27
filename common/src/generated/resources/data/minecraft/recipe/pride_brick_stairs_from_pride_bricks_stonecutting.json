@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:pride_bricks",
-  "result": {
-    "id": "stonewall:pride_brick_stairs"
-  }
-}

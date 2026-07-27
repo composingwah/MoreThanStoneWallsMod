@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:polished_coal_bricks",
-  "result": {
-    "id": "stonewall:polished_coal_brick_wall"
-  }
-}

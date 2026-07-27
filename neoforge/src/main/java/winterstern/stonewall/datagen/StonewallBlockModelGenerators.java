@@ -27,6 +27,7 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
 
     @Override
     public @NonNull BlockFamilyProvider familyWithExistingFullBlock(@NonNull Block fullBlock) {
+        // Provides the TextureMappings for BlockFamilies, derived from the full block
         TextureMapping mapping;
         if (fullBlock == Blocks.BASALT || fullBlock == Blocks.POLISHED_BASALT || fullBlock == Blocks.BONE_BLOCK) {
             mapping = TexturedModel.COLUMN_WITH_WALL.get(fullBlock).getMapping();
@@ -113,7 +114,7 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         return provider;
     }
 
-    public void createSmoothSlab(Block base, Block slab) {
+    public void createSmoothSlab(Block base, Block slab) { // Creates a Slab similar to the vanilla smooth stone slab
         TextureMapping textureMappingBase = TextureMapping.cube(base);
         TextureMapping textureMappingSlab = TextureMapping.column(TextureMapping.getBlockTexture(slab, "_side"), textureMappingBase.get(TextureSlot.TOP));
         MultiVariant multiVariantBottom = plainVariant(ModelTemplates.SLAB_BOTTOM.create(slab, textureMappingSlab, this.modelOutput));
@@ -129,7 +130,7 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
             TextureSlot.PANE
     );
 
-    public void createHorizontalGlassPane(HorizontalPane pane, Block base) {
+    public void createHorizontalGlassPane(HorizontalPane pane, Block base) { // Creates the Model of Horizontal Glass Panes
 
         this.blockStateOutput.accept(
                 createSimpleBlock(
@@ -149,6 +150,8 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
 
     @Override
     public void run() {
+        // Creating Models of single blocks:
+
         this.createTrivialCube(ModBlocks.STONE_TILES.block().get());
 
         this.createTrivialCube(ModBlocks.MOSSY_STONE.block().get());
@@ -223,6 +226,7 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         this.createTrivialCube(ModBlocks.CUT_BLUE_ICE.block().get());
         this.createTrivialCube(ModBlocks.PACKED_SNOW.block().get());
         this.createTrivialCube(ModBlocks.CUT_PACKED_SNOW.block().get());
+        this.createTrivialCube(ModBlocks.PACKED_SNOW_BRICKS.block().get());
 
         this.createTrivialCube(ModBlocks.MALACHITE_BLOCK.block().get());
         this.createTrivialCube(ModBlocks.MALACHITE_ADORNED_BRICKS.block().get());
@@ -332,6 +336,7 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         this.createTrivialCube(ModBlocks.MAGENTA_LAMP.block().get());
         this.createTrivialCube(ModBlocks.PINK_LAMP.block().get());
 
+        // Creates Models for each Block in every BlockFamily
         winterstern.stonewall.init.ModBlockFamilies.getAllFamilies()
                 .filter(BlockFamily::shouldGenerateModel)
                 .forEach(
@@ -341,7 +346,7 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
                                         .stairs(family.get(BlockFamily.Variant.STAIRS))
                                         .slab(family.get(BlockFamily.Variant.SLAB))
                                         .wall(family.get(BlockFamily.Variant.WALL));
-                            } else if (family == ModBlockFamilies.MOSSY_SMOOTH_STONE || family == ModBlockFamilies.PACKED_SNOW) {
+                            } else if (family == ModBlockFamilies.MOSSY_SMOOTH_STONE || family == ModBlockFamilies.CUT_PACKED_SNOW) {
                                 createSmoothSlab(family.getBaseBlock(), family.get(BlockFamily.Variant.SLAB));
                                 familyWithExistingFullBlock(family.getBaseBlock())
                                         .stairs(family.get(BlockFamily.Variant.STAIRS))

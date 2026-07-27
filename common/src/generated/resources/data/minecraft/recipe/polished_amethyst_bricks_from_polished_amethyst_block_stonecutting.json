@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:polished_amethyst_block",
-  "result": {
-    "id": "stonewall:polished_amethyst_bricks"
-  }
-}

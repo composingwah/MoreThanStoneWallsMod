@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:crying_obsidian_bricks",
-  "result": {
-    "id": "stonewall:crying_obsidian_brick_stairs"
-  }
-}

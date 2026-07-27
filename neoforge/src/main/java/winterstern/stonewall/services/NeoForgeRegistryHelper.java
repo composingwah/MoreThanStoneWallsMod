@@ -121,7 +121,8 @@ public class NeoForgeRegistryHelper implements IRegistryHelper {
     @Override
     public <T extends Holder<?>> RegistryHandle<DataComponentType<T>> registerDataComponentType(String name,
                                                                                                 UnaryOperator<DataComponentType.Builder<T>> builder) {
-        DeferredHolder<DataComponentType<?>, DataComponentType<T>> deferredDataComponentType= DATA_COMPONENTS.register(name, () -> builder.apply(DataComponentType.builder()).build());
+        DeferredHolder<DataComponentType<?>, DataComponentType<T>> deferredDataComponentType= DATA_COMPONENTS.register(name, ()
+                -> builder.apply(DataComponentType.builder()).build());
         Identifier id = Constants.id(name);
         return new RegistryHandle<>() {
             @Override
@@ -135,4 +136,23 @@ public class NeoForgeRegistryHelper implements IRegistryHelper {
             }
         };
     }
+
+    @Override
+    public RegistryHandle<DataComponentType<Integer>> registerIntegerDataComponentType(String name, UnaryOperator<DataComponentType.Builder<Integer>> builder) {
+        DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> deferredDataComponentType= DATA_COMPONENTS.register(name, ()
+                -> builder.apply(DataComponentType.builder()).build());
+        Identifier id = Constants.id(name);
+        return new RegistryHandle<>() {
+            @Override
+            public Identifier id() {
+                return id;
+            }
+
+            @Override
+            public DataComponentType<Integer> get() {
+                return deferredDataComponentType.get();
+            }
+        };
+    }
+
 }

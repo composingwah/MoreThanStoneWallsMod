@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:polished_calcite",
-  "result": {
-    "id": "stonewall:polished_calcite_wall"
-  }
-}

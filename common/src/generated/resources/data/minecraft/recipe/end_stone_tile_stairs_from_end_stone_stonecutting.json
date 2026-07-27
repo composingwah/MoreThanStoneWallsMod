@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "minecraft:end_stone",
-  "result": {
-    "id": "stonewall:end_stone_tile_stairs"
-  }
-}

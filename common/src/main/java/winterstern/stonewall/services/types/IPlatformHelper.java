@@ -1,5 +1,9 @@
 package winterstern.stonewall.services.types;
 
+import net.minecraft.world.entity.player.Player;
+
+import java.util.function.Consumer;
+
 public interface IPlatformHelper {
 
     /**

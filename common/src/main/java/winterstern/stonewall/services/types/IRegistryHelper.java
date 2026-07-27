@@ -42,6 +42,8 @@ public interface IRegistryHelper {
 
     <T extends Holder<?>> RegistryHandle<DataComponentType<T>> registerDataComponentType(String name, UnaryOperator<DataComponentType.Builder<T>> builder);
 
+    RegistryHandle<DataComponentType<Integer>> registerIntegerDataComponentType(String name, UnaryOperator<DataComponentType.Builder<Integer>> builder);
+
     static ResourceKey<Block> blockKey(String name) {
         return ResourceKey.create(Registries.BLOCK, Constants.id(name));
     }

@@ -7,6 +7,7 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
+import winterstern.stonewall.configConditions.ConfigConditionRegistrar;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
 import winterstern.stonewall.worldgen.SmallNoiseVeinConfig;
 import winterstern.stonewall.worldgen.SmallNoiseVeinFeature;
@@ -35,5 +36,6 @@ public class StonewallNeoForge {
         NeoForgeRegistryHelper.register(eventBus);
 
         FEATURES.register(eventBus);
+        ConfigConditionRegistrar.CONDITION_CODECS.register(eventBus);
     }
 }

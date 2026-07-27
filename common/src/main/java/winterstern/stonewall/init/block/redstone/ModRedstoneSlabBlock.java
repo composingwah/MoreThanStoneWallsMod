@@ -13,18 +13,27 @@ public class ModRedstoneSlabBlock extends ModSlabBlock {
         return false;
     }
 
-    private int signalStrength = 15;
+    private final int signalStrength;
 
     public ModRedstoneSlabBlock(Properties properties, int signal) {
-        super(properties.mapColor(MapColor.FIRE)
-                .sound(SoundType.METAL).isRedstoneConductor(ModRedstoneSlabBlock::never)
-                .requiresCorrectToolForDrops().strength(5.0F, 6.0F));
+        super(properties
+                .mapColor(MapColor.FIRE)
+                .sound(SoundType.METAL)
+                .isRedstoneConductor(ModRedstoneSlabBlock::never)
+                .requiresCorrectToolForDrops()
+                .strength(5.0F, 6.0F)
+        );
         signalStrength = signal;
     }
     public ModRedstoneSlabBlock(Properties properties) {
-        super(properties.mapColor(MapColor.FIRE)
-                .sound(SoundType.METAL).isRedstoneConductor(ModRedstoneSlabBlock::never)
-                .requiresCorrectToolForDrops().strength(5.0F, 6.0F));
+        super(properties
+                .mapColor(MapColor.FIRE)
+                .sound(SoundType.METAL)
+                .isRedstoneConductor(ModRedstoneSlabBlock::never)
+                .requiresCorrectToolForDrops()
+                .strength(5.0F, 6.0F)
+        );
+        signalStrength = 15;
     }
     protected boolean isSignalSource(BlockState state) {
         return true;

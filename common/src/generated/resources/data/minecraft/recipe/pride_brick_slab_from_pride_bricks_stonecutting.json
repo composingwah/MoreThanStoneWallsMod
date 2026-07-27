@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:pride_bricks",
-  "result": {
-    "count": 2,
-    "id": "stonewall:pride_brick_slab"
-  }
-}

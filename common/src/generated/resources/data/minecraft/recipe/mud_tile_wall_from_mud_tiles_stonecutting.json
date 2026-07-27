@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:mud_tiles",
-  "result": {
-    "id": "stonewall:mud_tile_wall"
-  }
-}

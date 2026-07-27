@@ -7,7 +7,4 @@ public class ModDoorBlock extends DoorBlock {
     public ModDoorBlock(BlockSetType type, Properties properties) {
         super(type, properties.noOcclusion());
     }
-    public ModDoorBlock(Properties properties) {
-        super(BlockSetType.CHERRY, properties.noOcclusion());
-    }
 }

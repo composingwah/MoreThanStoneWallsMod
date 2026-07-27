@@ -1,7 +1,0 @@
-{
-  "parent": "stonewall:block/horizontal_glass_pane_template",
-  "textures": {
-    "edge": "stonewall:block/white_horizontal_glass_pane_edge",
-    "pane": "minecraft:block/white_stained_glass"
-  }
-}

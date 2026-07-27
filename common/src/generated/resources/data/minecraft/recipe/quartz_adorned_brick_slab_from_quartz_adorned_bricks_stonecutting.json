@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:quartz_adorned_bricks",
-  "result": {
-    "count": 2,
-    "id": "stonewall:quartz_adorned_brick_slab"
-  }
-}

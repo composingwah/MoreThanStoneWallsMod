@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:mossy_stone",
-  "result": {
-    "id": "stonewall:mossy_stone_tile_wall"
-  }
-}

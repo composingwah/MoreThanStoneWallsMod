@@ -5,6 +5,9 @@ import net.minecraft.world.level.material.PushReaction;
 
 public class ModLadderBlock extends LadderBlock {
     public ModLadderBlock(Properties properties) {
-        super(properties.pushReaction(PushReaction.DESTROY).noOcclusion());
+        super(properties
+                .pushReaction(PushReaction.DESTROY)
+                .noOcclusion()
+        );
     }
 }

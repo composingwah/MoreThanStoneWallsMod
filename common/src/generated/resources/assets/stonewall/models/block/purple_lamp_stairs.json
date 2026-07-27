@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/stairs",
-  "textures": {
-    "bottom": "stonewall:block/purple_lamp",
-    "side": "stonewall:block/purple_lamp",
-    "top": "stonewall:block/purple_lamp"
-  }
-}

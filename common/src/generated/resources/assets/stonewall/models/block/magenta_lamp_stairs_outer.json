@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/outer_stairs",
-  "textures": {
-    "bottom": "stonewall:block/magenta_lamp",
-    "side": "stonewall:block/magenta_lamp",
-    "top": "stonewall:block/magenta_lamp"
-  }
-}

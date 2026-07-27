@@ -88,9 +88,13 @@ public class StonewallEnUSLanguageProvider extends LanguageProvider {
 
         add(ModTabs.STONEWALL_TAB.get().getDisplayName(), "Stonewall");
 
-        add("stonewall.biomeStaff.hoverTextStart", "Saved Biome: ");
+        add("stonewall.biomeStaff.biomeStaffDisabled", "The Biome Staff features are currently disabled");
+        add("stonewall.biomeStaff.hoverTextStart", "Saved biome: ");
+        add("stonewall.biomestaff.hoverTextRadius", "Current radius:");
+        add("stonewall.biomeStaff.topToBottomEnabled", "Works in complete column");
+        add("stonewall.biomeStaff.wrongBiome", "The Biome Staff only works in the Overworld");
+        add("stonewall.biomeStaff.sameBiome", "Saved biome and current biome are the same!");
         add("stonewall.biomeStaff.noBiomeCatalystFound", "No Biome Catalyst found!");
-        add("stonewall.biomeStaff.sameBiome", "Saved Biome and current Biome are the same!");
         add("stonewall.biomeStaffCatalyst.useless", "Useless with current mod config");
     }
 }

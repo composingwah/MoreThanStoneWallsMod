@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:obsidian_tiles",
-  "result": {
-    "id": "stonewall:obsidian_tile_wall"
-  }
-}

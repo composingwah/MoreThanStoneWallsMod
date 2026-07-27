@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/stairs",
-  "textures": {
-    "bottom": "stonewall:block/sandstone_tiles",
-    "side": "stonewall:block/sandstone_tiles",
-    "top": "stonewall:block/sandstone_tiles"
-  }
-}

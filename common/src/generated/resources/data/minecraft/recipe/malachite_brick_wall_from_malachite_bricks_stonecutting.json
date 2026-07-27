@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:malachite_bricks",
-  "result": {
-    "id": "stonewall:malachite_brick_wall"
-  }
-}

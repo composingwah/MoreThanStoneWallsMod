@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:prismarine_tiles",
-  "result": {
-    "id": "stonewall:prismarine_tile_stairs"
-  }
-}

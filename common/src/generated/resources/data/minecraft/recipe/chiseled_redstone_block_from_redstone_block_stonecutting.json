@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "minecraft:redstone_block",
-  "result": {
-    "id": "stonewall:chiseled_redstone_block"
-  }
-}

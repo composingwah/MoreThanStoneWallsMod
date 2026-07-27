@@ -24,7 +24,7 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
                 || string.endsWith("druckplatte")
                 || string.endsWith("säule")
                 || string.endsWith("scheibe")
-                || (string.endsWith("lampe") && !string.endsWith("lampen"));
+                || string.endsWith("lampe");
     }
 
     public static Boolean isNeutrum(String string) {
@@ -40,21 +40,21 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
                 || string.endsWith("fliesen");
     }
 
-    protected Iterable<Block> getKnownBlocks() {
+    protected Iterable<Block> getKnownBlocks() { // gets every new block from Stonewall
         return NeoForgeRegistryHelper.BLOCKS.getEntries()
                 .stream()
                 .map(entry ->(Block) entry.value())
                 .toList();
     }
 
-    protected Iterable<Item> getKnownItems() {
+    protected Iterable<Item> getKnownItems() { // gets every new item from Stonewall
         return NeoForgeRegistryHelper.ITEMS.getEntries()
                 .stream()
                 .map(entry ->(Item) entry.value())
                 .toList();
     }
 
-    public static String formatString(String input) {
+    public static String translateString(String input) { // Translates the input to a reasonable output bit by bit
         String replaced = input.replace('_', ' ');
         String reformatted = "";
         String translatedtype = "";
@@ -159,14 +159,14 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             } else {
                 translatedmaterial = translatedvariant.replace("coal", "kohle");
             }
+        } else if (translatedvariant.contains("packed snow")) {
+            translatedmaterial = translatedvariant.replace("packed snow", "firn");
         } else if (translatedvariant.contains("snow")) {
             translatedmaterial = translatedvariant.replace("snow", "schnee");
         } else if (translatedvariant.contains("blue ice")) {
             translatedmaterial = translatedvariant.replace("blue ice", "blaueis");
         } else if (translatedvariant.contains("packed ice")) {
             translatedmaterial = translatedvariant.replace("packed ice", "packeis");
-        } else if (translatedvariant.contains("packed snow")) {
-            translatedmaterial = translatedvariant.replace("packed snow", "firn");
         } else if (translatedvariant.contains("redstone") && !translatedvariant.contains("lamp")) {
             translatedmaterial = translatedvariant.replace("redstone", "redstone -");
         } else if (translatedvariant.contains("lapis")) {
@@ -587,38 +587,44 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
 
 
     @Override
-    protected void addTranslations() {
+    protected void addTranslations() { // Provides reasonable translations vor every new Block and Item
         getKnownBlocks().forEach(
-                block -> {
-                    this.add(block, formatString(block.getDescriptionId()));
-                }
+                block -> this.add(block, translateString(block.getDescriptionId()))
         );
         getKnownItems().forEach(
                 item -> {
                     if (item.getDescriptionId().contains("biome")) {
-                        if (item == ModItems.BIOME_STAFF.get()) this.add(item, "Biomwandler");
-                        if (item == ModItems.BIOME_STAFF_BASE.get()) this.add(item, "Biomwandlergriff");
                         if (item == ModItems.BIOME_CRYSTAL.get()) this.add(item, "Biomkristall");
                         if (item == ModItems.POWDERED_BIOME_CATALYST.get()) this.add(item, "Biomkatalysatorpulver");
                         if (item == ModItems.BIOME_CATALYST.get()) this.add(item, "Biomkatalysator");
+                        if (item == ModItems.BASIC_BIOME_STAFF_BASE.get()) this.add(item, "Einfacher Biomwandlergriff");
+                        if (item == ModItems.ADVANCED_BIOME_STAFF_BASE.get()) this.add(item, "Fortgeschrittener Biomwandlergriff");
+                        if (item == ModItems.GREATER_BIOME_STAFF_BASE.get()) this.add(item, "Mächtiger Biomwandlergriff");
+                        if (item == ModItems.BASIC_BIOME_STAFF.get()) this.add(item, "Einfacher Biomwandler");
+                        if (item == ModItems.ADVANCED_BIOME_STAFF.get()) this.add(item, "Fortgeschrittener Biomwandler");
+                        if (item == ModItems.GREATER_BIOME_STAFF.get()) this.add(item, "Mächtiger Biomwandler");
+                        if (item == ModItems.LEGENDARY_BIOME_STAFF.get()) this.add(item, "Legendärer Biomwandler");
                     } else {
-                        this.add(item, formatString(item.getDescriptionId()));
+                        this.add(item, translateString(item.getDescriptionId()));
                     }
                 }
         );
 
         add(ModTabs.STONEWALL_TAB.get().getDisplayName(), "Stonewall");
 
+
+        add("stonewall.biomeStaff.biomeStaffDisabled", "Der Biomwandler ist aktuell funktionslos");
         add("stonewall.biomeStaff.hoverTextStart", "Gespeichertes Biom: ");
-        add("stonewall.biomeStaff.noBiomeCatalystFound", "Kein Biomkatalysator vorhanden!");
+        add("stonewall.biomestaff.hoverTextRadius", "Aktueller Radius:");
+        add("stonewall.biomeStaff.topToBottomEnabled", "Ändert das Biom in kompletter Säule");
+        add("stonewall.biomeStaff.wrongBiome", "Der Biomwandler funktioniert nur in der Oberwelt");
         add("stonewall.biomeStaff.sameBiome", "Gespeichertes und aktuelles Biom sind dieselben");
+        add("stonewall.biomeStaff.noBiomeCatalystFound", "Kein Biomkatalysator vorhanden!");
         add("stonewall.biomeStaffCatalyst.useless", "Ohne Nutzen mit aktueller Modkonfiguration");
 
         add("stonewall.STONEWALL_CONFIG", "Konfigurierung für Stonewall");
-        add("stonewall.STONEWALL_CONFIG.biomeStaffRange", "Biomstabreichweite");
-        add("stonewall.STONEWALL_CONFIG.biomeStaffRange.desc", "Definiert den Radius des Biomstabs");
-        add("stonewall.STONEWALL_CONFIG.biomeStaffTopToBottom", "Komplette Säule");
-        add("stonewall.STONEWALL_CONFIG.biomeStaffTopToBottom.desc", "Legt fest, ob der Biomstab von der minimalen bis zur maximalen Bauhöhe wirken soll");
+        add("stonewall.STONEWALL_CONFIG.biomeStaffRangeMultiplier", "Biomstabreichweitenfaktor");
+        add("stonewall.STONEWALL_CONFIG.biomeStaffRangeMultiplier.desc", "Modifiziert den Radius des Biomstabs");
         add("stonewall.STONEWALL_CONFIG.biomeStaffRestrictedToOverworld", "Nur Oberwelt");
         add("stonewall.STONEWALL_CONFIG.biomeStaffRestrictedToOverworld.desc", "Legt fest, ob der Biomstab nur mit Oberweltbiomen funktionieren soll");
         add("stonewall.STONEWALL_CONFIG.biomeStaffRequiresCatalyst", "Katalysator benötigt");
