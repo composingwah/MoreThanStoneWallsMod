@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "fences",
+  "key": {
+    "m": "stonewall:calcite_tiles",
+    "s": "minecraft:calcite"
+  },
+  "pattern": [
+    "sms",
+    "sms"
+  ],
+  "result": {
+    "count": 2,
+    "id": "stonewall:calcite_tile_fence_gate"
+  }
+}

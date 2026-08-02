@@ -6,11 +6,11 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.feature.configurations.OreConfiguration;
-import net.minecraft.world.level.levelgen.structure.templatesystem.BlockMatchTest;
 import net.minecraft.world.level.levelgen.structure.templatesystem.RuleTest;
 import net.minecraft.world.level.levelgen.structure.templatesystem.TagMatchTest;
 import org.jspecify.annotations.Nullable;
 import winterstern.stonewall.CommonClass;
+import winterstern.stonewall.config.ConfigAccess;
 import winterstern.stonewall.init.registry.ModBlockTags;
 import winterstern.stonewall.init.registry.ModBlocks;
 import winterstern.stonewall.init.registry.ModConfigs;
@@ -19,23 +19,6 @@ import java.util.List;
 
 public class OreGenUtils { // Basically a class of helper methods used in mixins and the custom NoiseVeinFeature
 
-    // Getting the config settings in a safe way
-    public static boolean generateMoreOreVariants() {
-        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.STONEWALL_CONFIG.generateMoreOreVariants.get();
-        else return true;
-    }
-    public static boolean generateCustomOreVeins() {
-        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.STONEWALL_CONFIG.generateCustomOreVeins.get();
-        else return true;
-    }
-    public static boolean disableVanillaStoneBlobs() {
-        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.STONEWALL_CONFIG.disableVanillaStoneBlobs.get();
-        else return true;
-    }
-    public static boolean disableVanillaDirtBlobs() {
-        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.STONEWALL_CONFIG.disableVanillaDirtBlobs.get();
-        else return true;
-    }
 
     @Nullable
     public static ImmutableList<OreConfiguration.TargetBlockState> getNewTargets(List<OreConfiguration.TargetBlockState> targets) {
@@ -163,8 +146,8 @@ public class OreGenUtils { // Basically a class of helper methods used in mixins
 
 
     public static BlockState withCustomOresFiltered(BlockState ore) {
-        // Used in SmallNoiseVeinFeature to replace custom Ores with their vanilla counterparts if More Ore Variants are disabled
-        if (generateMoreOreVariants()) {
+        // Used in SmallNoiseVeinFeature to replace custom Ores with their vanilla counterparts, if More Ore Variants are disabled
+        if (ConfigAccess.generateMoreOreVariants()) {
             return ore;
         }
         if (ore.is(ModBlockTags.ORES_IN_GROUND_DRIPSTONE)) return Blocks.DRIPSTONE_BLOCK.defaultBlockState();

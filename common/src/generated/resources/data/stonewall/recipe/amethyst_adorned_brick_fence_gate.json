@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "fences",
+  "key": {
+    "m": "stonewall:amethyst_adorned_bricks",
+    "s": "#c:bricks/normal"
+  },
+  "pattern": [
+    "sms",
+    "sms"
+  ],
+  "result": {
+    "count": 2,
+    "id": "stonewall:amethyst_adorned_brick_fence_gate"
+  }
+}

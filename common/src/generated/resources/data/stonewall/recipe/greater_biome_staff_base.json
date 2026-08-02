@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "a": "#c:gems/amethyst",
+    "n": "#c:ingots/netherite"
+  },
+  "pattern": [
+    " an",
+    " na",
+    "n  "
+  ],
+  "result": {
+    "id": "stonewall:greater_biome_staff_base"
+  }
+}

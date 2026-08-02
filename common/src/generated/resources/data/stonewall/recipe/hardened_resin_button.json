@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "stonewall:hardened_resin_block"
+  ],
+  "result": {
+    "id": "stonewall:hardened_resin_button"
+  }
+}

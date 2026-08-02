@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "fences",
+  "key": {
+    "m": "stonewall:polished_redstone_block",
+    "s": "#c:dusts/redstone"
+  },
+  "pattern": [
+    "msm",
+    "msm"
+  ],
+  "result": {
+    "count": 6,
+    "id": "stonewall:polished_redstone_fence"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft:meadow",
+    "minecraft:stony_peaks",
+    "minecraft:desert",
+    "#c:is_desert"
+  ]
+}

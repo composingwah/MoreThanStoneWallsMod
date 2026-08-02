@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/gilded_blackstone_tile_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/gilded_blackstone_tiles"
+    },
+    "type=top": {
+      "model": "stonewall:block/gilded_blackstone_tile_slab_top"
+    }
+  }
+}

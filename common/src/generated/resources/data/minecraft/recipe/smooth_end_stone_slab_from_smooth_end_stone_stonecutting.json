@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:smooth_end_stone",
+  "result": {
+    "count": 2,
+    "id": "stonewall:smooth_end_stone_slab"
+  }
+}

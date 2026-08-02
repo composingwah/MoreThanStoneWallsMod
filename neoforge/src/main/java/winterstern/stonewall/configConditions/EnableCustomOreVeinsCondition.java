@@ -2,6 +2,7 @@ package winterstern.stonewall.configConditions;
 
 import com.mojang.serialization.MapCodec;
 import net.neoforged.neoforge.common.conditions.ICondition;
+import winterstern.stonewall.config.ConfigAccess;
 import winterstern.stonewall.worldgen.OreGenUtils;
 
 public record EnableCustomOreVeinsCondition() implements ICondition {
@@ -9,7 +10,7 @@ public record EnableCustomOreVeinsCondition() implements ICondition {
 
     @Override
     public boolean test(IContext context) {
-        return OreGenUtils.generateCustomOreVeins();
+        return ConfigAccess.generateCustomOreVeins();
     }
 
     @Override

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "stonewall:block/cut_packed_snow",
+    "side": "stonewall:block/cut_packed_snow_slab_side",
+    "top": "stonewall:block/cut_packed_snow"
+  }
+}

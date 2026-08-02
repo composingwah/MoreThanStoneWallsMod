@@ -29,9 +29,8 @@ import net.minecraft.world.level.chunk.status.ChunkStatus;
 import net.minecraft.world.level.levelgen.structure.BoundingBox;
 import org.apache.commons.lang3.mutable.MutableInt;
 import org.jspecify.annotations.NonNull;
-import winterstern.stonewall.CommonClass;
+import winterstern.stonewall.config.ConfigAccess;
 import winterstern.stonewall.init.data.ModDataComponents;
-import winterstern.stonewall.init.registry.ModConfigs;
 import winterstern.stonewall.init.registry.ModItems;
 
 import java.util.ArrayList;
@@ -39,27 +38,8 @@ import java.util.List;
 import java.util.Objects;
 import java.util.function.Consumer;
 
+
 public class BiomeStaffItem extends Item {
-
-    public static boolean biomeStaffDisabled() {
-        if (CommonClass.fzzyConfigLoaded()) return !ModConfigs.STONEWALL_CONFIG.biomeStaffEnabled.get();
-        else return false;
-    }
-
-    public static boolean biomeStaffRestrictedToOverworld() {
-        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.STONEWALL_CONFIG.biomeStaffRestrictedToOverworld.get();
-        else return true;
-    }
-
-    public static boolean biomeStaffRequiresCatalyst() {
-        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.STONEWALL_CONFIG.biomeStaffRequiresCatalyst.get();
-        else return true;
-    }
-
-    public static float biomeStaffRange() {
-        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.STONEWALL_CONFIG.biomeStaffRangeMultiplier;
-        else return 1;
-    }
 
     private final boolean completeColumn;
     private final int maxRadius;
@@ -68,7 +48,7 @@ public class BiomeStaffItem extends Item {
     public BiomeStaffItem(Properties properties, boolean completeColumn, int maxRadius, boolean finetuneable) {
         this.completeColumn = completeColumn;
         int horizontalRange = Math.clamp(maxRadius, 1, 100);
-        this.maxRadius = Math.clamp(Math.round(horizontalRange * biomeStaffRange()), 4, 256);
+        this.maxRadius = Math.clamp(Math.round(horizontalRange * ConfigAccess.biomeStaffRange()), 4, 256);
         int maxDurability = horizontalRange * 64;
         this.finetuneable = finetuneable;
         super(properties
@@ -122,11 +102,11 @@ public class BiomeStaffItem extends Item {
         ItemStack stack = player.getItemInHand(hand);
         Holder<Biome> savedBiome = stack.getOrDefault(ModDataComponents.SAVED_BIOME.get(), currentBiome);
 
-        if (biomeStaffDisabled()) {
+        if (ConfigAccess.biomeStaffDisabled()) {
             return InteractionResult.FAIL;
         }
 
-        if (biomeStaffRestrictedToOverworld() && !currentBiome.is(BiomeTags.IS_OVERWORLD)) {
+        if (ConfigAccess.biomeStaffRestrictedToOverworld() && !currentBiome.is(BiomeTags.IS_OVERWORLD)) {
             String wrongBiome = "stonewall.biomeStaff.wrongBiome";
 
             player.playSound(SoundEvents.FIRE_EXTINGUISH, 0.4F, 0.8F);
@@ -160,7 +140,7 @@ public class BiomeStaffItem extends Item {
             player.playSound(SoundEvents.AMETHYST_BLOCK_CHIME);
             player.playSound(SoundEvents.CHERRY_WOOD_BUTTON_CLICK_ON, 0.8F, 1.3F);
 
-            int radiusModifier = (int) Math.ceil(biomeStaffRange() * 4);
+            int radiusModifier = (int) Math.ceil(ConfigAccess.biomeStaffRange() * 4);
             int newRadius;
             if ((currentRadius - radiusModifier) < 2) {
                 stack.remove(ModDataComponents.BIOME_STAFF_RANGE.get());
@@ -184,7 +164,7 @@ public class BiomeStaffItem extends Item {
 
         player.swing(hand);
 
-        if (!player.isCreative() && biomeStaffRequiresCatalyst()) { // If the use of Biome Catalysts is required, check if the player has one in his inventory
+        if (!player.isCreative() && ConfigAccess.biomeStaffRequiresCatalyst()) { // If the use of Biome Catalysts is required, check if the player has one in his inventory
             ItemStack biomeCatalyst = null;
             for (int inventorySlot = 0; inventorySlot <= player.getInventory().getContainerSize(); inventorySlot++) {
                 if (player.getInventory().getItem(inventorySlot).getItem().equals(ModItems.BIOME_CATALYST.get())) {
@@ -205,7 +185,7 @@ public class BiomeStaffItem extends Item {
             biomeCatalyst.shrink(1);
         }
 
-        if (!player.isCreative() && !biomeStaffRequiresCatalyst()) {
+        if (!player.isCreative() && !ConfigAccess.biomeStaffRequiresCatalyst()) {
             stack.hurtAndBreak(1, player, hand);
         }
 
@@ -230,7 +210,7 @@ public class BiomeStaffItem extends Item {
     @Override
     public void appendHoverText(ItemStack itemStack, TooltipContext context, TooltipDisplay display,
                                 Consumer<Component> builder, TooltipFlag tooltipFlag) {
-        if (biomeStaffDisabled()) {
+        if (ConfigAccess.biomeStaffDisabled()) {
             String biomeStaffDisabledKey = "stonewall.biomeStaff.biomeStaffDisabled";
             String biomeStaffDisabled = "The Biome Staff features are currently disabled";
             builder.accept(Component.translatableWithFallback(biomeStaffDisabledKey, biomeStaffDisabled).withColor(13114900));

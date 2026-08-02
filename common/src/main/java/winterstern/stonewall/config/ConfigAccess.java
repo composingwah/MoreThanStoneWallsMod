@@ -1,0 +1,55 @@
+package winterstern.stonewall.config;
+
+import winterstern.stonewall.CommonClass;
+import winterstern.stonewall.init.registry.ModConfigs;
+
+public class ConfigAccess {
+    public static boolean biomeStaffDisabled() {
+        if (CommonClass.fzzyConfigLoaded()) return !ModConfigs.stonewallConfig.biomeStaffEnabled.get();
+        else return false;
+    }
+
+    public static boolean biomeStaffRestrictedToOverworld() {
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.biomeStaffSection.biomeStaffRestrictedToOverworld.get();
+        return true;
+    }
+
+    public static boolean biomeStaffRequiresCatalyst() {
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.biomeStaffSection.biomeStaffRequiresCatalyst.get();
+        return true;
+    }
+
+    public static float biomeStaffRange() {
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.biomeStaffSection.biomeStaffRangeMultiplier.get();
+        return 1;
+    }
+
+    public static boolean worldgenChangesDisabled() {
+        if (CommonClass.fzzyConfigLoaded()) return !ModConfigs.stonewallConfig.worldGenFeaturesEnabled.get();
+        return false;
+    }
+
+    public static boolean generateMoreOreVariants() {
+        if (worldgenChangesDisabled()) return false;
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.worldgenSection.generateMoreOreVariants.get();
+        return true;
+    }
+
+    public static boolean generateCustomOreVeins() {
+        if (worldgenChangesDisabled()) return false;
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.worldgenSection.generateCustomOreVeins.get();
+        return true;
+    }
+
+    public static boolean disableVanillaStoneBlobs() {
+        if (worldgenChangesDisabled()) return false;
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.worldgenSection.disableVanillaStoneBlobs.get();
+        return true;
+    }
+
+    public static boolean disableVanillaDirtBlobs() {
+        if (worldgenChangesDisabled()) return false;
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.worldgenSection.disableVanillaDirtBlobs.get();
+        return true;
+    }
+}

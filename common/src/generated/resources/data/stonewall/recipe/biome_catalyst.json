@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "group": "misc",
+  "ingredient": "stonewall:powdered_biome_catalyst",
+  "result": {
+    "id": "stonewall:biome_catalyst"
+  }
+}

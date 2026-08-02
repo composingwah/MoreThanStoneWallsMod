@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "fences",
+  "key": {
+    "m": "minecraft:nether_bricks",
+    "s": "#c:bricks/nether"
+  },
+  "pattern": [
+    "sms",
+    "sms"
+  ],
+  "result": {
+    "count": 2,
+    "id": "stonewall:nether_brick_fence_gate"
+  }
+}

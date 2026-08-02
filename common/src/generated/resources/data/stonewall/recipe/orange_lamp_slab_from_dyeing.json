@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "lamp_dyeing",
+  "ingredients": [
+    "minecraft:orange_dye",
+    "#stonewall:lamp_slabs"
+  ],
+  "result": {
+    "id": "stonewall:orange_lamp_slab"
+  }
+}

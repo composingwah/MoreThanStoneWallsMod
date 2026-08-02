@@ -1,8 +1,11 @@
 package winterstern.stonewall.config;
 
+import me.fzzyhmstrs.fzzy_config.annotations.Action;
+import me.fzzyhmstrs.fzzy_config.annotations.RequiresAction;
 import me.fzzyhmstrs.fzzy_config.annotations.RootConfig;
 import me.fzzyhmstrs.fzzy_config.api.SaveType;
 import me.fzzyhmstrs.fzzy_config.config.Config;
+import me.fzzyhmstrs.fzzy_config.config.ConfigSection;
 import me.fzzyhmstrs.fzzy_config.util.Translatable;
 import me.fzzyhmstrs.fzzy_config.validation.misc.ValidatedBoolean;
 import me.fzzyhmstrs.fzzy_config.validation.number.ValidatedFloat;
@@ -10,6 +13,7 @@ import me.fzzyhmstrs.fzzy_config.validation.number.ValidatedNumber;
 import net.minecraft.resources.Identifier;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.Constants;
+import winterstern.stonewall.services.Services;
 
 @Translatable.Name("Stonewall Configuration")
 @RootConfig
@@ -20,37 +24,56 @@ public class StonewallConfig extends Config {
     }
 
     @Name("Biome Staff enabled")
-    @Name("If the biome Staff should be functional, does not disable the associated items themself")
+    @Desc("If the biome Staff should be functional, does not disable the associated items themself")
     public ValidatedBoolean biomeStaffEnabled = new ValidatedBoolean(true);
 
-    @Name("Biome Staff Range multiplier")
-    @Desc("Modifies the radius of Biome Staff items:")
-    @ValidatedFloat.Restrict(min = 0.01F, max = 100F, type = ValidatedNumber.WidgetType.SLIDER)
-    public float biomeStaffRangeMultiplier = 1F;
+    @Name("Biome Staff Settings")
+    @Desc("Settings related to the Biome Staff")
+    public BiomeStaffSection biomeStaffSection = new BiomeStaffSection();
 
-    @Name("Overworld only")
-    @Desc("Whether the Biome Staff should only be able to work with overworld biomes:")
-    public ValidatedBoolean biomeStaffRestrictedToOverworld = new ValidatedBoolean(true);
+    public static class BiomeStaffSection extends ConfigSection {
+        @Name("Biome Staff Range multiplier")
+        @Desc("Modifies the radius of Biome Staff items:")
+        public ValidatedFloat biomeStaffRangeMultiplier = new ValidatedFloat(1F, 100F, 0.01F, ValidatedNumber.WidgetType.TEXTBOX);
 
-    @Name("Catalyst required")
-    @Desc("Whether the Biome Staff should need the catalyst to work in Survival. If set to false, uses durability instead:")
-    public ValidatedBoolean biomeStaffRequiresCatalyst = new ValidatedBoolean(true);
+        @Name("Overworld only")
+        @Desc("Whether the Biome Staff should only be able to work with overworld biomes:")
+        public ValidatedBoolean biomeStaffRestrictedToOverworld = new ValidatedBoolean(true);
 
-    @Name("More Ore Variants")
-    @Desc("Wether other variants of vanilla ores in different stones should generate:")
-    public ValidatedBoolean generateMoreOreVariants = new ValidatedBoolean(true);
+        @Name("Catalyst required")
+        @Desc("Whether the Biome Staff should need the catalyst to work in Survival. If set to false, uses durability instead:")
+        public ValidatedBoolean biomeStaffRequiresCatalyst = new ValidatedBoolean(true);
+    }
 
-    @Name("Custom Ore Veins")
-    @Desc("Wether any custom ore vein should generate")
-    public ValidatedBoolean generateCustomOreVeins = new ValidatedBoolean(true);
+    @Name("Worldgen changes enabled")
+    @Desc("If stonewall should change the worldgen in any way, only affects newly generated Chunks. On Fabric a complete restart is neccessary for changes to take effect!")
+    @RequiresAction(action = Action.RELOAD_DATA)
+    public ValidatedBoolean worldGenFeaturesEnabled = new ValidatedBoolean(true);
 
-    @Name("Disable stone blobs")
-    @Desc("If true, removes generation of vanilla blobs of andesite, diorite, granite, tuff")
-    public ValidatedBoolean disableVanillaStoneBlobs = new ValidatedBoolean(true);
+    @Name("Worldgen Settings")
+    @Desc("Settings related to how Stonewall changes the worldgen")
+    public WorldgenSection worldgenSection = new WorldgenSection();
 
-    @Name("Disable dirt blobs")
-    @Desc("If true, removes generation of vanilla blobs of dirt and gravel in the underground")
-    public ValidatedBoolean disableVanillaDirtBlobs = new ValidatedBoolean(true);
+    public static class WorldgenSection extends ConfigSection {
+        @Name("More Ore Variants")
+        @Desc("Wether other variants of vanilla ores in different stones should generate:")
+        public ValidatedBoolean generateMoreOreVariants = new ValidatedBoolean(true);
+
+        @Name("Custom Ore Veins")
+        @Desc("Wether any custom ore vein should generate. On Fabric a complete restart is neccessary for changes to take effect!")
+        @RequiresAction(action = Action.RELOAD_DATA)
+        public ValidatedBoolean generateCustomOreVeins = new ValidatedBoolean(true);
+
+        @Name("Disable stone blobs")
+        @Desc("If true, removes generation of vanilla blobs of andesite, diorite, granite, tuff. On Fabric a complete restart is neccessary for changes to take effect!")
+        @RequiresAction(action = Action.RELOAD_DATA)
+        public ValidatedBoolean disableVanillaStoneBlobs = new ValidatedBoolean(true);
+
+        @Name("Disable dirt blobs")
+        @Desc("If true, removes generation of vanilla blobs of dirt and gravel in the underground. On Fabric a complete restart is neccessary for changes to take effect!")
+        @RequiresAction(action = Action.RELOAD_DATA)
+        public ValidatedBoolean disableVanillaDirtBlobs = new ValidatedBoolean(true);
+    }
 
     @Override
     public @NonNull SaveType saveType() {

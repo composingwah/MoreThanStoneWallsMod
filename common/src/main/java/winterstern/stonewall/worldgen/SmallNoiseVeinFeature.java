@@ -15,6 +15,7 @@ import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 import net.minecraft.world.level.levelgen.synth.PerlinNoise;
 import winterstern.stonewall.Constants;
+import winterstern.stonewall.config.ConfigAccess;
 
 import java.util.List;
 import java.util.Map;
@@ -37,7 +38,7 @@ public class SmallNoiseVeinFeature extends Feature<SmallNoiseVeinConfig> {
         RandomSource random = RandomSource.create(level.getSeed());
         HolderSet<Biome> correctBiomes = config.biomes();
 
-        if (!OreGenUtils.generateCustomOreVeins()
+        if (!ConfigAccess.generateCustomOreVeins()
                 || !correctBiomes.contains(level.getBiome(origin))) return false; // does not place feature if feature disabled or origin at wrong biome
 
         boolean placed = false;

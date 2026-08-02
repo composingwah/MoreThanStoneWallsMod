@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:netherrack_tiles",
+  "result": {
+    "id": "stonewall:netherrack_tile_wall"
+  }
+}

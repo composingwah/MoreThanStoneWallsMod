@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/packed_snow_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/packed_snow"
+    },
+    "type=top": {
+      "model": "stonewall:block/packed_snow_slab_top"
+    }
+  }
+}

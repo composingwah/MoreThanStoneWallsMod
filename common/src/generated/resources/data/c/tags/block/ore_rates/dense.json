@@ -1,0 +1,30 @@
+{
+  "values": [
+    "stonewall:tuff_copper_ore",
+    "stonewall:granite_copper_ore",
+    "stonewall:diorite_copper_ore",
+    "stonewall:andesite_copper_ore",
+    "stonewall:dripstone_copper_ore",
+    "stonewall:calcite_copper_ore",
+    "stonewall:tuff_redstone_ore",
+    "stonewall:granite_redstone_ore",
+    "stonewall:diorite_redstone_ore",
+    "stonewall:andesite_redstone_ore",
+    "stonewall:dripstone_redstone_ore",
+    "stonewall:calcite_redstone_ore",
+    "stonewall:tuff_lapis_ore",
+    "stonewall:granite_lapis_ore",
+    "stonewall:diorite_lapis_ore",
+    "stonewall:andesite_lapis_ore",
+    "stonewall:dripstone_lapis_ore",
+    "stonewall:calcite_lapis_ore",
+    "stonewall:malachite_ore",
+    "stonewall:deepslate_malachite_ore",
+    "stonewall:tuff_malachite_ore",
+    "stonewall:granite_malachite_ore",
+    "stonewall:diorite_malachite_ore",
+    "stonewall:andesite_malachite_ore",
+    "stonewall:dripstone_malachite_ore",
+    "stonewall:calcite_malachite_ore"
+  ]
+}

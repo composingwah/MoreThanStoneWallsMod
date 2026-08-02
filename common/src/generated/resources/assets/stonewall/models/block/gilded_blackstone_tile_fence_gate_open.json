@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_fence_gate_open",
+  "textures": {
+    "texture": "stonewall:block/gilded_blackstone_tiles"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "values": [
+    "stonewall:soul_sandstone",
+    "stonewall:chiseled_soul_sandstone",
+    "stonewall:soul_sandstone_stairs",
+    "stonewall:soul_sandstone_slab",
+    "stonewall:smooth_soul_sandstone",
+    "stonewall:smooth_soul_sandstone_stairs",
+    "stonewall:smooth_soul_sandstone_slab",
+    "stonewall:cut_soul_sandstone",
+    "stonewall:cut_soul_sandstone_stairs",
+    "stonewall:cut_soul_sandstone_slab",
+    "stonewall:soul_sandstone_bricks",
+    "stonewall:cracked_soul_sandstone_bricks",
+    "stonewall:soul_sandstone_brick_stairs",
+    "stonewall:soul_sandstone_brick_slab",
+    "stonewall:soul_sandstone_tiles",
+    "stonewall:cracked_soul_sandstone_tiles",
+    "stonewall:soul_sandstone_tile_stairs",
+    "stonewall:soul_sandstone_tile_slab"
+  ]
+}

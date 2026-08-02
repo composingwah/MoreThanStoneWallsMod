@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:cut_packed_ice",
+  "result": {
+    "id": "stonewall:packed_ice_bricks"
+  }
+}

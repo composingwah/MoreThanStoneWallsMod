@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "stonewall:block/sandstone_bricks",
+    "side": "stonewall:block/sandstone_bricks",
+    "top": "stonewall:block/sandstone_bricks"
+  }
+}

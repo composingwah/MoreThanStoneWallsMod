@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "wool_dyeing",
+  "ingredients": [
+    "minecraft:blue_dye",
+    "#stonewall:wool_stairs"
+  ],
+  "result": {
+    "id": "stonewall:blue_wool_stairs"
+  }
+}

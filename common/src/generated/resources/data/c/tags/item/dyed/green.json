@@ -1,0 +1,16 @@
+{
+  "values": [
+    "stonewall:green_wool_stairs",
+    "stonewall:green_wool_slab",
+    "stonewall:green_concrete_stairs",
+    "stonewall:green_concrete_slab",
+    "stonewall:green_concrete_wall",
+    "stonewall:green_terracotta_stairs",
+    "stonewall:green_terracotta_slab",
+    "stonewall:green_terracotta_wall",
+    "stonewall:green_horizontal_glass_pane",
+    "stonewall:green_lamp",
+    "stonewall:green_lamp_stairs",
+    "stonewall:green_lamp_slab"
+  ]
+}

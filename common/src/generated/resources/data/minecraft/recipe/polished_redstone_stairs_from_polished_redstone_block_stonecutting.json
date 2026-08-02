@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:polished_redstone_block",
+  "result": {
+    "id": "stonewall:polished_redstone_stairs"
+  }
+}

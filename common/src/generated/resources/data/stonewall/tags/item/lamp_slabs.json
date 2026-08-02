@@ -1,0 +1,21 @@
+{
+  "values": [
+    "stonewall:redstone_lamp_slab",
+    "stonewall:white_lamp_slab",
+    "stonewall:light_gray_lamp_slab",
+    "stonewall:gray_lamp_slab",
+    "stonewall:black_lamp_slab",
+    "stonewall:brown_lamp_slab",
+    "stonewall:red_lamp_slab",
+    "stonewall:orange_lamp_slab",
+    "stonewall:yellow_lamp_slab",
+    "stonewall:lime_lamp_slab",
+    "stonewall:green_lamp_slab",
+    "stonewall:cyan_lamp_slab",
+    "stonewall:light_blue_lamp_slab",
+    "stonewall:blue_lamp_slab",
+    "stonewall:purple_lamp_slab",
+    "stonewall:magenta_lamp_slab",
+    "stonewall:pink_lamp_slab"
+  ]
+}

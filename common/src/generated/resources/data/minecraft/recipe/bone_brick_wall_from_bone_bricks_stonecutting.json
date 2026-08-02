@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:bone_bricks",
+  "result": {
+    "id": "stonewall:bone_brick_wall"
+  }
+}

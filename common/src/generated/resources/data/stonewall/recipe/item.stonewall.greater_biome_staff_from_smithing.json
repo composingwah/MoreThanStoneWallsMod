@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "minecraft:amethyst_shard",
+  "base": "stonewall:greater_biome_staff",
+  "result": {
+    "id": "stonewall:legendary_biome_staff"
+  },
+  "template": "minecraft:crying_obsidian"
+}

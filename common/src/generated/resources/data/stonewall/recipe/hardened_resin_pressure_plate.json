@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "stonewall:hardened_resin_block"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "stonewall:hardened_resin_pressure_plate"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "group": "malachite_ores_smelting",
+  "ingredient": "stonewall:malachite_ore",
+  "result": {
+    "id": "stonewall:malachite"
+  }
+}

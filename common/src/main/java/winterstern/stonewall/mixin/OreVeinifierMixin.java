@@ -7,6 +7,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.OreVeinifier;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
+import winterstern.stonewall.config.ConfigAccess;
 import winterstern.stonewall.init.registry.ModBlocks;
 import winterstern.stonewall.init.registry.ModConfigs;
 import winterstern.stonewall.worldgen.OreGenUtils;
@@ -21,7 +22,7 @@ public class OreVeinifierMixin {
     private static BlockState modifyVeinBlock(BlockState original, @Local(name = "veinType") OreVeinifier.VeinType veinType) {
         if (original == null) return null; // defaultState
 
-        if (OreGenUtils.generateMoreOreVariants()) { // if vanilla Ore generation should be touched
+        if (ConfigAccess.generateMoreOreVariants()) { // if vanilla Ore generation should be touched
             return switch (veinType) {
                 case COPPER -> {
                     if (original.is(Blocks.COPPER_ORE)) yield ModBlocks.GRANITE_COPPER_ORE.defaultBlockState();

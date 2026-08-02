@@ -622,12 +622,12 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
         add("stonewall.biomeStaff.noBiomeCatalystFound", "Kein Biomkatalysator vorhanden!");
         add("stonewall.biomeStaffCatalyst.useless", "Ohne Nutzen mit aktueller Modkonfiguration");
 
-        add("stonewall.STONEWALL_CONFIG", "Konfigurierung für Stonewall");
-        add("stonewall.STONEWALL_CONFIG.biomeStaffRangeMultiplier", "Biomstabreichweitenfaktor");
-        add("stonewall.STONEWALL_CONFIG.biomeStaffRangeMultiplier.desc", "Modifiziert den Radius des Biomstabs");
-        add("stonewall.STONEWALL_CONFIG.biomeStaffRestrictedToOverworld", "Nur Oberwelt");
-        add("stonewall.STONEWALL_CONFIG.biomeStaffRestrictedToOverworld.desc", "Legt fest, ob der Biomstab nur mit Oberweltbiomen funktionieren soll");
-        add("stonewall.STONEWALL_CONFIG.biomeStaffRequiresCatalyst", "Katalysator benötigt");
-        add("stonewall.STONEWALL_CONFIG.biomeStaffRequiresCatalyst.desc", "Legt fest, ob der Biomkatalysator benötigt wird");
+        add("stonewall.stonewallConfig", "Konfigurierung für Stonewall");
+        add("stonewall.stonewallConfig.biomeStaffRangeMultiplier", "Biomstabreichweitenfaktor");
+        add("stonewall.stonewallConfig.biomeStaffRangeMultiplier.desc", "Modifiziert den Radius des Biomstabs");
+        add("stonewall.stonewallConfig.biomeStaffRestrictedToOverworld", "Nur Oberwelt");
+        add("stonewall.stonewallConfig.biomeStaffRestrictedToOverworld.desc", "Legt fest, ob der Biomstab nur mit Oberweltbiomen funktionieren soll");
+        add("stonewall.stonewallConfig.biomeStaffRequiresCatalyst", "Katalysator benötigt");
+        add("stonewall.stonewallConfig.biomeStaffRequiresCatalyst.desc", "Legt fest, ob der Biomkatalysator benötigt wird");
     }
 }

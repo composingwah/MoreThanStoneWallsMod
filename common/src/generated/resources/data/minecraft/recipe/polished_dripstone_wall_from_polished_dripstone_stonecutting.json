@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:polished_dripstone",
+  "result": {
+    "id": "stonewall:polished_dripstone_wall"
+  }
+}

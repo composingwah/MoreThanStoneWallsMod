@@ -10,6 +10,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 import winterstern.stonewall.Constants;
+import winterstern.stonewall.config.ConfigAccess;
 import winterstern.stonewall.init.registry.ModBiomeTags;
 
 public final class StonewallFabricBiomeModifiers { // Modifies Biomes so that they place the specified features
@@ -27,7 +28,7 @@ public final class StonewallFabricBiomeModifiers { // Modifies Biomes so that th
                 GenerationStep.Decoration.UNDERGROUND_ORES,
                 ModFeatureWorldGen.MALACHITE_ORE_PLACED_DRIPSTONE_CAVE
         );
-        if (OreGenUtils.generateCustomOreVeins()) {
+        if (ConfigAccess.generateCustomOreVeins()) {
             BiomeModifications.addFeature(
                     BiomeSelectors.tag(ModBiomeTags.GENERATES_CALCITE_MALACHITE_VEINS),
                     GenerationStep.Decoration.LOCAL_MODIFICATIONS,
@@ -44,7 +45,7 @@ public final class StonewallFabricBiomeModifiers { // Modifies Biomes so that th
                     ModFeatureWorldGen.DRIPSTONE_VEINS_PLACED
             );
         }
-        if (OreGenUtils.disableVanillaStoneBlobs()) {
+        if (ConfigAccess.disableVanillaStoneBlobs()) {
             BiomeModifications.create(Identifier.fromNamespaceAndPath(Constants.MOD_ID, "remove_vanilla_stone_blobs"))
                     .add(ModificationPhase.REMOVALS,
                             BiomeSelectors.foundInOverworld(),
@@ -65,7 +66,7 @@ public final class StonewallFabricBiomeModifiers { // Modifies Biomes so that th
                             }
                     );
         }
-        if (OreGenUtils.disableVanillaDirtBlobs()) {
+        if (ConfigAccess.disableVanillaDirtBlobs()) {
             BiomeModifications.create(Identifier.fromNamespaceAndPath(Constants.MOD_ID, "remove_vanilla_dirt_blobs"))
                     .add(ModificationPhase.REMOVALS,
                             BiomeSelectors.foundInOverworld(),

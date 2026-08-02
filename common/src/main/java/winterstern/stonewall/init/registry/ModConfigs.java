@@ -6,7 +6,7 @@ import winterstern.stonewall.config.StonewallConfig;
 
 public class ModConfigs {
 
-    public static StonewallConfig STONEWALL_CONFIG = ConfigApiJava.registerAndLoadConfig(StonewallConfig::new, RegisterType.BOTH);
+    public static StonewallConfig stonewallConfig = ConfigApiJava.registerAndLoadConfig(StonewallConfig::new);
 
     public static void load() {
     }

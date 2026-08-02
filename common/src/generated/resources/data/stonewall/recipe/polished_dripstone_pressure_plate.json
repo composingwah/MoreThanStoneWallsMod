@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "stonewall:polished_dripstone"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "stonewall:polished_dripstone_pressure_plate"
+  }
+}

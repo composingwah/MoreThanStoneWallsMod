@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "a": "#c:gems/emerald",
+    "n": "#c:ingots/gold"
+  },
+  "pattern": [
+    " an",
+    " na",
+    "n  "
+  ],
+  "result": {
+    "id": "stonewall:advanced_biome_staff_base"
+  }
+}

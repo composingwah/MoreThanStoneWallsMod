@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "b": "stonewall:greater_biome_staff_base",
+    "c": "stonewall:biome_crystal"
+  },
+  "pattern": [
+    " c",
+    "b "
+  ],
+  "result": {
+    "id": "stonewall:greater_biome_staff"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": "minecraft:bricks",
+    "b": "minecraft:blue_dye",
+    "c": "minecraft:cyan_dye",
+    "g": "minecraft:green_dye",
+    "o": "minecraft:orange_dye",
+    "p": "minecraft:pink_dye",
+    "r": "minecraft:red_dye",
+    "v": "minecraft:purple_dye",
+    "y": "minecraft:yellow_dye"
+  },
+  "pattern": [
+    "roy",
+    "pag",
+    "vbc"
+  ],
+  "result": {
+    "id": "stonewall:pride_bricks"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:cut_blue_ice",
+  "result": {
+    "id": "stonewall:cut_blue_ice_stairs"
+  }
+}

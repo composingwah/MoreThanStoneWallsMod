@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "a": "#c:gems/lapis",
+    "n": "#c:ingots/iron"
+  },
+  "pattern": [
+    " an",
+    " na",
+    "n  "
+  ],
+  "result": {
+    "id": "stonewall:basic_biome_staff_base"
+  }
+}

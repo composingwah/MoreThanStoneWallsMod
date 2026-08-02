@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/smooth_end_stone_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/smooth_end_stone_slab_double"
+    },
+    "type=top": {
+      "model": "stonewall:block/smooth_end_stone_slab_top"
+    }
+  }
+}

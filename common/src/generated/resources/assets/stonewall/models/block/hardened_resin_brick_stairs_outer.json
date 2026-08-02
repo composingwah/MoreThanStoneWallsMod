@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "stonewall:block/hardened_resin_bricks",
+    "side": "stonewall:block/hardened_resin_bricks",
+    "top": "stonewall:block/hardened_resin_bricks"
+  }
+}

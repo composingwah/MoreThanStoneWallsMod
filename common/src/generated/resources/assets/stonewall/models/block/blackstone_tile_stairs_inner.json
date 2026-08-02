@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "stonewall:block/blackstone_tiles",
+    "side": "stonewall:block/blackstone_tiles",
+    "top": "stonewall:block/blackstone_tiles"
+  }
+}

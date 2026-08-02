@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "wool_dyeing",
+  "ingredients": [
+    "minecraft:magenta_dye",
+    "#stonewall:wool_slabs"
+  ],
+  "result": {
+    "id": "stonewall:magenta_wool_slab"
+  }
+}

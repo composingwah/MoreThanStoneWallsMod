@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "stonewall:block/soul_sandstone_top",
+    "side": "stonewall:block/chiseled_soul_sandstone"
+  }
+}
