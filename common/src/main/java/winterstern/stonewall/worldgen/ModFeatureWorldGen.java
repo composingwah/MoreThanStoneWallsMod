@@ -14,12 +14,28 @@ public final class ModFeatureWorldGen {
     public static final ResourceKey<ConfiguredFeature<?, ?>> CALCITE_COAL_VEINS = configuredFeatureKey("calcite_coal_veins");
     public static final ResourceKey<ConfiguredFeature<?, ?>> DRIPSTONE_VEINS = configuredFeatureKey("dripstone_veins");
 
+    public static final ResourceKey<ConfiguredFeature<?, ?>> GRANITE_INTRUSION = configuredFeatureKey("granite_intrusion");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> DIORITE_INTRUSION = configuredFeatureKey("diorite_intrusion");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> ANDESITE_DEPOSIT = configuredFeatureKey("andesite_deposit");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> TUFF_DEPOSIT = configuredFeatureKey("tuff_deposit");;
+    public static final ResourceKey<ConfiguredFeature<?, ?>> BASALT_DEPOSIT = configuredFeatureKey("basalt_deposit");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> DRIPSTONE_DEPOSIT = configuredFeatureKey("dripstone_deposit");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> CALCITE_DEPOSIT = configuredFeatureKey("calcite_deposit");
+
     public static final ResourceKey<PlacedFeature> MALACHITE_ORE_PLACED_OVERWORLD = placedFeatureKey("malachite_ore_placed");
     public static final ResourceKey<PlacedFeature> MALACHITE_ORE_PLACED_DRIPSTONE_CAVE = placedFeatureKey("malachite_ore_dripstone_cave_placed");
 
     public static final ResourceKey<PlacedFeature> CALCITE_MALACHITE_VEINS_PLACED = placedFeatureKey("calcite_malachite_veins_placed");
     public static final ResourceKey<PlacedFeature> CALCITE_COAL_VEINS_PLACED = placedFeatureKey("calcite_coal_veins_placed");
     public static final ResourceKey<PlacedFeature> DRIPSTONE_VEINS_PLACED = placedFeatureKey("dripstone_veins_placed");
+
+    public static final ResourceKey<PlacedFeature> GRANITE_INTRUSION_PLACED = placedFeatureKey("granite_intrusion_placed");
+    public static final ResourceKey<PlacedFeature> DIORITE_INTRUSION_PLACED = placedFeatureKey("diorite_intrusion_placed");
+    public static final ResourceKey<PlacedFeature> ANDESITE_DEPOSIT_PLACED = placedFeatureKey("andesite_deposit_placed");
+    public static final ResourceKey<PlacedFeature> TUFF_DEPOSIT_PLACED = placedFeatureKey("tuff_deposit_placed");
+    public static final ResourceKey<PlacedFeature> BASALT_DEPOSIT_PLACED = placedFeatureKey("basalt_deposit_placed");
+    public static final ResourceKey<PlacedFeature> DRIPSTONE_DEPOSIT_PLACED = placedFeatureKey("dripstone_deposit_placed");
+    public static final ResourceKey<PlacedFeature> CALCITE_DEPOSIT_PLACED = placedFeatureKey("calcite_deposit_placed");
 
     private ModFeatureWorldGen() {
     }

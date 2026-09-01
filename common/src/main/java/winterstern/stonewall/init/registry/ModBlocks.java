@@ -214,6 +214,11 @@ public final class ModBlocks {
             mapColor = MapColor.TERRACOTTA_WHITE;
             destroyTime = strength * 0.75F;
             explosionResistance = strength;
+        } else if (name.contains("basalt")) {
+            soundType = SoundType.BASALT;
+            mapColor = MapColor.COLOR_BLACK;
+            destroyTime = strength * 0.9F;
+            explosionResistance = strength;
         } else {
             soundType = SoundType.STONE;
             mapColor = MapColor.STONE;
@@ -528,6 +533,8 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_TUFF_PRESSURE_PLATE =
             pressurePlate("polished_tuff_pressure_plate", Blocks.POLISHED_TUFF, ModBlockSetTypes.TUFF);
 
+    // TODO: Cobbled Tuff
+
     public static final BlockWithItemRegistryHandle<ModBlock> TUFF_TILES =
             block("tuff_tiles", Blocks.TUFF_BRICKS);
     public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_TUFF_TILES =
@@ -551,6 +558,8 @@ public final class ModBlocks {
             button("polished_granite_button", Blocks.POLISHED_GRANITE);
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_GRANITE_PRESSURE_PLATE =
            pressurePlate("polished_granite_pressure_plate", Blocks.POLISHED_GRANITE);
+
+    // TODO: Cobbled Granite
 
     public static final BlockWithItemRegistryHandle<ModBlock> GRANITE_BRICKS =
             block("granite_bricks", Blocks.POLISHED_GRANITE);
@@ -587,6 +596,8 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_DIORITE_PRESSURE_PLATE =
             pressurePlate("polished_diorite_pressure_plate", Blocks.POLISHED_DIORITE);
 
+    // TODO: Cobbled Diorite
+
     public static final BlockWithItemRegistryHandle<ModBlock> DIORITE_BRICKS =
             block("diorite_bricks", Blocks.POLISHED_DIORITE);
     public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_DIORITE_BRICKS =
@@ -622,6 +633,8 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_ANDESITE_PRESSURE_PLATE =
             pressurePlate("polished_andesite_pressure_plate", Blocks.POLISHED_ANDESITE);
 
+    // TODO: Cobbled Andesite
+
     public static final BlockWithItemRegistryHandle<ModBlock> ANDESITE_BRICKS =
             block("andesite_bricks", Blocks.POLISHED_ANDESITE);
     public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_ANDESITE_BRICKS =
@@ -656,6 +669,8 @@ public final class ModBlocks {
             stairs("dripstone_stairs", Blocks.DRIPSTONE_BLOCK);
     public static final BlockWithItemRegistryHandle<ModWallBlock> DRIPSTONE_WALL =
             wall("dripstone_wall", Blocks.DRIPSTONE_BLOCK);
+
+    // TODO: Cobbled Dripstone
 
     public static final BlockWithItemRegistryHandle<ModBlock> POLISHED_DRIPSTONE =
             block("polished_dripstone", Blocks.DRIPSTONE_BLOCK);
@@ -705,6 +720,8 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> CALCITE_WALL =
             wall("calcite_wall", Blocks.CALCITE);
 
+    // TODO: Cobbled Calcite
+
     public static final BlockWithItemRegistryHandle<ModBlock> POLISHED_CALCITE =
             block("polished_calcite",
                     properties -> new ModBlock(
@@ -750,6 +767,59 @@ public final class ModBlocks {
             fence("calcite_tile_fence", ModBlocks.CALCITE_TILES);
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> CALCITE_TILE_FENCE_GATE =
             fenceGate("calcite_tile_fence_gate", ModBlocks.CALCITE_TILES, ModWoodTypes.CALCITE);
+
+//Basalt Blocks
+
+    public static final BlockWithItemRegistryHandle<ModStairBlock> SMOOTH_BASALT_STAIRS =
+            stairs("smooth_basalt_stairs", Blocks.SMOOTH_BASALT);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> SMOOTH_BASALT_SLAB =
+            slab("smooth_basalt_slab", Blocks.SMOOTH_BASALT);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> SMOOTH_BASALT_WALL =
+            wall("smooth_basalt_wall", Blocks.SMOOTH_BASALT);
+
+    public static final BlockWithItemRegistryHandle<ModStairBlock> BASALT_STAIRS =
+            stairs("basalt_stairs", Blocks.BASALT);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> BASALT_SLAB =
+            slab("basalt_slab", Blocks.BASALT);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> BASALT_WALL =
+            wall("basalt_wall", Blocks.BASALT);
+
+    public static final BlockWithItemRegistryHandle<ModStairBlock> POLISHED_BASALT_STAIRS =
+            stairs("polished_basalt_stairs", Blocks.POLISHED_BASALT);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> POLISHED_BASALT_SLAB =
+            slab("polished_basalt_slab", Blocks.POLISHED_BASALT);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_BASALT_WALL =
+            wall("polished_basalt_wall", Blocks.POLISHED_BASALT);
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_BASALT_BUTTON =
+            button("polished_basalt_button", Blocks.POLISHED_BASALT, ModBlockSetTypes.BASALT);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_BASALT_PRESSURE_PLATE =
+            pressurePlate("polished_basalt_pressure_plate", Blocks.POLISHED_BASALT, ModBlockSetTypes.BASALT);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> BASALT_BRICKS =
+            block("basalt_bricks", Blocks.POLISHED_BASALT);
+    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_BASALT_BRICKS =
+            block("cracked_basalt_bricks", ModBlocks.BASALT_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> BASALT_BRICK_STAIRS =
+            stairs("basalt_brick_stairs", ModBlocks.BASALT_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> BASALT_BRICK_SLAB =
+            slab("basalt_brick_slab", ModBlocks.BASALT_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> BASALT_BRICK_WALL =
+            wall("basalt_brick_wall", ModBlocks.BASALT_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> BASALT_TILES =
+            block("basalt_tiles", ModBlocks.BASALT_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_BASALT_TILES =
+            block("cracked_basalt_tiles", ModBlocks.BASALT_TILES);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> BASALT_TILE_STAIRS =
+            stairs("basalt_tile_stairs", ModBlocks.BASALT_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> BASALT_TILE_SLAB =
+            slab("basalt_tile_slab", ModBlocks.BASALT_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> BASALT_TILE_WALL =
+            wall("basalt_tile_wall", ModBlocks.BASALT_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> BASALT_TILE_FENCE =
+            fence("basalt_tile_fence", ModBlocks.BASALT_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> BASALT_TILE_FENCE_GATE =
+            fenceGate("basalt_tile_fence_gate", ModBlocks.BASALT_TILES, ModWoodTypes.BASALT);
 
     //Endstone Blocks
 
@@ -881,59 +951,6 @@ public final class ModBlocks {
             fence("mud_tile_fence", ModBlocks.MUD_TILES);
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> MUD_TILE_FENCE_GATE =
             fenceGate("mud_tile_gence_gate", ModBlocks.MUD_TILES, ModWoodTypes.MUD_BRICKS);
-
-    //Basalt Blocks
-
-    public static final BlockWithItemRegistryHandle<ModStairBlock> SMOOTH_BASALT_STAIRS =
-            stairs("smooth_basalt_stairs", Blocks.SMOOTH_BASALT);
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> SMOOTH_BASALT_SLAB =
-            slab("smooth_basalt_slab", Blocks.SMOOTH_BASALT);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> SMOOTH_BASALT_WALL =
-            wall("smooth_basalt_wall", Blocks.SMOOTH_BASALT);
-
-    public static final BlockWithItemRegistryHandle<ModStairBlock> BASALT_STAIRS =
-            stairs("basalt_stairs", Blocks.BASALT);
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> BASALT_SLAB =
-            slab("basalt_slab", Blocks.BASALT);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> BASALT_WALL =
-            wall("basalt_wall", Blocks.BASALT);
-
-    public static final BlockWithItemRegistryHandle<ModStairBlock> POLISHED_BASALT_STAIRS =
-            stairs("polished_basalt_stairs", Blocks.POLISHED_BASALT);
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> POLISHED_BASALT_SLAB =
-            slab("polished_basalt_slab", Blocks.POLISHED_BASALT);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_BASALT_WALL =
-            wall("polished_basalt_wall", Blocks.POLISHED_BASALT);
-    public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_BASALT_BUTTON =
-            button("polished_basalt_button", Blocks.POLISHED_BASALT, ModBlockSetTypes.BASALT);
-    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_BASALT_PRESSURE_PLATE =
-            pressurePlate("polished_basalt_pressure_plate", Blocks.POLISHED_BASALT, ModBlockSetTypes.BASALT);
-
-    public static final BlockWithItemRegistryHandle<ModBlock> BASALT_BRICKS =
-            block("basalt_bricks", Blocks.POLISHED_BASALT);
-    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_BASALT_BRICKS =
-            block("cracked_basalt_bricks", ModBlocks.BASALT_BRICKS);
-    public static final BlockWithItemRegistryHandle<ModStairBlock> BASALT_BRICK_STAIRS =
-            stairs("basalt_brick_stairs", ModBlocks.BASALT_BRICKS);
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> BASALT_BRICK_SLAB =
-            slab("basalt_brick_slab", ModBlocks.BASALT_BRICKS);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> BASALT_BRICK_WALL =
-            wall("basalt_brick_wall", ModBlocks.BASALT_BRICKS);
-
-    public static final BlockWithItemRegistryHandle<ModBlock> BASALT_TILES =
-            block("basalt_tiles", ModBlocks.BASALT_BRICKS);
-    public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_BASALT_TILES =
-            block("cracked_basalt_tiles", ModBlocks.BASALT_TILES);
-    public static final BlockWithItemRegistryHandle<ModStairBlock> BASALT_TILE_STAIRS =
-            stairs("basalt_tile_stairs", ModBlocks.BASALT_TILES);
-    public static final BlockWithItemRegistryHandle<ModSlabBlock> BASALT_TILE_SLAB =
-            slab("basalt_tile_slab", ModBlocks.BASALT_TILES);
-    public static final BlockWithItemRegistryHandle<ModWallBlock> BASALT_TILE_WALL =
-            wall("basalt_tile_wall", ModBlocks.BASALT_TILES);
-    public static final BlockWithItemRegistryHandle<ModFenceBlock> BASALT_TILE_FENCE =
-            fence("basalt_tile_fence", ModBlocks.BASALT_TILES);
-    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> BASALT_TILE_FENCE_GATE =
-            fenceGate("basalt_tile_fence_gate", ModBlocks.BASALT_TILES, ModWoodTypes.BASALT);
 
     //Sandstone Blocks
 
@@ -1891,6 +1908,8 @@ public final class ModBlocks {
             ores("dripstone_coal_ore", coalProvider, coalStrength);
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> CALCITE_COAL_ORE =
             ores("calcite_coal_ore", coalProvider, coalStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> BASALT_COAL_ORE =
+            ores("basalt_coal_ore", coalProvider, coalStrength);
 
     //Iron:
 
@@ -1909,6 +1928,8 @@ public final class ModBlocks {
             ores("dripstone_iron_ore", ironProvider, ironStrength);
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> CALCITE_IRON_ORE =
             ores("calcite_iron_ore", ironProvider, ironStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> BASALT_IRON_ORE =
+            ores("basalt_iron_ore", ironProvider, ironStrength);
 
     //Copper:
 
@@ -1927,6 +1948,8 @@ public final class ModBlocks {
             ores("dripstone_copper_ore", copperProvider, copperStrength);
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> CALCITE_COPPER_ORE =
             ores("calcite_copper_ore", copperProvider, copperStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> BASALT_COPPER_ORE =
+            ores("basalt_copper_ore", copperProvider, copperStrength);
 
     //Gold:
 
@@ -1945,6 +1968,8 @@ public final class ModBlocks {
             ores("dripstone_gold_ore", goldProvider, goldStrength);
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> CALCITE_GOLD_ORE =
             ores("calcite_gold_ore", goldProvider, goldStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> BASALT_GOLD_ORE =
+            ores("basalt_gold_ore", goldProvider, goldStrength);
 
     //Redstone:
 
@@ -1963,6 +1988,8 @@ public final class ModBlocks {
             redstoneOres("dripstone_redstone_ore", redstoneProvider, redstoneStrength);
     public static final BlockWithItemRegistryHandle<ModRedstoneOreBlock> CALCITE_REDSTONE_ORE =
             redstoneOres("calcite_redstone_ore", redstoneProvider, redstoneStrength);
+    public static final BlockWithItemRegistryHandle<ModRedstoneOreBlock> BASALT_REDSTONE_ORE =
+            redstoneOres("basalt_redstone_ore", redstoneProvider, redstoneStrength);
 
     //Emerald:
 
@@ -1981,6 +2008,8 @@ public final class ModBlocks {
             ores("dripstone_emerald_ore", emeraldProvider, emeraldStrength);
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> CALCITE_EMERALD_ORE =
             ores("calcite_emerald_ore", emeraldProvider, emeraldStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> BASALT_EMERALD_ORE =
+            ores("basalt_emerald_ore", emeraldProvider, emeraldStrength);
 
     //Lapis:
 
@@ -1999,6 +2028,8 @@ public final class ModBlocks {
             ores("dripstone_lapis_ore", lapisProvider, lapisStrength);
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> CALCITE_LAPIS_ORE =
             ores("calcite_lapis_ore", lapisProvider, lapisStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> BASALT_LAPIS_ORE =
+            ores("basalt_lapis_ore", lapisProvider, lapisStrength);
 
     //Diamond:
 
@@ -2017,6 +2048,8 @@ public final class ModBlocks {
             ores("dripstone_diamond_ore", diamondProvider, diamondStrength);
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> CALCITE_DIAMOND_ORE =
             ores("calcite_diamond_ore", diamondProvider, diamondStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> BASALT_DIAMOND_ORE =
+            ores("basalt_diamond_ore", diamondProvider, diamondStrength);
 
     //Malachite:
 
@@ -2039,6 +2072,8 @@ public final class ModBlocks {
             ores("dripstone_malachite_ore", malachiteProvider, malachiteStrength);
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> CALCITE_MALACHITE_ORE =
             ores("calcite_malachite_ore", malachiteProvider, malachiteStrength);
+    public static final BlockWithItemRegistryHandle<ModExperienceBlock> BASALT_MALACHITE_ORE =
+            ores("basalt_malachite_ore", malachiteProvider, malachiteStrength);
 
 
     //Colored Blocks:

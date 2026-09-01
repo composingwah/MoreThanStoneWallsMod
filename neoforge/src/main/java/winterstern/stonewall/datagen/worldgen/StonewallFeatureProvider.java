@@ -20,11 +20,11 @@ import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.configurations.OreConfiguration;
 import net.minecraft.world.level.levelgen.placement.*;
-import net.minecraft.world.level.levelgen.structure.placement.RandomSpreadType;
 import net.minecraft.world.level.levelgen.structure.templatesystem.TagMatchTest;
 import winterstern.stonewall.StonewallNeoForge;
 import winterstern.stonewall.init.registry.ModBiomeTags;
 import winterstern.stonewall.init.registry.ModBlocks;
+import winterstern.stonewall.worldgen.CustomStoneGenerationConfig;
 import winterstern.stonewall.worldgen.ModFeatureWorldGen;
 import winterstern.stonewall.worldgen.SmallNoiseVeinConfig;
 
@@ -38,39 +38,6 @@ public final class StonewallFeatureProvider {
                                                         int radius, int verticalStretch, int minY, int maxY, float stretchFactorXZ, float stretchFactorY,
                                                         float minRichness, float maxRichness, float threshold, float rawOreChance) {
         return new SmallNoiseVeinConfig(ore, rawOre, filler, replaceable, biomes, radius, verticalStretch, minY, maxY, stretchFactorXZ, stretchFactorY, minRichness, maxRichness, threshold, rawOreChance);
-    }
-    private static SmallNoiseVeinConfig noiseVeinConfig(BlockState ore, BlockState rawOre, BlockState filler, HolderSet<Block> replaceable, HolderSet<Biome> biomes,
-                                                        int radius, int verticalStretch, float stretchFactorXZ, float stretchFactorY,
-                                                        float minRichness, float maxRichness, float threshold, float rawOreChance) {
-        return noiseVeinConfig(ore, rawOre, filler, replaceable, biomes, radius, verticalStretch, -63, 320, stretchFactorXZ, stretchFactorY, minRichness, maxRichness, threshold, rawOreChance);
-    }
-    private static SmallNoiseVeinConfig noiseVeinConfig(BlockState ore, BlockState rawOre, BlockState filler, HolderSet<Block> replaceable, HolderSet<Biome> biomes,
-                                                        int radius, float stretchFactorXZ, float stretchFactorY,
-                                                        float minRichness, float maxRichness, float threshold, float rawOreChance) {
-        return noiseVeinConfig(ore, rawOre, filler, replaceable, biomes, radius, radius, stretchFactorXZ, stretchFactorY, minRichness, maxRichness, threshold, rawOreChance);
-    }
-    private static SmallNoiseVeinConfig noiseVeinConfig(BlockState ore, BlockState rawOre, BlockState filler, HolderSet<Block> replaceable, HolderSet<Biome> biomes,
-                                                        int radius, float stretchFactorXZ, float stretchFactorY, float threshold, float rawOreChance) {
-        return noiseVeinConfig(ore, rawOre, filler, replaceable, biomes, radius, radius, stretchFactorXZ, stretchFactorY, 0.1F, 0.3F, threshold, rawOreChance);
-    }
-    private static SmallNoiseVeinConfig noiseVeinConfig(BlockState ore, BlockState filler, HolderSet<Block> replaceable, HolderSet<Biome> biomes,
-                                                        int radius, int verticalStretch, int minY, int maxY, float stretchFactorXZ, float stretchFactorY,
-                                                        float minRichness, float maxRichness, float threshold) {
-        return noiseVeinConfig(ore, ore, filler, replaceable, biomes, radius, verticalStretch, minY, maxY, stretchFactorXZ, stretchFactorY, minRichness, maxRichness, threshold, 0);
-    }
-    private static SmallNoiseVeinConfig noiseVeinConfig(BlockState ore, BlockState filler, HolderSet<Block> replaceable, HolderSet<Biome> biomes,
-                                                        int radius, int verticalStretch, float stretchFactorXZ, float stretchFactorY,
-                                                        float minRichness, float maxRichness, float threshold) {
-        return noiseVeinConfig(ore, ore, filler, replaceable, biomes, radius, verticalStretch, stretchFactorXZ, stretchFactorY, minRichness, maxRichness, threshold, 0);
-    }
-    private static SmallNoiseVeinConfig noiseVeinConfig(BlockState ore, BlockState filler, HolderSet<Block> replaceable, HolderSet<Biome> biomes,
-                                                        int radius, float stretchFactorXZ, float stretchFactorY,
-                                                        float minRichness, float maxRichness, float threshold) {
-        return noiseVeinConfig(ore, ore, filler, replaceable, biomes, radius, stretchFactorXZ, stretchFactorY, minRichness, maxRichness, threshold, 0);
-    }
-    private static SmallNoiseVeinConfig noiseVeinConfig(BlockState ore, BlockState filler, HolderSet<Block> replaceable, HolderSet<Biome> biomes,
-                                                        int radius, float stretchFactorXZ, float stretchFactorY, float threshold) {
-        return noiseVeinConfig(ore, ore, filler, replaceable, biomes, radius, stretchFactorXZ, stretchFactorY, threshold, 0);
     }
 
     public static void bootstrapConfiguredFeatures(BootstrapContext<ConfiguredFeature<?, ?>> context) {
@@ -122,6 +89,69 @@ public final class StonewallFeatureProvider {
                         biomes.getOrThrow(ModBiomeTags.GENERATES_DRIPSTONE_VEINS),
                         13, 12, -5, 320, 6F, 3F,
                         0.1F, 0.5F, 0.3F, 0.9F
+                )
+        ));
+        context.register(ModFeatureWorldGen.GRANITE_INTRUSION, new ConfiguredFeature<>(
+           StonewallNeoForge.CUSTOM_STONE_GENERATION_FEATURE.get(),
+                new CustomStoneGenerationConfig(
+                        Blocks.GRANITE.defaultBlockState(),
+                        blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
+                        10, -15, 319,
+                        0.3F, 0.4F, 7, 12, 12
+                )
+        ));
+        context.register(ModFeatureWorldGen.DIORITE_INTRUSION, new ConfiguredFeature<>(
+                StonewallNeoForge.CUSTOM_STONE_GENERATION_FEATURE.get(),
+                new CustomStoneGenerationConfig(
+                        Blocks.DIORITE.defaultBlockState(),
+                        blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
+                        20, -15, 319,
+                        0.3F, 0.4F, 6, 4, 10
+                )
+        ));
+        context.register(ModFeatureWorldGen.ANDESITE_DEPOSIT, new ConfiguredFeature<>(
+                StonewallNeoForge.CUSTOM_STONE_GENERATION_FEATURE.get(),
+                new CustomStoneGenerationConfig(
+                        Blocks.ANDESITE.defaultBlockState(),
+                        blocks.getOrThrow(BlockTags.STONE_ORE_REPLACEABLES),
+                        30, -15, 319,
+                        0.4F, 0.3F, 7, 12, 2.5F
+                )
+        ));
+        context.register(ModFeatureWorldGen.TUFF_DEPOSIT, new ConfiguredFeature<>(
+                StonewallNeoForge.CUSTOM_STONE_GENERATION_FEATURE.get(),
+                new CustomStoneGenerationConfig(
+                        Blocks.TUFF.defaultBlockState(),
+                        blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
+                        40, -63, 25,
+                        0.5F, 0.32F, 6, 16, 1.6F
+                )
+        ));
+        context.register(ModFeatureWorldGen.BASALT_DEPOSIT, new ConfiguredFeature<>(
+                StonewallNeoForge.CUSTOM_STONE_GENERATION_FEATURE.get(),
+                new CustomStoneGenerationConfig(
+                        Blocks.SMOOTH_BASALT.defaultBlockState(),
+                        blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
+                        50, -15, 90,
+                        0.15F, 0.1F, 10, 14, 1.5F
+                )
+        ));
+        context.register(ModFeatureWorldGen.DRIPSTONE_DEPOSIT, new ConfiguredFeature<>(
+                StonewallNeoForge.CUSTOM_STONE_GENERATION_FEATURE.get(),
+                new CustomStoneGenerationConfig(
+                        Blocks.DRIPSTONE_BLOCK.defaultBlockState(),
+                        blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
+                        60, 16, 160,
+                        0.15F, 0.1F, 4, 8, 1.5F
+                )
+        ));
+        context.register(ModFeatureWorldGen.CALCITE_DEPOSIT, new ConfiguredFeature<>(
+                StonewallNeoForge.CUSTOM_STONE_GENERATION_FEATURE.get(),
+                new CustomStoneGenerationConfig(
+                        Blocks.SMOOTH_BASALT.defaultBlockState(),
+                        blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
+                        70, -30, 319,
+                        0.08F, 0.6F, 10, 15, 2
                 )
         ));
     }
@@ -187,6 +217,62 @@ public final class StonewallFeatureProvider {
                                 HeightmapPlacement.onHeightmap(Heightmap.Types.OCEAN_FLOOR_WG),
                                 RandomOffsetPlacement.vertical(UniformInt.of(-16, 0)),
                                 BlockPredicateFilter.forPredicate(BlockPredicate.insideWorld(new Vec3i(0, 0, 0))),
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(ModFeatureWorldGen.GRANITE_INTRUSION_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(ModFeatureWorldGen.GRANITE_INTRUSION),
+                        List.of(
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(ModFeatureWorldGen.DIORITE_INTRUSION_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(ModFeatureWorldGen.DIORITE_INTRUSION),
+                        List.of(
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(ModFeatureWorldGen.ANDESITE_DEPOSIT_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(ModFeatureWorldGen.ANDESITE_DEPOSIT),
+                        List.of(
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(ModFeatureWorldGen.TUFF_DEPOSIT_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(ModFeatureWorldGen.TUFF_DEPOSIT),
+                        List.of(
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(ModFeatureWorldGen.BASALT_DEPOSIT_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(ModFeatureWorldGen.BASALT_DEPOSIT),
+                        List.of(
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(ModFeatureWorldGen.DRIPSTONE_DEPOSIT_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(ModFeatureWorldGen.DRIPSTONE_DEPOSIT),
+                        List.of(
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(ModFeatureWorldGen.CALCITE_DEPOSIT_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(ModFeatureWorldGen.CALCITE_DEPOSIT),
+                        List.of(
                                 BiomeFilter.biome()
                         )
                 )

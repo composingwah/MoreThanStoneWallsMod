@@ -1,0 +1,16 @@
+{
+  "type": "stonewall:custom_stone_generation_feature",
+  "config": {
+    "density": 0.4,
+    "minY": -15,
+    "offset": 30,
+    "rarity": 0.4,
+    "replaceable": "#minecraft:stone_ore_replaceables",
+    "rock": {
+      "Name": "minecraft:andesite"
+    },
+    "rockSizeModifier": 7.0,
+    "stretchFactorXZ": 12.0,
+    "stretchFactorY": 2.5
+  }
+}

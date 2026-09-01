@@ -47,6 +47,12 @@ public class ConfigAccess {
         return true;
     }
 
+    public static boolean customStoneGeneration() {
+        if (worldgenChangesDisabled()) return false;
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.worldgenSection.customStoneGeneration.get();
+        return true;
+    }
+
     public static boolean disableVanillaDirtBlobs() {
         if (worldgenChangesDisabled()) return false;
         if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.worldgenSection.disableVanillaDirtBlobs.get();

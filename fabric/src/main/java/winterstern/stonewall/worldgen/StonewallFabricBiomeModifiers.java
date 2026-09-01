@@ -7,6 +7,7 @@ import net.fabricmc.fabric.api.biome.v1.ModificationPhase;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.tags.BiomeTags;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 import winterstern.stonewall.Constants;
@@ -43,6 +44,43 @@ public final class StonewallFabricBiomeModifiers { // Modifies Biomes so that th
                     BiomeSelectors.tag(ModBiomeTags.GENERATES_DRIPSTONE_VEINS),
                     GenerationStep.Decoration.LOCAL_MODIFICATIONS,
                     ModFeatureWorldGen.DRIPSTONE_VEINS_PLACED
+            );
+        }
+        if (ConfigAccess.customStoneGeneration()) {
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
+                    GenerationStep.Decoration.LOCAL_MODIFICATIONS,
+                    ModFeatureWorldGen.GRANITE_INTRUSION_PLACED
+            );
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
+                    GenerationStep.Decoration.LOCAL_MODIFICATIONS,
+                    ModFeatureWorldGen.DIORITE_INTRUSION_PLACED
+            );
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
+                    GenerationStep.Decoration.LOCAL_MODIFICATIONS,
+                    ModFeatureWorldGen.ANDESITE_DEPOSIT_PLACED
+            );
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
+                    GenerationStep.Decoration.LOCAL_MODIFICATIONS,
+                    ModFeatureWorldGen.TUFF_DEPOSIT_PLACED
+            );
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
+                    GenerationStep.Decoration.LOCAL_MODIFICATIONS,
+                    ModFeatureWorldGen.BASALT_DEPOSIT_PLACED
+            );
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
+                    GenerationStep.Decoration.LOCAL_MODIFICATIONS,
+                    ModFeatureWorldGen.DRIPSTONE_DEPOSIT_PLACED
+            );
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
+                    GenerationStep.Decoration.LOCAL_MODIFICATIONS,
+                    ModFeatureWorldGen.CALCITE_DEPOSIT_PLACED
             );
         }
         if (ConfigAccess.disableVanillaStoneBlobs()) {

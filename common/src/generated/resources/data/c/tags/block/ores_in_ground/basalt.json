@@ -1,0 +1,13 @@
+{
+  "values": [
+    "stonewall:basalt_coal_ore",
+    "stonewall:basalt_iron_ore",
+    "stonewall:basalt_copper_ore",
+    "stonewall:basalt_gold_ore",
+    "stonewall:basalt_redstone_ore",
+    "stonewall:basalt_emerald_ore",
+    "stonewall:basalt_lapis_ore",
+    "stonewall:basalt_diamond_ore",
+    "stonewall:basalt_malachite_ore"
+  ]
+}

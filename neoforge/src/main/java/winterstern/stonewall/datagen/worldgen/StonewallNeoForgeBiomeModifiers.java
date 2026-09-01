@@ -21,11 +21,10 @@ import winterstern.stonewall.Constants;
 import winterstern.stonewall.configConditions.DisableVanillaDirtBlobsCondition;
 import winterstern.stonewall.configConditions.DisableVanillaStoneBlobsCondition;
 import winterstern.stonewall.configConditions.EnableCustomOreVeinsCondition;
+import winterstern.stonewall.configConditions.EnableCustomStoneGenerationCondition;
 import winterstern.stonewall.init.registry.ModBiomeTags;
 import winterstern.stonewall.worldgen.ModFeatureWorldGen;
 
-import java.util.List;
-import java.util.Map;
 import java.util.Set;
 import java.util.concurrent.CompletableFuture;
 
@@ -44,6 +43,8 @@ public final class StonewallNeoForgeBiomeModifiers extends DatapackBuiltinEntrie
     private static final ResourceKey<BiomeModifier> CALCITE_COAL_VEIN_MODIFIER = biomeModifierKey("calcite_coal_vein");
     private static final ResourceKey<BiomeModifier> DRIPSTONE_VEIN_MODIFIER = biomeModifierKey("dripstone_vein");
 
+    private static final ResourceKey<BiomeModifier> STONE_CUSTOM_GENERATION = biomeModifierKey("stone_custom_generation");
+
     private static final ResourceKey<BiomeModifier> REMOVE_VANILLA_STONE_BLOBS = biomeModifierKey("remove_vanilla_stone_blobs");
     private static final ResourceKey<BiomeModifier> REMOVE_VANILLA_DIRT_BLOBS = biomeModifierKey("remove_vanilla_dirt_blobs");
 
@@ -56,6 +57,7 @@ public final class StonewallNeoForgeBiomeModifiers extends DatapackBuiltinEntrie
                     conditions.accept(CALCITE_MALACHITE_VEIN_MODIFIER, new EnableCustomOreVeinsCondition());
                     conditions.accept(CALCITE_COAL_VEIN_MODIFIER, new EnableCustomOreVeinsCondition());
                     conditions.accept(DRIPSTONE_VEIN_MODIFIER, new EnableCustomOreVeinsCondition());
+                    conditions.accept(STONE_CUSTOM_GENERATION, new EnableCustomStoneGenerationCondition());
                     conditions.accept(REMOVE_VANILLA_STONE_BLOBS, new DisableVanillaStoneBlobsCondition());
                     conditions.accept(REMOVE_VANILLA_STONE_BLOBS, new DisableVanillaDirtBlobsCondition());
                 },
@@ -89,6 +91,19 @@ public final class StonewallNeoForgeBiomeModifiers extends DatapackBuiltinEntrie
         context.register(DRIPSTONE_VEIN_MODIFIER, new BiomeModifiers.AddFeaturesBiomeModifier(
                 biomes.getOrThrow(ModBiomeTags.GENERATES_DRIPSTONE_VEINS),
                 HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.DRIPSTONE_VEINS_PLACED)),
+                GenerationStep.Decoration.LOCAL_MODIFICATIONS
+        ));
+        context.register(STONE_CUSTOM_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
+                biomes.getOrThrow(BiomeTags.IS_OVERWORLD),
+                HolderSet.direct(
+                        placedFeatures.getOrThrow(ModFeatureWorldGen.GRANITE_INTRUSION_PLACED),
+                        placedFeatures.getOrThrow(ModFeatureWorldGen.DIORITE_INTRUSION_PLACED),
+                        placedFeatures.getOrThrow(ModFeatureWorldGen.ANDESITE_DEPOSIT_PLACED),
+                        placedFeatures.getOrThrow(ModFeatureWorldGen.TUFF_DEPOSIT_PLACED),
+                        placedFeatures.getOrThrow(ModFeatureWorldGen.BASALT_DEPOSIT_PLACED),
+                        placedFeatures.getOrThrow(ModFeatureWorldGen.DRIPSTONE_DEPOSIT_PLACED),
+                        placedFeatures.getOrThrow(ModFeatureWorldGen.CALCITE_DEPOSIT_PLACED)
+                ),
                 GenerationStep.Decoration.LOCAL_MODIFICATIONS
         ));
         context.register(REMOVE_VANILLA_STONE_BLOBS, BiomeModifiers.RemoveFeaturesBiomeModifier.allSteps(

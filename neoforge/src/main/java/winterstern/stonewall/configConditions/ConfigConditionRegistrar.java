@@ -22,4 +22,7 @@ public class ConfigConditionRegistrar {
 
     public static final DeferredHolder<MapCodec<? extends ICondition>, MapCodec<EnableCustomOreVeinsCondition>> CUSTOM_ORE_VEINS_ENABLE =
             CONDITION_CODECS.register("enable_custom_ore_veins", () -> EnableCustomOreVeinsCondition.CODEC);
+
+    public static final DeferredHolder<MapCodec<? extends ICondition>, MapCodec<EnableCustomStoneGenerationCondition>> CUSTOM_STONE_GENERATION_ENABLE =
+            CONDITION_CODECS.register("enable_custom_stone_generation", () -> EnableCustomStoneGenerationCondition.CODEC);
 }

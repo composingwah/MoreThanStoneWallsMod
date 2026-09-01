@@ -5,6 +5,7 @@
     "stonewall:diorite_iron_ore",
     "stonewall:andesite_iron_ore",
     "stonewall:dripstone_iron_ore",
-    "stonewall:calcite_iron_ore"
+    "stonewall:calcite_iron_ore",
+    "stonewall:basalt_iron_ore"
   ]
 }

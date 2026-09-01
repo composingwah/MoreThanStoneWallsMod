@@ -1,0 +1,8 @@
+{
+  "feature": "stonewall:granite_intrusion",
+  "placement": [
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

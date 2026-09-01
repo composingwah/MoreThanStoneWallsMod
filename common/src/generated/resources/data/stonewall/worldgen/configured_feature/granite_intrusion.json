@@ -1,0 +1,16 @@
+{
+  "type": "stonewall:custom_stone_generation_feature",
+  "config": {
+    "density": 0.4,
+    "minY": -15,
+    "offset": 10,
+    "rarity": 0.4,
+    "replaceable": "#minecraft:base_stone_overworld",
+    "rock": {
+      "Name": "minecraft:granite"
+    },
+    "rockSizeModifier": 7.0,
+    "stretchFactorXZ": 12.0,
+    "stretchFactorY": 12.0
+  }
+}

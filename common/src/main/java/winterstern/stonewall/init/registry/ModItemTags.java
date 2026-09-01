@@ -27,6 +27,7 @@ public class ModItemTags {
     public static final TagKey<Item> ORES_IN_GROUND_ANDESITE = createCommon("ores_in_ground/andesite");
     public static final TagKey<Item> ORES_IN_GROUND_DRIPSTONE = createCommon("ores_in_ground/dripstone");
     public static final TagKey<Item> ORES_IN_GROUND_CALCITE = createCommon("ores_in_ground/calcite");
+    public static final TagKey<Item> ORES_IN_GROUND_BASALT = createCommon("ores_in_ground/basalt");
 
     public static final TagKey<Item> MALACHITE_ORES = create("malachite_ores");
     public static final TagKey<Item> C_MALACHITE_ORES = createCommon("ores/malachite");

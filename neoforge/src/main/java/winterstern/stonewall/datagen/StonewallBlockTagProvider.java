@@ -72,7 +72,6 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
     @Override
     protected void addTags(HolderLookup.@NonNull Provider provider) {
         // provides each block with reasonable tags
-        tag(ModBlockTags.DRIPSTONE_ORE_REPLACEABLE).add(Blocks.DRIPSTONE_BLOCK);
         getKnownBlocks().forEach(
                 block -> {
                     if (isStone(block)) {
@@ -207,6 +206,8 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                             tag(ModBlockTags.ORES_IN_GROUND_DRIPSTONE).add(block);
                         } else if (block.getDescriptionId().contains("calcite")){
                             tag(ModBlockTags.ORES_IN_GROUND_CALCITE).add(block);
+                        } else if (block.getDescriptionId().contains("basalt")){
+                            tag(ModBlockTags.ORES_IN_GROUND_BASALT).add(block);
                         } else {
                             tag(Tags.Blocks.ORES_IN_GROUND_STONE).add(block);
                         }
@@ -285,6 +286,7 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
         tag(ModBlockTags.ANDESITE_ORE_REPLACEABLE).add(Blocks.ANDESITE);
         tag(ModBlockTags.DRIPSTONE_ORE_REPLACEABLE).add(Blocks.DRIPSTONE_BLOCK);
         tag(ModBlockTags.CALCITE_ORE_REPLACEABLE).add(Blocks.CALCITE);
+        tag(ModBlockTags.BASALT_ORE_REPLACEABLE).add(Blocks.SMOOTH_BASALT);
         tag(BlockTags.DRIPSTONE_REPLACEABLE).add(Blocks.CALCITE, Blocks.DRIPSTONE_BLOCK)
                 .addTag(ModBlockTags.ORES_IN_GROUND_DRIPSTONE)
                 .addTag(ModBlockTags.ORES_IN_GROUND_CALCITE);

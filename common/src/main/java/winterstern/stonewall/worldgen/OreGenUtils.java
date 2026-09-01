@@ -9,11 +9,9 @@ import net.minecraft.world.level.levelgen.feature.configurations.OreConfiguratio
 import net.minecraft.world.level.levelgen.structure.templatesystem.RuleTest;
 import net.minecraft.world.level.levelgen.structure.templatesystem.TagMatchTest;
 import org.jspecify.annotations.Nullable;
-import winterstern.stonewall.CommonClass;
 import winterstern.stonewall.config.ConfigAccess;
 import winterstern.stonewall.init.registry.ModBlockTags;
 import winterstern.stonewall.init.registry.ModBlocks;
-import winterstern.stonewall.init.registry.ModConfigs;
 
 import java.util.List;
 
@@ -48,6 +46,7 @@ public class OreGenUtils { // Basically a class of helper methods used in mixins
     public static final RuleTest ANDESITE_ORE_GENERATE = new TagMatchTest(ModBlockTags.ANDESITE_ORE_REPLACEABLE);
     public static final RuleTest DRIPSTONE_ORE_GENERATE = new TagMatchTest(ModBlockTags.DRIPSTONE_ORE_REPLACEABLE);
     public static final RuleTest CALCITE_ORE_GENERATE = new TagMatchTest(ModBlockTags.CALCITE_ORE_REPLACEABLE);
+    public static final RuleTest BASALT_ORE_GENERATE = new TagMatchTest(ModBlockTags.BASALT_ORE_REPLACEABLE);
 
     private static List<OreConfiguration.TargetBlockState> getNewTargetsByBlock(Block block) {
         // Expands Ore Configuration rules for each supported ore separately
@@ -58,7 +57,8 @@ public class OreGenUtils { // Basically a class of helper methods used in mixins
                     OreConfiguration.target(DIORITE_ORE_GENERATE, ModBlocks.DIORITE_COAL_ORE.defaultBlockState()),
                     OreConfiguration.target(ANDESITE_ORE_GENERATE, ModBlocks.ANDESITE_COAL_ORE.defaultBlockState()),
                     OreConfiguration.target(DRIPSTONE_ORE_GENERATE, ModBlocks.DRIPSTONE_COAL_ORE.defaultBlockState()),
-                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_COAL_ORE.defaultBlockState())
+                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_COAL_ORE.defaultBlockState()),
+                    OreConfiguration.target(BASALT_ORE_GENERATE, ModBlocks.BASALT_COAL_ORE.defaultBlockState())
             );
         }
         if (block == Blocks.IRON_ORE) {
@@ -68,7 +68,8 @@ public class OreGenUtils { // Basically a class of helper methods used in mixins
                     OreConfiguration.target(DIORITE_ORE_GENERATE, ModBlocks.DIORITE_IRON_ORE.defaultBlockState()),
                     OreConfiguration.target(ANDESITE_ORE_GENERATE, ModBlocks.ANDESITE_IRON_ORE.defaultBlockState()),
                     OreConfiguration.target(DRIPSTONE_ORE_GENERATE, ModBlocks.DRIPSTONE_IRON_ORE.defaultBlockState()),
-                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_IRON_ORE.defaultBlockState())
+                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_IRON_ORE.defaultBlockState()),
+                    OreConfiguration.target(BASALT_ORE_GENERATE, ModBlocks.BASALT_IRON_ORE.defaultBlockState())
             );
         }
         if (block == Blocks.GOLD_ORE) {
@@ -78,7 +79,8 @@ public class OreGenUtils { // Basically a class of helper methods used in mixins
                     OreConfiguration.target(DIORITE_ORE_GENERATE, ModBlocks.DIORITE_GOLD_ORE.defaultBlockState()),
                     OreConfiguration.target(ANDESITE_ORE_GENERATE, ModBlocks.ANDESITE_GOLD_ORE.defaultBlockState()),
                     OreConfiguration.target(DRIPSTONE_ORE_GENERATE, ModBlocks.DRIPSTONE_GOLD_ORE.defaultBlockState()),
-                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_GOLD_ORE.defaultBlockState())
+                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_GOLD_ORE.defaultBlockState()),
+                    OreConfiguration.target(BASALT_ORE_GENERATE, ModBlocks.BASALT_GOLD_ORE.defaultBlockState())
             );
         }
         if (block == Blocks.COPPER_ORE) {
@@ -88,7 +90,8 @@ public class OreGenUtils { // Basically a class of helper methods used in mixins
                     OreConfiguration.target(DIORITE_ORE_GENERATE, ModBlocks.DIORITE_COPPER_ORE.defaultBlockState()),
                     OreConfiguration.target(ANDESITE_ORE_GENERATE, ModBlocks.ANDESITE_COPPER_ORE.defaultBlockState()),
                     OreConfiguration.target(DRIPSTONE_ORE_GENERATE, ModBlocks.DRIPSTONE_COPPER_ORE.defaultBlockState()),
-                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_COPPER_ORE.defaultBlockState())
+                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_COPPER_ORE.defaultBlockState()),
+                    OreConfiguration.target(BASALT_ORE_GENERATE, ModBlocks.BASALT_COPPER_ORE.defaultBlockState())
             );
         }
         if (block == Blocks.REDSTONE_ORE) {
@@ -98,7 +101,8 @@ public class OreGenUtils { // Basically a class of helper methods used in mixins
                     OreConfiguration.target(DIORITE_ORE_GENERATE, ModBlocks.DIORITE_REDSTONE_ORE.defaultBlockState()),
                     OreConfiguration.target(ANDESITE_ORE_GENERATE, ModBlocks.ANDESITE_REDSTONE_ORE.defaultBlockState()),
                     OreConfiguration.target(DRIPSTONE_ORE_GENERATE, ModBlocks.DRIPSTONE_REDSTONE_ORE.defaultBlockState()),
-                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_REDSTONE_ORE.defaultBlockState())
+                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_REDSTONE_ORE.defaultBlockState()),
+                    OreConfiguration.target(BASALT_ORE_GENERATE, ModBlocks.BASALT_REDSTONE_ORE.defaultBlockState())
             );
         }
         if (block == Blocks.LAPIS_ORE) {
@@ -108,7 +112,8 @@ public class OreGenUtils { // Basically a class of helper methods used in mixins
                     OreConfiguration.target(DIORITE_ORE_GENERATE, ModBlocks.DIORITE_LAPIS_ORE.defaultBlockState()),
                     OreConfiguration.target(ANDESITE_ORE_GENERATE, ModBlocks.ANDESITE_LAPIS_ORE.defaultBlockState()),
                     OreConfiguration.target(DRIPSTONE_ORE_GENERATE, ModBlocks.DRIPSTONE_LAPIS_ORE.defaultBlockState()),
-                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_LAPIS_ORE.defaultBlockState())
+                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_LAPIS_ORE.defaultBlockState()),
+                    OreConfiguration.target(BASALT_ORE_GENERATE, ModBlocks.BASALT_LAPIS_ORE.defaultBlockState())
             );
         }
         if (block == Blocks.DIAMOND_ORE) {
@@ -118,7 +123,8 @@ public class OreGenUtils { // Basically a class of helper methods used in mixins
                     OreConfiguration.target(DIORITE_ORE_GENERATE, ModBlocks.DIORITE_DIAMOND_ORE.defaultBlockState()),
                     OreConfiguration.target(ANDESITE_ORE_GENERATE, ModBlocks.ANDESITE_DIAMOND_ORE.defaultBlockState()),
                     OreConfiguration.target(DRIPSTONE_ORE_GENERATE, ModBlocks.DRIPSTONE_DIAMOND_ORE.defaultBlockState()),
-                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_DIAMOND_ORE.defaultBlockState())
+                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_DIAMOND_ORE.defaultBlockState()),
+                    OreConfiguration.target(BASALT_ORE_GENERATE, ModBlocks.BASALT_DIAMOND_ORE.defaultBlockState())
             );
         }
         if (block == Blocks.EMERALD_ORE) {
@@ -128,7 +134,8 @@ public class OreGenUtils { // Basically a class of helper methods used in mixins
                     OreConfiguration.target(DIORITE_ORE_GENERATE, ModBlocks.DIORITE_EMERALD_ORE.defaultBlockState()),
                     OreConfiguration.target(ANDESITE_ORE_GENERATE, ModBlocks.ANDESITE_EMERALD_ORE.defaultBlockState()),
                     OreConfiguration.target(DRIPSTONE_ORE_GENERATE, ModBlocks.DRIPSTONE_EMERALD_ORE.defaultBlockState()),
-                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_EMERALD_ORE.defaultBlockState())
+                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_EMERALD_ORE.defaultBlockState()),
+                    OreConfiguration.target(BASALT_ORE_GENERATE, ModBlocks.BASALT_EMERALD_ORE.defaultBlockState())
             );
         }
         if (block == ModBlocks.MALACHITE_ORE.block().get()) {
@@ -138,7 +145,8 @@ public class OreGenUtils { // Basically a class of helper methods used in mixins
                     OreConfiguration.target(DIORITE_ORE_GENERATE, ModBlocks.DIORITE_MALACHITE_ORE.defaultBlockState()),
                     OreConfiguration.target(ANDESITE_ORE_GENERATE, ModBlocks.ANDESITE_MALACHITE_ORE.defaultBlockState()),
                     OreConfiguration.target(DRIPSTONE_ORE_GENERATE, ModBlocks.DRIPSTONE_MALACHITE_ORE.defaultBlockState()),
-                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_MALACHITE_ORE.defaultBlockState())
+                    OreConfiguration.target(CALCITE_ORE_GENERATE, ModBlocks.CALCITE_MALACHITE_ORE.defaultBlockState()),
+                    OreConfiguration.target(BASALT_ORE_GENERATE, ModBlocks.BASALT_MALACHITE_ORE.defaultBlockState())
             );
         }
         return null;
@@ -152,6 +160,7 @@ public class OreGenUtils { // Basically a class of helper methods used in mixins
         }
         if (ore.is(ModBlockTags.ORES_IN_GROUND_DRIPSTONE)) return Blocks.DRIPSTONE_BLOCK.defaultBlockState();
         if (ore.is(ModBlockTags.ORES_IN_GROUND_CALCITE)) return Blocks.CALCITE.defaultBlockState();
+        if (ore.is(ModBlockTags.ORES_IN_GROUND_BASALT)) return Blocks.SMOOTH_BASALT.defaultBlockState();
         if (ore.is(ModBlockTags.ORES_IN_GROUND_ANDESITE) || ore.is(ModBlockTags.ORES_IN_GROUND_DIORITE) || ore.is(ModBlockTags.ORES_IN_GROUND_GRANITE)) {
             if (ore.is(BlockTags.COAL_ORES)) return Blocks.COAL_ORE.defaultBlockState();
             if (ore.is(BlockTags.IRON_ORES)) return Blocks.IRON_ORE.defaultBlockState();

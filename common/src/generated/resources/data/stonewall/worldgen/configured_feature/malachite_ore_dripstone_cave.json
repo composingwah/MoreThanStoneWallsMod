@@ -60,6 +60,15 @@
       },
       {
         "state": {
+          "Name": "stonewall:basalt_malachite_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "c:basalt_ore_replaceable"
+        }
+      },
+      {
+        "state": {
           "Name": "stonewall:malachite_ore"
         },
         "target": {

@@ -55,11 +55,11 @@ public class StonewallConfig extends Config {
     public WorldgenSection worldgenSection = new WorldgenSection();
 
     public static class WorldgenSection extends ConfigSection {
-        @Name("More Ore Variants")
+        @Name("More ore variants")
         @Desc("Wether other variants of vanilla ores in different stones should generate:")
         public ValidatedBoolean generateMoreOreVariants = new ValidatedBoolean(true);
 
-        @Name("Custom Ore Veins")
+        @Name("Custom ore veins")
         @Desc("Wether any custom ore vein should generate. On Fabric a complete restart is neccessary for changes to take effect!")
         @RequiresAction(action = Action.RELOAD_DATA)
         public ValidatedBoolean generateCustomOreVeins = new ValidatedBoolean(true);
@@ -68,6 +68,11 @@ public class StonewallConfig extends Config {
         @Desc("If true, removes generation of vanilla blobs of andesite, diorite, granite, tuff. On Fabric a complete restart is neccessary for changes to take effect!")
         @RequiresAction(action = Action.RELOAD_DATA)
         public ValidatedBoolean disableVanillaStoneBlobs = new ValidatedBoolean(true);
+
+        @Name("Enable custom stone Veins")
+        @Desc("Replacement for vanilla stone blobs, for less spotty undergrounds")
+        @RequiresAction(action = Action.RELOAD_DATA)
+        public ValidatedBoolean customStoneGeneration = new ValidatedBoolean(true);
 
         @Name("Disable dirt blobs")
         @Desc("If true, removes generation of vanilla blobs of dirt and gravel in the underground. On Fabric a complete restart is neccessary for changes to take effect!")

@@ -189,6 +189,8 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                             tag(ModItemTags.ORES_IN_GROUND_DRIPSTONE).add(item);
                         } else if (item.getDescriptionId().contains("calcite")) {
                             tag(ModItemTags.ORES_IN_GROUND_CALCITE).add(item);
+                        } else if (item.getDescriptionId().contains("basalt")) {
+                            tag(ModItemTags.ORES_IN_GROUND_BASALT).add(item);
                         } else {
                             tag(Tags.Items.ORES_IN_GROUND_STONE).add(item);
                         }

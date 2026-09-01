@@ -14,7 +14,6 @@ public class ModBlockTags {
     public static final TagKey<Block> UNCOLORED_SANDSTONE_WALLS = createCommon("sanstone/uncolored_walls");
     public static final TagKey<Block> RED_SANDSTONE_WALLS = createCommon("sanstone/red_walls");
 
-
     public static final TagKey<Block> SOULSANDSTONE_BLOCKS = createCommon("sandstone/soul_blocks");
     public static final TagKey<Block> SOULSANDSTONE_STAIRS = createCommon("sandstone/soul_stairs");
     public static final TagKey<Block> SOULSANDSTONE_SLABS = createCommon("sandstone/soul_slabs");
@@ -29,6 +28,7 @@ public class ModBlockTags {
     public static final TagKey<Block> ORES_IN_GROUND_ANDESITE = createCommon("ores_in_ground/andesite");
     public static final TagKey<Block> ORES_IN_GROUND_DRIPSTONE = createCommon("ores_in_ground/dripstone");
     public static final TagKey<Block> ORES_IN_GROUND_CALCITE = createCommon("ores_in_ground/calcite");
+    public static final TagKey<Block> ORES_IN_GROUND_BASALT = createCommon("ores_in_ground/basalt");
 
     public static final TagKey<Block> TUFF_ORE_REPLACEABLE = createCommon("tuff_ore_replaceable");
     public static final TagKey<Block> GRANITE_ORE_REPLACEABLE = createCommon("granite_ore_replaceable");
@@ -36,6 +36,7 @@ public class ModBlockTags {
     public static final TagKey<Block> ANDESITE_ORE_REPLACEABLE = createCommon("andesite_ore_replaceable");
     public static final TagKey<Block> DRIPSTONE_ORE_REPLACEABLE = createCommon("dripstone_ore_replaceable");
     public static final TagKey<Block> CALCITE_ORE_REPLACEABLE = createCommon("calcite_ore_replaceable");
+    public static final TagKey<Block> BASALT_ORE_REPLACEABLE = createCommon("basalt_ore_replaceable");
 
     public static final TagKey<Block> LAMPS = create("lamps");
 

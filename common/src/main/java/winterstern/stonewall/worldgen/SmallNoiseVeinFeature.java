@@ -101,7 +101,7 @@ public class SmallNoiseVeinFeature extends Feature<SmallNoiseVeinConfig> {
                     double noiseValue = noise.getValue(noiseX, noiseY, noiseZ);
 
                     // Approximately linearizes the noiseValue, so that each number between 0 and 1 is equally likely
-                    double linearNoise = uniformNoiseValue(noiseValue) + random.triangle(0, 0.05);
+                    double linearNoise = uniformNoiseValue(noiseValue);
 
                     // Scaling factor scales noise down so that values near the edge region do generate fewer blocks
                     double scaledNoiseValue = Math.pow(linearNoise, scalingFactor);

@@ -51,12 +51,14 @@
     "stonewall:andesite_iron_ore",
     "stonewall:dripstone_iron_ore",
     "stonewall:calcite_iron_ore",
+    "stonewall:basalt_iron_ore",
     "stonewall:tuff_copper_ore",
     "stonewall:granite_copper_ore",
     "stonewall:diorite_copper_ore",
     "stonewall:andesite_copper_ore",
     "stonewall:dripstone_copper_ore",
     "stonewall:calcite_copper_ore",
+    "stonewall:basalt_copper_ore",
     "stonewall:malachite_ore",
     "stonewall:deepslate_malachite_ore",
     "stonewall:tuff_malachite_ore",
@@ -64,6 +66,7 @@
     "stonewall:diorite_malachite_ore",
     "stonewall:andesite_malachite_ore",
     "stonewall:dripstone_malachite_ore",
-    "stonewall:calcite_malachite_ore"
+    "stonewall:calcite_malachite_ore",
+    "stonewall:basalt_malachite_ore"
   ]
 }

@@ -9,6 +9,8 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import winterstern.stonewall.configConditions.ConfigConditionRegistrar;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
+import winterstern.stonewall.worldgen.CustomStoneGenerationConfig;
+import winterstern.stonewall.worldgen.CustomStoneGenerationFeature;
 import winterstern.stonewall.worldgen.SmallNoiseVeinConfig;
 import winterstern.stonewall.worldgen.SmallNoiseVeinFeature;
 
@@ -21,6 +23,9 @@ public class StonewallNeoForge {
     public static final DeferredHolder<Feature<?>, SmallNoiseVeinFeature> NOISE_VEIN_FEATURE =
             FEATURES.register("small_noise_vein_feature",
                     () -> new SmallNoiseVeinFeature(SmallNoiseVeinConfig.CODEC));
+    public static final DeferredHolder<Feature<?>, CustomStoneGenerationFeature> CUSTOM_STONE_GENERATION_FEATURE =
+            FEATURES.register("custom_stone_generation_feature",
+                    () -> new CustomStoneGenerationFeature(CustomStoneGenerationConfig.CODEC));
 
     public StonewallNeoForge(IEventBus eventBus) {
 

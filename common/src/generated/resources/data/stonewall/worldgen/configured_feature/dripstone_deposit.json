@@ -1,0 +1,17 @@
+{
+  "type": "stonewall:custom_stone_generation_feature",
+  "config": {
+    "density": 0.1,
+    "maxY": 160,
+    "minY": 16,
+    "offset": 60,
+    "rarity": 0.15,
+    "replaceable": "#minecraft:base_stone_overworld",
+    "rock": {
+      "Name": "minecraft:dripstone_block"
+    },
+    "rockSizeModifier": 4.0,
+    "stretchFactorXZ": 8.0,
+    "stretchFactorY": 1.5
+  }
+}

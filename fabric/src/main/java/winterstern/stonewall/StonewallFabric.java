@@ -3,9 +3,7 @@ package winterstern.stonewall;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
-import winterstern.stonewall.worldgen.SmallNoiseVeinConfig;
-import winterstern.stonewall.worldgen.SmallNoiseVeinFeature;
-import winterstern.stonewall.worldgen.StonewallFabricBiomeModifiers;
+import winterstern.stonewall.worldgen.*;
 
 public class StonewallFabric implements ModInitializer {
     
@@ -22,6 +20,10 @@ public class StonewallFabric implements ModInitializer {
         Registry.register(BuiltInRegistries.FEATURE,
                 Constants.id("small_noise_vein_feature"),
                 new SmallNoiseVeinFeature(SmallNoiseVeinConfig.CODEC)
+        );
+        Registry.register(BuiltInRegistries.FEATURE,
+                Constants.id("custom_stone_generation_feature"),
+                new CustomStoneGenerationFeature(CustomStoneGenerationConfig.CODEC)
         );
         StonewallFabricBiomeModifiers.load();
     }

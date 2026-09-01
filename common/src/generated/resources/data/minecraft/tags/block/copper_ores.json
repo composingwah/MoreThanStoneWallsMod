@@ -5,6 +5,7 @@
     "stonewall:diorite_copper_ore",
     "stonewall:andesite_copper_ore",
     "stonewall:dripstone_copper_ore",
-    "stonewall:calcite_copper_ore"
+    "stonewall:calcite_copper_ore",
+    "stonewall:basalt_copper_ore"
   ]
 }
