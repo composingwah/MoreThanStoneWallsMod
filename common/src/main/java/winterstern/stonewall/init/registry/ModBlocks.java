@@ -528,12 +528,19 @@ public final class ModBlocks {
 
     //Tuff blocks
 
+    public static final BlockWithItemRegistryHandle<ModBlock> COBBLED_TUFF =
+            block("cobbled_tuff", Blocks.TUFF);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> COBBLED_TUFF_STAIRS =
+            stairs("cobbled_tuff_stairs", ModBlocks.COBBLED_TUFF);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> COBBLED_TUFF_SLAB =
+            slab("cobbled_tuff_slab", ModBlocks.COBBLED_TUFF);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> COBBLED_TUFF_WALL =
+            wall("cobbled_tuff_wall", ModBlocks.COBBLED_TUFF);
+
     public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_TUFF_BUTTON =
             button("polished_tuff_button", Blocks.POLISHED_TUFF, ModBlockSetTypes.TUFF);
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_TUFF_PRESSURE_PLATE =
             pressurePlate("polished_tuff_pressure_plate", Blocks.POLISHED_TUFF, ModBlockSetTypes.TUFF);
-
-    // TODO: Cobbled Tuff
 
     public static final BlockWithItemRegistryHandle<ModBlock> TUFF_TILES =
             block("tuff_tiles", Blocks.TUFF_BRICKS);
@@ -552,14 +559,21 @@ public final class ModBlocks {
 
     //Granite Blocks
 
+    public static final BlockWithItemRegistryHandle<ModBlock> COBBLED_GRANITE =
+            block("cobbled_granite", Blocks.GRANITE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> COBBLED_GRANITE_STAIRS =
+            stairs("cobbled_granite_stairs", ModBlocks.COBBLED_GRANITE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> COBBLED_GRANITE_SLAB =
+            slab("cobbled_granite_slab", ModBlocks.COBBLED_GRANITE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> COBBLED_GRANITE_WALL =
+            wall("cobbled_granite_wall", ModBlocks.COBBLED_GRANITE);
+
     public static final BlockWithItemRegistryHandle<ModWallBlock> POlISHED_GRANITE_WALL =
             wall("polished_granite_wall", Blocks.POLISHED_GRANITE);
     public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_GRANITE_BUTTON =
             button("polished_granite_button", Blocks.POLISHED_GRANITE);
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_GRANITE_PRESSURE_PLATE =
            pressurePlate("polished_granite_pressure_plate", Blocks.POLISHED_GRANITE);
-
-    // TODO: Cobbled Granite
 
     public static final BlockWithItemRegistryHandle<ModBlock> GRANITE_BRICKS =
             block("granite_bricks", Blocks.POLISHED_GRANITE);
@@ -589,14 +603,21 @@ public final class ModBlocks {
 
     //Diorite Blocks
 
+    public static final BlockWithItemRegistryHandle<ModBlock> COBBLED_DIORITE =
+            block("cobbled_diorite", Blocks.DIORITE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> COBBLED_DIORITE_STAIRS =
+            stairs("cobbled_diorite_stairs", ModBlocks.COBBLED_DIORITE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> COBBLED_DIORITE_SLAB =
+            slab("cobbled_diorite_slab", ModBlocks.COBBLED_DIORITE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> COBBLED_DIORITE_WALL =
+            wall("cobbled_diorite_wall", ModBlocks.COBBLED_DIORITE);
+
     public static final BlockWithItemRegistryHandle<ModWallBlock> POlISHED_DIORITE_WALL =
             wall("polished_diorite_wall", Blocks.POLISHED_DIORITE);
     public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_DIORITE_BUTTON =
             button("polished_diorite_button", Blocks.POLISHED_DIORITE);
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_DIORITE_PRESSURE_PLATE =
             pressurePlate("polished_diorite_pressure_plate", Blocks.POLISHED_DIORITE);
-
-    // TODO: Cobbled Diorite
 
     public static final BlockWithItemRegistryHandle<ModBlock> DIORITE_BRICKS =
             block("diorite_bricks", Blocks.POLISHED_DIORITE);
@@ -626,14 +647,21 @@ public final class ModBlocks {
 
     //Andesite Blocks
 
+    public static final BlockWithItemRegistryHandle<ModBlock> COBBLED_ANDESITE =
+            block("cobbled_andesite", Blocks.ANDESITE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> COBBLED_ANDESITE_STAIRS =
+            stairs("cobbled_andesite_stairs", ModBlocks.COBBLED_ANDESITE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> COBBLED_ANDESITE_SLAB =
+            slab("cobbled_andesite_slab", ModBlocks.COBBLED_ANDESITE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> COBBLED_ANDESITE_WALL =
+            wall("cobbled_andesite_wall", ModBlocks.COBBLED_ANDESITE);
+
     public static final BlockWithItemRegistryHandle<ModWallBlock> POlISHED_ANDESITE_WALL =
             wall("polished_andesite_wall", Blocks.POLISHED_ANDESITE);
     public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_ANDESITE_BUTTON =
             button("polished_andesite_button", Blocks.POLISHED_ANDESITE);
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_ANDESITE_PRESSURE_PLATE =
             pressurePlate("polished_andesite_pressure_plate", Blocks.POLISHED_ANDESITE);
-
-    // TODO: Cobbled Andesite
 
     public static final BlockWithItemRegistryHandle<ModBlock> ANDESITE_BRICKS =
             block("andesite_bricks", Blocks.POLISHED_ANDESITE);
@@ -670,7 +698,14 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> DRIPSTONE_WALL =
             wall("dripstone_wall", Blocks.DRIPSTONE_BLOCK);
 
-    // TODO: Cobbled Dripstone
+    public static final BlockWithItemRegistryHandle<ModBlock> COBBLED_DRIPSTONE =
+            block("cobbled_dripstone", Blocks.DRIPSTONE_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> COBBLED_DRIPSTONE_STAIRS =
+            stairs("cobbled_dripstone_stairs", ModBlocks.COBBLED_DRIPSTONE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> COBBLED_DRIPSTONE_SLAB =
+            slab("cobbled_dripstone_slab", ModBlocks.COBBLED_DRIPSTONE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> COBBLED_DRIPSTONE_WALL =
+            wall("cobbled_dripstone_wall", ModBlocks.COBBLED_DRIPSTONE);
 
     public static final BlockWithItemRegistryHandle<ModBlock> POLISHED_DRIPSTONE =
             block("polished_dripstone", Blocks.DRIPSTONE_BLOCK);
@@ -720,7 +755,14 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModWallBlock> CALCITE_WALL =
             wall("calcite_wall", Blocks.CALCITE);
 
-    // TODO: Cobbled Calcite
+    public static final BlockWithItemRegistryHandle<ModBlock> COBBLED_CALCITE =
+            block("cobbled_calcite", Blocks.CALCITE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> COBBLED_CALCITE_STAIRS =
+            stairs("cobbled_calcite_stairs", ModBlocks.COBBLED_CALCITE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> COBBLED_CALCITE_SLAB =
+            slab("cobbled_calcite_slab", ModBlocks.COBBLED_CALCITE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> COBBLED_CALCITE_WALL =
+            wall("cobbled_calcite_wall", ModBlocks.COBBLED_CALCITE);
 
     public static final BlockWithItemRegistryHandle<ModBlock> POLISHED_CALCITE =
             block("polished_calcite",

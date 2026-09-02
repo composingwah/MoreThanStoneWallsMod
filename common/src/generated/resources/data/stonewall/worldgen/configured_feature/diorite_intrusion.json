@@ -4,13 +4,13 @@
     "density": 0.4,
     "minY": -15,
     "offset": 20,
-    "rarity": 0.4,
+    "rarity": 0.3,
     "replaceable": "#minecraft:base_stone_overworld",
     "rock": {
       "Name": "minecraft:diorite"
     },
     "rockSizeModifier": 6.0,
-    "stretchFactorXZ": 6.0,
-    "stretchFactorY": 14.0
+    "stretchFactorXZ": 4.0,
+    "stretchFactorY": 10.0
   }
 }

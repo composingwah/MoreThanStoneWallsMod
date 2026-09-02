@@ -80,6 +80,14 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                             tag(BlockTags.STONE_BUTTONS).add(block);
                         } else if (block instanceof ModPressurePlateBlock) {
                             tag(BlockTags.STONE_PRESSURE_PLATES).add(block);
+                        } else if (block instanceof ModBlock && block.getDescriptionId().contains("cobbled")) {
+                            tag(Tags.Blocks.COBBLESTONES).add(block);
+                            if (block.getDescriptionId().contains("granite")) tag(ModBlockTags.COBBLESTONES_GRANITE).add(block);
+                            else if (block.getDescriptionId().contains("diorite")) tag(ModBlockTags.COBBLESTONES_DIORITE).add(block);
+                            else if (block.getDescriptionId().contains("andesite")) tag(ModBlockTags.COBBLESTONES_ANDESITE).add(block);
+                            else if (block.getDescriptionId().contains("tuff")) tag(ModBlockTags.COBBLESTONES_TUFF).add(block);
+                            else if (block.getDescriptionId().contains("dripstone")) tag(ModBlockTags.COBBLESTONES_DRIPSTONE).add(block);
+                            else if (block.getDescriptionId().contains("calcite")) tag(ModBlockTags.COBBLESTONES_CALCITE).add(block);
                         }
                         if (block.getDescriptionId().contains("obsidian")) {
                             tag(BlockTags.NEEDS_DIAMOND_TOOL).add(block);

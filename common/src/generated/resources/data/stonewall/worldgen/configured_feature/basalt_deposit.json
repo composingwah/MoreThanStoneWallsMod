@@ -1,17 +1,16 @@
 {
   "type": "stonewall:custom_stone_generation_feature",
   "config": {
-    "density": 0.15,
+    "density": 0.1,
     "maxY": 90,
     "minY": -15,
     "offset": 50,
-    "rarity": 0.1,
+    "rarity": 0.15,
     "replaceable": "#minecraft:base_stone_overworld",
     "rock": {
       "Name": "minecraft:smooth_basalt"
     },
-    "rockSizeModifier": 8.0,
-    "stretchFactorXZ": 18.0,
-    "stretchFactorY": 2.0
+    "stretchFactorXZ": 14.0,
+    "stretchFactorY": 1.5
   }
 }

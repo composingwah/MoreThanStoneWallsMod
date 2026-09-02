@@ -22,6 +22,7 @@ import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.init.block.HorizontalPane;
 import winterstern.stonewall.init.block.ModDoorBlock;
 import winterstern.stonewall.init.block.ModSlabBlock;
+import winterstern.stonewall.init.registry.ModBlocks;
 import winterstern.stonewall.init.registry.ModItems;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
 

@@ -74,133 +74,165 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                         if (item.getDescriptionId().contains("button")) {
                             tag(ItemTags.STONE_BUTTONS).add(item);
                         }
-                    }
-                    if (isWool
-                            || item.getDescriptionId().contains("concrete")
-                            || item.getDescriptionId().contains("terracotta")
-                            || item.getDescriptionId().contains("glass")
-                            || isLamp) {
-                        if (isWool) tag(ItemTags.DAMPENS_VIBRATIONS).add(item);
-                        if (item.getDescriptionId().contains("white")) tag(Tags.Items.DYED_WHITE).add(item);
-                        else if (item.getDescriptionId().contains("light_gray")) tag(Tags.Items.DYED_LIGHT_GRAY).add(item);
-                        else if (item.getDescriptionId().contains("gray")) tag(Tags.Items.DYED_GRAY).add(item);
-                        else if (item.getDescriptionId().contains("black")) tag(Tags.Items.DYED_BLACK).add(item);
-                        else if (item.getDescriptionId().contains("brown")) tag(Tags.Items.DYED_BROWN).add(item);
-                        else if (item.getDescriptionId().contains("red")) tag(Tags.Items.DYED_RED).add(item);
-                        else if (item.getDescriptionId().contains("orange")) tag(Tags.Items.DYED_ORANGE).add(item);
-                        else if (item.getDescriptionId().contains("yellow")) tag(Tags.Items.DYED_YELLOW).add(item);
-                        else if (item.getDescriptionId().contains("lime")) tag(Tags.Items.DYED_LIME).add(item);
-                        else if (item.getDescriptionId().contains("green")) tag(Tags.Items.DYED_GREEN).add(item);
-                        else if (item.getDescriptionId().contains("cyan")) tag(Tags.Items.DYED_CYAN).add(item);
-                        else if (item.getDescriptionId().contains("light_blue")) tag(Tags.Items.DYED_LIGHT_BLUE).add(item);
-                        else if (item.getDescriptionId().contains("blue")) tag(Tags.Items.DYED_BLUE).add(item);
-                        else if (item.getDescriptionId().contains("purple")) tag(Tags.Items.DYED_PURPLE).add(item);
-                        else if (item.getDescriptionId().contains("magenta")) tag(Tags.Items.DYED_MAGENTA).add(item);
-                        else if (item.getDescriptionId().contains("pink")) tag(Tags.Items.DYED_PINK).add(item);
-                    }
-                    if (item.getDescriptionId().contains("slab")) {
-                        tag(ItemTags.SLABS).add(item);
-                        if (isLamp) tag(ModItemTags.LAMP_SLABS).add(item);
-                        else if (isWool) tag(ModItemTags.WOOL_SLABS).add(item);
-                        else if (item.getDescriptionId().contains("sandstone")) {
-                            tag(Tags.Items.SANDSTONE_SLABS);
-                            if (item.getDescriptionId().contains("red_sandstone")) tag(Tags.Items.SANDSTONE_RED_SLABS);
-                            else if (item.getDescriptionId().contains("soul_sandstone")) tag(ModItemTags.SOULSANDSTONE_SLABS);
-                            else tag(Tags.Items.SANDSTONE_UNCOLORED_SLABS);
+                        if (item.getDescriptionId().contains("cobbled")
+                                && !item.getDescriptionId().contains("stairs")
+                                && !item.getDescriptionId().contains("slab")
+                                && !item.getDescriptionId().contains("wall")
+                                && !item.getDescriptionId().contains("button")
+                                && !item.getDescriptionId().contains("pressure_plate")
+                                && !item.getDescriptionId().contains("fence")
+                                && !item.getDescriptionId().contains("door")) {
+                            tag(Tags.Items.COBBLESTONES).add(item);
+                            if (item.getDescriptionId().contains("granite"))
+                                tag(ModItemTags.COBBLESTONES_GRANITE).add(item);
+                            else if (item.getDescriptionId().contains("diorite"))
+                                tag(ModItemTags.COBBLESTONES_DIORITE).add(item);
+                            else if (item.getDescriptionId().contains("andesite"))
+                                tag(ModItemTags.COBBLESTONES_ANDESITE).add(item);
+                            else if (item.getDescriptionId().contains("tuff"))
+                                tag(ModItemTags.COBBLESTONES_TUFF).add(item);
+                            else if (item.getDescriptionId().contains("dripstone"))
+                                tag(ModItemTags.COBBLESTONES_DRIPSTONE).add(item);
+                            else if (item.getDescriptionId().contains("calcite"))
+                                tag(ModItemTags.COBBLESTONES_CALCITE).add(item);
                         }
-                    } else if (item.getDescriptionId().contains("stair")) {
-                        tag(ItemTags.STAIRS).add(item);
-                        if (isLamp) tag(ModItemTags.LAMP_STAIRS).add(item);
-                        else if (isWool) tag(ModItemTags.WOOL_STAIRS).add(item);
-                        else if (item.getDescriptionId().contains("sandstone")) {
-                            tag(Tags.Items.SANDSTONE_STAIRS);
-                            if (item.getDescriptionId().contains("red_sandstone")) tag(Tags.Items.SANDSTONE_RED_STAIRS);
-                            else if (item.getDescriptionId().contains("soul_sandstone")) tag(ModItemTags.SOULSANDSTONE_STAIRS);
-                            else tag(Tags.Items.SANDSTONE_UNCOLORED_STAIRS);
+                        if (isWool
+                                || item.getDescriptionId().contains("concrete")
+                                || item.getDescriptionId().contains("terracotta")
+                                || item.getDescriptionId().contains("glass")
+                                || isLamp) {
+                            if (isWool) tag(ItemTags.DAMPENS_VIBRATIONS).add(item);
+                            if (item.getDescriptionId().contains("white")) tag(Tags.Items.DYED_WHITE).add(item);
+                            else if (item.getDescriptionId().contains("light_gray"))
+                                tag(Tags.Items.DYED_LIGHT_GRAY).add(item);
+                            else if (item.getDescriptionId().contains("gray")) tag(Tags.Items.DYED_GRAY).add(item);
+                            else if (item.getDescriptionId().contains("black")) tag(Tags.Items.DYED_BLACK).add(item);
+                            else if (item.getDescriptionId().contains("brown")) tag(Tags.Items.DYED_BROWN).add(item);
+                            else if (item.getDescriptionId().contains("red")) tag(Tags.Items.DYED_RED).add(item);
+                            else if (item.getDescriptionId().contains("orange")) tag(Tags.Items.DYED_ORANGE).add(item);
+                            else if (item.getDescriptionId().contains("yellow")) tag(Tags.Items.DYED_YELLOW).add(item);
+                            else if (item.getDescriptionId().contains("lime")) tag(Tags.Items.DYED_LIME).add(item);
+                            else if (item.getDescriptionId().contains("green")) tag(Tags.Items.DYED_GREEN).add(item);
+                            else if (item.getDescriptionId().contains("cyan")) tag(Tags.Items.DYED_CYAN).add(item);
+                            else if (item.getDescriptionId().contains("light_blue"))
+                                tag(Tags.Items.DYED_LIGHT_BLUE).add(item);
+                            else if (item.getDescriptionId().contains("blue")) tag(Tags.Items.DYED_BLUE).add(item);
+                            else if (item.getDescriptionId().contains("purple")) tag(Tags.Items.DYED_PURPLE).add(item);
+                            else if (item.getDescriptionId().contains("magenta"))
+                                tag(Tags.Items.DYED_MAGENTA).add(item);
+                            else if (item.getDescriptionId().contains("pink")) tag(Tags.Items.DYED_PINK).add(item);
                         }
-                    } else if (item.getDescriptionId().contains("wall")) {
-                        tag(ItemTags.WALLS).add(item);
-                        if (item.getDescriptionId().contains("sandstone")) {
-                            tag(ModItemTags.SANDSTONE_WALLS);
-                            if (item.getDescriptionId().contains("red_sandstone")) tag(ModItemTags.RED_SANDSTONE_WALLS);
-                            else if (item.getDescriptionId().contains("soul_sandstone")) tag(ModItemTags.SOULSANDSTONE_WALLS);
-                            else tag(ModItemTags.UNCOLORED_SANDSTONE_WALLS);
-                        }
-                    } else if (item.getDescriptionId().contains("trapdoor")) {
-                        tag(ItemTags.TRAPDOORS).add(item);
-                    } else if (item.getDescriptionId().contains("door")) {
-                        tag(ItemTags.DOORS).add(item);
-                    } else if (item.getDescriptionId().contains("fence_gate")) {
-                        tag(ItemTags.FENCE_GATES).add(item);
-                    } else if (item.getDescriptionId().contains("fence")) {
-                        tag(ItemTags.FENCES).add(item);
-                    } else if (item.getDescriptionId().contains("button")) {
-                        tag(ItemTags.BUTTONS).add(item);
-                    } else if (item.getDescriptionId().contains("ore")) {
-                        tag(Tags.Items.ORES).add(item);
-                        if (item.getDescriptionId().contains("coal")) {
-                            tag(ItemTags.COAL_ORES).add(item);
-                            tag(Tags.Items.ORES_COAL).add(item);
-                            tag(Tags.Items.ORE_RATES_SINGULAR).add(item);
-                        } else if (item.getDescriptionId().contains("iron")) {
-                            tag(ItemTags.IRON_ORES).add(item);
-                            tag(Tags.Items.ORES_IRON).add(item);
-                            tag(Tags.Items.ORE_RATES_SINGULAR).add(item);
-                        } else if (item.getDescriptionId().contains("copper")) {
-                            tag(ItemTags.COPPER_ORES).add(item);
-                            tag(Tags.Items.ORES_COPPER).add(item);
-                            tag(Tags.Items.ORE_RATES_DENSE).add(item);
-                        } else if (item.getDescriptionId().contains("gold")) {
-                            tag(ItemTags.GOLD_ORES).add(item);
-                            tag(Tags.Items.ORES_GOLD).add(item);
-                            tag(Tags.Items.ORE_RATES_SINGULAR).add(item);
-                        } else if (item.getDescriptionId().contains("redstone")) {
-                            tag(ItemTags.REDSTONE_ORES).add(item);
-                            tag(Tags.Items.ORES_REDSTONE).add(item);
-                            tag(Tags.Items.ORE_RATES_DENSE).add(item);
-                        } else if (item.getDescriptionId().contains("emerald")) {
-                            tag(ItemTags.EMERALD_ORES).add(item);
-                            tag(Tags.Items.ORES_EMERALD).add(item);
-                            tag(Tags.Items.ORE_RATES_SINGULAR).add(item);
-                        } else if (item.getDescriptionId().contains("lapis")) {
-                            tag(ItemTags.LAPIS_ORES).add(item);
-                            tag(Tags.Items.ORES_LAPIS).add(item);
-                            tag(Tags.Items.ORE_RATES_DENSE).add(item);
-                        } else if (item.getDescriptionId().contains("diamond")) {
-                            tag(ItemTags.DIAMOND_ORES).add(item);
-                            tag(Tags.Items.ORES_DIAMOND).add(item);
-                            tag(Tags.Items.ORE_RATES_SINGULAR).add(item);
-                        } else if (item.getDescriptionId().contains("malachite")) {
-                            tag(ModItemTags.MALACHITE_ORES).add(item);
-                            tag(ModItemTags.C_MALACHITE_ORES).add(item);
-                            tag(Tags.Items.ORE_RATES_DENSE).add(item);
-                        }
-                        if (item.getDescriptionId().contains("deepslate")) {
-                            tag(Tags.Items.ORES_IN_GROUND_DEEPSLATE).add(item);
-                        } else if (item.getDescriptionId().contains("tuff")) {
-                            tag(ModItemTags.ORES_IN_GROUND_TUFF).add(item);
-                        } else if (item.getDescriptionId().contains("granite")) {
-                            tag(ModItemTags.ORES_IN_GROUND_GRANITE).add(item);
-                        } else if (item.getDescriptionId().contains("diorite")) {
-                            tag(ModItemTags.ORES_IN_GROUND_DIORITE).add(item);
-                        } else if (item.getDescriptionId().contains("andesite")) {
-                            tag(ModItemTags.ORES_IN_GROUND_ANDESITE).add(item);
-                        } else if (item.getDescriptionId().contains("dripstone")) {
-                            tag(ModItemTags.ORES_IN_GROUND_DRIPSTONE).add(item);
-                        } else if (item.getDescriptionId().contains("calcite")) {
-                            tag(ModItemTags.ORES_IN_GROUND_CALCITE).add(item);
-                        } else if (item.getDescriptionId().contains("basalt")) {
-                            tag(ModItemTags.ORES_IN_GROUND_BASALT).add(item);
-                        } else {
-                            tag(Tags.Items.ORES_IN_GROUND_STONE).add(item);
-                        }
+                        if (item.getDescriptionId().contains("slab")) {
+                            tag(ItemTags.SLABS).add(item);
+                            if (isLamp) tag(ModItemTags.LAMP_SLABS).add(item);
+                            else if (isWool) tag(ModItemTags.WOOL_SLABS).add(item);
+                            else if (item.getDescriptionId().contains("sandstone")) {
+                                tag(Tags.Items.SANDSTONE_SLABS);
+                                if (item.getDescriptionId().contains("red_sandstone"))
+                                    tag(Tags.Items.SANDSTONE_RED_SLABS);
+                                else if (item.getDescriptionId().contains("soul_sandstone"))
+                                    tag(ModItemTags.SOULSANDSTONE_SLABS);
+                                else tag(Tags.Items.SANDSTONE_UNCOLORED_SLABS);
+                            }
+                        } else if (item.getDescriptionId().contains("stair")) {
+                            tag(ItemTags.STAIRS).add(item);
+                            if (isLamp) tag(ModItemTags.LAMP_STAIRS).add(item);
+                            else if (isWool) tag(ModItemTags.WOOL_STAIRS).add(item);
+                            else if (item.getDescriptionId().contains("sandstone")) {
+                                tag(Tags.Items.SANDSTONE_STAIRS);
+                                if (item.getDescriptionId().contains("red_sandstone"))
+                                    tag(Tags.Items.SANDSTONE_RED_STAIRS);
+                                else if (item.getDescriptionId().contains("soul_sandstone"))
+                                    tag(ModItemTags.SOULSANDSTONE_STAIRS);
+                                else tag(Tags.Items.SANDSTONE_UNCOLORED_STAIRS);
+                            }
+                        } else if (item.getDescriptionId().contains("wall")) {
+                            tag(ItemTags.WALLS).add(item);
+                            if (item.getDescriptionId().contains("sandstone")) {
+                                tag(ModItemTags.SANDSTONE_WALLS);
+                                if (item.getDescriptionId().contains("red_sandstone"))
+                                    tag(ModItemTags.RED_SANDSTONE_WALLS);
+                                else if (item.getDescriptionId().contains("soul_sandstone"))
+                                    tag(ModItemTags.SOULSANDSTONE_WALLS);
+                                else tag(ModItemTags.UNCOLORED_SANDSTONE_WALLS);
+                            }
+                        } else if (item.getDescriptionId().contains("trapdoor")) {
+                            tag(ItemTags.TRAPDOORS).add(item);
+                        } else if (item.getDescriptionId().contains("door")) {
+                            tag(ItemTags.DOORS).add(item);
+                        } else if (item.getDescriptionId().contains("fence_gate")) {
+                            tag(ItemTags.FENCE_GATES).add(item);
+                        } else if (item.getDescriptionId().contains("fence")) {
+                            tag(ItemTags.FENCES).add(item);
+                        } else if (item.getDescriptionId().contains("button")) {
+                            tag(ItemTags.BUTTONS).add(item);
+                        } else if (item.getDescriptionId().contains("ore")) {
+                            tag(Tags.Items.ORES).add(item);
+                            if (item.getDescriptionId().contains("coal")) {
+                                tag(ItemTags.COAL_ORES).add(item);
+                                tag(Tags.Items.ORES_COAL).add(item);
+                                tag(Tags.Items.ORE_RATES_SINGULAR).add(item);
+                            } else if (item.getDescriptionId().contains("iron")) {
+                                tag(ItemTags.IRON_ORES).add(item);
+                                tag(Tags.Items.ORES_IRON).add(item);
+                                tag(Tags.Items.ORE_RATES_SINGULAR).add(item);
+                            } else if (item.getDescriptionId().contains("copper")) {
+                                tag(ItemTags.COPPER_ORES).add(item);
+                                tag(Tags.Items.ORES_COPPER).add(item);
+                                tag(Tags.Items.ORE_RATES_DENSE).add(item);
+                            } else if (item.getDescriptionId().contains("gold")) {
+                                tag(ItemTags.GOLD_ORES).add(item);
+                                tag(Tags.Items.ORES_GOLD).add(item);
+                                tag(Tags.Items.ORE_RATES_SINGULAR).add(item);
+                            } else if (item.getDescriptionId().contains("redstone")) {
+                                tag(ItemTags.REDSTONE_ORES).add(item);
+                                tag(Tags.Items.ORES_REDSTONE).add(item);
+                                tag(Tags.Items.ORE_RATES_DENSE).add(item);
+                            } else if (item.getDescriptionId().contains("emerald")) {
+                                tag(ItemTags.EMERALD_ORES).add(item);
+                                tag(Tags.Items.ORES_EMERALD).add(item);
+                                tag(Tags.Items.ORE_RATES_SINGULAR).add(item);
+                            } else if (item.getDescriptionId().contains("lapis")) {
+                                tag(ItemTags.LAPIS_ORES).add(item);
+                                tag(Tags.Items.ORES_LAPIS).add(item);
+                                tag(Tags.Items.ORE_RATES_DENSE).add(item);
+                            } else if (item.getDescriptionId().contains("diamond")) {
+                                tag(ItemTags.DIAMOND_ORES).add(item);
+                                tag(Tags.Items.ORES_DIAMOND).add(item);
+                                tag(Tags.Items.ORE_RATES_SINGULAR).add(item);
+                            } else if (item.getDescriptionId().contains("malachite")) {
+                                tag(ModItemTags.MALACHITE_ORES).add(item);
+                                tag(ModItemTags.C_MALACHITE_ORES).add(item);
+                                tag(Tags.Items.ORE_RATES_DENSE).add(item);
+                            }
+                            if (item.getDescriptionId().contains("deepslate")) {
+                                tag(Tags.Items.ORES_IN_GROUND_DEEPSLATE).add(item);
+                            } else if (item.getDescriptionId().contains("tuff")) {
+                                tag(ModItemTags.ORES_IN_GROUND_TUFF).add(item);
+                            } else if (item.getDescriptionId().contains("granite")) {
+                                tag(ModItemTags.ORES_IN_GROUND_GRANITE).add(item);
+                            } else if (item.getDescriptionId().contains("diorite")) {
+                                tag(ModItemTags.ORES_IN_GROUND_DIORITE).add(item);
+                            } else if (item.getDescriptionId().contains("andesite")) {
+                                tag(ModItemTags.ORES_IN_GROUND_ANDESITE).add(item);
+                            } else if (item.getDescriptionId().contains("dripstone")) {
+                                tag(ModItemTags.ORES_IN_GROUND_DRIPSTONE).add(item);
+                            } else if (item.getDescriptionId().contains("calcite")) {
+                                tag(ModItemTags.ORES_IN_GROUND_CALCITE).add(item);
+                            } else if (item.getDescriptionId().contains("basalt")) {
+                                tag(ModItemTags.ORES_IN_GROUND_BASALT).add(item);
+                            } else {
+                                tag(Tags.Items.ORES_IN_GROUND_STONE).add(item);
+                            }
 
-                    } else if (item.getDescriptionId().contains("sandstone")) {
+                        } else if (item.getDescriptionId().contains("sandstone")) {
                             tag(Tags.Items.SANDSTONE_BLOCKS);
                             if (item.getDescriptionId().contains("red_sandstone")) tag(Tags.Items.SANDSTONE_RED_BLOCKS);
-                            else if (item.getDescriptionId().contains("soul_sandstone")) tag(ModItemTags.SOULSANDSTONE_BLOCKS);
+                            else if (item.getDescriptionId().contains("soul_sandstone"))
+                                tag(ModItemTags.SOULSANDSTONE_BLOCKS);
                             else tag(Tags.Items.SANDSTONE_UNCOLORED_BLOCKS);
-                    } else if (isLamp) tag(ModItemTags.LAMPS).add(item);
+                        } else if (isLamp) tag(ModItemTags.LAMPS).add(item);
+                    }
                 }
         );
         // Adds items to tags manually

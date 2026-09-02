@@ -11,6 +11,14 @@ public class ModItemTags {
     private ModItemTags() {
     }
 
+
+    public static final TagKey<Item> COBBLESTONES_GRANITE = createCommon("cobblestones/granite");
+    public static final TagKey<Item> COBBLESTONES_DIORITE = createCommon("cobblestones/diorite");
+    public static final TagKey<Item> COBBLESTONES_ANDESITE = createCommon("cobblestones/andesite");
+    public static final TagKey<Item> COBBLESTONES_TUFF = createCommon("cobblestones/tuff");
+    public static final TagKey<Item> COBBLESTONES_DRIPSTONE = createCommon("cobblestones/dripstone");
+    public static final TagKey<Item> COBBLESTONES_CALCITE = createCommon("cobblestones/calcite");
+
     public static final TagKey<Item> SANDSTONE_WALLS = createCommon("sanstone/walls");
     public static final TagKey<Item> UNCOLORED_SANDSTONE_WALLS = createCommon("sanstone/uncolored_walls");
     public static final TagKey<Item> RED_SANDSTONE_WALLS = createCommon("sanstone/red_walls");

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:cobbled_tuff",
+  "result": {
+    "id": "stonewall:cobbled_tuff_stairs"
+  }
+}

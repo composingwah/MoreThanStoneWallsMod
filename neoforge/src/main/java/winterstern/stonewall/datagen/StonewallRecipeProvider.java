@@ -140,6 +140,11 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.TUFF, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_TUFF, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.TUFF_BRICKS, count);
+                                } else if (family == ModBlockFamilies.COBBLED_TUFF) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.TUFF, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_TUFF, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.TUFF_BRICKS, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.TUFF_TILES.item().get(), count);
                                 } else if (family == ModBlockFamilies.GRANITE_BRICKS) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GRANITE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_GRANITE, count);
@@ -147,6 +152,11 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GRANITE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_GRANITE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.GRANITE_BRICKS.item().get(), count);
+                                } else if (family == ModBlockFamilies.COBBLED_GRANITE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GRANITE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_GRANITE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.GRANITE_BRICKS.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.GRANITE_TILES.item().get(), count);
                                 } else if (family == ModBlockFamilies.DIORITE_BRICKS) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DIORITE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_DIORITE, count);
@@ -154,6 +164,11 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DIORITE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_DIORITE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.DIORITE_BRICKS.item().get(), count);
+                                } else if (family == ModBlockFamilies.COBBLED_DIORITE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DIORITE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_DIORITE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.DIORITE_BRICKS.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.DIORITE_TILES.item().get(), count);
                                 } else if (family == ModBlockFamilies.ANDESITE_BRICKS) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.ANDESITE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_ANDESITE, count);
@@ -161,6 +176,11 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.ANDESITE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_ANDESITE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.ANDESITE_BRICKS.item().get(), count);
+                                } else if (family == ModBlockFamilies.COBBLED_ANDESITE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.ANDESITE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_ANDESITE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.ANDESITE_BRICKS.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.ANDESITE_TILES.item().get(), count);
                                 } else if (family == ModBlockFamilies.POLISHED_CALCITE) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.CALCITE, count);
                                 } else if (family == ModBlockFamilies.CALCITE_BRICKS) {
@@ -170,6 +190,11 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.CALCITE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_CALCITE.item().get(), count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.CALCITE_BRICKS.item().get(), count);
+                                } else if (family == ModBlockFamilies.COBBLED_CALCITE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.CALCITE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_CALCITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.CALCITE_BRICKS.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.CALCITE_TILES.item().get(), count);
                                 } else if (family == ModBlockFamilies.POLISHED_DRIPSTONE) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DRIPSTONE_BLOCK, count);
                                 } else if (family == ModBlockFamilies.DRIPSTONE_BRICKS) {
@@ -179,6 +204,11 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DRIPSTONE_BLOCK, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_DRIPSTONE.item().get(), count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.DRIPSTONE_BRICKS.item().get(), count);
+                                } else if (family == ModBlockFamilies.COBBLED_DRIPSTONE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DRIPSTONE_BLOCK, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_DRIPSTONE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.DRIPSTONE_BRICKS.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.DRIPSTONE_TILES.item().get(), count);
                                 } else if (family == ModBlockFamilies.END_STONE_TILES) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.END_STONE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.END_STONE_BRICKS, count);
@@ -492,35 +522,65 @@ public class StonewallRecipeProvider extends RecipeProvider {
         fenceGate(ModBlocks.GILDED_BLACKSTONE_TILE_FENCE_GATE.item().get(), ModBlocks.GILDED_BLACKSTONE_TILES.item().get(), Blocks.GILDED_BLACKSTONE, 2);
 
         //Tuff Set
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_TUFF.item().get(), Blocks.TUFF);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_TUFF.item().get(), Blocks.POLISHED_TUFF);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_TUFF.item().get(), Blocks.TUFF_BRICKS);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_TUFF.item().get(), ModBlocks.TUFF_TILES.item().get());
+        smelting(Blocks.TUFF, ModBlocks.COBBLED_TUFF.item().get(), RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200);
         polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_TILES.item().get(), Blocks.TUFF_BRICKS);
         fence(ModBlocks.TUFF_TILE_FENCE.item().get(), ModBlocks.TUFF_TILES.item().get(), Blocks.TUFF, 6);
         fenceGate(ModBlocks.TUFF_TILE_FENCE_GATE.item().get(), ModBlocks.TUFF_TILES.item().get(), Blocks.TUFF, 2);
 
         //Granite Set
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_GRANITE.item().get(), Blocks.GRANITE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_GRANITE.item().get(), Blocks.POLISHED_GRANITE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_GRANITE.item().get(), ModBlocks.GRANITE_BRICKS.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_GRANITE.item().get(), ModBlocks.GRANITE_TILES.item().get());
+        smelting(Blocks.GRANITE, ModBlocks.COBBLED_GRANITE.item().get(), RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POlISHED_GRANITE_WALL.item().get(), Blocks.GRANITE);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GRANITE_BRICKS.item().get(), Blocks.GRANITE);
         fence(ModBlocks.GRANITE_TILE_FENCE.item().get(), ModBlocks.GRANITE_TILES.item().get(), Blocks.GRANITE, 6);
         fenceGate(ModBlocks.GRANITE_TILE_FENCE_GATE.item().get(), ModBlocks.GRANITE_TILES.item().get(), Blocks.GRANITE, 2);
 
         //Diorite Set
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_DIORITE.item().get(), Blocks.DIORITE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_DIORITE.item().get(), Blocks.POLISHED_DIORITE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_DIORITE.item().get(), ModBlocks.DIORITE_BRICKS.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_DIORITE.item().get(), ModBlocks.DIORITE_TILES.item().get());
+        smelting(Blocks.DIORITE, ModBlocks.COBBLED_DIORITE.item().get(), RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POlISHED_DIORITE_WALL.item().get(), Blocks.DIORITE);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIORITE_BRICKS.item().get(), Blocks.DIORITE);
         fence(ModBlocks.DIORITE_TILE_FENCE.item().get(), ModBlocks.DIORITE_TILES.item().get(), Blocks.DIORITE, 6);
         fenceGate(ModBlocks.DIORITE_TILE_FENCE_GATE.item().get(), ModBlocks.DIORITE_TILES.item().get(), Blocks.DIORITE, 2);
 
         //Andesite Set
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_ANDESITE.item().get(), Blocks.ANDESITE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_ANDESITE.item().get(), Blocks.POLISHED_ANDESITE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_ANDESITE.item().get(), ModBlocks.ANDESITE_BRICKS.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_ANDESITE.item().get(), ModBlocks.ANDESITE_TILES.item().get());
+        smelting(Blocks.ANDESITE, ModBlocks.COBBLED_ANDESITE.item().get(), RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POlISHED_ANDESITE_WALL.item().get(), Blocks.ANDESITE);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.ANDESITE_BRICKS.item().get(), Blocks.ANDESITE);
         fence(ModBlocks.ANDESITE_TILE_FENCE.item().get(), ModBlocks.ANDESITE_TILES.item().get(), Blocks.ANDESITE, 6);
         fenceGate(ModBlocks.ANDESITE_TILE_FENCE_GATE.item().get(), ModBlocks.ANDESITE_TILES.item().get(), Blocks.ANDESITE, 2);
 
         //Calcite Set
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_CALCITE.item().get(), Blocks.CALCITE);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_CALCITE.item().get(), ModBlocks.POLISHED_CALCITE.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_CALCITE.item().get(), ModBlocks.CALCITE_BRICKS.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_CALCITE.item().get(), ModBlocks.CALCITE_TILES.item().get());
+        smelting(Blocks.CALCITE, ModBlocks.COBBLED_CALCITE.item().get(), RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200);
         polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_CALCITE.item().get(), Blocks.CALCITE);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_CALCITE.item().get(), Blocks.CALCITE);
         fence(ModBlocks.CALCITE_TILE_FENCE.item().get(), ModBlocks.CALCITE_TILES.item().get(), Blocks.CALCITE, 6);
         fenceGate(ModBlocks.CALCITE_TILE_FENCE_GATE.item().get(), ModBlocks.CALCITE_TILES.item().get(), Blocks.CALCITE, 2);
 
         //Dripstone Set
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_DRIPSTONE.item().get(), Blocks.DRIPSTONE_BLOCK);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_DRIPSTONE.item().get(), ModBlocks.POLISHED_DRIPSTONE.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_DRIPSTONE.item().get(), ModBlocks.DRIPSTONE_BRICKS.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_DRIPSTONE.item().get(), ModBlocks.DRIPSTONE_TILES.item().get());
+        smelting(Blocks.DRIPSTONE_BLOCK, ModBlocks.COBBLED_DRIPSTONE.item().get(), RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200);
         polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_DRIPSTONE.item().get(), Blocks.DRIPSTONE_BLOCK);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_DRIPSTONE.item().get(), Blocks.DRIPSTONE_BLOCK);
         fence(ModBlocks.DRIPSTONE_TILE_FENCE.item().get(), ModBlocks.DRIPSTONE_TILES.item().get(), Blocks.DRIPSTONE_BLOCK, 6);

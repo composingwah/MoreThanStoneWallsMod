@@ -10,6 +10,13 @@ public class ModBlockTags {
     private ModBlockTags() {
     }
 
+    public static final TagKey<Block> COBBLESTONES_GRANITE = createCommon("cobblestones/granite");
+    public static final TagKey<Block> COBBLESTONES_DIORITE = createCommon("cobblestones/diorite");
+    public static final TagKey<Block> COBBLESTONES_ANDESITE = createCommon("cobblestones/andesite");
+    public static final TagKey<Block> COBBLESTONES_TUFF = createCommon("cobblestones/tuff");
+    public static final TagKey<Block> COBBLESTONES_DRIPSTONE = createCommon("cobblestones/dripstone");
+    public static final TagKey<Block> COBBLESTONES_CALCITE = createCommon("cobblestones/calcite");
+
     public static final TagKey<Block> SANDSTONE_WALLS = createCommon("sanstone/walls");
     public static final TagKey<Block> UNCOLORED_SANDSTONE_WALLS = createCommon("sanstone/uncolored_walls");
     public static final TagKey<Block> RED_SANDSTONE_WALLS = createCommon("sanstone/red_walls");

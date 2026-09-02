@@ -1,7 +1,7 @@
 {
   "type": "stonewall:custom_stone_generation_feature",
   "config": {
-    "density": 0.4,
+    "density": 0.3,
     "minY": -15,
     "offset": 30,
     "rarity": 0.4,

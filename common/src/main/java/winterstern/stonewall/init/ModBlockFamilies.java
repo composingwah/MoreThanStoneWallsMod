@@ -109,6 +109,11 @@ public class ModBlockFamilies { // Basically only used for Datagen
             .fence(ModBlocks.GILDED_BLACKSTONE_TILE_FENCE.block().get())
             .fenceGate(ModBlocks.GILDED_BLACKSTONE_TILE_FENCE_GATE.block().get())
             .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily COBBLED_TUFF = familyBuilder(ModBlocks.COBBLED_TUFF.block().get())
+            .stairs(ModBlocks.COBBLED_TUFF_STAIRS.block().get())
+            .slab(ModBlocks.COBBLED_TUFF_SLAB.block().get())
+            .wall(ModBlocks.COBBLED_TUFF_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
     public static final BlockFamily POLISHED_TUFF = familyBuilder(Blocks.POLISHED_TUFF)
             .button(ModBlocks.POLISHED_TUFF_BUTTON.block().get())
             .pressurePlate(ModBlocks.POLISHED_TUFF_PRESSURE_PLATE.block().get())
@@ -120,6 +125,11 @@ public class ModBlockFamilies { // Basically only used for Datagen
             .fence(ModBlocks.TUFF_TILE_FENCE.block().get())
             .fenceGate(ModBlocks.TUFF_TILE_FENCE_GATE.block().get())
             .wall(ModBlocks.TUFF_TILE_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily COBBLED_GRANITE = familyBuilder(ModBlocks.COBBLED_GRANITE.block().get())
+            .stairs(ModBlocks.COBBLED_GRANITE_STAIRS.block().get())
+            .slab(ModBlocks.COBBLED_GRANITE_SLAB.block().get())
+            .wall(ModBlocks.COBBLED_GRANITE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily POLISHED_GRANITE = familyBuilder(Blocks.POLISHED_GRANITE)
             .bricks(ModBlocks.GRANITE_BRICKS.block().get())
@@ -142,6 +152,11 @@ public class ModBlockFamilies { // Basically only used for Datagen
             .wall(ModBlocks.GRANITE_TILE_WALL.block().get())
             .cracked(ModBlocks.CRACKED_GRANITE_TILES.block().get())
             .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily COBBLED_DIORITE = familyBuilder(ModBlocks.COBBLED_DIORITE.block().get())
+            .stairs(ModBlocks.COBBLED_DIORITE_STAIRS.block().get())
+            .slab(ModBlocks.COBBLED_DIORITE_SLAB.block().get())
+            .wall(ModBlocks.COBBLED_DIORITE_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
     public static final BlockFamily POLISHED_DIORITE = familyBuilder(Blocks.POLISHED_DIORITE)
             .bricks(ModBlocks.DIORITE_BRICKS.block().get())
             .wall(ModBlocks.POlISHED_DIORITE_WALL.block().get())
@@ -162,6 +177,11 @@ public class ModBlockFamilies { // Basically only used for Datagen
             .fenceGate(ModBlocks.DIORITE_TILE_FENCE_GATE.block().get())
             .wall(ModBlocks.DIORITE_TILE_WALL.block().get())
             .cracked(ModBlocks.CRACKED_DIORITE_TILES.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily COBBLED_ANDESITE = familyBuilder(ModBlocks.COBBLED_ANDESITE.block().get())
+            .stairs(ModBlocks.COBBLED_ANDESITE_STAIRS.block().get())
+            .slab(ModBlocks.COBBLED_ANDESITE_SLAB.block().get())
+            .wall(ModBlocks.COBBLED_ANDESITE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily POLISHED_ANDESITE = familyBuilder(Blocks.POLISHED_ANDESITE)
             .bricks(ModBlocks.ANDESITE_BRICKS.block().get())
@@ -188,6 +208,11 @@ public class ModBlockFamilies { // Basically only used for Datagen
             .slab(ModBlocks.DRIPSTONE_SLAB.block().get())
             .stairs(ModBlocks.DRIPSTONE_STAIRS.block().get())
             .wall(ModBlocks.DRIPSTONE_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily COBBLED_DRIPSTONE = familyBuilder(ModBlocks.COBBLED_DRIPSTONE.block().get())
+            .stairs(ModBlocks.COBBLED_DRIPSTONE_STAIRS.block().get())
+            .slab(ModBlocks.COBBLED_DRIPSTONE_SLAB.block().get())
+            .wall(ModBlocks.COBBLED_DRIPSTONE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily POLISHED_DRIPSTONE = familyBuilder(ModBlocks.POLISHED_DRIPSTONE.block().get())
             .bricks(ModBlocks.DRIPSTONE_BRICKS.block().get())
@@ -216,6 +241,11 @@ public class ModBlockFamilies { // Basically only used for Datagen
             .slab(ModBlocks.CALCITE_SLAB.block().get())
             .stairs(ModBlocks.CALCITE_STAIRS.block().get())
             .wall(ModBlocks.CALCITE_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily COBBLED_CALCITE = familyBuilder(ModBlocks.COBBLED_CALCITE.block().get())
+            .stairs(ModBlocks.COBBLED_CALCITE_STAIRS.block().get())
+            .slab(ModBlocks.COBBLED_CALCITE_SLAB.block().get())
+            .wall(ModBlocks.COBBLED_CALCITE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily POLISHED_CALCITE = familyBuilder(ModBlocks.POLISHED_CALCITE.block().get())
             .bricks(ModBlocks.CALCITE_BRICKS.block().get())
