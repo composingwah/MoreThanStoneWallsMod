@@ -123,6 +123,20 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_STONE.item().get(), count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.MOSSY_COBBLESTONE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.MOSSY_STONE_BRICKS, count);
+                                } else if (family == ModBlockFamilies.MOSSY_POLISHED_DEEPSLATE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DEEPSLATE.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_DEEPSLATE_BRICKS) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DEEPSLATE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_DEEPSLATE.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_DEEPSLATE_TILES) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DEEPSLATE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_DEEPSLATE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DEEPSLATE_BRICKS.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_COBBLED_DEEPSLATE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DEEPSLATE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_DEEPSLATE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DEEPSLATE_BRICKS.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DEEPSLATE_TILES.item().get(), count);
                                 } else if (family == ModBlockFamilies.BLACKSTONE_TILES) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.BLACKSTONE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_BLACKSTONE, count);
@@ -145,6 +159,20 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_TUFF, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.TUFF_BRICKS, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.TUFF_TILES.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_POLISHED_TUFF) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_TUFF.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_TUFF_BRICKS) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_TUFF.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_TUFF.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_TUFF_TILES) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_TUFF.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_TUFF.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_TUFF_BRICKS.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_COBBLED_TUFF) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_TUFF.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_TUFF.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_TUFF_BRICKS.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_TUFF_TILES.item().get(), count);
                                 } else if (family == ModBlockFamilies.GRANITE_BRICKS) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.GRANITE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_GRANITE, count);
@@ -157,6 +185,20 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_GRANITE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.GRANITE_BRICKS.item().get(), count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.GRANITE_TILES.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_POLISHED_GRANITE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_GRANITE.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_GRANITE_BRICKS) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_GRANITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_GRANITE.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_GRANITE_TILES) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_GRANITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_GRANITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_GRANITE_BRICKS.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_COBBLED_GRANITE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_GRANITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_GRANITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_GRANITE_BRICKS.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_GRANITE_TILES.item().get(), count);
                                 } else if (family == ModBlockFamilies.DIORITE_BRICKS) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DIORITE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_DIORITE, count);
@@ -169,6 +211,20 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_DIORITE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.DIORITE_BRICKS.item().get(), count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.DIORITE_TILES.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_POLISHED_DIORITE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DIORITE.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_DIORITE_BRICKS) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DIORITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_DIORITE.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_DIORITE_TILES) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DIORITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_DIORITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DIORITE_BRICKS.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_COBBLED_DIORITE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DIORITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_DIORITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DIORITE_BRICKS.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DIORITE_TILES.item().get(), count);
                                 } else if (family == ModBlockFamilies.ANDESITE_BRICKS) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.ANDESITE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_ANDESITE, count);
@@ -181,6 +237,20 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.POLISHED_ANDESITE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.ANDESITE_BRICKS.item().get(), count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.ANDESITE_TILES.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_POLISHED_ANDESITE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_ANDESITE.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_ANDESITE_BRICKS) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_ANDESITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_ANDESITE.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_ANDESITE_TILES) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_ANDESITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_ANDESITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_ANDESITE_BRICKS.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_COBBLED_ANDESITE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_ANDESITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_ANDESITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_ANDESITE_BRICKS.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_ANDESITE_TILES.item().get(), count);
                                 } else if (family == ModBlockFamilies.POLISHED_CALCITE) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.CALCITE, count);
                                 } else if (family == ModBlockFamilies.CALCITE_BRICKS) {
@@ -195,6 +265,20 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_CALCITE.item().get(), count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.CALCITE_BRICKS.item().get(), count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.CALCITE_TILES.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_POLISHED_CALCITE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_CALCITE.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_CALCITE_BRICKS) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_CALCITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_CALCITE.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_CALCITE_TILES) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_CALCITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_CALCITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_CALCITE_BRICKS.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_COBBLED_CALCITE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_CALCITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_CALCITE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_CALCITE_BRICKS.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_CALCITE_TILES.item().get(), count);
                                 } else if (family == ModBlockFamilies.POLISHED_DRIPSTONE) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.DRIPSTONE_BLOCK, count);
                                 } else if (family == ModBlockFamilies.DRIPSTONE_BRICKS) {
@@ -209,6 +293,20 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_DRIPSTONE.item().get(), count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.DRIPSTONE_BRICKS.item().get(), count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.DRIPSTONE_TILES.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_POLISHED_DRIPSTONE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DRIPSTONE_BLOCK.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_DRIPSTONE_BRICKS) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DRIPSTONE_BLOCK.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_DRIPSTONE.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_DRIPSTONE_TILES) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DRIPSTONE_BLOCK.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_DRIPSTONE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DRIPSTONE_BRICKS.item().get(), count);
+                                } else if (family == ModBlockFamilies.MOSSY_COBBLED_DRIPSTONE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DRIPSTONE_BLOCK.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_POLISHED_DRIPSTONE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DRIPSTONE_BRICKS.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MOSSY_DRIPSTONE_TILES.item().get(), count);
                                 } else if (family == ModBlockFamilies.END_STONE_TILES) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.END_STONE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.END_STONE_BRICKS, count);
@@ -221,6 +319,15 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.NETHERRACK, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_NETHERRACK.item().get(), count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.NETHERRACK_BRICKS.item().get(), count);
+                                } else if (family == ModBlockFamilies.POLISHED_MAGMA) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.MAGMA_BLOCK, count);
+                                } else if (family == ModBlockFamilies.MAGMA_BRICKS) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.MAGMA_BLOCK, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_MAGMA_BLOCK.item().get(), count);
+                                } else if (family == ModBlockFamilies.MAGMA_TILES) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.MAGMA_BLOCK, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.POLISHED_MAGMA_BLOCK.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.MAGMA_BRICKS.item().get(), count);
                                 } else if (family == ModBlockFamilies.MUD_TILES) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.PACKED_MUD, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.MUD_BRICKS, count);
@@ -347,7 +454,8 @@ public class StonewallRecipeProvider extends RecipeProvider {
     protected void mossy(ItemLike result, ItemLike base) { // Crafting recipe for mossy blocks like mossy cobblestone
         this.shapeless(RecipeCategory.BUILDING_BLOCKS, result)
                 .requires(Blocks.STONE).requires(Ingredient.of(Blocks.MOSS_BLOCK, Blocks.VINE))
-                .unlockedBy(getHasName(base), this.has(base)).save(this.output);
+                .group("making_mossy")
+                .unlockedBy(getHasName(base), this.has(base)).save(this.output, result.asItem().getDescriptionId() + "_from_moss");
     }
 
     protected void button(ItemLike result, ItemLike base) {
@@ -511,6 +619,21 @@ public class StonewallRecipeProvider extends RecipeProvider {
         fence(ModBlocks.DEEPSLATE_TILE_FENCE.item().get(), Blocks.DEEPSLATE_TILES, Tags.Items.COBBLESTONES_DEEPSLATE, 6);
         fenceGate(ModBlocks.DEEPSLATE_TILE_FENCE_GATE.item().get(), Blocks.DEEPSLATE_TILES, Tags.Items.COBBLESTONES_DEEPSLATE, 2);
 
+        //Mossy Deepslate Set
+
+        mossy(ModBlocks.MOSSY_DEEPSLATE.item().get(), Blocks.DEEPSLATE);
+        mossy(ModBlocks.MOSSY_COBBLED_DEEPSLATE.item().get(), Blocks.COBBLED_DEEPSLATE);
+        mossy(ModBlocks.MOSSY_POLISHED_DEEPSLATE.item().get(), Blocks.POLISHED_DEEPSLATE);
+        mossy(ModBlocks.MOSSY_DEEPSLATE_BRICKS.item().get(), Blocks.DEEPSLATE_BRICKS);
+        mossy(ModBlocks.MOSSY_DEEPSLATE_TILES.item().get(), Blocks.DEEPSLATE_TILES);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_DEEPSLATE.item().get(), ModBlocks.MOSSY_DEEPSLATE.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_DEEPSLATE.item().get(), ModBlocks.MOSSY_POLISHED_DEEPSLATE.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_DEEPSLATE.item().get(), ModBlocks.MOSSY_DEEPSLATE_BRICKS.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_DEEPSLATE.item().get(), ModBlocks.MOSSY_DEEPSLATE_TILES.item().get());
+        smelting(ModBlocks.MOSSY_DEEPSLATE.item().get(), ModBlocks.MOSSY_COBBLED_DEEPSLATE.item().get(), RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200);
+        fence(ModBlocks.MOSSY_DEEPSLATE_TILE_FENCE.item().get(), ModBlocks.MOSSY_DEEPSLATE_TILES.item().get(), ModBlocks.MOSSY_DEEPSLATE.item().get(), 6);
+        fence(ModBlocks.MOSSY_DEEPSLATE_TILE_FENCE_GATE.item().get(), ModBlocks.MOSSY_DEEPSLATE_TILES.item().get(), ModBlocks.MOSSY_DEEPSLATE.item().get(), 2);
+
         //Blackstone Set
         polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACKSTONE_TILES.item().get(), Blocks.POLISHED_BLACKSTONE_BRICKS);
         fence(ModBlocks.BLACKSTONE_TILE_FENCE.item().get(), ModBlocks.BLACKSTONE_TILES.item().get(), Blocks.BLACKSTONE, 6);
@@ -531,6 +654,21 @@ public class StonewallRecipeProvider extends RecipeProvider {
         fence(ModBlocks.TUFF_TILE_FENCE.item().get(), ModBlocks.TUFF_TILES.item().get(), Blocks.TUFF, 6);
         fenceGate(ModBlocks.TUFF_TILE_FENCE_GATE.item().get(), ModBlocks.TUFF_TILES.item().get(), Blocks.TUFF, 2);
 
+        //Mossy Tuff Set
+
+        mossy(ModBlocks.MOSSY_TUFF.item().get(), Blocks.TUFF);
+        mossy(ModBlocks.MOSSY_COBBLED_TUFF.item().get(), ModBlocks.COBBLED_TUFF.item().get());
+        mossy(ModBlocks.MOSSY_POLISHED_TUFF.item().get(), Blocks.POLISHED_TUFF);
+        mossy(ModBlocks.MOSSY_TUFF_BRICKS.item().get(), Blocks.TUFF_BRICKS);
+        mossy(ModBlocks.MOSSY_TUFF_TILES.item().get(), ModBlocks.TUFF_TILES.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_TUFF.item().get(), ModBlocks.MOSSY_TUFF.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_TUFF.item().get(), ModBlocks.MOSSY_POLISHED_TUFF.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_TUFF.item().get(), ModBlocks.MOSSY_TUFF_BRICKS.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_TUFF.item().get(), ModBlocks.MOSSY_TUFF_TILES.item().get());
+        smelting(ModBlocks.MOSSY_TUFF.item().get(), ModBlocks.MOSSY_COBBLED_TUFF.item().get(), RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200);
+        fence(ModBlocks.MOSSY_TUFF_TILE_FENCE.item().get(), ModBlocks.MOSSY_TUFF_TILES.item().get(), ModBlocks.MOSSY_TUFF.item().get(), 6);
+        fence(ModBlocks.MOSSY_TUFF_TILE_FENCE_GATE.item().get(), ModBlocks.MOSSY_TUFF_TILES.item().get(), ModBlocks.MOSSY_TUFF.item().get(), 2);
+
         //Granite Set
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_GRANITE.item().get(), Blocks.GRANITE);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_GRANITE.item().get(), Blocks.POLISHED_GRANITE);
@@ -541,6 +679,21 @@ public class StonewallRecipeProvider extends RecipeProvider {
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GRANITE_BRICKS.item().get(), Blocks.GRANITE);
         fence(ModBlocks.GRANITE_TILE_FENCE.item().get(), ModBlocks.GRANITE_TILES.item().get(), Blocks.GRANITE, 6);
         fenceGate(ModBlocks.GRANITE_TILE_FENCE_GATE.item().get(), ModBlocks.GRANITE_TILES.item().get(), Blocks.GRANITE, 2);
+
+        //Mossy Granite Set
+
+        mossy(ModBlocks.MOSSY_GRANITE.item().get(), Blocks.GRANITE);
+        mossy(ModBlocks.MOSSY_COBBLED_GRANITE.item().get(), ModBlocks.COBBLED_GRANITE.item().get());
+        mossy(ModBlocks.MOSSY_POLISHED_GRANITE.item().get(), Blocks.POLISHED_GRANITE);
+        mossy(ModBlocks.MOSSY_GRANITE_BRICKS.item().get(), ModBlocks.GRANITE_BRICKS.item().get());
+        mossy(ModBlocks.MOSSY_GRANITE_TILES.item().get(), ModBlocks.GRANITE_TILES.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_GRANITE.item().get(), ModBlocks.MOSSY_GRANITE.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_GRANITE.item().get(), ModBlocks.MOSSY_POLISHED_GRANITE.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_GRANITE.item().get(), ModBlocks.MOSSY_GRANITE_BRICKS.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_GRANITE.item().get(), ModBlocks.MOSSY_GRANITE_TILES.item().get());
+        smelting(ModBlocks.MOSSY_GRANITE.item().get(), ModBlocks.MOSSY_COBBLED_GRANITE.item().get(), RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200);
+        fence(ModBlocks.MOSSY_GRANITE_TILE_FENCE.item().get(), ModBlocks.MOSSY_GRANITE_TILES.item().get(), ModBlocks.MOSSY_GRANITE.item().get(), 6);
+        fence(ModBlocks.MOSSY_GRANITE_TILE_FENCE_GATE.item().get(), ModBlocks.MOSSY_GRANITE_TILES.item().get(), ModBlocks.MOSSY_GRANITE.item().get(), 2);
 
         //Diorite Set
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_DIORITE.item().get(), Blocks.DIORITE);
@@ -553,6 +706,21 @@ public class StonewallRecipeProvider extends RecipeProvider {
         fence(ModBlocks.DIORITE_TILE_FENCE.item().get(), ModBlocks.DIORITE_TILES.item().get(), Blocks.DIORITE, 6);
         fenceGate(ModBlocks.DIORITE_TILE_FENCE_GATE.item().get(), ModBlocks.DIORITE_TILES.item().get(), Blocks.DIORITE, 2);
 
+        //Mossy Diorite Set
+
+        mossy(ModBlocks.MOSSY_DIORITE.item().get(), Blocks.DIORITE);
+        mossy(ModBlocks.MOSSY_COBBLED_DIORITE.item().get(), ModBlocks.COBBLED_DIORITE.item().get());
+        mossy(ModBlocks.MOSSY_POLISHED_DIORITE.item().get(), Blocks.POLISHED_DIORITE);
+        mossy(ModBlocks.MOSSY_DIORITE_BRICKS.item().get(), ModBlocks.DIORITE_BRICKS.item().get());
+        mossy(ModBlocks.MOSSY_DIORITE_TILES.item().get(), ModBlocks.DIORITE_TILES.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_DIORITE.item().get(), ModBlocks.MOSSY_DIORITE.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_DIORITE.item().get(), ModBlocks.MOSSY_POLISHED_DIORITE.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_DIORITE.item().get(), ModBlocks.MOSSY_DIORITE_BRICKS.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_DIORITE.item().get(), ModBlocks.MOSSY_DIORITE_TILES.item().get());
+        smelting(ModBlocks.MOSSY_DIORITE.item().get(), ModBlocks.MOSSY_COBBLED_DIORITE.item().get(), RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200);
+        fence(ModBlocks.MOSSY_DIORITE_TILE_FENCE.item().get(), ModBlocks.MOSSY_DIORITE_TILES.item().get(), ModBlocks.MOSSY_DIORITE.item().get(), 6);
+        fence(ModBlocks.MOSSY_DIORITE_TILE_FENCE_GATE.item().get(), ModBlocks.MOSSY_DIORITE_TILES.item().get(), ModBlocks.MOSSY_DIORITE.item().get(), 2);
+
         //Andesite Set
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_ANDESITE.item().get(), Blocks.ANDESITE);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_ANDESITE.item().get(), Blocks.POLISHED_ANDESITE);
@@ -563,6 +731,21 @@ public class StonewallRecipeProvider extends RecipeProvider {
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.ANDESITE_BRICKS.item().get(), Blocks.ANDESITE);
         fence(ModBlocks.ANDESITE_TILE_FENCE.item().get(), ModBlocks.ANDESITE_TILES.item().get(), Blocks.ANDESITE, 6);
         fenceGate(ModBlocks.ANDESITE_TILE_FENCE_GATE.item().get(), ModBlocks.ANDESITE_TILES.item().get(), Blocks.ANDESITE, 2);
+
+        //Mossy Andesite Set
+
+        mossy(ModBlocks.MOSSY_ANDESITE.item().get(), Blocks.ANDESITE);
+        mossy(ModBlocks.MOSSY_COBBLED_ANDESITE.item().get(), ModBlocks.COBBLED_ANDESITE.item().get());
+        mossy(ModBlocks.MOSSY_POLISHED_ANDESITE.item().get(), Blocks.POLISHED_ANDESITE);
+        mossy(ModBlocks.MOSSY_ANDESITE_BRICKS.item().get(), ModBlocks.ANDESITE_BRICKS.item().get());
+        mossy(ModBlocks.MOSSY_ANDESITE_TILES.item().get(), ModBlocks.ANDESITE_TILES.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_ANDESITE.item().get(), ModBlocks.MOSSY_ANDESITE.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_ANDESITE.item().get(), ModBlocks.MOSSY_POLISHED_ANDESITE.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_ANDESITE.item().get(), ModBlocks.MOSSY_ANDESITE_BRICKS.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_ANDESITE.item().get(), ModBlocks.MOSSY_ANDESITE_TILES.item().get());
+        smelting(ModBlocks.MOSSY_ANDESITE.item().get(), ModBlocks.MOSSY_COBBLED_ANDESITE.item().get(), RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200);
+        fence(ModBlocks.MOSSY_ANDESITE_TILE_FENCE.item().get(), ModBlocks.MOSSY_ANDESITE_TILES.item().get(), ModBlocks.MOSSY_ANDESITE.item().get(), 6);
+        fence(ModBlocks.MOSSY_ANDESITE_TILE_FENCE_GATE.item().get(), ModBlocks.MOSSY_ANDESITE_TILES.item().get(), ModBlocks.MOSSY_ANDESITE.item().get(), 2);
 
         //Calcite Set
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_CALCITE.item().get(), Blocks.CALCITE);
@@ -575,6 +758,21 @@ public class StonewallRecipeProvider extends RecipeProvider {
         fence(ModBlocks.CALCITE_TILE_FENCE.item().get(), ModBlocks.CALCITE_TILES.item().get(), Blocks.CALCITE, 6);
         fenceGate(ModBlocks.CALCITE_TILE_FENCE_GATE.item().get(), ModBlocks.CALCITE_TILES.item().get(), Blocks.CALCITE, 2);
 
+        //Mossy Calcite Set
+
+        mossy(ModBlocks.MOSSY_CALCITE.item().get(), Blocks.CALCITE);
+        mossy(ModBlocks.MOSSY_COBBLED_CALCITE.item().get(), ModBlocks.COBBLED_CALCITE.item().get());
+        mossy(ModBlocks.MOSSY_POLISHED_CALCITE.item().get(), ModBlocks.POLISHED_CALCITE.item().get());
+        mossy(ModBlocks.MOSSY_CALCITE_BRICKS.item().get(), ModBlocks.CALCITE_BRICKS.item().get());
+        mossy(ModBlocks.MOSSY_CALCITE_TILES.item().get(), ModBlocks.CALCITE_TILES.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_CALCITE.item().get(), ModBlocks.MOSSY_CALCITE.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_CALCITE.item().get(), ModBlocks.MOSSY_POLISHED_CALCITE.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_CALCITE.item().get(), ModBlocks.MOSSY_CALCITE_BRICKS.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_CALCITE.item().get(), ModBlocks.MOSSY_CALCITE_TILES.item().get());
+        smelting(ModBlocks.MOSSY_CALCITE.item().get(), ModBlocks.MOSSY_COBBLED_CALCITE.item().get(), RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200);
+        fence(ModBlocks.MOSSY_CALCITE_TILE_FENCE.item().get(), ModBlocks.MOSSY_CALCITE_TILES.item().get(), ModBlocks.MOSSY_CALCITE.item().get(), 6);
+        fence(ModBlocks.MOSSY_CALCITE_TILE_FENCE_GATE.item().get(), ModBlocks.MOSSY_CALCITE_TILES.item().get(), ModBlocks.MOSSY_CALCITE.item().get(), 2);
+
         //Dripstone Set
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_DRIPSTONE.item().get(), Blocks.DRIPSTONE_BLOCK);
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.COBBLED_DRIPSTONE.item().get(), ModBlocks.POLISHED_DRIPSTONE.item().get());
@@ -585,6 +783,21 @@ public class StonewallRecipeProvider extends RecipeProvider {
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_DRIPSTONE.item().get(), Blocks.DRIPSTONE_BLOCK);
         fence(ModBlocks.DRIPSTONE_TILE_FENCE.item().get(), ModBlocks.DRIPSTONE_TILES.item().get(), Blocks.DRIPSTONE_BLOCK, 6);
         fenceGate(ModBlocks.DRIPSTONE_TILE_FENCE_GATE.item().get(), ModBlocks.DRIPSTONE_TILES.item().get(), Blocks.DRIPSTONE_BLOCK, 2);
+
+        //Mossy Dripstone Set
+
+        mossy(ModBlocks.MOSSY_DRIPSTONE_BLOCK.item().get(), Blocks.DRIPSTONE_BLOCK);
+        mossy(ModBlocks.MOSSY_COBBLED_DRIPSTONE.item().get(), ModBlocks.COBBLED_DRIPSTONE.item().get());
+        mossy(ModBlocks.MOSSY_POLISHED_DRIPSTONE.item().get(), ModBlocks.POLISHED_DRIPSTONE.item().get());
+        mossy(ModBlocks.MOSSY_DRIPSTONE_BRICKS.item().get(), ModBlocks.DRIPSTONE_BRICKS.item().get());
+        mossy(ModBlocks.MOSSY_DRIPSTONE_TILES.item().get(), ModBlocks.DRIPSTONE_TILES.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_DRIPSTONE.item().get(), ModBlocks.MOSSY_DRIPSTONE_BLOCK.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_DRIPSTONE.item().get(), ModBlocks.MOSSY_POLISHED_DRIPSTONE.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_DRIPSTONE.item().get(), ModBlocks.MOSSY_DRIPSTONE_BRICKS.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MOSSY_COBBLED_DRIPSTONE.item().get(), ModBlocks.MOSSY_DRIPSTONE_TILES.item().get());
+        smelting(ModBlocks.MOSSY_DRIPSTONE_BLOCK.item().get(), ModBlocks.MOSSY_COBBLED_DRIPSTONE.item().get(), RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200);
+        fence(ModBlocks.MOSSY_DRIPSTONE_TILE_FENCE.item().get(), ModBlocks.MOSSY_DRIPSTONE_TILES.item().get(), ModBlocks.MOSSY_DRIPSTONE_BLOCK.item().get(), 6);
+        fence(ModBlocks.MOSSY_DRIPSTONE_TILE_FENCE_GATE.item().get(), ModBlocks.MOSSY_DRIPSTONE_TILES.item().get(), ModBlocks.MOSSY_DRIPSTONE_BLOCK.item().get(), 2);
 
         //Endstone Set
         smelting(ModBlocks.SMOOTH_END_STONE.item().get(), Blocks.END_STONE, RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200);
@@ -599,6 +812,10 @@ public class StonewallRecipeProvider extends RecipeProvider {
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_NETHERRACK.item().get(), Blocks.NETHERRACK);
         fence(ModBlocks.NETHERRACK_TILE_FENCE.item().get(), ModBlocks.NETHERRACK_TILES.item().get(), Blocks.NETHERRACK, 6);
         fenceGate(ModBlocks.NETHERRACK_TILE_FENCE_GATE.item().get(), ModBlocks.NETHERRACK_TILES.item().get(), Blocks.NETHERRACK, 2);
+
+        //Magma Set
+        fence(ModBlocks.MAGMA_TILE_FENCE.item().get(), ModBlocks.MAGMA_TILES.item().get(), Blocks.MAGMA_BLOCK, 6);
+        fenceGate(ModBlocks.MAGMA_TILE_FENCE_GATE.item().get(), ModBlocks.MAGMA_TILES.item().get(), Blocks.MAGMA_BLOCK, 2);
 
         //Packed Mud Set
         smelting(ModBlocks.FIRED_MUD_BLOCK.item().get(), Blocks.PACKED_MUD, RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200);

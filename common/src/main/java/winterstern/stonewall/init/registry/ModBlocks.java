@@ -19,6 +19,7 @@ import winterstern.stonewall.init.block.amethyst.*;
 import winterstern.stonewall.init.block.cryingObsidian.ModCryingObsidianSlabBlock;
 import winterstern.stonewall.init.block.cryingObsidian.ModCryingObsidianStairBlock;
 import winterstern.stonewall.init.block.cryingObsidian.ModCryingObsidianWallBlock;
+import winterstern.stonewall.init.block.magma.*;
 import winterstern.stonewall.init.block.redstone.*;
 import winterstern.stonewall.init.various.ModBlockSetTypes;
 import winterstern.stonewall.init.various.ModWoodTypes;
@@ -457,6 +458,67 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> DEEPSLATE_TILE_FENCE_GATE =
             fenceGate("deepslate_tile_fence_gate", Blocks.DEEPSLATE_TILES, ModWoodTypes.DEEPSLATE);
 
+    //Mossy Deepslate Blocks
+
+    public static final BlockWithItemRegistryHandle<ModRotatedPillarBlock> MOSSY_DEEPSLATE =
+            Services.REGISTRY.registerBlockWithItem("mossy_deepslate", properties ->
+                    new ModRotatedPillarBlock(
+                            BlockBehaviour.Properties
+                                    .ofFullCopy(Blocks.DEEPSLATE)
+                                    .setId(ResourceKey.create(
+                                                    Registries.BLOCK, Identifier.fromNamespaceAndPath(
+                                                            Constants.MOD_ID, "mossy_deepslate")
+                                            )
+                                    )
+                    )
+            );
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_DEEPSLATE_STAIRS =
+            stairs("mossy_deepslate_stairs", ModBlocks.MOSSY_DEEPSLATE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_DEEPSLATE_SLAB =
+            slab("mossy_deepslate_slab", ModBlocks.MOSSY_DEEPSLATE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_DEEPSLATE_WALL =
+            wall("mossy_deepslate_wall", ModBlocks.MOSSY_DEEPSLATE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_COBBLED_DEEPSLATE =
+            block("mossy_cobbled_deepslate", Blocks.COBBLED_DEEPSLATE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_COBBLED_DEEPSLATE_STAIRS =
+            stairs("mossy_cobbled_deepslate_stairs", ModBlocks.MOSSY_COBBLED_DEEPSLATE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_COBBLED_DEEPSLATE_SLAB =
+            slab("mossy_cobbled_deepslate_slab", ModBlocks.MOSSY_COBBLED_DEEPSLATE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_COBBLED_DEEPSLATE_WALL =
+            wall("mossy_cobbled_deepslate_wall", ModBlocks.MOSSY_COBBLED_DEEPSLATE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_POLISHED_DEEPSLATE =
+            block("mossy_polished_deepslate", Blocks.POLISHED_DEEPSLATE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_POLISHED_DEEPSLATE_STAIRS =
+            stairs("mossy_polished_deepslate_stairs", ModBlocks.MOSSY_POLISHED_DEEPSLATE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_POLISHED_DEEPSLATE_SLAB =
+            slab("mossy_polished_deepslate_slab", ModBlocks.MOSSY_POLISHED_DEEPSLATE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_POLISHED_DEEPSLATE_WALL =
+            wall("mossy_polished_deepslate_wall", ModBlocks.MOSSY_POLISHED_DEEPSLATE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_DEEPSLATE_BRICKS =
+            block("mossy_deepslate_bricks", Blocks.DEEPSLATE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_DEEPSLATE_BRICK_STAIRS =
+            stairs("mossy_deepslate_brick_stairs", ModBlocks.MOSSY_DEEPSLATE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_DEEPSLATE_BRICK_SLAB =
+            slab("mossy_deepslate_brick_slab", ModBlocks.MOSSY_DEEPSLATE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_DEEPSLATE_BRICK_WALL =
+            wall("mossy_deepslate_brick_wall", ModBlocks.MOSSY_DEEPSLATE_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_DEEPSLATE_TILES =
+            block("mossy_deepslate_tiles", Blocks.DEEPSLATE_TILES);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_DEEPSLATE_TILE_STAIRS =
+            stairs("mossy_deepslate_tile_stairs", ModBlocks.MOSSY_DEEPSLATE_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_DEEPSLATE_TILE_SLAB =
+            slab("mossy_deepslate_tile_slab", ModBlocks.MOSSY_DEEPSLATE_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_DEEPSLATE_TILE_WALL =
+            wall("mossy_deepslate_tile_wall", ModBlocks.MOSSY_DEEPSLATE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> MOSSY_DEEPSLATE_TILE_FENCE =
+            fence("mossy_deepslate_tile_fence", ModBlocks.MOSSY_DEEPSLATE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> MOSSY_DEEPSLATE_TILE_FENCE_GATE =
+            fenceGate("mossy_deepslate_tile_fence_gate", ModBlocks.MOSSY_DEEPSLATE_TILES, ModWoodTypes.DEEPSLATE);
+
     //Blackstone Blocks
 
     public static final BlockWithItemRegistryHandle<ModBlock> BLACKSTONE_TILES =
@@ -557,6 +619,57 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> TUFF_TILE_FENCE_GATE =
             fenceGate("tuff_tile_fence_gate", ModBlocks.TUFF_TILES, ModWoodTypes.TUFF);
 
+    //Mossy Tuff Blocks
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_TUFF =
+            block("mossy_tuff", Blocks.TUFF);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_TUFF_STAIRS =
+            stairs("mossy_tuff_stairs", ModBlocks.MOSSY_TUFF);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_TUFF_SLAB =
+            slab("mossy_tuff_slab", ModBlocks.MOSSY_TUFF);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_TUFF_WALL =
+            wall("mossy_tuff_wall", ModBlocks.MOSSY_TUFF);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_COBBLED_TUFF =
+            block("mossy_cobbled_tuff", ModBlocks.COBBLED_TUFF);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_COBBLED_TUFF_STAIRS =
+            stairs("mossy_cobbled_tuff_stairs", ModBlocks.MOSSY_COBBLED_TUFF);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_COBBLED_TUFF_SLAB =
+            slab("mossy_cobbled_tuff_slab", ModBlocks.MOSSY_COBBLED_TUFF);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_COBBLED_TUFF_WALL =
+            wall("mossy_cobbled_tuff_wall", ModBlocks.MOSSY_COBBLED_TUFF);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_POLISHED_TUFF =
+            block("mossy_polished_tuff", Blocks.POLISHED_TUFF);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_POLISHED_TUFF_STAIRS =
+            stairs("mossy_polished_tuff_stairs", ModBlocks.MOSSY_POLISHED_TUFF);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_POLISHED_TUFF_SLAB =
+            slab("mossy_polished_tuff_slab", ModBlocks.MOSSY_POLISHED_TUFF);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_POLISHED_TUFF_WALL =
+            wall("mossy_polished_tuff_wall", ModBlocks.MOSSY_POLISHED_TUFF);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_TUFF_BRICKS =
+            block("mossy_tuff_bricks", Blocks.TUFF_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_TUFF_BRICK_STAIRS =
+            stairs("mossy_tuff_brick_stairs", ModBlocks.MOSSY_TUFF_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_TUFF_BRICK_SLAB =
+            slab("mossy_tuff_brick_slab", ModBlocks.MOSSY_TUFF_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_TUFF_BRICK_WALL =
+            wall("mossy_tuff_brick_wall", ModBlocks.MOSSY_TUFF_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_TUFF_TILES =
+            block("mossy_tuff_tiles", ModBlocks.TUFF_TILES);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_TUFF_TILE_STAIRS =
+            stairs("mossy_tuff_tile_stairs", ModBlocks.MOSSY_TUFF_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_TUFF_TILE_SLAB =
+            slab("mossy_tuff_tile_slab", ModBlocks.MOSSY_TUFF_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_TUFF_TILE_WALL =
+            wall("mossy_tuff_tile_wall", ModBlocks.MOSSY_TUFF_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> MOSSY_TUFF_TILE_FENCE =
+            fence("mossy_tuff_tile_fence", ModBlocks.MOSSY_TUFF_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> MOSSY_TUFF_TILE_FENCE_GATE =
+            fenceGate("mossy_tuff_tile_fence_gate", ModBlocks.MOSSY_TUFF_TILES, ModWoodTypes.TUFF);
+
     //Granite Blocks
 
     public static final BlockWithItemRegistryHandle<ModBlock> COBBLED_GRANITE =
@@ -600,6 +713,57 @@ public final class ModBlocks {
             fence("granite_tile_fence", ModBlocks.GRANITE_TILES);
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> GRANITE_TILE_FENCE_GATE =
             fenceGate("granite_tile_fence_gate", ModBlocks.GRANITE_TILES);
+
+    //Mossy Granite Blocks
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_GRANITE =
+            block("mossy_granite", Blocks.GRANITE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_GRANITE_STAIRS =
+            stairs("mossy_granite_stairs", ModBlocks.MOSSY_GRANITE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_GRANITE_SLAB =
+            slab("mossy_granite_slab", ModBlocks.MOSSY_GRANITE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_GRANITE_WALL =
+            wall("mossy_granite_wall", ModBlocks.MOSSY_GRANITE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_COBBLED_GRANITE =
+            block("mossy_cobbled_granite", ModBlocks.COBBLED_GRANITE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_COBBLED_GRANITE_STAIRS =
+            stairs("mossy_cobbled_granite_stairs", ModBlocks.MOSSY_COBBLED_GRANITE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_COBBLED_GRANITE_SLAB =
+            slab("mossy_cobbled_granite_slab", ModBlocks.MOSSY_COBBLED_GRANITE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_COBBLED_GRANITE_WALL =
+            wall("mossy_cobbled_granite_wall", ModBlocks.MOSSY_COBBLED_GRANITE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_POLISHED_GRANITE =
+            block("mossy_polished_granite", Blocks.POLISHED_GRANITE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_POLISHED_GRANITE_STAIRS =
+            stairs("mossy_polished_granite_stairs", ModBlocks.MOSSY_POLISHED_GRANITE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_POLISHED_GRANITE_SLAB =
+            slab("mossy_polished_granite_slab", ModBlocks.MOSSY_POLISHED_GRANITE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_POLISHED_GRANITE_WALL =
+            wall("mossy_polished_granite_wall", ModBlocks.MOSSY_POLISHED_GRANITE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_GRANITE_BRICKS =
+            block("mossy_granite_bricks", ModBlocks.GRANITE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_GRANITE_BRICK_STAIRS =
+            stairs("mossy_granite_brick_stairs", ModBlocks.MOSSY_GRANITE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_GRANITE_BRICK_SLAB =
+            slab("mossy_granite_brick_slab", ModBlocks.MOSSY_GRANITE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_GRANITE_BRICK_WALL =
+            wall("mossy_granite_brick_wall", ModBlocks.MOSSY_GRANITE_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_GRANITE_TILES =
+            block("mossy_granite_tiles", ModBlocks.GRANITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_GRANITE_TILE_STAIRS =
+            stairs("mossy_granite_tile_stairs", ModBlocks.MOSSY_GRANITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_GRANITE_TILE_SLAB =
+            slab("mossy_granite_tile_slab", ModBlocks.MOSSY_GRANITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_GRANITE_TILE_WALL =
+            wall("mossy_granite_tile_wall", ModBlocks.MOSSY_GRANITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> MOSSY_GRANITE_TILE_FENCE =
+            fence("mossy_granite_tile_fence", ModBlocks.MOSSY_GRANITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> MOSSY_GRANITE_TILE_FENCE_GATE =
+            fenceGate("mossy_granite_tile_fence_gate", ModBlocks.MOSSY_GRANITE_TILES, ModWoodTypes.STONE);
 
     //Diorite Blocks
 
@@ -645,6 +809,57 @@ public final class ModBlocks {
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> DIORITE_TILE_FENCE_GATE =
             fenceGate("diorite_tile_fence_gate", ModBlocks.DIORITE_TILES);
 
+    //Mossy Diorite Blocks
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_DIORITE =
+            block("mossy_diorite", Blocks.DIORITE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_DIORITE_STAIRS =
+            stairs("mossy_diorite_stairs", ModBlocks.MOSSY_DIORITE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_DIORITE_SLAB =
+            slab("mossy_diorite_slab", ModBlocks.MOSSY_DIORITE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_DIORITE_WALL =
+            wall("mossy_diorite_wall", ModBlocks.MOSSY_DIORITE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_COBBLED_DIORITE =
+            block("mossy_cobbled_diorite", ModBlocks.COBBLED_DIORITE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_COBBLED_DIORITE_STAIRS =
+            stairs("mossy_cobbled_diorite_stairs", ModBlocks.MOSSY_COBBLED_DIORITE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_COBBLED_DIORITE_SLAB =
+            slab("mossy_cobbled_diorite_slab", ModBlocks.MOSSY_COBBLED_DIORITE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_COBBLED_DIORITE_WALL =
+            wall("mossy_cobbled_diorite_wall", ModBlocks.MOSSY_COBBLED_DIORITE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_POLISHED_DIORITE =
+            block("mossy_polished_diorite", Blocks.POLISHED_DIORITE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_POLISHED_DIORITE_STAIRS =
+            stairs("mossy_polished_diorite_stairs", ModBlocks.MOSSY_POLISHED_DIORITE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_POLISHED_DIORITE_SLAB =
+            slab("mossy_polished_diorite_slab", ModBlocks.MOSSY_POLISHED_DIORITE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_POLISHED_DIORITE_WALL =
+            wall("mossy_polished_diorite_wall", ModBlocks.MOSSY_POLISHED_DIORITE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_DIORITE_BRICKS =
+            block("mossy_diorite_bricks", ModBlocks.DIORITE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_DIORITE_BRICK_STAIRS =
+            stairs("mossy_diorite_brick_stairs", ModBlocks.MOSSY_DIORITE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_DIORITE_BRICK_SLAB =
+            slab("mossy_diorite_brick_slab", ModBlocks.MOSSY_DIORITE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_DIORITE_BRICK_WALL =
+            wall("mossy_diorite_brick_wall", ModBlocks.MOSSY_DIORITE_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_DIORITE_TILES =
+            block("mossy_diorite_tiles", ModBlocks.DIORITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_DIORITE_TILE_STAIRS =
+            stairs("mossy_diorite_tile_stairs", ModBlocks.MOSSY_DIORITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_DIORITE_TILE_SLAB =
+            slab("mossy_diorite_tile_slab", ModBlocks.MOSSY_DIORITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_DIORITE_TILE_WALL =
+            wall("mossy_diorite_tile_wall", ModBlocks.MOSSY_DIORITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> MOSSY_DIORITE_TILE_FENCE =
+            fence("mossy_diorite_tile_fence", ModBlocks.MOSSY_DIORITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> MOSSY_DIORITE_TILE_FENCE_GATE =
+            fenceGate("mossy_diorite_tile_fence_gate", ModBlocks.MOSSY_DIORITE_TILES, ModWoodTypes.STONE);
+
     //Andesite Blocks
 
     public static final BlockWithItemRegistryHandle<ModBlock> COBBLED_ANDESITE =
@@ -688,6 +903,57 @@ public final class ModBlocks {
             fence("andesite_tile_fence", ModBlocks.ANDESITE_TILES);
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> ANDESITE_TILE_FENCE_GATE =
             fenceGate("andesite_tile_fence_gate", ModBlocks.ANDESITE_TILES, ModWoodTypes.STONE);
+
+    //Mossy Andesite Blocks
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_ANDESITE =
+            block("mossy_andesite", Blocks.ANDESITE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_ANDESITE_STAIRS =
+            stairs("mossy_andesite_stairs", ModBlocks.MOSSY_ANDESITE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_ANDESITE_SLAB =
+            slab("mossy_andesite_slab", ModBlocks.MOSSY_ANDESITE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_ANDESITE_WALL =
+            wall("mossy_andesite_wall", ModBlocks.MOSSY_ANDESITE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_COBBLED_ANDESITE =
+            block("mossy_cobbled_andesite", ModBlocks.COBBLED_ANDESITE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_COBBLED_ANDESITE_STAIRS =
+            stairs("mossy_cobbled_andesite_stairs", ModBlocks.MOSSY_COBBLED_ANDESITE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_COBBLED_ANDESITE_SLAB =
+            slab("mossy_cobbled_andesite_slab", ModBlocks.MOSSY_COBBLED_ANDESITE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_COBBLED_ANDESITE_WALL =
+            wall("mossy_cobbled_andesite_wall", ModBlocks.MOSSY_COBBLED_ANDESITE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_POLISHED_ANDESITE =
+            block("mossy_polished_andesite", Blocks.POLISHED_ANDESITE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_POLISHED_ANDESITE_STAIRS =
+            stairs("mossy_polished_andesite_stairs", ModBlocks.MOSSY_POLISHED_ANDESITE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_POLISHED_ANDESITE_SLAB =
+            slab("mossy_polished_andesite_slab", ModBlocks.MOSSY_POLISHED_ANDESITE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_POLISHED_ANDESITE_WALL =
+            wall("mossy_polished_andesite_wall", ModBlocks.MOSSY_POLISHED_ANDESITE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_ANDESITE_BRICKS =
+            block("mossy_andesite_bricks", ModBlocks.ANDESITE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_ANDESITE_BRICK_STAIRS =
+            stairs("mossy_andesite_brick_stairs", ModBlocks.MOSSY_ANDESITE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_ANDESITE_BRICK_SLAB =
+            slab("mossy_andesite_brick_slab", ModBlocks.MOSSY_ANDESITE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_ANDESITE_BRICK_WALL =
+            wall("mossy_andesite_brick_wall", ModBlocks.MOSSY_ANDESITE_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_ANDESITE_TILES =
+            block("mossy_andesite_tiles", ModBlocks.ANDESITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_ANDESITE_TILE_STAIRS =
+            stairs("mossy_andesite_tile_stairs", ModBlocks.MOSSY_ANDESITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_ANDESITE_TILE_SLAB =
+            slab("mossy_andesite_tile_slab", ModBlocks.MOSSY_ANDESITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_ANDESITE_TILE_WALL =
+            wall("mossy_andesite_tile_wall", ModBlocks.MOSSY_ANDESITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> MOSSY_ANDESITE_TILE_FENCE =
+            fence("mossy_andesite_tile_fence", ModBlocks.MOSSY_ANDESITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> MOSSY_ANDESITE_TILE_FENCE_GATE =
+            fenceGate("mossy_andesite_tile_fence_gate", ModBlocks.MOSSY_ANDESITE_TILES, ModWoodTypes.STONE);
 
     //Dripstone Blocks
 
@@ -745,6 +1011,57 @@ public final class ModBlocks {
             fence("dripstone_tile_fence", ModBlocks.DRIPSTONE_TILES);
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> DRIPSTONE_TILE_FENCE_GATE =
             fenceGate("dripstone_tile_fence_gate", ModBlocks.DRIPSTONE_TILES, ModWoodTypes.DRIPSTONE);
+
+    //Mossy Dripstone Blocks
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_DRIPSTONE_BLOCK =
+            block("mossy_dripstone_block", Blocks.DRIPSTONE_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_DRIPSTONE_STAIRS =
+            stairs("mossy_dripstone_stairs", ModBlocks.MOSSY_DRIPSTONE_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_DRIPSTONE_SLAB =
+            slab("mossy_dripstone_slab", ModBlocks.MOSSY_DRIPSTONE_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_DRIPSTONE_WALL =
+            wall("mossy_dripstone_wall", ModBlocks.MOSSY_DRIPSTONE_BLOCK);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_COBBLED_DRIPSTONE =
+            block("mossy_cobbled_dripstone", ModBlocks.COBBLED_DRIPSTONE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_COBBLED_DRIPSTONE_STAIRS =
+            stairs("mossy_cobbled_dripstone_stairs", ModBlocks.MOSSY_COBBLED_DRIPSTONE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_COBBLED_DRIPSTONE_SLAB =
+            slab("mossy_cobbled_dripstone_slab", ModBlocks.MOSSY_COBBLED_DRIPSTONE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_COBBLED_DRIPSTONE_WALL =
+            wall("mossy_cobbled_dripstone_wall", ModBlocks.MOSSY_COBBLED_DRIPSTONE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_POLISHED_DRIPSTONE =
+            block("mossy_polished_dripstone", ModBlocks.POLISHED_DRIPSTONE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_POLISHED_DRIPSTONE_STAIRS =
+            stairs("mossy_polished_dripstone_stairs", ModBlocks.MOSSY_POLISHED_DRIPSTONE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_POLISHED_DRIPSTONE_SLAB =
+            slab("mossy_polished_dripstone_slab", ModBlocks.MOSSY_POLISHED_DRIPSTONE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_POLISHED_DRIPSTONE_WALL =
+            wall("mossy_polished_dripstone_wall", ModBlocks.MOSSY_POLISHED_DRIPSTONE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_DRIPSTONE_BRICKS =
+            block("mossy_dripstone_bricks", ModBlocks.DRIPSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_DRIPSTONE_BRICK_STAIRS =
+            stairs("mossy_dripstone_brick_stairs", ModBlocks.MOSSY_DRIPSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_DRIPSTONE_BRICK_SLAB =
+            slab("mossy_dripstone_brick_slab", ModBlocks.MOSSY_DRIPSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_DRIPSTONE_BRICK_WALL =
+            wall("mossy_dripstone_brick_wall", ModBlocks.MOSSY_DRIPSTONE_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_DRIPSTONE_TILES =
+            block("mossy_dripstone_tiles", ModBlocks.DRIPSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_DRIPSTONE_TILE_STAIRS =
+            stairs("mossy_dripstone_tile_stairs", ModBlocks.MOSSY_DRIPSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_DRIPSTONE_TILE_SLAB =
+            slab("mossy_dripstone_tile_slab", ModBlocks.MOSSY_DRIPSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_DRIPSTONE_TILE_WALL =
+            wall("mossy_dripstone_tile_wall", ModBlocks.MOSSY_DRIPSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> MOSSY_DRIPSTONE_TILE_FENCE =
+            fence("mossy_dripstone_tile_fence", ModBlocks.MOSSY_DRIPSTONE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> MOSSY_DRIPSTONE_TILE_FENCE_GATE =
+            fenceGate("mossy_dripstone_tile_fence_gate", ModBlocks.MOSSY_DRIPSTONE_TILES, ModWoodTypes.DRIPSTONE);
 
     //Calcite Blocks
 
@@ -809,6 +1126,57 @@ public final class ModBlocks {
             fence("calcite_tile_fence", ModBlocks.CALCITE_TILES);
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> CALCITE_TILE_FENCE_GATE =
             fenceGate("calcite_tile_fence_gate", ModBlocks.CALCITE_TILES, ModWoodTypes.CALCITE);
+
+    //Mossy Andesite Blocks
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_CALCITE =
+            block("mossy_calcite", Blocks.CALCITE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_CALCITE_STAIRS =
+            stairs("mossy_calcite_stairs", ModBlocks.MOSSY_CALCITE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_CALCITE_SLAB =
+            slab("mossy_calcite_slab", ModBlocks.MOSSY_CALCITE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_CALCITE_WALL =
+            wall("mossy_calcite_wall", ModBlocks.MOSSY_CALCITE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_COBBLED_CALCITE =
+            block("mossy_cobbled_calcite", ModBlocks.COBBLED_CALCITE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_COBBLED_CALCITE_STAIRS =
+            stairs("mossy_cobbled_calcite_stairs", ModBlocks.MOSSY_COBBLED_CALCITE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_COBBLED_CALCITE_SLAB =
+            slab("mossy_cobbled_calcite_slab", ModBlocks.MOSSY_COBBLED_CALCITE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_COBBLED_CALCITE_WALL =
+            wall("mossy_cobbled_calcite_wall", ModBlocks.MOSSY_COBBLED_CALCITE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_POLISHED_CALCITE =
+            block("mossy_polished_calcite", ModBlocks.POLISHED_CALCITE);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_POLISHED_CALCITE_STAIRS =
+            stairs("mossy_polished_calcite_stairs", ModBlocks.MOSSY_POLISHED_CALCITE);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_POLISHED_CALCITE_SLAB =
+            slab("mossy_polished_calcite_slab", ModBlocks.MOSSY_POLISHED_CALCITE);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_POLISHED_CALCITE_WALL =
+            wall("mossy_polished_calcite_wall", ModBlocks.MOSSY_POLISHED_CALCITE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_CALCITE_BRICKS =
+            block("mossy_calcite_bricks", ModBlocks.CALCITE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_CALCITE_BRICK_STAIRS =
+            stairs("mossy_calcite_brick_stairs", ModBlocks.MOSSY_CALCITE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_CALCITE_BRICK_SLAB =
+            slab("mossy_calcite_brick_slab", ModBlocks.MOSSY_CALCITE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_CALCITE_BRICK_WALL =
+            wall("mossy_calcite_brick_wall", ModBlocks.MOSSY_CALCITE_BRICKS);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_CALCITE_TILES =
+            block("mossy_calcite_tiles", ModBlocks.CALCITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_CALCITE_TILE_STAIRS =
+            stairs("mossy_calcite_tile_stairs", ModBlocks.MOSSY_CALCITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_CALCITE_TILE_SLAB =
+            slab("mossy_calcite_tile_slab", ModBlocks.MOSSY_CALCITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModWallBlock> MOSSY_CALCITE_TILE_WALL =
+            wall("mossy_calcite_tile_wall", ModBlocks.MOSSY_CALCITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> MOSSY_CALCITE_TILE_FENCE =
+            fence("mossy_calcite_tile_fence", ModBlocks.MOSSY_CALCITE_TILES);
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> MOSSY_CALCITE_TILE_FENCE_GATE =
+            fenceGate("mossy_calcite_tile_fence_gate", ModBlocks.MOSSY_CALCITE_TILES, ModWoodTypes.CALCITE);
 
 //Basalt Blocks
 
@@ -949,6 +1317,46 @@ public final class ModBlocks {
             fence("netherrack_tile_fence", ModBlocks.NETHERRACK_TILES);
     public static final BlockWithItemRegistryHandle<ModFenceGateBlock> NETHERRACK_TILE_FENCE_GATE =
             fenceGate("netherrack_tile_fence_gate", ModBlocks.NETHERRACK_TILES, ModWoodTypes.NETHERRACK);
+
+    //Magma Blocks
+
+    public static final BlockWithItemRegistryHandle<ModMagmaStairBlock> MAGMA_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("magma_stairs", ModMagmaStairBlock::new);
+    public static final BlockWithItemRegistryHandle<ModMagmaSlabBlock> MAGMA_SLAB =
+            Services.REGISTRY.registerBlockWithItem("magma_slab", ModMagmaSlabBlock::new);
+    public static final BlockWithItemRegistryHandle<ModMagmaWallBlock> MAGMA_WALL =
+            Services.REGISTRY.registerBlockWithItem("magma_wall", ModMagmaWallBlock::new);
+
+    public static final BlockWithItemRegistryHandle<ModMagmaBlock> POLISHED_MAGMA_BLOCK =
+            Services.REGISTRY.registerBlockWithItem("polished_magma_block", ModMagmaBlock::new);
+    public static final BlockWithItemRegistryHandle<ModMagmaStairBlock> POLISHED_MAGMA_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("polished_magma_stairs", ModMagmaStairBlock::new);
+    public static final BlockWithItemRegistryHandle<ModMagmaSlabBlock> POLISHED_MAGMA_SLAB =
+            Services.REGISTRY.registerBlockWithItem("polished_magma_slab", ModMagmaSlabBlock::new);
+    public static final BlockWithItemRegistryHandle<ModMagmaWallBlock> POLISHED_MAGMA_WALL =
+            Services.REGISTRY.registerBlockWithItem("polished_magma_wall", ModMagmaWallBlock::new);
+
+    public static final BlockWithItemRegistryHandle<ModMagmaBlock> MAGMA_BRICKS =
+            Services.REGISTRY.registerBlockWithItem("magma_bricks", ModMagmaBlock::new);
+    public static final BlockWithItemRegistryHandle<ModMagmaStairBlock> MAGMA_BRICK_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("magma_brick_stairs", ModMagmaStairBlock::new);
+    public static final BlockWithItemRegistryHandle<ModMagmaSlabBlock> MAGMA_BRICK_SLAB =
+            Services.REGISTRY.registerBlockWithItem("magma_brick_slab", ModMagmaSlabBlock::new);
+    public static final BlockWithItemRegistryHandle<ModMagmaWallBlock> MAGMA_BRICK_WALL =
+            Services.REGISTRY.registerBlockWithItem("magma_brick_wall", ModMagmaWallBlock::new);
+
+    public static final BlockWithItemRegistryHandle<ModMagmaBlock> MAGMA_TILES =
+            Services.REGISTRY.registerBlockWithItem("magma_tiles", ModMagmaBlock::new);
+    public static final BlockWithItemRegistryHandle<ModMagmaStairBlock> MAGMA_TILE_STAIRS =
+            Services.REGISTRY.registerBlockWithItem("magma_tile_stairs", ModMagmaStairBlock::new);
+    public static final BlockWithItemRegistryHandle<ModMagmaSlabBlock> MAGMA_TILE_SLAB =
+            Services.REGISTRY.registerBlockWithItem("magma_tile_slab", ModMagmaSlabBlock::new);
+    public static final BlockWithItemRegistryHandle<ModMagmaWallBlock> MAGMA_TILE_WALL =
+            Services.REGISTRY.registerBlockWithItem("magma_tile_wall", ModMagmaWallBlock::new);
+    public static final BlockWithItemRegistryHandle<ModMagmaFenceBlock> MAGMA_TILE_FENCE =
+            Services.REGISTRY.registerBlockWithItem("magma_tile_fence", ModMagmaFenceBlock::new);
+    public static final BlockWithItemRegistryHandle<ModMagmaFenceGateBlock> MAGMA_TILE_FENCE_GATE =
+            Services.REGISTRY.registerBlockWithItem("magma_tile_fence_gate", ModMagmaFenceGateBlock::new);
 
     //Packed Mud Blocks
 

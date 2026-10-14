@@ -379,7 +379,7 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             } else if (translatedmaterial.contains("dripstone ")) {
                 translatedqualifier = translatedmaterial.replace("dripstone ", "tropfstein -");
             } else if (translatedmaterial.contains("calcite ")) {
-                translatedqualifier = translatedmaterial.replace("calcite ", "calcit -");
+                translatedqualifier = translatedmaterial.replace("calcite ", "kalzit -");
             } else {
                 translatedqualifier = translatedmaterial;
             }

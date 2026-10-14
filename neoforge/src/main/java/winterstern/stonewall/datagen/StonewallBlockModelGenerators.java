@@ -5,13 +5,17 @@ import net.minecraft.client.data.models.ItemModelOutput;
 import net.minecraft.client.data.models.MultiVariant;
 import net.minecraft.client.data.models.blockstates.BlockModelDefinitionGenerator;
 import net.minecraft.client.data.models.model.*;
+import net.minecraft.client.resources.model.sprite.Material;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.BlockFamily;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.RotatedPillarBlock;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.init.ModBlockFamilies;
 import winterstern.stonewall.init.block.HorizontalPane;
+import winterstern.stonewall.init.block.ModBlock;
 import winterstern.stonewall.init.registry.ModBlocks;
 
 import java.lang.reflect.Field;
@@ -23,6 +27,11 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
 
     public StonewallBlockModelGenerators(Consumer<BlockModelDefinitionGenerator> blockStateOutput, ItemModelOutput itemModelOutput, BiConsumer<Identifier, ModelInstance> modelOutput) {
         super(blockStateOutput, itemModelOutput, modelOutput);
+    }
+
+    public static Material magma() {
+        Identifier id = BuiltInRegistries.BLOCK.getKey(Blocks.MAGMA_BLOCK);
+        return new Material(id.withPath("block/magma"));
     }
 
     @Override
@@ -72,6 +81,16 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
             mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(Blocks.REDSTONE_LAMP, "_on"));
             mapping.put(TextureSlot.TOP, TextureMapping.getBlockTexture(Blocks.REDSTONE_LAMP, "_on"));
             mapping.put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(Blocks.REDSTONE_LAMP, "_on"));
+        } else if (fullBlock == ModBlocks.MOSSY_DEEPSLATE.block().get()) {
+            mapping = TexturedModel.COLUMN_WITH_WALL.get(ModBlocks.MOSSY_DEEPSLATE.block().get()).getMapping();
+            mapping.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(fullBlock));
+            mapping.put(TextureSlot.TOP, TextureMapping.getBlockTexture(fullBlock, "_top"));
+            mapping.put(TextureSlot.BOTTOM, TextureMapping.getBlockTexture(fullBlock, "_top"));
+        } else if (fullBlock == Blocks.MAGMA_BLOCK) {
+            mapping = TexturedModel.CUBE.get(Blocks.MAGMA_BLOCK).getMapping();
+            mapping.put(TextureSlot.SIDE, magma());
+            mapping.put(TextureSlot.TOP, magma());
+            mapping.put(TextureSlot.BOTTOM, magma());
         } else {
             TexturedModel texturedModel = BlockModelGenerators.TEXTURED_MODELS.getOrDefault(fullBlock, TexturedModel.CUBE.get(fullBlock));
             mapping = texturedModel.getMapping()
@@ -99,6 +118,9 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         } else if (fullBlock == Blocks.REDSTONE_LAMP) {
             mapping.put(TextureSlot.WALL, TextureMapping.getBlockTexture(Blocks.REDSTONE_LAMP, "_on"));
             mapping.put(TextureSlot.TEXTURE, TextureMapping.getBlockTexture(Blocks.REDSTONE_LAMP, "_on"));
+        } else if (fullBlock == Blocks.MAGMA_BLOCK){
+            mapping.put(TextureSlot.WALL, magma());
+            mapping.put(TextureSlot.TEXTURE, magma());
         } else {
             mapping.put(TextureSlot.WALL, TextureMapping.getBlockTexture(fullBlock, ""));
             mapping.put(TextureSlot.TEXTURE, TextureMapping.getBlockTexture(fullBlock, ""));
@@ -148,6 +170,10 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         );
     }
 
+    public void createRotatedPillarBlock(RotatedPillarBlock pillarBlock) {
+        this.createAxisAlignedPillarBlock(pillarBlock, TexturedModel.COLUMN_WITH_WALL);
+    }
+
     @Override
     public void run() {
         // Creating Models of single blocks:
@@ -158,22 +184,39 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         this.createTrivialCube(ModBlocks.MOSSY_SMOOTH_STONE.block().get());
         this.createTrivialCube(ModBlocks.MOSSY_STONE_TILES.block().get());
 
+        this.createRotatedPillarBlock(ModBlocks.MOSSY_DEEPSLATE.block().get());
+        this.createTrivialCube(ModBlocks.MOSSY_COBBLED_DEEPSLATE.block().get());
+
         this.createTrivialCube(ModBlocks.BLACKSTONE_TILES.block().get());
 
         this.createTrivialCube(ModBlocks.POLISHED_GILDED_BLACKSTONE.block().get());
 
         this.createTrivialCube(ModBlocks.COBBLED_TUFF.block().get());
         this.createTrivialCube(ModBlocks.TUFF_TILES.block().get());
+        this.createTrivialCube(ModBlocks.MOSSY_TUFF.block().get());
+        this.createTrivialCube(ModBlocks.MOSSY_COBBLED_TUFF.block().get());
 
         this.createTrivialCube(ModBlocks.COBBLED_GRANITE.block().get());
+        this.createTrivialCube(ModBlocks.MOSSY_GRANITE.block().get());
+        this.createTrivialCube(ModBlocks.MOSSY_COBBLED_GRANITE.block().get());
+
         this.createTrivialCube(ModBlocks.COBBLED_DIORITE.block().get());
+        this.createTrivialCube(ModBlocks.MOSSY_DIORITE.block().get());
+        this.createTrivialCube(ModBlocks.MOSSY_COBBLED_DIORITE.block().get());
+
         this.createTrivialCube(ModBlocks.COBBLED_ANDESITE.block().get());
+        this.createTrivialCube(ModBlocks.MOSSY_ANDESITE.block().get());
+        this.createTrivialCube(ModBlocks.MOSSY_COBBLED_ANDESITE.block().get());
 
         this.createTrivialCube(ModBlocks.COBBLED_DRIPSTONE.block().get());
         this.createTrivialCube(ModBlocks.POLISHED_DRIPSTONE.block().get());
+        this.createTrivialCube(ModBlocks.MOSSY_DRIPSTONE_BLOCK.block().get());
+        this.createTrivialCube(ModBlocks.MOSSY_COBBLED_DRIPSTONE.block().get());
 
         this.createTrivialCube(ModBlocks.COBBLED_CALCITE.block().get());
         this.createTrivialCube(ModBlocks.POLISHED_CALCITE.block().get());
+        this.createTrivialCube(ModBlocks.MOSSY_CALCITE.block().get());
+        this.createTrivialCube(ModBlocks.MOSSY_COBBLED_CALCITE.block().get());
 
         this.createTrivialCube(ModBlocks.SMOOTH_END_STONE.block().get());
         this.createTrivialCube(ModBlocks.END_STONE_TILES.block().get());
