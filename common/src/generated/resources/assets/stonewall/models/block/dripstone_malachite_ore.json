@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "stonewall:block/dripstone_malachite_ore"
+    "all": "stonewall:block/extra_ores/dripstone_malachite_ore"
   }
 }

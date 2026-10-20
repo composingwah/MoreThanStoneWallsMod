@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/brimstone_slab"
+    },
+    "type=double": {
+      "model": "biomesoplenty:block/brimstone"
+    },
+    "type=top": {
+      "model": "stonewall:block/brimstone_slab_top"
+    }
+  }
+}

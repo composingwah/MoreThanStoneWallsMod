@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/magma_brick_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/magma_bricks"
+    },
+    "type=top": {
+      "model": "stonewall:block/magma_brick_slab_top"
+    }
+  }
+}

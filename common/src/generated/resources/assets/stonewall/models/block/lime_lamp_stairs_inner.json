@@ -1,8 +1,8 @@
 {
   "parent": "minecraft:block/inner_stairs",
   "textures": {
-    "bottom": "stonewall:block/lime_lamp",
-    "side": "stonewall:block/lime_lamp",
-    "top": "stonewall:block/lime_lamp"
+    "bottom": "stonewall:block/colored_lamps/lime_lamp",
+    "side": "stonewall:block/colored_lamps/lime_lamp",
+    "top": "stonewall:block/colored_lamps/lime_lamp"
   }
 }

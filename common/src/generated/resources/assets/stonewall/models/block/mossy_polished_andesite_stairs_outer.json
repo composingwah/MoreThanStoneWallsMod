@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "stonewall:block/mossy_polished_andesite",
+    "side": "stonewall:block/mossy_polished_andesite",
+    "top": "stonewall:block/mossy_polished_andesite"
+  }
+}

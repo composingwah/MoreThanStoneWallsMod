@@ -71,7 +71,15 @@ processResources {
             'neoforge_version'             : neoforge_version,
             'neoforge_loader_version_range': neoforge_loader_version_range,
             'credits'                      : credits,
-            'java_version'                 : java_version
+            'java_version'                 : java_version,
+            'fzzy_config_version'          : fzzy_config_version,
+            'modmenu_version'              : modmenu_version,
+            'biomesOPlenty_version'        : biomesOPlenty_version,
+            'glitchCore_version'           : glitchCore_version,
+            'terraBlender_version'         : terraBlender_version,
+            'regionsUnexplored_version'    : regionsUnexplored_version,
+            'biolith_version'              : biolith_version,
+            'lithostitched_version'        : lithostitched_version
     ]
 
     var jsonExpandProps = expandProps.collectEntries {

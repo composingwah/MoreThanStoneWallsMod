@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_mossy_cobbled_dripstone": {
+      "conditions": {
+        "items": [
+          {
+            "items": "stonewall:mossy_cobbled_dripstone"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:mossy_cobbled_dripstone_wall_from_mossy_cobbled_dripstone_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_mossy_cobbled_dripstone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:mossy_cobbled_dripstone_wall_from_mossy_cobbled_dripstone_stonecutting"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "parent": "minecraft:block/slab_top",
   "textures": {
-    "bottom": "stonewall:block/brown_lamp",
-    "side": "stonewall:block/brown_lamp",
-    "top": "stonewall:block/brown_lamp"
+    "bottom": "stonewall:block/colored_lamps/brown_lamp",
+    "side": "stonewall:block/colored_lamps/brown_lamp",
+    "top": "stonewall:block/colored_lamps/brown_lamp"
   }
 }

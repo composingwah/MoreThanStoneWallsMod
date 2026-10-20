@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "biomesoplenty:cut_white_sandstone"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "stonewall:cut_white_sandstone_pressure_plate"
+  }
+}

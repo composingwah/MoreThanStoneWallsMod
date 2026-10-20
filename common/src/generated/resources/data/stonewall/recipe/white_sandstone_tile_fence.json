@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "fences",
+  "key": {
+    "m": "stonewall:white_sandstone_tiles",
+    "s": "biomesoplenty:white_sandstone"
+  },
+  "pattern": [
+    "msm",
+    "msm"
+  ],
+  "result": {
+    "count": 6,
+    "id": "stonewall:white_sandstone_tile_fence"
+  }
+}

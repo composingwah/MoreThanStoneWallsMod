@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "stonewall:block/calcite_lapis_ore"
+    "all": "stonewall:block/extra_ores/calcite_lapis_ore"
   }
 }

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "biomesoplenty:smooth_orange_sandstone",
+  "result": {
+    "id": "stonewall:orange_sandstone_tile_wall"
+  }
+}

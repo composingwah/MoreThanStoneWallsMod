@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "fences",
+  "key": {
+    "m": "stonewall:magma_tiles",
+    "s": "minecraft:magma_block"
+  },
+  "pattern": [
+    "sms",
+    "sms"
+  ],
+  "result": {
+    "count": 2,
+    "id": "stonewall:magma_tile_fence_gate"
+  }
+}

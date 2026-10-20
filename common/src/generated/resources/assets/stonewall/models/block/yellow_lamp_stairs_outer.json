@@ -1,8 +1,8 @@
 {
   "parent": "minecraft:block/outer_stairs",
   "textures": {
-    "bottom": "stonewall:block/yellow_lamp",
-    "side": "stonewall:block/yellow_lamp",
-    "top": "stonewall:block/yellow_lamp"
+    "bottom": "stonewall:block/colored_lamps/yellow_lamp",
+    "side": "stonewall:block/colored_lamps/yellow_lamp",
+    "top": "stonewall:block/colored_lamps/yellow_lamp"
   }
 }

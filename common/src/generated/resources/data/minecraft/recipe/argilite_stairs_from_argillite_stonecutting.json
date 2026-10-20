@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "regions_unexplored:argillite",
+  "result": {
+    "id": "stonewall:argilite_stairs"
+  }
+}

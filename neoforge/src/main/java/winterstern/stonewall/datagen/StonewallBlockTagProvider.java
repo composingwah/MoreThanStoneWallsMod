@@ -167,6 +167,9 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                             tag(Tags.Blocks.SANDSTONE_SLABS);
                             if (block.getDescriptionId().contains("red_sandstone")) tag(Tags.Blocks.SANDSTONE_RED_SLABS);
                             else if (block.getDescriptionId().contains("soul_sandstone")) tag(ModBlockTags.SOULSANDSTONE_SLABS);
+                            else if (block.getDescriptionId().contains("white_sandstone"));
+                            else if (block.getDescriptionId().contains("orange_sandstone"));
+                            else if (block.getDescriptionId().contains("black_sandstone"));
                             else tag(Tags.Blocks.SANDSTONE_UNCOLORED_SLABS);
                         }
                     } else if (block instanceof ModStairBlock) {
@@ -175,6 +178,9 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                             tag(Tags.Blocks.SANDSTONE_STAIRS);
                             if (block.getDescriptionId().contains("red_sandstone")) tag(Tags.Blocks.SANDSTONE_RED_STAIRS);
                             else if (block.getDescriptionId().contains("soul_sandstone")) tag(ModBlockTags.SOULSANDSTONE_STAIRS);
+                            else if (block.getDescriptionId().contains("white_sandstone"));
+                            else if (block.getDescriptionId().contains("orange_sandstone"));
+                            else if (block.getDescriptionId().contains("black_sandstone"));
                             else tag(Tags.Blocks.SANDSTONE_UNCOLORED_STAIRS);
                         }
                     } else if (block instanceof ModWallBlock) {
@@ -183,6 +189,9 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                             tag(ModBlockTags.SANDSTONE_WALLS);
                             if (block.getDescriptionId().contains("red_sandstone")) tag(ModBlockTags.RED_SANDSTONE_WALLS);
                             else if (block.getDescriptionId().contains("soul_sandstone")) tag(ModBlockTags.SOULSANDSTONE_WALLS);
+                            else if (block.getDescriptionId().contains("white_sandstone"));
+                            else if (block.getDescriptionId().contains("orange_sandstone"));
+                            else if (block.getDescriptionId().contains("black_sandstone"));
                             else tag(ModBlockTags.UNCOLORED_SANDSTONE_WALLS);
                         }
                     } else if (block instanceof ModFenceBlock) {
@@ -270,6 +279,9 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                             tag(Tags.Blocks.SANDSTONE_BLOCKS);
                             if (block.getDescriptionId().contains("red_sandstone")) tag(Tags.Blocks.SANDSTONE_RED_BLOCKS);
                             else if (block.getDescriptionId().contains("soul_sandstone")) tag(ModBlockTags.SOULSANDSTONE_BLOCKS);
+                            else if (block.getDescriptionId().contains("white_sandstone"));
+                            else if (block.getDescriptionId().contains("orange_sandstone"));
+                            else if (block.getDescriptionId().contains("black_sandstone"));
                             else tag(Tags.Blocks.SANDSTONE_UNCOLORED_BLOCKS);
                         }
                     }

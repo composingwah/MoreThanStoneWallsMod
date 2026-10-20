@@ -30,6 +30,10 @@ dependencies {
     annotationProcessor "io.github.llamalad7:mixinextras-common:0.5.3"
 
     compileOnly "me.fzzyhmstrs:fzzy_config:$fzzy_config_version+neoforge"
+
+    compileOnly "com.github.glitchfiend:BiomesOPlenty-neoforge:$minecraft_version-$biomesOPlenty_version"
+
+    compileOnly "maven.modrinth:regions-unexplored:$regionsUnexplored_version-neoforge-26.1"
 }
 
 configurations {
@@ -74,5 +78,15 @@ repositories {
     maven {
         name = "FzzyMaven"
         url = uri("https://maven.fzzyhmstrs.me/")
+    }
+    maven {
+        name = "Forge"
+        url = "https://maven.minecraftforge.net/releases"
+    }
+    maven {
+        url = "https://api.modrinth.com/maven"
+    }
+    maven {
+        url = "https://maven.terraformersmc.com/"
     }
 }

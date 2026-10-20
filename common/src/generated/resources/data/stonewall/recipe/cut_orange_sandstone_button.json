@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "biomesoplenty:cut_orange_sandstone"
+  ],
+  "result": {
+    "id": "stonewall:cut_orange_sandstone_button"
+  }
+}

@@ -208,6 +208,17 @@
     "stonewall:blue_lamp_stairs",
     "stonewall:purple_lamp_stairs",
     "stonewall:magenta_lamp_stairs",
-    "stonewall:pink_lamp_stairs"
+    "stonewall:pink_lamp_stairs",
+    "stonewall:cut_white_sandstone_stairs",
+    "stonewall:white_sandstone_brick_stairs",
+    "stonewall:white_sandstone_tile_stairs",
+    "stonewall:cut_orange_sandstone_stairs",
+    "stonewall:orange_sandstone_brick_stairs",
+    "stonewall:orange_sandstone_tile_stairs",
+    "stonewall:cut_black_sandstone_stairs",
+    "stonewall:black_sandstone_brick_stairs",
+    "stonewall:black_sandstone_tile_stairs",
+    "stonewall:brimstone_stairs",
+    "stonewall:argilite_stairs"
   ]
 }

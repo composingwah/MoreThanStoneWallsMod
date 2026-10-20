@@ -24,6 +24,9 @@
     "stonewall:polished_coal_pressure_plate",
     "stonewall:malachite_pressure_plate",
     "stonewall:bone_mosaic_pressure_plate",
-    "stonewall:polished_amethyst_pressure_plate"
+    "stonewall:polished_amethyst_pressure_plate",
+    "stonewall:cut_white_sandstone_pressure_plate",
+    "stonewall:cut_orange_sandstone_pressure_plate",
+    "stonewall:cut_black_sandstone_pressure_plate"
   ]
 }

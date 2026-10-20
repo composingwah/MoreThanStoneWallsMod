@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "stonewall:block/granite_lapis_ore"
+    "all": "stonewall:block/extra_ores/granite_lapis_ore"
   }
 }

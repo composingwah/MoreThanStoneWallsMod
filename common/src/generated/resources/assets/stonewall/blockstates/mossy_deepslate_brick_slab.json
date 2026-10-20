@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/mossy_deepslate_brick_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/mossy_deepslate_bricks"
+    },
+    "type=top": {
+      "model": "stonewall:block/mossy_deepslate_brick_slab_top"
+    }
+  }
+}

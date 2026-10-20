@@ -42,6 +42,12 @@ neoForge {
 
 dependencies {
     implementation "me.fzzyhmstrs:fzzy_config:${fzzy_config_version}+neoforge"
+    implementation "com.github.glitchfiend:BiomesOPlenty-neoforge:$minecraft_version-$biomesOPlenty_version"
+    runtimeOnly "com.github.glitchfiend:GlitchCore-neoforge:$minecraft_version-$glitchCore_version"
+    runtimeOnly "com.github.glitchfiend:TerraBlender-neoforge:$minecraft_version-$terraBlender_version"
+
+    implementation "maven.modrinth:regions-unexplored:$regionsUnexplored_version-neoforge-26.1"
+    runtimeOnly "maven.modrinth:lithostitched:$lithostitched_version-neoforge-26.1"
 }
 
 // Implement mcgradleconventions loader attribute
@@ -69,5 +75,15 @@ repositories {
     }
     maven {
         url = "https://thedarkcolour.github.io/KotlinForForge/"
+    }
+    maven {
+        name = "Forge"
+        url = "https://maven.minecraftforge.net/releases"
+    }
+    maven {
+        url = "https://api.modrinth.com/maven"
+    }
+    maven {
+        url = "https://maven.terraformersmc.com/"
     }
 }

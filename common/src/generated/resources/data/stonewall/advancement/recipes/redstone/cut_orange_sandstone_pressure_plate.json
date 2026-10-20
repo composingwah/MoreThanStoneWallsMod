@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_cut_orange_sandstone": {
+      "conditions": {
+        "items": [
+          {
+            "items": "biomesoplenty:cut_orange_sandstone"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "stonewall:cut_orange_sandstone_pressure_plate"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_cut_orange_sandstone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "stonewall:cut_orange_sandstone_pressure_plate"
+    ]
+  }
+}

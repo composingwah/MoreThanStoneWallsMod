@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:mossy_tuff",
+  "result": {
+    "count": 2,
+    "id": "stonewall:mossy_polished_tuff_slab"
+  }
+}

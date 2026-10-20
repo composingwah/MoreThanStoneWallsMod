@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/mossy_andesite_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/mossy_andesite"
+    },
+    "type=top": {
+      "model": "stonewall:block/mossy_andesite_slab_top"
+    }
+  }
+}

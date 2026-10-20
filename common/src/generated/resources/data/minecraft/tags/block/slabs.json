@@ -213,6 +213,14 @@
     "stonewall:blue_lamp_slab",
     "stonewall:purple_lamp_slab",
     "stonewall:magenta_lamp_slab",
-    "stonewall:pink_lamp_slab"
+    "stonewall:pink_lamp_slab",
+    "stonewall:white_sandstone_brick_slab",
+    "stonewall:white_sandstone_tile_slab",
+    "stonewall:orange_sandstone_brick_slab",
+    "stonewall:orange_sandstone_tile_slab",
+    "stonewall:black_sandstone_brick_slab",
+    "stonewall:black_sandstone_tile_slab",
+    "stonewall:brimstone_slab",
+    "stonewall:argilite_slab"
   ]
 }

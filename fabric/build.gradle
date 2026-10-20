@@ -14,6 +14,13 @@ dependencies {
         // It only impacts dev testing and shouldn't be an issue for a release
         exclude group: "me.lucko", module: "fabric-permissions-api"
     }
+    implementation("com.github.glitchfiend:BiomesOPlenty-fabric:$minecraft_version-$biomesOPlenty_version")
+
+    runtimeOnly("com.github.glitchfiend:GlitchCore-fabric:$minecraft_version-$glitchCore_version")
+    runtimeOnly("com.github.glitchfiend:TerraBlender-fabric:$minecraft_version-$terraBlender_version")
+
+    implementation "maven.modrinth:regions-unexplored:$regionsUnexplored_version-fabric-26.1"
+    runtimeOnly "maven.modrinth:lithostitched:$lithostitched_version-fabric-26.1"
 }
 
 loom {
@@ -62,6 +69,16 @@ repositories {
     }
     maven {
         name = "Terraformers"
+        url = "https://maven.terraformersmc.com/"
+    }
+    maven {
+        name = "Forge"
+        url = "https://maven.minecraftforge.net/releases"
+    }
+    maven {
+        url = "https://api.modrinth.com/maven"
+    }
+    maven {
         url = "https://maven.terraformersmc.com/"
     }
 }

@@ -132,6 +132,9 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                                     tag(Tags.Items.SANDSTONE_RED_SLABS);
                                 else if (item.getDescriptionId().contains("soul_sandstone"))
                                     tag(ModItemTags.SOULSANDSTONE_SLABS);
+                                else if (item.getDescriptionId().contains("white_sandstone"));
+                                else if (item.getDescriptionId().contains("orange_sandstone"));
+                                else if (item.getDescriptionId().contains("black_sandstone"));
                                 else tag(Tags.Items.SANDSTONE_UNCOLORED_SLABS);
                             }
                         } else if (item.getDescriptionId().contains("stair")) {
@@ -144,6 +147,9 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                                     tag(Tags.Items.SANDSTONE_RED_STAIRS);
                                 else if (item.getDescriptionId().contains("soul_sandstone"))
                                     tag(ModItemTags.SOULSANDSTONE_STAIRS);
+                                else if (item.getDescriptionId().contains("white_sandstone"));
+                                else if (item.getDescriptionId().contains("orange_sandstone"));
+                                else if (item.getDescriptionId().contains("black_sandstone"));
                                 else tag(Tags.Items.SANDSTONE_UNCOLORED_STAIRS);
                             }
                         } else if (item.getDescriptionId().contains("wall")) {
@@ -154,6 +160,9 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                                     tag(ModItemTags.RED_SANDSTONE_WALLS);
                                 else if (item.getDescriptionId().contains("soul_sandstone"))
                                     tag(ModItemTags.SOULSANDSTONE_WALLS);
+                                else if (item.getDescriptionId().contains("white_sandstone"));
+                                else if (item.getDescriptionId().contains("orange_sandstone"));
+                                else if (item.getDescriptionId().contains("black_sandstone"));
                                 else tag(ModItemTags.UNCOLORED_SANDSTONE_WALLS);
                             }
                         } else if (item.getDescriptionId().contains("trapdoor")) {
@@ -230,6 +239,9 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                             if (item.getDescriptionId().contains("red_sandstone")) tag(Tags.Items.SANDSTONE_RED_BLOCKS);
                             else if (item.getDescriptionId().contains("soul_sandstone"))
                                 tag(ModItemTags.SOULSANDSTONE_BLOCKS);
+                            else if (item.getDescriptionId().contains("white_sandstone"));
+                            else if (item.getDescriptionId().contains("orange_sandstone"));
+                            else if (item.getDescriptionId().contains("black_sandstone"));
                             else tag(Tags.Items.SANDSTONE_UNCOLORED_BLOCKS);
                         } else if (isLamp) tag(ModItemTags.LAMPS).add(item);
                     }

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/orange_sandstone_brick_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/orange_sandstone_bricks"
+    },
+    "type=top": {
+      "model": "stonewall:block/orange_sandstone_brick_slab_top"
+    }
+  }
+}

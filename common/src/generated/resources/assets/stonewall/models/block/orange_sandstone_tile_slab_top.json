@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "stonewall:block/bop_compat/orange_sandstone_tiles",
+    "side": "stonewall:block/bop_compat/orange_sandstone_tiles",
+    "top": "stonewall:block/bop_compat/orange_sandstone_tiles"
+  }
+}

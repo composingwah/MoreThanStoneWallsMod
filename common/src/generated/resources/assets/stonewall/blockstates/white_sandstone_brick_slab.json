@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/white_sandstone_brick_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/white_sandstone_bricks"
+    },
+    "type=top": {
+      "model": "stonewall:block/white_sandstone_brick_slab_top"
+    }
+  }
+}

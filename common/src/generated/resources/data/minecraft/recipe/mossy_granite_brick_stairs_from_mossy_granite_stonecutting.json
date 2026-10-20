@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:mossy_granite",
+  "result": {
+    "id": "stonewall:mossy_granite_brick_stairs"
+  }
+}

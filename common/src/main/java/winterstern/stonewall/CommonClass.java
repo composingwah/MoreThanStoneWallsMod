@@ -2,6 +2,8 @@ package winterstern.stonewall;
 
 import winterstern.stonewall.init.data.ModDataComponents;
 import winterstern.stonewall.init.registry.*;
+import winterstern.stonewall.init.registry.compat.BOP.ModBOPBlocks;
+import winterstern.stonewall.init.registry.compat.RU.ModRUBlocks;
 import winterstern.stonewall.services.Services;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.Items;
@@ -11,6 +13,12 @@ public class CommonClass {
 
     public static boolean fzzyConfigLoaded() {
         return Services.PLATFORM.isModLoaded(Constants.FZZY_CONFIG_ID);
+    }
+    public static boolean bopLoaded() {
+        return Services.PLATFORM.isModLoaded(Constants.BOP_ID);
+    }
+    public static boolean regionsUELoaded() {
+        return Services.PLATFORM.isModLoaded(Constants.REGIONS_UE_ID);
     }
 
 
@@ -28,9 +36,18 @@ public class CommonClass {
 
             Constants.LOG.info("Fzzy Config found, generating config");
         } else Constants.LOG.info("Fzzy Config not found, not using config may cause crashes in certain circumstances");
-
         ModSoundEvents.load();
         ModBlocks.load();
+        if (bopLoaded()) {
+            ModBOPBlocks.load();
+
+            Constants.LOG.info("Biomes O'Plenty found, loading compatibility blocks");
+        }
+        if (regionsUELoaded()) {
+            ModRUBlocks.load();
+
+            Constants.LOG.info("Regions Unexplored found, loading compatibility blocks");
+        }
         ModItems.load();
         ModTabs.load();
         ModFeatureWorldGen.load();

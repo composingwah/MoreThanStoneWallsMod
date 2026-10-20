@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "biomesoplenty:cut_black_sandstone",
+  "result": {
+    "id": "stonewall:black_sandstone_bricks"
+  }
+}

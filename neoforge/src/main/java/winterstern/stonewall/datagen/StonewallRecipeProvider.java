@@ -1,5 +1,6 @@
 package winterstern.stonewall.datagen;
 
+import biomesoplenty.api.block.BOPBlocks;
 import com.google.common.collect.ImmutableMap;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
@@ -26,6 +27,9 @@ import winterstern.stonewall.init.ModBlockFamilies;
 import winterstern.stonewall.init.registry.ModBlocks;
 import winterstern.stonewall.init.registry.ModItemTags;
 import winterstern.stonewall.init.registry.ModItems;
+import winterstern.stonewall.init.registry.compat.BOP.ModBOPBlockFamilies;
+import winterstern.stonewall.init.registry.compat.BOP.ModBOPBlocks;
+import winterstern.stonewall.init.registry.compat.RU.ModRUBlockFamilies;
 
 import java.util.List;
 import java.util.Map;
@@ -443,6 +447,42 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                 } else if (family == ModBlockFamilies.PACKED_SNOW_BRICKS) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.PACKED_SNOW.item().get(), count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBlocks.CUT_PACKED_SNOW.item().get(), count);
+
+                                    //BOP Compat
+
+                                } else if (family == ModBOPBlockFamilies.CUT_WHITE_SANDSTONE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.WHITE_SANDSTONE, count);
+                                } else if (family == ModBOPBlockFamilies.WHITE_SANDSTONE_BRICKS) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.WHITE_SANDSTONE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_WHITE_SANDSTONE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_WHITE_SANDSTONE, count);
+                                } else if (family == ModBOPBlockFamilies.WHITE_SANDSTONE_TILES) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.WHITE_SANDSTONE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_WHITE_SANDSTONE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_WHITE_SANDSTONE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBOPBlocks.WHITE_SANDSTONE_BRICKS.item().get(), count);
+                                } else if (family == ModBOPBlockFamilies.CUT_ORANGE_SANDSTONE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.ORANGE_SANDSTONE, count);
+                                } else if (family == ModBOPBlockFamilies.ORANGE_SANDSTONE_BRICKS) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.ORANGE_SANDSTONE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_ORANGE_SANDSTONE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_ORANGE_SANDSTONE, count);
+                                } else if (family == ModBOPBlockFamilies.ORANGE_SANDSTONE_TILES) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.ORANGE_SANDSTONE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_ORANGE_SANDSTONE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_ORANGE_SANDSTONE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBOPBlocks.ORANGE_SANDSTONE_BRICKS.item().get(), count);
+                                } else if (family == ModBOPBlockFamilies.CUT_BLACK_SANDSTONE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.BLACK_SANDSTONE, count);
+                                } else if (family == ModBOPBlockFamilies.BLACK_SANDSTONE_BRICKS) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.BLACK_SANDSTONE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_BLACK_SANDSTONE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_BLACK_SANDSTONE, count);
+                                } else if (family == ModBOPBlockFamilies.BLACK_SANDSTONE_TILES) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.BLACK_SANDSTONE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_BLACK_SANDSTONE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_BLACK_SANDSTONE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBOPBlocks.BLACK_SANDSTONE_BRICKS.item().get(), count);
                                 }
                             }
                         }
@@ -1192,11 +1232,33 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(Items.CHORUS_FRUIT), this.has(Items.CHORUS_FRUIT))
                 .save(output);
         smelting(ModItems.BIOME_CATALYST.get(), ModItems.POWDERED_BIOME_CATALYST.get(), RecipeCategory.MISC, CookingBookCategory.MISC, 1.0F, 200, Items.NETHERITE_INGOT);
+
+        //BOPCompat
+
+        //White Sandstone Set
+        fence(ModBOPBlocks.WHITE_SANDSTONE_TILE_FENCE.item().get(), ModBOPBlocks.WHITE_SANDSTONE_TILES.item().get(), BOPBlocks.WHITE_SANDSTONE, 6);
+        fenceGate(ModBOPBlocks.WHITE_SANDSTONE_TILE_FENCE_GATE.item().get(), ModBOPBlocks.WHITE_SANDSTONE_TILES.item().get(), BOPBlocks.WHITE_SANDSTONE, 2);
+
+        //Orange Sandstone Set
+        fence(ModBOPBlocks.ORANGE_SANDSTONE_TILE_FENCE.item().get(), ModBOPBlocks.ORANGE_SANDSTONE_TILES.item().get(), BOPBlocks.ORANGE_SANDSTONE, 6);
+        fenceGate(ModBOPBlocks.ORANGE_SANDSTONE_TILE_FENCE_GATE.item().get(), ModBOPBlocks.ORANGE_SANDSTONE_TILES.item().get(), BOPBlocks.ORANGE_SANDSTONE, 2);
+
+        //Black Sandstone Set
+        fence(ModBOPBlocks.BLACK_SANDSTONE_TILE_FENCE.item().get(), ModBOPBlocks.BLACK_SANDSTONE_TILES.item().get(), BOPBlocks.BLACK_SANDSTONE, 6);
+        fenceGate(ModBOPBlocks.BLACK_SANDSTONE_TILE_FENCE_GATE.item().get(), ModBOPBlocks.BLACK_SANDSTONE_TILES.item().get(), BOPBlocks.BLACK_SANDSTONE, 2);
     }
 
     @Override
     protected void generateForEnabledBlockFamilies(FeatureFlagSet enabledFeatures) {
         winterstern.stonewall.init.ModBlockFamilies.getAllFamilies()
+                .filter(
+                        BlockFamily::shouldGenerateCraftingRecipe
+                ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));
+        ModBOPBlockFamilies.getAllFamilies()
+                .filter(
+                        BlockFamily::shouldGenerateCraftingRecipe
+                ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));
+        ModRUBlockFamilies.getAllFamilies()
                 .filter(
                         BlockFamily::shouldGenerateCraftingRecipe
                 ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));

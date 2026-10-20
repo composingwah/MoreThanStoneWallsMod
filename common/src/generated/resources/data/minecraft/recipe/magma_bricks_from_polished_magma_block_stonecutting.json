@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:polished_magma_block",
+  "result": {
+    "id": "stonewall:magma_bricks"
+  }
+}

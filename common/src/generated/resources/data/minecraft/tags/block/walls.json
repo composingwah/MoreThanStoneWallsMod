@@ -194,6 +194,20 @@
     "stonewall:blue_terracotta_wall",
     "stonewall:purple_terracotta_wall",
     "stonewall:magenta_terracotta_wall",
-    "stonewall:pink_terracotta_wall"
+    "stonewall:pink_terracotta_wall",
+    "stonewall:smooth_white_sandstone_wall",
+    "stonewall:cut_white_sandstone_wall",
+    "stonewall:white_sandstone_brick_wall",
+    "stonewall:white_sandstone_tile_wall",
+    "stonewall:smooth_orange_sandstone_wall",
+    "stonewall:cut_orange_sandstone_wall",
+    "stonewall:orange_sandstone_brick_wall",
+    "stonewall:orange_sandstone_tile_wall",
+    "stonewall:smooth_black_sandstone_wall",
+    "stonewall:cut_black_sandstone_wall",
+    "stonewall:black_sandstone_brick_wall",
+    "stonewall:black_sandstone_tile_wall",
+    "stonewall:brimstone_wall",
+    "stonewall:argilite_wall"
   ]
 }

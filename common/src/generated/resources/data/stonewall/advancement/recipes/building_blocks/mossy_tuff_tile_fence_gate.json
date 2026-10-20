@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_mossy_tuff_tiles": {
+      "conditions": {
+        "items": [
+          {
+            "items": "stonewall:mossy_tuff_tiles"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "stonewall:mossy_tuff_tile_fence_gate"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_mossy_tuff_tiles"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "stonewall:mossy_tuff_tile_fence_gate"
+    ]
+  }
+}

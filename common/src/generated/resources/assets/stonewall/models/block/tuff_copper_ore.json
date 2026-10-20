@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "stonewall:block/tuff_copper_ore"
+    "all": "stonewall:block/extra_ores/tuff_copper_ore"
   }
 }

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:mossy_andesite",
+  "result": {
+    "id": "stonewall:mossy_polished_andesite_wall"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/mossy_dripstone_brick_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/mossy_dripstone_bricks"
+    },
+    "type=top": {
+      "model": "stonewall:block/mossy_dripstone_brick_slab_top"
+    }
+  }
+}

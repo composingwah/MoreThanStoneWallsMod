@@ -199,8 +199,34 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             } else {
                 translatedmaterial = translatedvariant.replace("red sandstone", "roter sandstein");
             }
+        } else if (translatedvariant.contains("black sandstone")) {
+            if (isFeminine(translatedvariant) || isPlural(translatedvariant)) {
+                translatedmaterial = translatedvariant.replace("black sandstone", "schwarze sandstein");
+            } else if (isNeutrum(translatedvariant)){
+                translatedmaterial = translatedvariant.replace("black sandstone", "schwarzes sandstein");
+            } else {
+                translatedmaterial = translatedvariant.replace("black sandstone", "schwarzer sandstein");
+            }
+        } else if (translatedvariant.contains("orange sandstone")) {
+            if (isFeminine(translatedvariant) || isPlural(translatedvariant)) {
+                translatedmaterial = translatedvariant.replace("orange sandstone", "orangene sandstein");
+            } else if (isNeutrum(translatedvariant)){
+                translatedmaterial = translatedvariant.replace("orange sandstone", "orangenes sandstein");
+            } else {
+                translatedmaterial = translatedvariant.replace("orange sandstone", "orangener sandstein");
+            }
+        } else if (translatedvariant.contains("white sandstone")) {
+            if (isFeminine(translatedvariant) || isPlural(translatedvariant)) {
+                translatedmaterial = translatedvariant.replace("white sandstone", "weiße sandstein");
+            } else if (isNeutrum(translatedvariant)){
+                translatedmaterial = translatedvariant.replace("white sandstone", "weißes sandstein");
+            } else {
+                translatedmaterial = translatedvariant.replace("white sandstone", "weißer sandstein");
+            }
         } else if (translatedvariant.contains("sandstone")) {
             translatedmaterial = translatedvariant.replace("sandstone", "sandstein");
+        } else if (translatedvariant.contains("brimstone")) {
+            translatedmaterial = translatedvariant.replace("brimstone", "schwefel");
         } else if (translatedvariant.contains("fired mud")) {
             if (isFeminine(translatedvariant) || isPlural(translatedvariant)) {
                 translatedmaterial = translatedvariant.replace("fired mud", "gebrannte schlamm");
@@ -247,7 +273,7 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             translatedmaterial = translatedvariant.replace("blackstone", "schwarzstein");
         } else if (translatedvariant.contains("deepslate")) {
                 translatedmaterial = translatedvariant.replace("deepslate", "tiefenschiefer");
-        } else if (translatedvariant.contains("stone")) {
+        } else if (translatedvariant.contains("stone") && !translatedvariant.contains("redstone")) {
             translatedmaterial = translatedvariant.replace("stone", "stein");
         } else if (translatedvariant.contains("wool")) {
             translatedmaterial = translatedvariant.replace("wool", "woll");
@@ -265,7 +291,7 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             if (translatedvariant.endsWith("lamp")) {
                 translatedmaterial = translatedvariant.replace("lamp", "lampe");
             } else if (translatedvariant.contains("redstone lamp")) {
-                translatedmaterial = translatedvariant.replace("redstone lamp", "redstonelampen");
+                translatedmaterial = translatedvariant.replace("redstone lamp", "redstone-lampen");
             } else {
                 translatedmaterial = translatedvariant.replace("lamp", "lampen");
             }

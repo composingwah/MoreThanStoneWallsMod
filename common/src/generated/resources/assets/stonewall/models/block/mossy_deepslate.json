@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "stonewall:block/mossy_deepslate_top",
+    "side": "stonewall:block/mossy_deepslate"
+  }
+}

@@ -9,6 +9,8 @@ public class Constants {
 	public static final String MOD_ID = "stonewall";
 	public static final String MOD_NAME = "Stonewall";
 	public static final String FZZY_CONFIG_ID = "fzzy_config";
+	public static final String BOP_ID = "biomesoplenty";
+	public static final String REGIONS_UE_ID = "regions_unexplored";
 	public static final Logger LOG = LoggerFactory.getLogger(MOD_NAME);
 
 	public static Identifier id(String name) {

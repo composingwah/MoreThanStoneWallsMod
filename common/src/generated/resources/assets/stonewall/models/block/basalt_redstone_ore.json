@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "stonewall:block/basalt_redstone_ore"
+    "all": "stonewall:block/extra_ores/basalt_redstone_ore"
   }
 }

@@ -48,6 +48,9 @@
     "stonewall:malachite_adorned_brick_fence",
     "stonewall:bone_fence",
     "stonewall:polished_amethyst_fence",
-    "stonewall:amethyst_adorned_brick_fence"
+    "stonewall:amethyst_adorned_brick_fence",
+    "stonewall:white_sandstone_tile_fence",
+    "stonewall:orange_sandstone_tile_fence",
+    "stonewall:black_sandstone_tile_fence"
   ]
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "stonewall:block/light_blue_lamp"
+    "all": "stonewall:block/colored_lamps/light_blue_lamp"
   }
 }

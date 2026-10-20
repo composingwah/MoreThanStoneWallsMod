@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "stonewall:block/polished_magma_block",
+    "side": "stonewall:block/polished_magma_block",
+    "top": "stonewall:block/polished_magma_block"
+  }
+}
