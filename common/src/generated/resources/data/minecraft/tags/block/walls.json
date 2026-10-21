@@ -208,6 +208,12 @@
     "stonewall:black_sandstone_brick_wall",
     "stonewall:black_sandstone_tile_wall",
     "stonewall:brimstone_wall",
+    "stonewall:smooth_brimstone_wall",
+    "stonewall:brimstone_tile_wall",
+    "stonewall:rose_quartz_wall",
+    "stonewall:polished_rose_quartz_wall",
+    "stonewall:polished_rose_quartz_brick_wall",
+    "stonewall:rose_quartz_adorned_brick_wall",
     "stonewall:argilite_wall"
   ]
 }

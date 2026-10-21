@@ -213,6 +213,12 @@
     "stonewall:black_sandstone_brick_slab",
     "stonewall:black_sandstone_tile_slab",
     "stonewall:brimstone_slab",
+    "stonewall:smooth_brimstone_slab",
+    "stonewall:brimstone_tile_slab",
+    "stonewall:rose_quartz_slab",
+    "stonewall:polished_rose_quartz_slab",
+    "stonewall:polished_rose_quartz_brick_slab",
+    "stonewall:rose_quartz_adorned_brick_slab",
     "stonewall:argilite_slab"
   ]
 }

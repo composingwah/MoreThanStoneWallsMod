@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "fences",
+  "key": {
+    "m": "stonewall:polished_rose_quartz_block",
+    "s": "biomesoplenty:rose_quartz_chunk"
+  },
+  "pattern": [
+    "msm",
+    "msm"
+  ],
+  "result": {
+    "count": 6,
+    "id": "stonewall:polished_rose_quartz_fence"
+  }
+}

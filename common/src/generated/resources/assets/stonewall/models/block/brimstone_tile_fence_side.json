@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_side",
+  "textures": {
+    "texture": "stonewall:block/bop_compat/brimstone_tiles"
+  }
+}

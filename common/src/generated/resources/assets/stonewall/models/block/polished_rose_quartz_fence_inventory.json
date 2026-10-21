@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_inventory",
+  "textures": {
+    "texture": "stonewall:block/bop_compat/polished_rose_quartz_block"
+  }
+}

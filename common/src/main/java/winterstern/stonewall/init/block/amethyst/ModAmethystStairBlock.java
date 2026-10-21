@@ -21,6 +21,11 @@ public class ModAmethystStairBlock extends ModStairBlock {
                 .requiresCorrectToolForDrops()
         );
     }
+    public ModAmethystStairBlock(Properties properties, Float strength) {
+        super(properties
+                .strength(strength)
+        );
+    }
 
     protected void onProjectileHit(final Level level, final BlockState state, final BlockHitResult hitResult, final Projectile projectile) {
         if (!level.isClientSide()) {

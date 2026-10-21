@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:polished_rose_quartz_block",
+  "result": {
+    "id": "stonewall:chiseled_rose_quartz_block"
+  }
+}

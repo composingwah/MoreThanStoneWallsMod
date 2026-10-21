@@ -5,11 +5,16 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
+import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.block.state.properties.WoodType;
+import net.minecraft.world.level.material.MapColor;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.block.*;
+import winterstern.stonewall.init.block.amethyst.*;
+import winterstern.stonewall.init.various.ModBlockSetTypes;
 import winterstern.stonewall.init.various.ModWoodTypes;
 import winterstern.stonewall.services.Services;
 import winterstern.stonewall.services.util.BlockWithItemRegistryHandle;
@@ -92,6 +97,49 @@ public final class ModBOPBlocks {
     }
     static BlockWithItemRegistryHandle<ModPressurePlateBlock> pressurePlate(String name, Supplier<Block> base) {
         return pressurePlate(name, base, BlockSetType.STONE);
+    }
+    static BlockWithItemRegistryHandle<ModAmethystBlock> gemBlock(String name, Supplier<Block> base) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModAmethystBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+                );
+    }
+    static BlockWithItemRegistryHandle<ModAmethystBlock> gemBlock(String name, Supplier<Block> base, int lightLevel) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModAmethystBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .lightLevel((statex) -> lightLevel)
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+        );
+    }
+    static BlockWithItemRegistryHandle<ModAmethystStairBlock> gemStairs(String name, Supplier<Block> base) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModAmethystStairBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+        );
+    }
+    static BlockWithItemRegistryHandle<ModAmethystSlabBlock> gemSlab(String name, Supplier<Block> base) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModAmethystSlabBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+        );
+    }
+    static BlockWithItemRegistryHandle<ModAmethystWallBlock> gemWall(String name, Supplier<Block> base) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModAmethystWallBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+        );
+    }
+    static BlockWithItemRegistryHandle<ModAmethystFenceBlock> gemFence(String name, Supplier<Block> base) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModAmethystFenceBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+        );
+    }
+    static BlockWithItemRegistryHandle<ModAmethystFenceGateBlock> gemFenceGate(String name, Supplier<Block> base) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModAmethystFenceGateBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+        );
     }
 
     //Main Registry Body
@@ -224,5 +272,93 @@ public final class ModBOPBlocks {
             slab("brimstone_slab", () -> BOPBlocks.BRIMSTONE);
     public static final BlockWithItemRegistryHandle<ModWallBlock> BRIMSTONE_WALL =
             wall("brimstone_wall", () -> BOPBlocks.BRIMSTONE);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> SMOOTH_BRIMSTONE =
+            block("smooth_brimstone", () -> BOPBlocks.BRIMSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> SMOOTH_BRIMSTONE_STAIRS =
+            stairs("smooth_brimstone_stairs", () -> ModBOPBlocks.SMOOTH_BRIMSTONE.block().get());
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> SMOOTH_BRIMSTONE_SLAB =
+            slab("smooth_brimstone_slab", () -> ModBOPBlocks.SMOOTH_BRIMSTONE.block().get());
+    public static final BlockWithItemRegistryHandle<ModWallBlock> SMOOTH_BRIMSTONE_WALL =
+            wall("smooth_brimstone_wall", () -> ModBOPBlocks.SMOOTH_BRIMSTONE.block().get());
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> SMOOTH_BRIMSTONE_BUTTON =
+            button("smooth_brimstone_button", () -> ModBOPBlocks.SMOOTH_BRIMSTONE.block().get(), ModBlockSetTypes.STONES);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> SMOOTH_BRIMSTONE_PRESSURE_PLATE =
+            pressurePlate("smooth_brimstone_pressure_plate", () -> ModBOPBlocks.SMOOTH_BRIMSTONE.block().get(), ModBlockSetTypes.STONES);
+
+    public static final BlockWithItemRegistryHandle<ModBlock> BRIMSTONE_TILES =
+            block("brimstone_tiles", () -> BOPBlocks.BRIMSTONE_BRICKS);
+    public static final BlockWithItemRegistryHandle<ModStairBlock> BRIMSTONE_TILE_STAIRS =
+            stairs("brimstone_tile_stairs", () -> ModBOPBlocks.BRIMSTONE_TILES.block().get());
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> BRIMSTONE_TILE_SLAB =
+            slab("brimstone_tile_slab", () -> ModBOPBlocks.BRIMSTONE_TILES.block().get());
+    public static final BlockWithItemRegistryHandle<ModWallBlock> BRIMSTONE_TILE_WALL =
+            wall("brimstone_tile_wall", () -> ModBOPBlocks.BRIMSTONE_TILES.block().get());
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> BRIMSTONE_TILE_FENCE =
+            fence("brimstone_tile_fence", () -> ModBOPBlocks.BRIMSTONE_TILES.block().get());
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> BRIMSTONE_TILE_FENCE_GATE =
+            fenceGate("brimstone_tile_fence_gate", () -> ModBOPBlocks.BRIMSTONE_TILES.block().get(), ModWoodTypes.STONE);
+
+    //Rose Quartz Blocks
+
+    public static final BlockWithItemRegistryHandle<ModAmethystStairBlock> ROSE_QUARTZ_STAIRS =
+            gemStairs("rose_quartz_stairs", () -> BOPBlocks.ROSE_QUARTZ_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModAmethystSlabBlock> ROSE_QUARTZ_SLAB =
+            gemSlab("rose_quartz_slab", () -> BOPBlocks.ROSE_QUARTZ_BLOCK);
+    public static final BlockWithItemRegistryHandle<ModAmethystWallBlock> ROSE_QUARTZ_WALL =
+            gemWall("rose_quartz_wall", () -> BOPBlocks.ROSE_QUARTZ_BLOCK);
+
+    public static final BlockWithItemRegistryHandle<ModAmethystBlock> POLISHED_ROSE_QUARTZ_BLOCK =
+            gemBlock("polished_rose_quartz_block", () -> BOPBlocks.ROSE_QUARTZ_BLOCK, 6);
+    public static final BlockWithItemRegistryHandle<ModAmethystBlock> CHISELED_ROSE_QUARTZ_BLOCK =
+            gemBlock("chiseled_rose_quartz_block", () -> ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get(), 11);
+    public static final BlockWithItemRegistryHandle<ModAmethystStairBlock> POLISHED_ROSE_QUARTZ_STAIRS =
+            gemStairs("polished_rose_quartz_stairs", () -> ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<ModAmethystSlabBlock> POLISHED_ROSE_QUARTZ_SLAB =
+            gemSlab("polished_rose_quartz_slab", () -> ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<ModAmethystWallBlock> POLISHED_ROSE_QUARTZ_WALL =
+            gemWall("polished_rose_quartz_wall", () -> ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<ModAmethystFenceBlock> POLISHED_ROSE_QUARTZ_FENCE =
+            gemFence("polished_rose_quartz_fence", () -> ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<ModAmethystFenceGateBlock> POLISHED_ROSE_QUARTZ_FENCE_GATE =
+            gemFenceGate("polished_rose_quartz_fence_gate", () -> ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_ROSE_QUARTZ_BUTTON =
+            button("polished_rose_quartz_button", () -> ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get(), ModBlockSetTypes.AMETHYST);
+    public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_ROSE_QUARTZ_PRESSURE_PLATE =
+            pressurePlate("polished_rose_quartz_pressure_plate", () -> ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get(), ModBlockSetTypes.AMETHYST);
+
+    public static final BlockWithItemRegistryHandle<ModAmethystBlock> POLISHED_ROSE_QUARTZ_BRICKS =
+            gemBlock("polished_rose_quartz_bricks", () -> ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get(), 4);
+    public static final BlockWithItemRegistryHandle<ModAmethystStairBlock> POLISHED_ROSE_QUARTZ_BRICK_STAIRS =
+            gemStairs("polished_rose_quartz_brick_stairs", () -> ModBOPBlocks.POLISHED_ROSE_QUARTZ_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<ModAmethystSlabBlock> POLISHED_ROSE_QUARTZ_BRICK_SLAB =
+            gemSlab("polished_rose_quartz_brick_slab", () -> ModBOPBlocks.POLISHED_ROSE_QUARTZ_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<ModAmethystWallBlock> POLISHED_ROSE_QUARTZ_BRICK_WALL =
+            gemWall("polished_rose_quartz_brick_wall", () -> ModBOPBlocks.POLISHED_ROSE_QUARTZ_BRICKS.block().get());
+
+    public static final BlockWithItemRegistryHandle<ModBlock> ROSE_QUARTZ_ADORNED_BRICKS =
+            block("rose_quartz_adorned_bricks",
+                    properties -> new ModBlock(
+                            properties
+                                    .mapColor(MapColor.CRIMSON_STEM)
+                                    .instrument(NoteBlockInstrument.BASEDRUM)
+                                    .sound(SoundType.AMETHYST)
+                                    .requiresCorrectToolForDrops()
+                                    .lightLevel((statex) -> 2)
+                                    .strength(2.0F, 6.0F)));
+    public static final BlockWithItemRegistryHandle<ModStairBlock> ROSE_QUARTZ_ADORNED_BRICK_STAIRS =
+            stairs("rose_quartz_adorned_brick_stairs", () -> ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<ModSlabBlock> ROSE_QUARTZ_ADORNED_BRICK_SLAB =
+            slab("rose_quartz_adorned_brick_slab", () -> ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<ModWallBlock> ROSE_QUARTZ_ADORNED_BRICK_WALL =
+            wall("rose_quartz_adorned_brick_wall", () -> ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<ModFenceBlock> ROSE_QUARTZ_ADORNED_BRICK_FENCE =
+            fence("rose_quartz_adorned_brick_fence", () -> ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<ModFenceGateBlock> ROSE_QUARTZ_ADORNED_BRICK_FENCE_GATE =
+            fenceGate("rose_quartz_adorned_brick_fence_gate", () -> ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICKS.block().get(), ModWoodTypes.AMETHYST);
+
+
+
+
 
 }

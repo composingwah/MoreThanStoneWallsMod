@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "stonewall:polished_rose_quartz_block"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "stonewall:polished_rose_quartz_pressure_plate"
+  }
+}

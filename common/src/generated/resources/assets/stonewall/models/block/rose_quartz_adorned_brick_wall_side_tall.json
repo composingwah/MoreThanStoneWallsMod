@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_wall_side_tall",
+  "textures": {
+    "wall": "stonewall:block/bop_compat/rose_quartz_adorned_bricks"
+  }
+}

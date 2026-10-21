@@ -1,6 +1,7 @@
 package winterstern.stonewall.datagen;
 
 import biomesoplenty.api.block.BOPBlocks;
+import biomesoplenty.api.item.BOPItems;
 import com.google.common.collect.ImmutableMap;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
@@ -483,6 +484,17 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_BLACK_SANDSTONE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_BLACK_SANDSTONE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBOPBlocks.BLACK_SANDSTONE_BRICKS.item().get(), count);
+                                } else if (family == ModBOPBlockFamilies.BRIMSTONE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBOPBlocks.SMOOTH_BRIMSTONE.item().get(), count);
+                                } else if (family == ModBOPBlockFamilies.BRIMSTONE_TILES) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBOPBlocks.SMOOTH_BRIMSTONE.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.BRIMSTONE, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.BRIMSTONE_BRICKS, count);
+                                } else if (family == ModBOPBlockFamilies.POLISHED_ROSE_QUARTZ) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.ROSE_QUARTZ_BLOCK, count);
+                                } else if (family == ModBOPBlockFamilies.POLISHED_ROSE_QUARTZ_BRICKS) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.ROSE_QUARTZ_BLOCK, count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.item().get(), count);
                                 }
                             }
                         }
@@ -1246,6 +1258,27 @@ public class StonewallRecipeProvider extends RecipeProvider {
         //Black Sandstone Set
         fence(ModBOPBlocks.BLACK_SANDSTONE_TILE_FENCE.item().get(), ModBOPBlocks.BLACK_SANDSTONE_TILES.item().get(), BOPBlocks.BLACK_SANDSTONE, 6);
         fenceGate(ModBOPBlocks.BLACK_SANDSTONE_TILE_FENCE_GATE.item().get(), ModBOPBlocks.BLACK_SANDSTONE_TILES.item().get(), BOPBlocks.BLACK_SANDSTONE, 2);
+
+        //Brimstone Set
+        smelting(ModBOPBlocks.SMOOTH_BRIMSTONE.item().get(), BOPBlocks.BRIMSTONE, RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, 0.5F, 200, BOPBlocks.BRIMSTONE);
+        polished(RecipeCategory.BUILDING_BLOCKS, ModBOPBlocks.BRIMSTONE_TILES.item().get(), BOPBlocks.BRIMSTONE_BRICKS);
+        fence(ModBOPBlocks.BRIMSTONE_TILE_FENCE.item().get(), ModBOPBlocks.BRIMSTONE_TILES.item().get(), BOPBlocks.BRIMSTONE, 6);
+        fenceGate(ModBOPBlocks.BRIMSTONE_TILE_FENCE_GATE.item().get(), ModBOPBlocks.BRIMSTONE_TILES.item().get(), BOPBlocks.BRIMSTONE, 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, BOPBlocks.BRIMSTONE, ModBOPBlocks.SMOOTH_BRIMSTONE.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, BOPBlocks.BRIMSTONE_BRICKS, ModBOPBlocks.SMOOTH_BRIMSTONE.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, BOPBlocks.BRIMSTONE_BRICK_STAIRS, ModBOPBlocks.SMOOTH_BRIMSTONE.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, BOPBlocks.BRIMSTONE_BRICK_SLAB, ModBOPBlocks.SMOOTH_BRIMSTONE.item().get(), 2);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, BOPBlocks.CHISELED_BRIMSTONE_BRICKS, ModBOPBlocks.SMOOTH_BRIMSTONE.item().get());
+
+        //Rose Quartz Set
+        polished(RecipeCategory.BUILDING_BLOCKS, ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.item().get(), BOPBlocks.ROSE_QUARTZ_BLOCK);
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.item().get(), BOPBlocks.ROSE_QUARTZ_BLOCK);
+        fence(ModBOPBlocks.POLISHED_ROSE_QUARTZ_FENCE.item().get(), ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.item().get(), BOPItems.ROSE_QUARTZ_CHUNK, 6);
+        fenceGate(ModBOPBlocks.POLISHED_ROSE_QUARTZ_FENCE_GATE.item().get(), ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.item().get(), BOPItems.ROSE_QUARTZ_CHUNK, 2);
+
+        adornedBricks(ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICKS.item().get(), BOPItems.ROSE_QUARTZ_CHUNK);
+        fence(ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICK_FENCE.item().get(), ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
+        fenceGate(ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICK_FENCE_GATE.item().get(), ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
     }
 
     @Override

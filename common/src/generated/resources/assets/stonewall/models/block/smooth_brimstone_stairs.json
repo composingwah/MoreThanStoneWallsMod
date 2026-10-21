@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "stonewall:block/bop_compat/smooth_brimstone",
+    "side": "stonewall:block/bop_compat/smooth_brimstone",
+    "top": "stonewall:block/bop_compat/smooth_brimstone"
+  }
+}

@@ -23,6 +23,12 @@ public class ModAmethystFenceGateBlock extends ModFenceGateBlock {
                         .requiresCorrectToolForDrops()
         );
     }
+    public ModAmethystFenceGateBlock(Properties properties, Float strength) {
+        super(ModWoodTypes.AMETHYST,
+                properties
+                .strength(strength)
+        );
+    }
 
     protected void onProjectileHit(final Level level, final BlockState state, final BlockHitResult hitResult, final Projectile projectile) {
         if (!level.isClientSide()) {

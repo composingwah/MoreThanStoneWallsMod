@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "biomesoplenty:rose_quartz_block",
+  "result": {
+    "count": 2,
+    "id": "stonewall:polished_rose_quartz_brick_slab"
+  }
+}

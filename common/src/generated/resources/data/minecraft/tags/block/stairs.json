@@ -227,6 +227,12 @@
     "stonewall:black_sandstone_brick_stairs",
     "stonewall:black_sandstone_tile_stairs",
     "stonewall:brimstone_stairs",
+    "stonewall:smooth_brimstone_stairs",
+    "stonewall:brimstone_tile_stairs",
+    "stonewall:rose_quartz_stairs",
+    "stonewall:polished_rose_quartz_stairs",
+    "stonewall:polished_rose_quartz_brick_stairs",
+    "stonewall:rose_quartz_adorned_brick_stairs",
     "stonewall:argilite_stairs"
   ]
 }

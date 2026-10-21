@@ -506,6 +506,12 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         this.folderedCubeModel(ModBlocks.MAGENTA_LAMP.block().get());
         this.folderedCubeModel(ModBlocks.PINK_LAMP.block().get());
 
+        this.folderedCubeModel(ModBOPBlocks.SMOOTH_BRIMSTONE.block().get());
+        this.folderedCubeModel(ModBOPBlocks.BRIMSTONE_TILES.block().get());
+
+        this.folderedCubeModel(ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get());
+        this.folderedCubeModel(ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICKS.block().get());
+
         // Creates Models for each Block in every BlockFamily
         winterstern.stonewall.init.ModBlockFamilies.getAllFamilies()
                 .filter(BlockFamily::shouldGenerateModel)

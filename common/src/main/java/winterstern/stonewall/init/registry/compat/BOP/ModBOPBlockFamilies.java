@@ -106,4 +106,46 @@ public class ModBOPBlockFamilies {
             .slab(ModBOPBlocks.BRIMSTONE_SLAB.block().get())
             .wall(ModBOPBlocks.BRIMSTONE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily SMOOTH_BRIMSTONE = familyBuilder(ModBOPBlocks.SMOOTH_BRIMSTONE.block().get())
+            .stairs(ModBOPBlocks.SMOOTH_BRIMSTONE_STAIRS.block().get())
+            .slab(ModBOPBlocks.SMOOTH_BRIMSTONE_SLAB.block().get())
+            .wall(ModBOPBlocks.SMOOTH_BRIMSTONE_WALL.block().get())
+            .button(ModBOPBlocks.SMOOTH_BRIMSTONE_BUTTON.block().get())
+            .pressurePlate(ModBOPBlocks.SMOOTH_BRIMSTONE_PRESSURE_PLATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily BRIMSTONE_TILES = familyBuilder(ModBOPBlocks.BRIMSTONE_TILES.block().get())
+            .stairs(ModBOPBlocks.BRIMSTONE_TILE_STAIRS.block().get())
+            .slab(ModBOPBlocks.BRIMSTONE_TILE_SLAB.block().get())
+            .wall(ModBOPBlocks.BRIMSTONE_TILE_WALL.block().get())
+            .fence(ModBOPBlocks.BRIMSTONE_TILE_FENCE.block().get())
+            .fenceGate(ModBOPBlocks.BRIMSTONE_TILE_FENCE_GATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily ROSE_QUARTZ = familyBuilder(BOPBlocks.ROSE_QUARTZ_BLOCK)
+            .stairs(ModBOPBlocks.ROSE_QUARTZ_STAIRS.block().get())
+            .slab(ModBOPBlocks.ROSE_QUARTZ_SLAB.block().get())
+            .wall(ModBOPBlocks.ROSE_QUARTZ_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily POLISHED_ROSE_QUARTZ = familyBuilder(ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get())
+            .bricks(ModBOPBlocks.POLISHED_ROSE_QUARTZ_BRICKS.block().get())
+            .chiseled(ModBOPBlocks.CHISELED_ROSE_QUARTZ_BLOCK.block().get())
+            .stairs(ModBOPBlocks.POLISHED_ROSE_QUARTZ_STAIRS.block().get())
+            .slab(ModBOPBlocks.POLISHED_ROSE_QUARTZ_SLAB.block().get())
+            .wall(ModBOPBlocks.POLISHED_ROSE_QUARTZ_WALL.block().get())
+            .fence(ModBOPBlocks.POLISHED_ROSE_QUARTZ_FENCE.block().get())
+            .fenceGate(ModBOPBlocks.POLISHED_ROSE_QUARTZ_FENCE_GATE.block().get())
+            .button(ModBOPBlocks.POLISHED_ROSE_QUARTZ_BUTTON.block().get())
+            .pressurePlate(ModBOPBlocks.POLISHED_ROSE_QUARTZ_PRESSURE_PLATE.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily POLISHED_ROSE_QUARTZ_BRICKS = familyBuilder(ModBOPBlocks.POLISHED_ROSE_QUARTZ_BRICKS.block().get())
+            .stairs(ModBOPBlocks.POLISHED_ROSE_QUARTZ_BRICK_STAIRS.block().get())
+            .slab(ModBOPBlocks.POLISHED_ROSE_QUARTZ_BRICK_SLAB.block().get())
+            .wall(ModBOPBlocks.POLISHED_ROSE_QUARTZ_BRICK_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily ROSE_QUARTZ_ADORNED_BRICKS = familyBuilder(ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICKS.block().get())
+            .stairs(ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICK_STAIRS.block().get())
+            .slab(ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICK_SLAB.block().get())
+            .wall(ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICK_WALL.block().get())
+            .fence(ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICK_FENCE.block().get())
+            .fenceGate(ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICK_FENCE_GATE.block().get())
+            .generateStonecutterRecipe().getFamily();
 }

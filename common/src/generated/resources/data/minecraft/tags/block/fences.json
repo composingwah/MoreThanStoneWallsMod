@@ -51,6 +51,9 @@
     "stonewall:amethyst_adorned_brick_fence",
     "stonewall:white_sandstone_tile_fence",
     "stonewall:orange_sandstone_tile_fence",
-    "stonewall:black_sandstone_tile_fence"
+    "stonewall:black_sandstone_tile_fence",
+    "stonewall:brimstone_tile_fence",
+    "stonewall:polished_rose_quartz_fence",
+    "stonewall:rose_quartz_adorned_brick_fence"
   ]
 }

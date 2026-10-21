@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "stonewall:polished_rose_quartz_block"
+  ],
+  "result": {
+    "id": "stonewall:polished_rose_quartz_button"
+  }
+}
