@@ -1,6 +1,7 @@
 {
   "values": [
     "minecraft:calcite",
-    "minecraft:dripstone_block"
+    "minecraft:dripstone_block",
+    "#stonewall:mossy_stones"
   ]
 }

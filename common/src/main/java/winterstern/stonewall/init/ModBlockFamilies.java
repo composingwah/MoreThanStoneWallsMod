@@ -148,6 +148,14 @@ public class ModBlockFamilies { // Basically only used for Datagen
             .button(ModBlocks.POLISHED_TUFF_BUTTON.block().get())
             .pressurePlate(ModBlocks.POLISHED_TUFF_PRESSURE_PLATE.block().get())
             .generateStonecutterRecipe().getFamily();
+    public static final BlockFamily TUFF_TILES = familyBuilder(ModBlocks.TUFF_TILES.block().get())
+            .cracked(ModBlocks.CRACKED_TUFF_TILES.block().get())
+            .slab(ModBlocks.TUFF_TILE_SLAB.block().get())
+            .stairs(ModBlocks.TUFF_TILE_STAIRS.block().get())
+            .fence(ModBlocks.TUFF_TILE_FENCE.block().get())
+            .fenceGate(ModBlocks.TUFF_TILE_FENCE_GATE.block().get())
+            .wall(ModBlocks.TUFF_TILE_WALL.block().get())
+            .generateStonecutterRecipe().getFamily();
     public static final BlockFamily MOSSY_TUFF = familyBuilder(ModBlocks.MOSSY_TUFF.block().get())
             .bricks(ModBlocks.MOSSY_POLISHED_TUFF.block().get())
             .stairs(ModBlocks.MOSSY_TUFF_STAIRS.block().get())
@@ -177,14 +185,6 @@ public class ModBlockFamilies { // Basically only used for Datagen
             .wall(ModBlocks.MOSSY_TUFF_TILE_WALL.block().get())
             .fence(ModBlocks.MOSSY_TUFF_TILE_FENCE.block().get())
             .fenceGate(ModBlocks.MOSSY_TUFF_TILE_FENCE_GATE.block().get())
-            .generateStonecutterRecipe().getFamily();
-    public static final BlockFamily TUFF_TILES = familyBuilder(ModBlocks.TUFF_TILES.block().get())
-            .cracked(ModBlocks.CRACKED_TUFF_TILES.block().get())
-            .slab(ModBlocks.TUFF_TILE_SLAB.block().get())
-            .stairs(ModBlocks.TUFF_TILE_STAIRS.block().get())
-            .fence(ModBlocks.TUFF_TILE_FENCE.block().get())
-            .fenceGate(ModBlocks.TUFF_TILE_FENCE_GATE.block().get())
-            .wall(ModBlocks.TUFF_TILE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily COBBLED_GRANITE = familyBuilder(ModBlocks.COBBLED_GRANITE.block().get())
             .stairs(ModBlocks.COBBLED_GRANITE_STAIRS.block().get())

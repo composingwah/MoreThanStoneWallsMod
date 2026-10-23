@@ -1,3 +1,12 @@
 {
-  "values": []
+  "values": [
+    "stonewall:soul_sandstone",
+    "stonewall:chiseled_soul_sandstone",
+    "stonewall:smooth_soul_sandstone",
+    "stonewall:cut_soul_sandstone",
+    "stonewall:soul_sandstone_bricks",
+    "stonewall:cracked_soul_sandstone_bricks",
+    "stonewall:soul_sandstone_tiles",
+    "stonewall:cracked_soul_sandstone_tiles"
+  ]
 }

@@ -31,6 +31,8 @@
     "stonewall:cut_orange_sandstone_pressure_plate",
     "stonewall:cut_black_sandstone_pressure_plate",
     "stonewall:smooth_brimstone_pressure_plate",
-    "stonewall:polished_rose_quartz_pressure_plate"
+    "stonewall:polished_rose_quartz_pressure_plate",
+    "stonewall:polished_chalk_pressure_plate",
+    "stonewall:polished_argillite_pressure_plate"
   ]
 }

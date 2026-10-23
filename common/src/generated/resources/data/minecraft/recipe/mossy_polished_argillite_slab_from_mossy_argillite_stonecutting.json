@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:mossy_argillite",
+  "result": {
+    "count": 2,
+    "id": "stonewall:mossy_polished_argillite_slab"
+  }
+}

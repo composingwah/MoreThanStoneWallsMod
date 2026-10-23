@@ -1,5 +1,6 @@
 package winterstern.stonewall;
 
+import winterstern.stonewall.config.ConfigAccess;
 import winterstern.stonewall.init.data.ModDataComponents;
 import winterstern.stonewall.init.registry.*;
 import winterstern.stonewall.init.registry.compat.BOP.ModBOPBlocks;
@@ -15,10 +16,12 @@ public class CommonClass {
         return Services.PLATFORM.isModLoaded(Constants.FZZY_CONFIG_ID);
     }
     public static boolean bopLoaded() {
-        return Services.PLATFORM.isModLoaded(Constants.BOP_ID);
+        if (ConfigAccess.bopCompat()) return Services.PLATFORM.isModLoaded(Constants.BOP_ID);
+        return false;
     }
     public static boolean regionsUELoaded() {
-        return Services.PLATFORM.isModLoaded(Constants.REGIONS_UE_ID);
+        if (ConfigAccess.ruCompat()) return Services.PLATFORM.isModLoaded(Constants.REGIONS_UE_ID);
+        return false;
     }
 
 

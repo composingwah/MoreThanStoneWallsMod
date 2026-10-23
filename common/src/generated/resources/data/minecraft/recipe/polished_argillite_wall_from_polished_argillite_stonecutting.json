@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:polished_argillite",
+  "result": {
+    "id": "stonewall:polished_argillite_wall"
+  }
+}

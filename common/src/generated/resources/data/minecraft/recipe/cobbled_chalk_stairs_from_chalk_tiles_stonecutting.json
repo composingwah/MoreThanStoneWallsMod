@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:chalk_tiles",
+  "result": {
+    "id": "stonewall:cobbled_chalk_stairs"
+  }
+}

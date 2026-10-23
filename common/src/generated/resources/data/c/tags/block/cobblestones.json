@@ -12,6 +12,10 @@
     "stonewall:cobbled_dripstone",
     "stonewall:mossy_cobbled_dripstone",
     "stonewall:cobbled_calcite",
-    "stonewall:mossy_cobbled_calcite"
+    "stonewall:mossy_cobbled_calcite",
+    "stonewall:cobbled_chalk",
+    "stonewall:mossy_cobbled_chalk",
+    "stonewall:cobbled_argillite",
+    "stonewall:mossy_cobbled_argillite"
   ]
 }

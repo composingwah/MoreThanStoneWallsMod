@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/mossy_argillite_brick_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/mossy_argillite_bricks"
+    },
+    "type=top": {
+      "model": "stonewall:block/mossy_argillite_brick_slab_top"
+    }
+  }
+}

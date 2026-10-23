@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "regions_unexplored:polished_chalk"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "stonewall:polished_chalk_pressure_plate"
+  }
+}

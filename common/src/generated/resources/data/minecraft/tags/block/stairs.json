@@ -233,6 +233,26 @@
     "stonewall:polished_rose_quartz_stairs",
     "stonewall:polished_rose_quartz_brick_stairs",
     "stonewall:rose_quartz_adorned_brick_stairs",
-    "stonewall:argilite_stairs"
+    "stonewall:cobbled_chalk_stairs",
+    "stonewall:chalk_tile_stairs",
+    "stonewall:mossy_chalk_stairs",
+    "stonewall:mossy_cobbled_chalk_stairs",
+    "stonewall:mossy_polished_chalk_stairs",
+    "stonewall:mossy_chalk_brick_stairs",
+    "stonewall:mossy_chalk_tile_stairs",
+    "stonewall:argillite_stairs",
+    "stonewall:cobbled_argillite_stairs",
+    "stonewall:polished_argillite_stairs",
+    "stonewall:argillite_brick_stairs",
+    "stonewall:argillite_tile_stairs",
+    "stonewall:mossy_argillite_stairs",
+    "stonewall:mossy_cobbled_argillite_stairs",
+    "stonewall:mossy_polished_argillite_stairs",
+    "stonewall:mossy_argillite_brick_stairs",
+    "stonewall:mossy_argillite_tile_stairs",
+    "stonewall:cobalt_obsidian_stairs",
+    "stonewall:polished_cobalt_obsidian_stairs",
+    "stonewall:cobalt_obsidian_brick_stairs",
+    "stonewall:cobalt_obsidian_tile_stairs"
   ]
 }

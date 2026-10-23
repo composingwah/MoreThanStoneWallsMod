@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:mossy_argillite",
+  "result": {
+    "id": "stonewall:mossy_argillite_bricks"
+  }
+}

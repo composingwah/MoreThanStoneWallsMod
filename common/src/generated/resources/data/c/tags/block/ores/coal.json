@@ -6,6 +6,8 @@
     "stonewall:andesite_coal_ore",
     "stonewall:dripstone_coal_ore",
     "stonewall:calcite_coal_ore",
-    "stonewall:basalt_coal_ore"
+    "stonewall:basalt_coal_ore",
+    "stonewall:chalk_coal_ore",
+    "stonewall:argillite_coal_ore"
   ]
 }

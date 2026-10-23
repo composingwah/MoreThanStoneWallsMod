@@ -227,6 +227,26 @@
     "stonewall:polished_rose_quartz_slab",
     "stonewall:polished_rose_quartz_brick_slab",
     "stonewall:rose_quartz_adorned_brick_slab",
-    "stonewall:argilite_slab"
+    "stonewall:cobbled_chalk_slab",
+    "stonewall:chalk_tile_slab",
+    "stonewall:mossy_chalk_slab",
+    "stonewall:mossy_cobbled_chalk_slab",
+    "stonewall:mossy_polished_chalk_slab",
+    "stonewall:mossy_chalk_brick_slab",
+    "stonewall:mossy_chalk_tile_slab",
+    "stonewall:argillite_slab",
+    "stonewall:cobbled_argillite_slab",
+    "stonewall:polished_argillite_slab",
+    "stonewall:argillite_brick_slab",
+    "stonewall:argillite_tile_slab",
+    "stonewall:mossy_argillite_slab",
+    "stonewall:mossy_cobbled_argillite_slab",
+    "stonewall:mossy_polished_argillite_slab",
+    "stonewall:mossy_argillite_brick_slab",
+    "stonewall:mossy_argillite_tile_slab",
+    "stonewall:cobalt_obsidian_slab",
+    "stonewall:polished_cobalt_obsidian_slab",
+    "stonewall:cobalt_obsidian_brick_slab",
+    "stonewall:cobalt_obsidian_tile_slab"
   ]
 }

@@ -32,6 +32,7 @@ public class StonewallConfig extends Config {
     public BiomeStaffSection biomeStaffSection = new BiomeStaffSection();
 
     public static class BiomeStaffSection extends ConfigSection {
+
         @Name("Biome Staff Range multiplier")
         @Desc("Modifies the radius of Biome Staff items:")
         public ValidatedFloat biomeStaffRangeMultiplier = new ValidatedFloat(1F, 100F, 0.01F, ValidatedNumber.WidgetType.TEXTBOX);
@@ -55,9 +56,14 @@ public class StonewallConfig extends Config {
     public WorldgenSection worldgenSection = new WorldgenSection();
 
     public static class WorldgenSection extends ConfigSection {
+
         @Name("More ore variants")
         @Desc("Wether other variants of vanilla ores in different stones should generate:")
         public ValidatedBoolean generateMoreOreVariants = new ValidatedBoolean(true);
+
+        @Name("Regions unexplored ore variants")
+        @Desc("If regions unexplored is installed, should chalk and argillite ores generate")
+        public ValidatedBoolean generateRegionsUnexploredOreVariants = new ValidatedBoolean(true);
 
         @Name("Custom ore veins")
         @Desc("Wether any custom ore vein should generate. On Fabric a complete restart is neccessary for changes to take effect!")
@@ -78,6 +84,22 @@ public class StonewallConfig extends Config {
         @Desc("If true, removes generation of vanilla blobs of dirt and gravel in the underground. On Fabric a complete restart is neccessary for changes to take effect!")
         @RequiresAction(action = Action.RELOAD_DATA)
         public ValidatedBoolean disableVanillaDirtBlobs = new ValidatedBoolean(true);
+    }
+
+    @Name("Compatibility Settings")
+    @Desc("Warninng! Touches the registry, not advised to do in existing worlds, blocks can go missing!")
+    @RequiresAction(action = Action.RESTART)
+    public CompatibilitySection compatibilitySection = new CompatibilitySection();
+
+    public static class CompatibilitySection extends ConfigSection {
+
+        @Name("Biomes O'Plenty compatibility blocks")
+        @Desc("If false, disables additions to the BOP-Blocksets. Does nothing if Biomes O'Plenty is not loaded")
+        public ValidatedBoolean bopCompatibility = new ValidatedBoolean(true);
+
+        @Name("Regions Unexplored compatibility blocks")
+        @Desc("If false, disables additions to the RU-Blocksets. Does nothing if Regions Unexplored is not loaded")
+        public ValidatedBoolean ruCompatibility = new ValidatedBoolean(true);
     }
 
     @Override

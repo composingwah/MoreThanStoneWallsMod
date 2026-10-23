@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:mossy_argillite_tiles",
+  "result": {
+    "id": "stonewall:mossy_cobbled_argillite_stairs"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "fences",
+  "key": {
+    "m": "stonewall:mossy_argillite_tiles",
+    "s": "stonewall:mossy_argillite"
+  },
+  "pattern": [
+    "msm",
+    "msm"
+  ],
+  "result": {
+    "count": 2,
+    "id": "stonewall:mossy_argillite_tile_fence_gate"
+  }
+}

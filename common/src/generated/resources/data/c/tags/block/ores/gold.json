@@ -6,6 +6,8 @@
     "stonewall:andesite_gold_ore",
     "stonewall:dripstone_gold_ore",
     "stonewall:calcite_gold_ore",
-    "stonewall:basalt_gold_ore"
+    "stonewall:basalt_gold_ore",
+    "stonewall:chalk_gold_ore",
+    "stonewall:argillite_gold_ore"
   ]
 }

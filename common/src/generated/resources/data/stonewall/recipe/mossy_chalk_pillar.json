@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "pillars",
+  "key": {
+    "b": "stonewall:mossy_chalk"
+  },
+  "pattern": [
+    "b",
+    "b"
+  ],
+  "result": {
+    "id": "stonewall:mossy_chalk_pillar"
+  }
+}

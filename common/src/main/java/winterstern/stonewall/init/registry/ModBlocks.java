@@ -2263,8 +2263,8 @@ public final class ModBlocks {
     //Ore Variants:
         //Coal:
 
-    static IntProvider coalProvider = UniformInt.of(0, 2);
-    static float coalStrength = 3.0F;
+    public static IntProvider coalProvider = UniformInt.of(0, 2);
+    public static float coalStrength = 3.0F;
 
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> TUFF_COAL_ORE =
             ores("tuff_coal_ore", coalProvider, coalStrength);
@@ -2283,8 +2283,8 @@ public final class ModBlocks {
 
     //Iron:
 
-    static IntProvider ironProvider = ConstantInt.of(0);
-    static float ironStrength = 3.0F;
+    public static IntProvider ironProvider = ConstantInt.of(0);
+    public static float ironStrength = 3.0F;
 
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> TUFF_IRON_ORE =
             ores("tuff_iron_ore", ironProvider, ironStrength);
@@ -2303,8 +2303,8 @@ public final class ModBlocks {
 
     //Copper:
 
-    static IntProvider copperProvider = ConstantInt.of(0);
-    static float copperStrength = 3.0F;
+    public static IntProvider copperProvider = ConstantInt.of(0);
+    public static float copperStrength = 3.0F;
 
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> TUFF_COPPER_ORE =
             ores("tuff_copper_ore", copperProvider, copperStrength);
@@ -2323,8 +2323,8 @@ public final class ModBlocks {
 
     //Gold:
 
-    static IntProvider goldProvider = ConstantInt.of(0);
-    static float goldStrength = 3.0F;
+    public static IntProvider goldProvider = ConstantInt.of(0);
+    public static float goldStrength = 3.0F;
 
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> TUFF_GOLD_ORE =
             ores("tuff_gold_ore", goldProvider, goldStrength);
@@ -2343,8 +2343,8 @@ public final class ModBlocks {
 
     //Redstone:
 
-    static IntProvider redstoneProvider = UniformInt.of(1, 5);
-    static float redstoneStrength = 3.0F;
+    public static IntProvider redstoneProvider = UniformInt.of(1, 5);
+    public static float redstoneStrength = 3.0F;
 
     public static final BlockWithItemRegistryHandle<ModRedstoneOreBlock> TUFF_REDSTONE_ORE =
             redstoneOres("tuff_redstone_ore", redstoneProvider, redstoneStrength);
@@ -2363,8 +2363,8 @@ public final class ModBlocks {
 
     //Emerald:
 
-    static IntProvider emeraldProvider = UniformInt.of(3, 7);
-    static float emeraldStrength = 3.0F;
+    public static IntProvider emeraldProvider = UniformInt.of(3, 7);
+    public static float emeraldStrength = 3.0F;
 
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> TUFF_EMERALD_ORE =
             ores("tuff_emerald_ore", emeraldProvider, emeraldStrength);
@@ -2383,8 +2383,8 @@ public final class ModBlocks {
 
     //Lapis:
 
-    static IntProvider lapisProvider = UniformInt.of(2, 5);
-    static float lapisStrength = 3.0F;
+    public static IntProvider lapisProvider = UniformInt.of(2, 5);
+    public static float lapisStrength = 3.0F;
 
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> TUFF_LAPIS_ORE =
             ores("tuff_lapis_ore", lapisProvider, lapisStrength);
@@ -2403,8 +2403,8 @@ public final class ModBlocks {
 
     //Diamond:
 
-    static IntProvider diamondProvider = UniformInt.of(3, 7);
-    static float diamondStrength = 3.0F;
+    public static IntProvider diamondProvider = UniformInt.of(3, 7);
+    public static float diamondStrength = 3.0F;
 
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> TUFF_DIAMOND_ORE =
             ores("tuff_diamond_ore", diamondProvider, diamondStrength);
@@ -2423,8 +2423,8 @@ public final class ModBlocks {
 
     //Malachite:
 
-    static IntProvider malachiteProvider = UniformInt.of(0, 3);
-    static float malachiteStrength = 3.0F;
+    public static IntProvider malachiteProvider = UniformInt.of(0, 3);
+    public static float malachiteStrength = 3.0F;
 
     public static final BlockWithItemRegistryHandle<ModExperienceBlock> MALACHITE_ORE =
             ores("malachite_ore", malachiteProvider, malachiteStrength);
