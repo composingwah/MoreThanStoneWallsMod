@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/argillite_tile_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/argillite_tiles"
+    },
+    "type=top": {
+      "model": "stonewall:block/argillite_tile_slab_top"
+    }
+  }
+}

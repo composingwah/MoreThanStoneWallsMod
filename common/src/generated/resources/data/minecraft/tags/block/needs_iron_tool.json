@@ -41,6 +41,18 @@
     "stonewall:calcite_diamond_ore",
     "stonewall:calcite_diamond_ore",
     "stonewall:basalt_diamond_ore",
-    "stonewall:basalt_diamond_ore"
+    "stonewall:basalt_diamond_ore",
+    "stonewall:chalk_gold_ore",
+    "stonewall:argillite_gold_ore",
+    "stonewall:chalk_redstone_ore",
+    "stonewall:argillite_redstone_ore",
+    "stonewall:chalk_emerald_ore",
+    "stonewall:argillite_emerald_ore",
+    "stonewall:chalk_lapis_ore",
+    "stonewall:argillite_lapis_ore",
+    "stonewall:chalk_diamond_ore",
+    "stonewall:chalk_diamond_ore",
+    "stonewall:argillite_diamond_ore",
+    "stonewall:argillite_diamond_ore"
   ]
 }

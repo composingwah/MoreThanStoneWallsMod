@@ -69,6 +69,24 @@
       },
       {
         "state": {
+          "Name": "stonewall:chalk_malachite_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "c:chalk_ore_replaceable"
+        }
+      },
+      {
+        "state": {
+          "Name": "stonewall:argillite_malachite_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "c:argillite_ore_replaceable"
+        }
+      },
+      {
+        "state": {
           "Name": "stonewall:malachite_ore"
         },
         "target": {

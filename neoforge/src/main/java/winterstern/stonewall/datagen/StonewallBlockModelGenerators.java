@@ -111,6 +111,24 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         registerSimpleItemModel(block, model);
     }
 
+    public void folderedPillarModel(Block pillar, String suffixSide, String suffixTop) {
+        TextureMapping textures = new TextureMapping()
+                .put(TextureSlot.SIDE, texture(pillar, suffixSide))
+                .put(TextureSlot.END, texture(pillar, suffixTop));
+        Identifier model = ModelTemplates.CUBE_COLUMN.create(
+                pillar, textures, modelOutput
+        );
+        blockStateOutput.accept(
+                createAxisAlignedPillarBlock(pillar, plainVariant(model))
+        );
+    }
+    public void folderedPillarModel(Block pillar, String suffixTop) {
+        folderedPillarModel(pillar, "", suffixTop);
+    }
+    public void folderedPillarModel(Block pillar) {
+        folderedPillarModel(pillar, "", "_top");
+    }
+
     @Override
     public @NonNull BlockFamilyProvider familyWithExistingFullBlock(@NonNull Block fullBlock) {
         // Provides the TextureMappings for BlockFamilies, derived from the full block
@@ -282,10 +300,6 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         );
     }
 
-    public void createRotatedPillarBlock(RotatedPillarBlock pillarBlock) {
-        this.createAxisAlignedPillarBlock(pillarBlock, TexturedModel.COLUMN_WITH_WALL);
-    }
-
     @Override
     public void run() {
         // Creating Models of single blocks:
@@ -296,7 +310,7 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         this.folderedCubeModel(ModBlocks.MOSSY_SMOOTH_STONE.block().get());
         this.folderedCubeModel(ModBlocks.MOSSY_STONE_TILES.block().get());
 
-        this.createRotatedPillarBlock(ModBlocks.MOSSY_DEEPSLATE.block().get());
+        this.folderedPillarModel(ModBlocks.MOSSY_DEEPSLATE.block().get());
         this.folderedCubeModel(ModBlocks.MOSSY_COBBLED_DEEPSLATE.block().get());
 
         this.folderedCubeModel(ModBlocks.BLACKSTONE_TILES.block().get());
@@ -511,6 +525,35 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
 
         this.folderedCubeModel(ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get());
         this.folderedCubeModel(ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICKS.block().get());
+
+        this.folderedCubeModel(ModRUBlocks.COBBLED_CHALK.block().get());
+        this.folderedCubeModel(ModRUBlocks.MOSSY_CHALK.block().get());
+        this.folderedCubeModel(ModRUBlocks.MOSSY_COBBLED_CHALK.block().get());
+        this.folderedPillarModel(ModRUBlocks.MOSSY_CHALK_PILLAR.block().get());
+
+        this.folderedCubeModel(ModRUBlocks.COBBLED_ARGILLITE.block().get());
+        this.folderedCubeModel(ModRUBlocks.MOSSY_ARGILLITE.block().get());
+        this.folderedCubeModel(ModRUBlocks.MOSSY_COBBLED_ARGILLITE.block().get());
+
+        this.folderedCubeModel(ModRUBlocks.CHALK_COAL_ORE.block().get());
+        this.folderedCubeModel(ModRUBlocks.CHALK_IRON_ORE.block().get());
+        this.folderedCubeModel(ModRUBlocks.CHALK_COPPER_ORE.block().get());
+        this.folderedCubeModel(ModRUBlocks.CHALK_GOLD_ORE.block().get());
+        this.folderedCubeModel(ModRUBlocks.CHALK_REDSTONE_ORE.block().get());
+        this.folderedCubeModel(ModRUBlocks.CHALK_EMERALD_ORE.block().get());
+        this.folderedCubeModel(ModRUBlocks.CHALK_LAPIS_ORE.block().get());
+        this.folderedCubeModel(ModRUBlocks.CHALK_DIAMOND_ORE.block().get());
+        this.folderedCubeModel(ModRUBlocks.CHALK_MALACHITE_ORE.block().get());
+
+        this.folderedCubeModel(ModRUBlocks.ARGILLITE_COAL_ORE.block().get());
+        this.folderedCubeModel(ModRUBlocks.ARGILLITE_IRON_ORE.block().get());
+        this.folderedCubeModel(ModRUBlocks.ARGILLITE_COPPER_ORE.block().get());
+        this.folderedCubeModel(ModRUBlocks.ARGILLITE_GOLD_ORE.block().get());
+        this.folderedCubeModel(ModRUBlocks.ARGILLITE_REDSTONE_ORE.block().get());
+        this.folderedCubeModel(ModRUBlocks.ARGILLITE_EMERALD_ORE.block().get());
+        this.folderedCubeModel(ModRUBlocks.ARGILLITE_LAPIS_ORE.block().get());
+        this.folderedCubeModel(ModRUBlocks.ARGILLITE_DIAMOND_ORE.block().get());
+        this.folderedCubeModel(ModRUBlocks.ARGILLITE_MALACHITE_ORE.block().get());
 
         // Creates Models for each Block in every BlockFamily
         winterstern.stonewall.init.ModBlockFamilies.getAllFamilies()

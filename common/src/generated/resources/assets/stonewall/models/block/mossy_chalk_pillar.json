@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "stonewall:block/ru_compat/mossy_chalk_pillar_top",
+    "side": "stonewall:block/ru_compat/mossy_chalk_pillar"
+  }
+}

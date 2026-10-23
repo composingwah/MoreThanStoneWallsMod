@@ -18,11 +18,14 @@ public class ModItemTags {
     public static final TagKey<Item> COBBLESTONES_TUFF = createCommon("cobblestones/tuff");
     public static final TagKey<Item> COBBLESTONES_DRIPSTONE = createCommon("cobblestones/dripstone");
     public static final TagKey<Item> COBBLESTONES_CALCITE = createCommon("cobblestones/calcite");
+    public static final TagKey<Item> COBBLESTONES_CHALK = createCommon("cobblestones/chalk");
+    public static final TagKey<Item> COBBLESTONES_ARGILLITE = createCommon("cobblestones/argillite");
 
     public static final TagKey<Item> SANDSTONE_WALLS = createCommon("sanstone/walls");
     public static final TagKey<Item> UNCOLORED_SANDSTONE_WALLS = createCommon("sanstone/uncolored_walls");
     public static final TagKey<Item> RED_SANDSTONE_WALLS = createCommon("sanstone/red_walls");
 
+    public static final TagKey<Item> MOSSY = create("mossy");
 
     public static final TagKey<Item> SOULSANDSTONE_BLOCKS = createCommon("sandstone/soul_blocks");
     public static final TagKey<Item> SOULSANDSTONE_STAIRS = createCommon("sandstone/soul_stairs");
@@ -36,6 +39,8 @@ public class ModItemTags {
     public static final TagKey<Item> ORES_IN_GROUND_DRIPSTONE = createCommon("ores_in_ground/dripstone");
     public static final TagKey<Item> ORES_IN_GROUND_CALCITE = createCommon("ores_in_ground/calcite");
     public static final TagKey<Item> ORES_IN_GROUND_BASALT = createCommon("ores_in_ground/basalt");
+    public static final TagKey<Item> ORES_IN_GROUND_CHALK = createCommon("ores_in_ground/chalk");
+    public static final TagKey<Item> ORES_IN_GROUND_ARGILLITE = createCommon("ores_in_ground/argillite");
 
     public static final TagKey<Item> MALACHITE_ORES = create("malachite_ores");
     public static final TagKey<Item> C_MALACHITE_ORES = createCommon("ores/malachite");

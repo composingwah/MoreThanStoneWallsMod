@@ -54,6 +54,11 @@
     "stonewall:black_sandstone_tile_fence",
     "stonewall:brimstone_tile_fence",
     "stonewall:polished_rose_quartz_fence",
-    "stonewall:rose_quartz_adorned_brick_fence"
+    "stonewall:rose_quartz_adorned_brick_fence",
+    "stonewall:chalk_tile_fence",
+    "stonewall:mossy_chalk_tile_fence",
+    "stonewall:argillite_tile_fence",
+    "stonewall:mossy_argillite_tile_fence",
+    "stonewall:cobalt_obsidian_tile_fence"
   ]
 }

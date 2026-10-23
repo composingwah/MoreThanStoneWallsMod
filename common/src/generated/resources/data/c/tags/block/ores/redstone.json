@@ -6,6 +6,8 @@
     "stonewall:andesite_redstone_ore",
     "stonewall:dripstone_redstone_ore",
     "stonewall:calcite_redstone_ore",
-    "stonewall:basalt_redstone_ore"
+    "stonewall:basalt_redstone_ore",
+    "stonewall:chalk_redstone_ore",
+    "stonewall:argillite_redstone_ore"
   ]
 }

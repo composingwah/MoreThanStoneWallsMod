@@ -8,6 +8,8 @@
     "stonewall:andesite_malachite_ore",
     "stonewall:dripstone_malachite_ore",
     "stonewall:calcite_malachite_ore",
-    "stonewall:basalt_malachite_ore"
+    "stonewall:basalt_malachite_ore",
+    "stonewall:chalk_malachite_ore",
+    "stonewall:argillite_malachite_ore"
   ]
 }

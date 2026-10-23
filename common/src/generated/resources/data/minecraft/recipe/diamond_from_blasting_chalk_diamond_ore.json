@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 1.0,
+  "group": "diamond_ores_blasting",
+  "ingredient": "stonewall:chalk_diamond_ore",
+  "result": {
+    "id": "minecraft:diamond"
+  }
+}

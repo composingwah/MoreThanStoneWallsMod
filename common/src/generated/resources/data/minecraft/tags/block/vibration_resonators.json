@@ -13,6 +13,20 @@
     "stonewall:polished_amethyst_bricks",
     "stonewall:polished_amethyst_brick_stairs",
     "stonewall:polished_amethyst_brick_slab",
-    "stonewall:polished_amethyst_brick_wall"
+    "stonewall:polished_amethyst_brick_wall",
+    "stonewall:rose_quartz_stairs",
+    "stonewall:rose_quartz_slab",
+    "stonewall:rose_quartz_wall",
+    "stonewall:polished_rose_quartz_block",
+    "stonewall:chiseled_rose_quartz_block",
+    "stonewall:polished_rose_quartz_stairs",
+    "stonewall:polished_rose_quartz_slab",
+    "stonewall:polished_rose_quartz_wall",
+    "stonewall:polished_rose_quartz_fence",
+    "stonewall:polished_rose_quartz_fence_gate",
+    "stonewall:polished_rose_quartz_bricks",
+    "stonewall:polished_rose_quartz_brick_stairs",
+    "stonewall:polished_rose_quartz_brick_slab",
+    "stonewall:polished_rose_quartz_brick_wall"
   ]
 }

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "regions_unexplored:chalk",
+  "result": {
+    "id": "stonewall:chalk_tile_stairs"
+  }
+}

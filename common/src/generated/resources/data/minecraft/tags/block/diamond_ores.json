@@ -6,6 +6,8 @@
     "stonewall:andesite_diamond_ore",
     "stonewall:dripstone_diamond_ore",
     "stonewall:calcite_diamond_ore",
-    "stonewall:basalt_diamond_ore"
+    "stonewall:basalt_diamond_ore",
+    "stonewall:chalk_diamond_ore",
+    "stonewall:argillite_diamond_ore"
   ]
 }

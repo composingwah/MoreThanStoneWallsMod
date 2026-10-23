@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_polished_argillite": {
+      "conditions": {
+        "items": [
+          {
+            "items": "stonewall:polished_argillite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:item.stonewall.mossy_polished_argillite_from_moss"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_polished_argillite"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:item.stonewall.mossy_polished_argillite_from_moss"
+    ]
+  }
+}

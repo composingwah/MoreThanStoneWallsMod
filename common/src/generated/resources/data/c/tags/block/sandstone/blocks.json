@@ -1,3 +1,32 @@
 {
-  "values": []
+  "values": [
+    "stonewall:sandstone_bricks",
+    "stonewall:cracked_sandstone_bricks",
+    "stonewall:sandstone_tiles",
+    "stonewall:cracked_sandstone_tiles",
+    "stonewall:red_sandstone_bricks",
+    "stonewall:cracked_red_sandstone_bricks",
+    "stonewall:red_sandstone_tiles",
+    "stonewall:cracked_red_sandstone_tiles",
+    "stonewall:soul_sandstone",
+    "stonewall:chiseled_soul_sandstone",
+    "stonewall:smooth_soul_sandstone",
+    "stonewall:cut_soul_sandstone",
+    "stonewall:soul_sandstone_bricks",
+    "stonewall:cracked_soul_sandstone_bricks",
+    "stonewall:soul_sandstone_tiles",
+    "stonewall:cracked_soul_sandstone_tiles",
+    "stonewall:white_sandstone_bricks",
+    "stonewall:cracked_white_sandstone_bricks",
+    "stonewall:white_sandstone_tiles",
+    "stonewall:cracked_white_sandstone_tiles",
+    "stonewall:orange_sandstone_bricks",
+    "stonewall:cracked_orange_sandstone_bricks",
+    "stonewall:orange_sandstone_tiles",
+    "stonewall:cracked_orange_sandstone_tiles",
+    "stonewall:black_sandstone_bricks",
+    "stonewall:cracked_black_sandstone_bricks",
+    "stonewall:black_sandstone_tiles",
+    "stonewall:cracked_black_sandstone_tiles"
+  ]
 }

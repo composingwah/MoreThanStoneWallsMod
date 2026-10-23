@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/cobbled_chalk_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/cobbled_chalk"
+    },
+    "type=top": {
+      "model": "stonewall:block/cobbled_chalk_slab_top"
+    }
+  }
+}

@@ -1,5 +1,6 @@
 {
   "values": [
-    "minecraft:dripstone_block"
+    "minecraft:dripstone_block",
+    "stonewall:mossy_dripstone_block"
   ]
 }

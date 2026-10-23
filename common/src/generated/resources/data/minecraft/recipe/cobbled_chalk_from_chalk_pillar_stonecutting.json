@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "regions_unexplored:chalk_pillar",
+  "result": {
+    "id": "stonewall:cobbled_chalk"
+  }
+}

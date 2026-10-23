@@ -22,6 +22,15 @@ public class ModCryingObsidianSlabBlock extends ModSlabBlock {
                 .lightLevel((statex) -> 10)
         );
     }
+    public ModCryingObsidianSlabBlock(BlockBehaviour.Properties properties, int lightLevel) {
+        super(properties
+                .mapColor(MapColor.COLOR_BLACK)
+                .instrument(NoteBlockInstrument.BASEDRUM)
+                .requiresCorrectToolForDrops()
+                .strength(50.0F, 1200.F)
+                .lightLevel((statex) -> lightLevel)
+        );
+    }
 
     public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random) {
         if (random.nextInt(5) == 0) {

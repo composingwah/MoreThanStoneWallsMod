@@ -24,7 +24,8 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
                 || string.endsWith("druckplatte")
                 || string.endsWith("säule")
                 || string.endsWith("scheibe")
-                || string.endsWith("lampe");
+                || string.endsWith("lampe")
+                || string.endsWith("kreide");
     }
 
     public static Boolean isNeutrum(String string) {
@@ -173,6 +174,8 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             translatedmaterial = translatedvariant.replace("lapis", "lapislazuli");
         } else if (translatedvariant.contains("malachite")) {
             translatedmaterial = translatedvariant.replace("malachite", "malachit");
+        } else if (translatedvariant.contains("rose quartz")) {
+            translatedmaterial = translatedvariant.replace("rose quartz", "rosenquarz");
         } else if (translatedvariant.contains("quartz")) {
             translatedmaterial = translatedvariant.replace("quartz", "quarz");
         } else if (translatedvariant.contains("red nether")) {
@@ -295,6 +298,10 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             } else {
                 translatedmaterial = translatedvariant.replace("lamp", "lampen");
             }
+        } else if (translatedvariant.contains("chalk")) {
+            translatedmaterial = translatedvariant.replace("chalk", "kreide");
+        } else if (translatedvariant.contains("argillite")) {
+            translatedmaterial = translatedvariant.replace("argillite", "argillit");
         } else {
             translatedmaterial = translatedvariant;
         }
@@ -406,6 +413,10 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
                 translatedqualifier = translatedmaterial.replace("dripstone ", "tropfstein -");
             } else if (translatedmaterial.contains("calcite ")) {
                 translatedqualifier = translatedmaterial.replace("calcite ", "kalzit -");
+            } else if (translatedmaterial.contains("chalk ")) {
+                translatedqualifier = translatedmaterial.replace("chalk ", "kreide -");
+            } else if (translatedmaterial.contains("argillite ")) {
+                translatedqualifier = translatedmaterial.replace("argillite ", "argillit -");
             } else {
                 translatedqualifier = translatedmaterial;
             }

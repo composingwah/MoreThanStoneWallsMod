@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:polished_cobalt_obsidian",
+  "result": {
+    "count": 2,
+    "id": "stonewall:cobalt_obsidian_tile_slab"
+  }
+}

@@ -6,6 +6,8 @@
     "stonewall:andesite_iron_ore",
     "stonewall:dripstone_iron_ore",
     "stonewall:calcite_iron_ore",
-    "stonewall:basalt_iron_ore"
+    "stonewall:basalt_iron_ore",
+    "stonewall:chalk_iron_ore",
+    "stonewall:argillite_iron_ore"
   ]
 }

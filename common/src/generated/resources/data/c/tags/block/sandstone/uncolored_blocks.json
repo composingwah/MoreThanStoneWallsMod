@@ -1,3 +1,8 @@
 {
-  "values": []
+  "values": [
+    "stonewall:sandstone_bricks",
+    "stonewall:cracked_sandstone_bricks",
+    "stonewall:sandstone_tiles",
+    "stonewall:cracked_sandstone_tiles"
+  ]
 }

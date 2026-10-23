@@ -54,7 +54,10 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                 || item.getDescriptionId().contains("gold")
                 || item.getDescriptionId().contains("stone")
                 || item.getDescriptionId().contains("brick")
-                || item.getDescriptionId().contains("tiles")) {
+                || item.getDescriptionId().contains("tiles")
+                || item.getDescriptionId().contains("chalk")
+                || item.getDescriptionId().contains("argillite")
+        ) {
             if (!item.getDescriptionId().contains("snow")
                     && !item.getDescriptionId().contains("glow")) {
                 isStone = true;
@@ -95,6 +98,10 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                                 tag(ModItemTags.COBBLESTONES_DRIPSTONE).add(item);
                             else if (item.getDescriptionId().contains("calcite"))
                                 tag(ModItemTags.COBBLESTONES_CALCITE).add(item);
+                            else if (item.getDescriptionId().contains("chalk"))
+                                tag(ModItemTags.COBBLESTONES_CHALK).add(item);
+                            else if (item.getDescriptionId().contains("argillite"))
+                                tag(ModItemTags.COBBLESTONES_ARGILLITE).add(item);
                         }
                         if (isWool
                                 || item.getDescriptionId().contains("concrete")
@@ -244,6 +251,9 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                             else if (item.getDescriptionId().contains("black_sandstone"));
                             else tag(Tags.Items.SANDSTONE_UNCOLORED_BLOCKS);
                         } else if (isLamp) tag(ModItemTags.LAMPS).add(item);
+                        else if (item.getDescriptionId().contains("mossy_")) {
+                            tag(ModItemTags.MOSSY);
+                        }
                     }
                 }
         );
@@ -251,6 +261,7 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
         tag(ModItemTags.SANDSTONE_WALLS).add(Blocks.SANDSTONE_WALL.asItem(), Blocks.RED_SANDSTONE_WALL.asItem());
         tag(ModItemTags.UNCOLORED_SANDSTONE_WALLS).add(Blocks.SANDSTONE_WALL.asItem());
         tag(ModItemTags.RED_SANDSTONE_WALLS).add(Blocks.RED_SANDSTONE_WALL.asItem());
+        tag(ModItemTags.MOSSY).add(Blocks.MOSSY_COBBLESTONE.asItem(), Blocks.MOSSY_STONE_BRICKS.asItem());
         tag(Tags.Items.DYED).addTags(Tags.Items.DYED_WHITE, Tags.Items.DYED_LIGHT_GRAY, Tags.Items.DYED_GRAY, Tags.Items.DYED_BLACK,
                 Tags.Items.DYED_BROWN, Tags.Items.DYED_RED, Tags.Items.DYED_ORANGE, Tags.Items.DYED_YELLOW,
                 Tags.Items.DYED_LIME, Tags.Items.DYED_GREEN, Tags.Items.DYED_CYAN, Tags.Items.DYED_LIGHT_BLUE,

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:argillite_bricks",
+  "result": {
+    "count": 2,
+    "id": "stonewall:argillite_brick_slab"
+  }
+}

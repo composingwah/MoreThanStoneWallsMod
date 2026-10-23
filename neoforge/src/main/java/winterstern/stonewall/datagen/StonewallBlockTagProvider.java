@@ -7,10 +7,13 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
+import net.regions_unexplored.registry.RUBlocks;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.block.*;
 import winterstern.stonewall.init.registry.ModBlockTags;
+import winterstern.stonewall.init.registry.ModBlocks;
+import winterstern.stonewall.init.registry.compat.RU.ModRUBlocks;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
 
 import java.util.concurrent.CompletableFuture;
@@ -54,7 +57,9 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 || block.getDescriptionId().contains("terracotta")
                 || block.getDescriptionId().contains("glass")
                 || block.getDescriptionId().contains("tiles")
-                || block.getDescriptionId().contains("lamp")) {
+                || block.getDescriptionId().contains("lamp")
+                || block.getDescriptionId().contains("chalk")
+                || block.getDescriptionId().contains("argillite")) {
             if (!block.getDescriptionId().contains("snow")
                     && !block.getDescriptionId().contains("glow")) {
                 if (block.getDescriptionId().contains("resin")) {
@@ -88,6 +93,8 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                             else if (block.getDescriptionId().contains("tuff")) tag(ModBlockTags.COBBLESTONES_TUFF).add(block);
                             else if (block.getDescriptionId().contains("dripstone")) tag(ModBlockTags.COBBLESTONES_DRIPSTONE).add(block);
                             else if (block.getDescriptionId().contains("calcite")) tag(ModBlockTags.COBBLESTONES_CALCITE).add(block);
+                            else if (block.getDescriptionId().contains("chalk")) tag(ModBlockTags.COBBLESTONES_CHALK).add(block);
+                            else if (block.getDescriptionId().contains("argillite")) tag(ModBlockTags.COBBLESTONES_ARGILLITE).add(block);
                         }
                         if (block.getDescriptionId().contains("obsidian")) {
                             tag(BlockTags.NEEDS_DIAMOND_TOOL).add(block);
@@ -117,6 +124,11 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                             }
 
                         } else if (block.getDescriptionId().contains("amethyst") && !block.getDescriptionId().contains("adorned")) {
+                            tag(BlockTags.CRYSTAL_SOUND_BLOCKS).add(block);
+                            if (!(block instanceof ModButtonBlock || block instanceof ModPressurePlateBlock)) {
+                                tag(BlockTags.VIBRATION_RESONATORS).add(block);
+                            }
+                        } else if (block.getDescriptionId().contains("rose_quartz") && !block.getDescriptionId().contains("adorned")) {
                             tag(BlockTags.CRYSTAL_SOUND_BLOCKS).add(block);
                             if (!(block instanceof ModButtonBlock || block instanceof ModPressurePlateBlock)) {
                                 tag(BlockTags.VIBRATION_RESONATORS).add(block);
@@ -225,6 +237,10 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                             tag(ModBlockTags.ORES_IN_GROUND_CALCITE).add(block);
                         } else if (block.getDescriptionId().contains("basalt")){
                             tag(ModBlockTags.ORES_IN_GROUND_BASALT).add(block);
+                        } else if (block.getDescriptionId().contains("chalk")){
+                            tag(ModBlockTags.ORES_IN_GROUND_CHALK).add(block);
+                        } else if (block.getDescriptionId().contains("argillite")){
+                            tag(ModBlockTags.ORES_IN_GROUND_ARGILLITE).add(block);
                         } else {
                             tag(Tags.Blocks.ORES_IN_GROUND_STONE).add(block);
                         }
@@ -276,13 +292,16 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                         }
                     } else if (block instanceof ModBlock){
                         if (block.getDescriptionId().contains("sandstone")) {
-                            tag(Tags.Blocks.SANDSTONE_BLOCKS);
-                            if (block.getDescriptionId().contains("red_sandstone")) tag(Tags.Blocks.SANDSTONE_RED_BLOCKS);
-                            else if (block.getDescriptionId().contains("soul_sandstone")) tag(ModBlockTags.SOULSANDSTONE_BLOCKS);
+                            tag(Tags.Blocks.SANDSTONE_BLOCKS).add(block);
+                            if (block.getDescriptionId().contains("red_sandstone")) tag(Tags.Blocks.SANDSTONE_RED_BLOCKS).add(block);
+                            else if (block.getDescriptionId().contains("soul_sandstone")) tag(ModBlockTags.SOULSANDSTONE_BLOCKS).add(block);
                             else if (block.getDescriptionId().contains("white_sandstone"));
                             else if (block.getDescriptionId().contains("orange_sandstone"));
                             else if (block.getDescriptionId().contains("black_sandstone"));
-                            else tag(Tags.Blocks.SANDSTONE_UNCOLORED_BLOCKS);
+                            else tag(Tags.Blocks.SANDSTONE_UNCOLORED_BLOCKS).add(block);
+                        }
+                        if (block.getDescriptionId().contains("mossy_")) {
+                            tag(ModBlockTags.MOSSY).add(block);
                         }
                     }
                 }
@@ -299,20 +318,32 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 Tags.Blocks.DYED_LIME, Tags.Blocks.DYED_GREEN, Tags.Blocks.DYED_CYAN, Tags.Blocks.DYED_LIGHT_BLUE,
                 Tags.Blocks.DYED_BLUE, Tags.Blocks.DYED_PURPLE, Tags.Blocks.DYED_MAGENTA, Tags.Blocks.DYED_PINK);
         tag(ModBlockTags.LAMPS).add(Blocks.REDSTONE_LAMP);
+        tag(ModBlockTags.MOSSY).add(Blocks.MOSSY_COBBLESTONE, Blocks.MOSSY_STONE_BRICKS);
 
-        tag(ModBlockTags.TUFF_ORE_REPLACEABLE).add(Blocks.TUFF);
-        tag(ModBlockTags.GRANITE_ORE_REPLACEABLE).add(Blocks.GRANITE);
-        tag(ModBlockTags.DIORITE_ORE_REPLACEABLE).add(Blocks.DIORITE);
-        tag(ModBlockTags.ANDESITE_ORE_REPLACEABLE).add(Blocks.ANDESITE);
-        tag(ModBlockTags.DRIPSTONE_ORE_REPLACEABLE).add(Blocks.DRIPSTONE_BLOCK);
-        tag(ModBlockTags.CALCITE_ORE_REPLACEABLE).add(Blocks.CALCITE);
+        tag(BlockTags.STONE_ORE_REPLACEABLES).add(ModBlocks.MOSSY_STONE.block().get());
+        tag(BlockTags.DEEPSLATE_ORE_REPLACEABLES).add(ModBlocks.MOSSY_DEEPSLATE.block().get());
+        tag(ModBlockTags.TUFF_ORE_REPLACEABLE).add(Blocks.TUFF, ModBlocks.MOSSY_TUFF.block().get());
+        tag(ModBlockTags.GRANITE_ORE_REPLACEABLE).add(Blocks.GRANITE, ModBlocks.MOSSY_GRANITE.block().get());
+        tag(ModBlockTags.DIORITE_ORE_REPLACEABLE).add(Blocks.DIORITE, ModBlocks.MOSSY_DIORITE.block().get());
+        tag(ModBlockTags.ANDESITE_ORE_REPLACEABLE).add(Blocks.ANDESITE, ModBlocks.MOSSY_ANDESITE.block().get());
+        tag(ModBlockTags.DRIPSTONE_ORE_REPLACEABLE).add(Blocks.DRIPSTONE_BLOCK, ModBlocks.MOSSY_DRIPSTONE_BLOCK.block().get());
+        tag(ModBlockTags.CALCITE_ORE_REPLACEABLE).add(Blocks.CALCITE, ModBlocks.MOSSY_CALCITE.block().get());
         tag(ModBlockTags.BASALT_ORE_REPLACEABLE).add(Blocks.SMOOTH_BASALT);
+        tag(ModBlockTags.CHALK_ORE_REPLACEABLE).add(RUBlocks.CHALK.get(), ModRUBlocks.MOSSY_CHALK.block().get());
+        tag(ModBlockTags.ARGILLITE_ORE_REPLACEABLE).add(RUBlocks.ARGILLITE.get(), ModRUBlocks.MOSSY_ARGILLITE.block().get());
+        tag(ModBlockTags.MOSSY_STONES).add(ModBlocks.MOSSY_STONE.block().get(), ModBlocks.MOSSY_DEEPSLATE.block().get(), ModBlocks.MOSSY_TUFF.block().get(),
+                ModBlocks.MOSSY_GRANITE.block().get(), ModBlocks.MOSSY_DIORITE.block().get(), ModBlocks.MOSSY_ANDESITE.block().get(),
+                ModBlocks.MOSSY_CALCITE.block().get(), ModBlocks.MOSSY_DRIPSTONE_BLOCK.block().get(),
+                ModRUBlocks.MOSSY_CHALK.block().get(), ModRUBlocks.MOSSY_ARGILLITE.block().get());
         tag(BlockTags.DRIPSTONE_REPLACEABLE).add(Blocks.CALCITE, Blocks.DRIPSTONE_BLOCK)
                 .addTag(ModBlockTags.ORES_IN_GROUND_DRIPSTONE)
-                .addTag(ModBlockTags.ORES_IN_GROUND_CALCITE);
+                .addTag(ModBlockTags.ORES_IN_GROUND_CALCITE)
+                .addTag(ModBlockTags.MOSSY_STONES);
         tag(BlockTags.LUSH_GROUND_REPLACEABLE).add(Blocks.CALCITE, Blocks.DRIPSTONE_BLOCK)
                 .addTag(ModBlockTags.ORES_IN_GROUND_DRIPSTONE)
-                .addTag(ModBlockTags.ORES_IN_GROUND_CALCITE);
-        tag(BlockTags.BATS_SPAWNABLE_ON).add(Blocks.CALCITE, Blocks.DRIPSTONE_BLOCK);
+                .addTag(ModBlockTags.ORES_IN_GROUND_CALCITE)
+                .addTag(ModBlockTags.MOSSY_STONES);
+        tag(BlockTags.BATS_SPAWNABLE_ON).add(Blocks.CALCITE, Blocks.DRIPSTONE_BLOCK)
+                .addTag(ModBlockTags.MOSSY_STONES);
     }
 }

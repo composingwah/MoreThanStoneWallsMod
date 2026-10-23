@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "regions_unexplored:chalk",
+  "result": {
+    "id": "stonewall:polished_chalk_wall"
+  }
+}

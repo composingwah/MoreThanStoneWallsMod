@@ -78,7 +78,6 @@ processResources {
             'glitchCore_version'           : glitchCore_version,
             'terraBlender_version'         : terraBlender_version,
             'regionsUnexplored_version'    : regionsUnexplored_version,
-            'biolith_version'              : biolith_version,
             'lithostitched_version'        : lithostitched_version
     ]
 

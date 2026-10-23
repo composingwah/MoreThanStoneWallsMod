@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "fences",
+  "key": {
+    "m": "stonewall:cobalt_obsidian_tiles",
+    "s": "regions_unexplored:cobalt_obsidian"
+  },
+  "pattern": [
+    "msm",
+    "msm"
+  ],
+  "result": {
+    "count": 6,
+    "id": "stonewall:cobalt_obsidian_tile_fence"
+  }
+}

@@ -6,6 +6,8 @@
     "stonewall:andesite_lapis_ore",
     "stonewall:dripstone_lapis_ore",
     "stonewall:calcite_lapis_ore",
-    "stonewall:basalt_lapis_ore"
+    "stonewall:basalt_lapis_ore",
+    "stonewall:chalk_lapis_ore",
+    "stonewall:argillite_lapis_ore"
   ]
 }

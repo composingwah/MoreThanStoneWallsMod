@@ -3,6 +3,7 @@
     "minecraft:calcite",
     "minecraft:dripstone_block",
     "#c:ores_in_ground/dripstone",
-    "#c:ores_in_ground/calcite"
+    "#c:ores_in_ground/calcite",
+    "#stonewall:mossy_stones"
   ]
 }

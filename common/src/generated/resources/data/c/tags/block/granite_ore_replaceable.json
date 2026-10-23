@@ -1,5 +1,6 @@
 {
   "values": [
-    "minecraft:granite"
+    "minecraft:granite",
+    "stonewall:mossy_granite"
   ]
 }

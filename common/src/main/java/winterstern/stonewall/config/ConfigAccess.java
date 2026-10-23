@@ -35,6 +35,12 @@ public class ConfigAccess {
         return true;
     }
 
+    public static boolean generateRUOreVariants() {
+        if (!generateMoreOreVariants()) return false;
+        if (CommonClass.fzzyConfigLoaded() && CommonClass.regionsUELoaded()) return ModConfigs.stonewallConfig.worldgenSection.generateRegionsUnexploredOreVariants.get();
+        return CommonClass.regionsUELoaded();
+    }
+
     public static boolean generateCustomOreVeins() {
         if (worldgenChangesDisabled()) return false;
         if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.worldgenSection.generateCustomOreVeins.get();
@@ -56,6 +62,15 @@ public class ConfigAccess {
     public static boolean disableVanillaDirtBlobs() {
         if (worldgenChangesDisabled()) return false;
         if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.worldgenSection.disableVanillaDirtBlobs.get();
+        return true;
+    }
+
+    public static boolean bopCompat() {
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.compatibilitySection.bopCompatibility.get();
+        return true;
+    }
+    public static boolean ruCompat() {
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.compatibilitySection.ruCompatibility.get();
         return true;
     }
 }
