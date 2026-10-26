@@ -42,12 +42,16 @@ neoForge {
 
 dependencies {
     implementation "me.fzzyhmstrs:fzzy_config:${fzzy_config_version}+neoforge"
+
     implementation "com.github.glitchfiend:BiomesOPlenty-neoforge:$minecraft_version-$biomesOPlenty_version"
     runtimeOnly "com.github.glitchfiend:GlitchCore-neoforge:$minecraft_version-$glitchCore_version"
     runtimeOnly "com.github.glitchfiend:TerraBlender-neoforge:$minecraft_version-$terraBlender_version"
 
     implementation "maven.modrinth:regions-unexplored:$regionsUnexplored_version-neoforge-26.1"
     runtimeOnly "maven.modrinth:lithostitched:$lithostitched_version-neoforge-26.1"
+
+    implementation "maven.modrinth:drops-backport:$drops_backport_version-neoforge"
+    implementation "maven.modrinth:unified-api:$unified_api_version-neoforge"
 }
 
 // Implement mcgradleconventions loader attribute

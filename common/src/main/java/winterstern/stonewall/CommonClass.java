@@ -4,6 +4,7 @@ import winterstern.stonewall.config.ConfigAccess;
 import winterstern.stonewall.init.data.ModDataComponents;
 import winterstern.stonewall.init.registry.*;
 import winterstern.stonewall.init.registry.compat.BOP.ModBOPBlocks;
+import winterstern.stonewall.init.registry.compat.DropsBackport.ModDBBlocks;
 import winterstern.stonewall.init.registry.compat.RU.ModRUBlocks;
 import winterstern.stonewall.services.Services;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -21,6 +22,10 @@ public class CommonClass {
     }
     public static boolean regionsUELoaded() {
         if (ConfigAccess.ruCompat()) return Services.PLATFORM.isModLoaded(Constants.REGIONS_UE_ID);
+        return false;
+    }
+    public static boolean dropsBackportLoaded() {
+        if (ConfigAccess.dbpCompat()) return Services.PLATFORM.isModLoaded(Constants.DROPS_BP);
         return false;
     }
 
@@ -50,6 +55,11 @@ public class CommonClass {
             ModRUBlocks.load();
 
             Constants.LOG.info("Regions Unexplored found, loading compatibility blocks");
+        }
+        if (dropsBackportLoaded()) {
+            ModDBBlocks.load();
+
+            Constants.LOG.info("Drops Backport found, loading compativility blocks");
         }
         ModItems.load();
         ModTabs.load();

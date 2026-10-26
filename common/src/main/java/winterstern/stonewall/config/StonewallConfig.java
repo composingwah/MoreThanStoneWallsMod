@@ -100,6 +100,10 @@ public class StonewallConfig extends Config {
         @Name("Regions Unexplored compatibility blocks")
         @Desc("If false, disables additions to the RU-Blocksets. Does nothing if Regions Unexplored is not loaded")
         public ValidatedBoolean ruCompatibility = new ValidatedBoolean(true);
+
+        @Name("DropsBackport compatibility blocks")
+        @Desc("If false, disables additions to the backported Blocksets. Does nothing if DropsBackport is not loaded")
+        public ValidatedBoolean dbpCompatibility = new ValidatedBoolean(true);
     }
 
     @Override

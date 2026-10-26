@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "fences",
+  "key": {
+    "m": "stonewall:sulfur_tiles",
+    "s": "minecraft:sulfur"
+  },
+  "pattern": [
+    "msm",
+    "msm"
+  ],
+  "result": {
+    "count": 3,
+    "id": "stonewall:sulfur_tile_fence"
+  }
+}

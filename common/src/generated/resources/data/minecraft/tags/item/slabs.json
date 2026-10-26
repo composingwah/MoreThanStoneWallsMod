@@ -239,6 +239,8 @@
     "stonewall:cobalt_obsidian_slab",
     "stonewall:polished_cobalt_obsidian_slab",
     "stonewall:cobalt_obsidian_brick_slab",
-    "stonewall:cobalt_obsidian_tile_slab"
+    "stonewall:cobalt_obsidian_tile_slab",
+    "stonewall:sulfur_tile_slab",
+    "stonewall:cinnabar_tile_slab"
   ]
 }

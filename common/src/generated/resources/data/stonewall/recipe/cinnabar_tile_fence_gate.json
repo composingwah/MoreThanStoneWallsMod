@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "fences",
+  "key": {
+    "m": "stonewall:cinnabar_tiles",
+    "s": "minecraft:cinnabar"
+  },
+  "pattern": [
+    "sms",
+    "sms"
+  ],
+  "result": {
+    "id": "stonewall:cinnabar_tile_fence_gate"
+  }
+}

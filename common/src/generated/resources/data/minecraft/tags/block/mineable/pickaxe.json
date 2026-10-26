@@ -1288,6 +1288,22 @@
     "stonewall:chalk_malachite_ore",
     "stonewall:chalk_malachite_ore",
     "stonewall:argillite_malachite_ore",
-    "stonewall:argillite_malachite_ore"
+    "stonewall:argillite_malachite_ore",
+    "stonewall:polished_sulfur_button",
+    "stonewall:polished_sulfur_pressure_plate",
+    "stonewall:sulfur_tiles",
+    "stonewall:sulfur_tile_stairs",
+    "stonewall:sulfur_tile_slab",
+    "stonewall:sulfur_tile_wall",
+    "stonewall:sulfur_tile_fence",
+    "stonewall:sulfur_tile_fence_gate",
+    "stonewall:polished_cinnabar_button",
+    "stonewall:polished_cinnabar_pressure_plate",
+    "stonewall:cinnabar_tiles",
+    "stonewall:cinnabar_tile_stairs",
+    "stonewall:cinnabar_tile_slab",
+    "stonewall:cinnabar_tile_wall",
+    "stonewall:cinnabar_tile_fence",
+    "stonewall:cinnabar_tile_fence_gate"
   ]
 }

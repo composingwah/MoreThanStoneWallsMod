@@ -33,6 +33,8 @@
     "stonewall:smooth_brimstone_button",
     "stonewall:polished_rose_quartz_button",
     "stonewall:polished_chalk_button",
-    "stonewall:polished_argillite_button"
+    "stonewall:polished_argillite_button",
+    "stonewall:polished_sulfur_button",
+    "stonewall:polished_cinnabar_button"
   ]
 }

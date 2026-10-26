@@ -54,6 +54,12 @@ type = "OPTIONAL"
 versionRange = "[${regionsUnexplored_version},)"
 ordering = "AFTER"
 side = "BOTH"
+[[dependencies.${mod_id}]]
+modId = "drops_backport"
+type = "OPTIONAL"
+versionRange = "[${drops_backport_version},)"
+ordering = "AFTER"
+side = "BOTH"
 
 [modproperties.fzzy_config]
 fzzy_config="${mod_id}"

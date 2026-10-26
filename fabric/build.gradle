@@ -21,6 +21,9 @@ dependencies {
 
     implementation "maven.modrinth:regions-unexplored:$regionsUnexplored_version-fabric-26.1"
     runtimeOnly "maven.modrinth:lithostitched:$lithostitched_version-fabric-26.1"
+
+    implementation "maven.modrinth:drops-backport:$drops_backport_version-fabric"
+    implementation "maven.modrinth:unified-api:$unified_api_version-fabric"
 }
 
 loom {

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "stonewall:block/drop_backport_compat/cinnabar_tiles"
+  }
+}

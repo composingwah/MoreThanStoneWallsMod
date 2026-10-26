@@ -22,6 +22,7 @@ import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Blocks;
 import net.neoforged.neoforge.common.Tags;
+import net.rebel459.drops_backport.registry.DBBlocks;
 import net.regions_unexplored.registry.RUBlocks;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.Constants;
@@ -31,6 +32,8 @@ import winterstern.stonewall.init.registry.ModItemTags;
 import winterstern.stonewall.init.registry.ModItems;
 import winterstern.stonewall.init.registry.compat.BOP.ModBOPBlockFamilies;
 import winterstern.stonewall.init.registry.compat.BOP.ModBOPBlocks;
+import winterstern.stonewall.init.registry.compat.DropsBackport.ModDBBlockFamilies;
+import winterstern.stonewall.init.registry.compat.DropsBackport.ModDBBlocks;
 import winterstern.stonewall.init.registry.compat.RU.ModRUBlockFamilies;
 import winterstern.stonewall.init.registry.compat.RU.ModRUBlocks;
 
@@ -562,6 +565,14 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.COBALT_OBSIDIAN.get(), count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModRUBlocks.POLISHED_COBALT_OBSIDIAN.item().get(), count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, ModRUBlocks.COBALT_OBSIDIAN_BRICKS.item().get(), count);
+                                } else if (family == ModDBBlockFamilies.SULFUR_TILES) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.SULFUR.getBase().asItem(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.POLISHED_SULFUR.getBase().asItem(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.SULFUR_BRICKS.getBase().asItem(), count);
+                                } else if (family == ModDBBlockFamilies.CINNABAR_TILES) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.CINNABAR.getBase().asItem(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.POLISHED_CINNABAR.getBase().asItem(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.CINNABAR_BRICKS.getBase().asItem(), count);
                                 }
                             }
                         }
@@ -1425,6 +1436,18 @@ public class StonewallRecipeProvider extends RecipeProvider {
         //Cobalt Obsidian Set
         fence(ModRUBlocks.COBALT_OBSIDIAN_TILE_FENCE.item().get(), ModRUBlocks.COBALT_OBSIDIAN_TILES.item().get(), RUBlocks.COBALT_OBSIDIAN.get(), 6);
         fenceGate(ModRUBlocks.COBALT_OBSIDIAN_TILE_FENCE_GATE.item().get(), ModRUBlocks.COBALT_OBSIDIAN_TILES.item().get(), RUBlocks.COBALT_OBSIDIAN.get(), 2);
+
+        //Drops Backport Compat
+
+        //Sulfur Set
+        polished(RecipeCategory.BUILDING_BLOCKS, ModDBBlocks.SULFUR_TILES.item().get(), DBBlocks.SULFUR_BRICKS.getBase().asItem());
+        fence(ModDBBlocks.SULFUR_TILE_FENCE.item().get(), ModDBBlocks.SULFUR_TILES.item().get(), DBBlocks.SULFUR.getBase().asItem());
+        fenceGate(ModDBBlocks.SULFUR_TILE_FENCE_GATE.item().get(), ModDBBlocks.SULFUR_TILES.item().get(), DBBlocks.SULFUR.getBase().asItem());
+
+        //Cinnabar Set
+        polished(RecipeCategory.BUILDING_BLOCKS, ModDBBlocks.CINNABAR_TILES.item().get(), DBBlocks.CINNABAR_BRICKS.getBase().asItem());
+        fence(ModDBBlocks.CINNABAR_TILE_FENCE.item().get(), ModDBBlocks.CINNABAR_TILES.item().get(), DBBlocks.CINNABAR.getBase().asItem());
+        fenceGate(ModDBBlocks.CINNABAR_TILE_FENCE_GATE.item().get(), ModDBBlocks.CINNABAR_TILES.item().get(), DBBlocks.CINNABAR.getBase().asItem());
     }
 
     @Override
@@ -1438,6 +1461,10 @@ public class StonewallRecipeProvider extends RecipeProvider {
                         BlockFamily::shouldGenerateCraftingRecipe
                 ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));
         ModRUBlockFamilies.getAllFamilies()
+                .filter(
+                        BlockFamily::shouldGenerateCraftingRecipe
+                ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));
+        ModDBBlockFamilies.getAllFamilies()
                 .filter(
                         BlockFamily::shouldGenerateCraftingRecipe
                 ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));

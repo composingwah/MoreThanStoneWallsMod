@@ -59,6 +59,8 @@
     "stonewall:mossy_chalk_tile_fence",
     "stonewall:argillite_tile_fence",
     "stonewall:mossy_argillite_tile_fence",
-    "stonewall:cobalt_obsidian_tile_fence"
+    "stonewall:cobalt_obsidian_tile_fence",
+    "stonewall:sulfur_tile_fence",
+    "stonewall:cinnabar_tile_fence"
   ]
 }

@@ -73,4 +73,8 @@ public class ConfigAccess {
         if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.compatibilitySection.ruCompatibility.get();
         return true;
     }
+    public static boolean dbpCompat() {
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.compatibilitySection.dbpCompatibility.get();
+        return true;
+    }
 }

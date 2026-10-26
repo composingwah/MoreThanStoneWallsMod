@@ -12,12 +12,13 @@ import net.minecraft.data.BlockFamily;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.RotatedPillarBlock;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.init.block.HorizontalPane;
 import winterstern.stonewall.init.registry.ModBlocks;
 import winterstern.stonewall.init.registry.compat.BOP.ModBOPBlockFamilies;
 import winterstern.stonewall.init.registry.compat.BOP.ModBOPBlocks;
+import winterstern.stonewall.init.registry.compat.DropsBackport.ModDBBlockFamilies;
+import winterstern.stonewall.init.registry.compat.DropsBackport.ModDBBlocks;
 import winterstern.stonewall.init.registry.compat.RU.ModRUBlockFamilies;
 import winterstern.stonewall.init.registry.compat.RU.ModRUBlocks;
 import winterstern.stonewall.services.util.BlockWithItemRegistryHandle;
@@ -50,6 +51,7 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
 
     private static final Set<Block> BOP_COMPAT_BLOCKS = collectBlocks(ModBOPBlocks.class);
     private static final Set<Block> RU_COMPAT_BLOCKS = collectBlocks(ModRUBlocks.class);
+    private static final Set<Block> DB_COMPAT_BLOCKS = collectBlocks(ModDBBlocks.class);
 
     private static Set<Block> collectBlocks(Class<?> registryClass) {
         Set<Block> blocks = new HashSet<>();
@@ -72,9 +74,10 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         String path = id.getPath();
         String correctFolder = BOP_COMPAT_BLOCKS.contains(block) ? "bop_compat/"
                 : RU_COMPAT_BLOCKS.contains(block) ? "ru_compat/"
-                  : path.endsWith("_lamp") ? "colored_lamps/"
-                    : path.endsWith("_ore") ? "extra_ores/"
-                      : "";
+                  : DB_COMPAT_BLOCKS.contains(block) ? "drop_backport_compat/"
+                    : path.endsWith("_lamp") ? "colored_lamps/"
+                      : path.endsWith("_ore") ? "extra_ores/"
+                        : "";
         return TEXTURE_FOLDERS.getOrDefault(block, correctFolder);
     }
 
@@ -126,7 +129,7 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         folderedPillarModel(pillar, "", suffixTop);
     }
     public void folderedPillarModel(Block pillar) {
-        folderedPillarModel(pillar, "", "_top");
+        folderedPillarModel(pillar,  "_top");
     }
 
     @Override
@@ -520,11 +523,16 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         this.folderedCubeModel(ModBlocks.MAGENTA_LAMP.block().get());
         this.folderedCubeModel(ModBlocks.PINK_LAMP.block().get());
 
+        //Compat
+        //BOP
+
         this.folderedCubeModel(ModBOPBlocks.SMOOTH_BRIMSTONE.block().get());
         this.folderedCubeModel(ModBOPBlocks.BRIMSTONE_TILES.block().get());
 
         this.folderedCubeModel(ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get());
         this.folderedCubeModel(ModBOPBlocks.ROSE_QUARTZ_ADORNED_BRICKS.block().get());
+
+        //RU
 
         this.folderedCubeModel(ModRUBlocks.COBBLED_CHALK.block().get());
         this.folderedCubeModel(ModRUBlocks.MOSSY_CHALK.block().get());
@@ -554,6 +562,11 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         this.folderedCubeModel(ModRUBlocks.ARGILLITE_LAPIS_ORE.block().get());
         this.folderedCubeModel(ModRUBlocks.ARGILLITE_DIAMOND_ORE.block().get());
         this.folderedCubeModel(ModRUBlocks.ARGILLITE_MALACHITE_ORE.block().get());
+
+        //DropsBackport
+
+        this.folderedCubeModel(ModDBBlocks.SULFUR_TILES.block().get());
+        this.folderedCubeModel(ModDBBlocks.CINNABAR_TILES.block().get());
 
         // Creates Models for each Block in every BlockFamily
         winterstern.stonewall.init.ModBlockFamilies.getAllFamilies()
@@ -598,6 +611,22 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
                         }
                 );
         ModRUBlockFamilies.getAllFamilies()
+                .filter(BlockFamily::shouldGenerateModel)
+                .forEach(family -> {
+                            var provider = familyWithExistingFullBlock(family.getBaseBlock());
+                            family.getVariants().forEach(
+                                    (variant, block) -> {
+                                        if (OWN_TEXTURE_VARIANTS.contains(variant) && !folder(block).isBlank()) {
+                                            provider.skipGeneratingModelsFor.add(block);
+                                            folderedCubeModel(block);
+                                        }
+                                    }
+                            );
+                            provider.generateFor(family);
+                            System.out.println(family);
+                        }
+                );
+        ModDBBlockFamilies.getAllFamilies()
                 .filter(BlockFamily::shouldGenerateModel)
                 .forEach(family -> {
                             var provider = familyWithExistingFullBlock(family.getBaseBlock());

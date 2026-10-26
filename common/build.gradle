@@ -34,6 +34,9 @@ dependencies {
     compileOnly "com.github.glitchfiend:BiomesOPlenty-neoforge:$minecraft_version-$biomesOPlenty_version"
 
     compileOnly "maven.modrinth:regions-unexplored:$regionsUnexplored_version-neoforge-26.1"
+
+    compileOnly "maven.modrinth:drops-backport:$drops_backport_version-neoforge"
+    compileOnly "maven.modrinth:unified-api:$unified_api_version-neoforge"
 }
 
 configurations {

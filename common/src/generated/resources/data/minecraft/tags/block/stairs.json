@@ -253,6 +253,8 @@
     "stonewall:cobalt_obsidian_stairs",
     "stonewall:polished_cobalt_obsidian_stairs",
     "stonewall:cobalt_obsidian_brick_stairs",
-    "stonewall:cobalt_obsidian_tile_stairs"
+    "stonewall:cobalt_obsidian_tile_stairs",
+    "stonewall:sulfur_tile_stairs",
+    "stonewall:cinnabar_tile_stairs"
   ]
 }

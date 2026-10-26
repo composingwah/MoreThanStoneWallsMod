@@ -302,6 +302,10 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             translatedmaterial = translatedvariant.replace("chalk", "kreide");
         } else if (translatedvariant.contains("argillite")) {
             translatedmaterial = translatedvariant.replace("argillite", "argillit");
+        } else if (translatedvariant.contains("sulfur")) {
+            translatedmaterial = translatedvariant.replace("sulfur", "schwefel");
+        } else if (translatedvariant.contains("cinnabar")) {
+            translatedmaterial = translatedvariant.replace("cinnabar", "zinnober");
         } else {
             translatedmaterial = translatedvariant;
         }
