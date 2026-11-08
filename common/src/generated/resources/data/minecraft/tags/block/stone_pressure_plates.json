@@ -1,38 +1,140 @@
 {
   "values": [
-    "stonewall:smooth_stone_pressure_plate",
-    "stonewall:polished_deepslate_pressure_plate",
-    "stonewall:polished_tuff_pressure_plate",
-    "stonewall:polished_granite_pressure_plate",
-    "stonewall:polished_diorite_pressure_plate",
-    "stonewall:polished_andesite_pressure_plate",
-    "stonewall:polished_dripstone_pressure_plate",
-    "stonewall:polished_calcite_pressure_plate",
-    "stonewall:polished_basalt_pressure_plate",
-    "stonewall:smooth_end_stone_pressure_plate",
-    "stonewall:polished_netherrack_pressure_plate",
-    "stonewall:fired_mud_pressure_plate",
-    "stonewall:cut_sandstone_pressure_plate",
-    "stonewall:cut_red_sandstone_pressure_plate",
-    "stonewall:cut_soul_sandstone_pressure_plate",
-    "stonewall:polished_prismarine_pressure_plate",
-    "stonewall:polished_obsidian_pressure_plate",
-    "stonewall:quartz_pressure_plate",
-    "stonewall:lapis_pressure_plate",
-    "stonewall:redstone_pressure_plate",
-    "stonewall:polished_redstone_pressure_plate",
-    "stonewall:polished_coal_pressure_plate",
-    "stonewall:malachite_pressure_plate",
-    "stonewall:bone_mosaic_pressure_plate",
-    "stonewall:polished_amethyst_pressure_plate",
-    "stonewall:cut_white_sandstone_pressure_plate",
-    "stonewall:cut_orange_sandstone_pressure_plate",
-    "stonewall:cut_black_sandstone_pressure_plate",
-    "stonewall:smooth_brimstone_pressure_plate",
-    "stonewall:polished_rose_quartz_pressure_plate",
-    "stonewall:polished_chalk_pressure_plate",
-    "stonewall:polished_argillite_pressure_plate",
-    "stonewall:polished_sulfur_pressure_plate",
-    "stonewall:polished_cinnabar_pressure_plate"
+    {
+      "id": "stonewall:smooth_stone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_deepslate_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_tuff_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_granite_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_diorite_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_andesite_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_dripstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_calcite_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_basalt_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_end_stone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_netherrack_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:fired_mud_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_red_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_obsidian_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:quartz_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_coal_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:bone_mosaic_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_white_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_orange_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_black_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_brimstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_chalk_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_argillite_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_sulfur_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_cinnabar_pressure_plate",
+      "required": false
+    }
   ]
 }

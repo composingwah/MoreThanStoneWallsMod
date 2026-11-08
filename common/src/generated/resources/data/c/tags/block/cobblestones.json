@@ -1,21 +1,72 @@
 {
   "values": [
-    "stonewall:mossy_cobbled_deepslate",
-    "stonewall:cobbled_tuff",
-    "stonewall:mossy_cobbled_tuff",
-    "stonewall:cobbled_granite",
-    "stonewall:mossy_cobbled_granite",
-    "stonewall:cobbled_diorite",
-    "stonewall:mossy_cobbled_diorite",
-    "stonewall:cobbled_andesite",
-    "stonewall:mossy_cobbled_andesite",
-    "stonewall:cobbled_dripstone",
-    "stonewall:mossy_cobbled_dripstone",
-    "stonewall:cobbled_calcite",
-    "stonewall:mossy_cobbled_calcite",
-    "stonewall:cobbled_chalk",
-    "stonewall:mossy_cobbled_chalk",
-    "stonewall:cobbled_argillite",
-    "stonewall:mossy_cobbled_argillite"
+    {
+      "id": "stonewall:mossy_cobbled_deepslate",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_tuff",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_tuff",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_granite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_granite",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_diorite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_diorite",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_andesite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_andesite",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_dripstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_dripstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_calcite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_calcite",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_chalk",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_chalk",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_argillite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_argillite",
+      "required": false
+    }
   ]
 }

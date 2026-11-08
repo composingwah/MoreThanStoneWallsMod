@@ -1,13 +1,40 @@
 {
   "values": [
-    "stonewall:tuff_diamond_ore",
-    "stonewall:granite_diamond_ore",
-    "stonewall:diorite_diamond_ore",
-    "stonewall:andesite_diamond_ore",
-    "stonewall:dripstone_diamond_ore",
-    "stonewall:calcite_diamond_ore",
-    "stonewall:basalt_diamond_ore",
-    "stonewall:chalk_diamond_ore",
-    "stonewall:argillite_diamond_ore"
+    {
+      "id": "stonewall:tuff_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_diamond_ore",
+      "required": false
+    }
   ]
 }

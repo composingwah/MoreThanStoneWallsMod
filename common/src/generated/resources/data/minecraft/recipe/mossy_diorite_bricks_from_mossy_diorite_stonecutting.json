@@ -1,7 +1,33 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:mossy_diorite_bricks"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:mossy_diorite"
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "stonewall:mossy_diorite",
   "result": {
     "id": "stonewall:mossy_diorite_bricks"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:mossy_diorite_bricks"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:mossy_diorite"
+      ]
+    }
+  ]
 }

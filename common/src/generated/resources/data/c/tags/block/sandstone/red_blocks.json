@@ -1,8 +1,20 @@
 {
   "values": [
-    "stonewall:red_sandstone_bricks",
-    "stonewall:cracked_red_sandstone_bricks",
-    "stonewall:red_sandstone_tiles",
-    "stonewall:cracked_red_sandstone_tiles"
+    {
+      "id": "stonewall:red_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_red_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_red_sandstone_tiles",
+      "required": false
+    }
   ]
 }

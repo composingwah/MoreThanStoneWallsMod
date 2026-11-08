@@ -1,6 +1,12 @@
 {
   "values": [
-    "minecraft:granite",
-    "stonewall:mossy_granite"
+    {
+      "id": "minecraft:granite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite",
+      "required": false
+    }
   ]
 }

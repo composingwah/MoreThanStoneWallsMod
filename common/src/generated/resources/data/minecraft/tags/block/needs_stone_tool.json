@@ -1,78 +1,300 @@
 {
   "values": [
-    "stonewall:chiseled_lapis_block",
-    "stonewall:lapis_stairs",
-    "stonewall:lapis_slab",
-    "stonewall:lapis_wall",
-    "stonewall:lapis_fence",
-    "stonewall:lapis_fence_gate",
-    "stonewall:lapis_button",
-    "stonewall:lapis_pressure_plate",
-    "stonewall:lapis_bricks",
-    "stonewall:lapis_brick_stairs",
-    "stonewall:lapis_brick_slab",
-    "stonewall:lapis_brick_wall",
-    "stonewall:lapis_adorned_bricks",
-    "stonewall:lapis_adorned_brick_stairs",
-    "stonewall:lapis_adorned_brick_slab",
-    "stonewall:lapis_adorned_brick_wall",
-    "stonewall:lapis_adorned_brick_fence",
-    "stonewall:lapis_adorned_brick_fence_gate",
-    "stonewall:malachite_block",
-    "stonewall:chiseled_malachite_block",
-    "stonewall:malachite_stairs",
-    "stonewall:malachite_slab",
-    "stonewall:malachite_wall",
-    "stonewall:malachite_fence",
-    "stonewall:malachite_fence_gate",
-    "stonewall:malachite_button",
-    "stonewall:malachite_pressure_plate",
-    "stonewall:malachite_door",
-    "stonewall:malachite_trapdoor",
-    "stonewall:malachite_bricks",
-    "stonewall:malachite_brick_slab",
-    "stonewall:malachite_brick_stairs",
-    "stonewall:malachite_brick_wall",
-    "stonewall:malachite_adorned_bricks",
-    "stonewall:malachite_adorned_brick_slab",
-    "stonewall:malachite_adorned_brick_stairs",
-    "stonewall:malachite_adorned_brick_wall",
-    "stonewall:malachite_adorned_brick_fence",
-    "stonewall:malachite_adorned_brick_fence_gate",
-    "stonewall:raw_iron_stairs",
-    "stonewall:raw_iron_slab",
-    "stonewall:raw_iron_wall",
-    "stonewall:raw_copper_stairs",
-    "stonewall:raw_copper_slab",
-    "stonewall:raw_copper_wall",
-    "stonewall:tuff_iron_ore",
-    "stonewall:granite_iron_ore",
-    "stonewall:diorite_iron_ore",
-    "stonewall:andesite_iron_ore",
-    "stonewall:dripstone_iron_ore",
-    "stonewall:calcite_iron_ore",
-    "stonewall:basalt_iron_ore",
-    "stonewall:tuff_copper_ore",
-    "stonewall:granite_copper_ore",
-    "stonewall:diorite_copper_ore",
-    "stonewall:andesite_copper_ore",
-    "stonewall:dripstone_copper_ore",
-    "stonewall:calcite_copper_ore",
-    "stonewall:basalt_copper_ore",
-    "stonewall:malachite_ore",
-    "stonewall:deepslate_malachite_ore",
-    "stonewall:tuff_malachite_ore",
-    "stonewall:granite_malachite_ore",
-    "stonewall:diorite_malachite_ore",
-    "stonewall:andesite_malachite_ore",
-    "stonewall:dripstone_malachite_ore",
-    "stonewall:calcite_malachite_ore",
-    "stonewall:basalt_malachite_ore",
-    "stonewall:chalk_iron_ore",
-    "stonewall:argillite_iron_ore",
-    "stonewall:chalk_copper_ore",
-    "stonewall:argillite_copper_ore",
-    "stonewall:chalk_malachite_ore",
-    "stonewall:argillite_malachite_ore"
+    {
+      "id": "stonewall:chiseled_lapis_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_adorned_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_adorned_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_adorned_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_adorned_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_adorned_brick_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_adorned_brick_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_malachite_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_door",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_trapdoor",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_adorned_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_adorned_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_adorned_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_adorned_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_adorned_brick_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_adorned_brick_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_iron_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_iron_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_iron_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_copper_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_copper_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_copper_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:deepslate_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_malachite_ore",
+      "required": false
+    }
   ]
 }

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:cyan_lamp_slab"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_cyan_lamp": {
@@ -28,5 +34,14 @@
     "recipes": [
       "stonewall:cyan_lamp_slab"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:cyan_lamp_slab"
+      ]
+    }
+  ]
 }

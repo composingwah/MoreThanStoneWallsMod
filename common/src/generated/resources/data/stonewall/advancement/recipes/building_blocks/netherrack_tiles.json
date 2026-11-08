@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:netherrack_tiles"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:netherrack_bricks"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_netherrack_bricks": {
@@ -28,5 +38,21 @@
     "recipes": [
       "stonewall:netherrack_tiles"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:netherrack_tiles"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:netherrack_bricks"
+      ]
+    }
+  ]
 }

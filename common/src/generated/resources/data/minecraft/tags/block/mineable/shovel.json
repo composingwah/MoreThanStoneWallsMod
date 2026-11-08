@@ -1,19 +1,64 @@
 {
   "values": [
-    "stonewall:snow_stairs",
-    "stonewall:snow_slab",
-    "stonewall:snow_wall",
-    "stonewall:packed_snow",
-    "stonewall:packed_snow_stairs",
-    "stonewall:packed_snow_slab",
-    "stonewall:packed_snow_wall",
-    "stonewall:cut_packed_snow",
-    "stonewall:cut_packed_snow_stairs",
-    "stonewall:cut_packed_snow_slab",
-    "stonewall:cut_packed_snow_wall",
-    "stonewall:packed_snow_bricks",
-    "stonewall:packed_snow_brick_stairs",
-    "stonewall:packed_snow_brick_slab",
-    "stonewall:packed_snow_brick_wall"
+    {
+      "id": "stonewall:snow_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:snow_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:snow_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_packed_snow",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_packed_snow_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_packed_snow_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_packed_snow_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_brick_wall",
+      "required": false
+    }
   ]
 }

@@ -1,9 +1,6 @@
 package winterstern.stonewall.datagen.worldgen;
 
-import net.minecraft.core.HolderGetter;
-import net.minecraft.core.HolderLookup;
-import net.minecraft.core.HolderSet;
-import net.minecraft.core.Vec3i;
+import net.minecraft.core.*;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.tags.BlockTags;
@@ -23,9 +20,11 @@ import net.minecraft.world.level.levelgen.placement.*;
 import net.minecraft.world.level.levelgen.structure.templatesystem.TagMatchTest;
 import winterstern.stonewall.StonewallNeoForge;
 import winterstern.stonewall.init.registry.ModBiomeTags;
+import winterstern.stonewall.init.registry.ModBlockTags;
 import winterstern.stonewall.init.registry.ModBlocks;
 import winterstern.stonewall.worldgen.CustomStoneGenerationConfig;
 import winterstern.stonewall.worldgen.ModFeatureWorldGen;
+import winterstern.stonewall.worldgen.MossyStoneGenerationConfig;
 import winterstern.stonewall.worldgen.SmallNoiseVeinConfig;
 
 import java.util.List;
@@ -113,7 +112,7 @@ public final class StonewallFeatureProvider {
                 StonewallNeoForge.CUSTOM_STONE_GENERATION_FEATURE.get(),
                 new CustomStoneGenerationConfig(
                         Blocks.ANDESITE.defaultBlockState(),
-                        blocks.getOrThrow(BlockTags.STONE_ORE_REPLACEABLES),
+                        blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
                         30, -15, 319,
                         0.4F, 0.3F, 7, 12, 2.5F
                 )
@@ -152,6 +151,12 @@ public final class StonewallFeatureProvider {
                         blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
                         70, -30, 319,
                         0.08F, 0.6F, 10, 15, 2
+                )
+        ));
+        context.register(ModFeatureWorldGen.MOSSY_STONES, new ConfiguredFeature<>(
+                StonewallNeoForge.MOSSY_STONES_FEATURE.get(),
+                new MossyStoneGenerationConfig(
+                        10, 0.7F
                 )
         ));
     }
@@ -273,6 +278,32 @@ public final class StonewallFeatureProvider {
                 new PlacedFeature(
                         configuredFeatures.getOrThrow(ModFeatureWorldGen.CALCITE_DEPOSIT),
                         List.of(
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(ModFeatureWorldGen.MOSSY_STONES_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(ModFeatureWorldGen.MOSSY_STONES),
+                        List.of(
+                                CountPlacement.of(UniformInt.of(0, 4)),
+                                InSquarePlacement.spread(),
+                                HeightmapPlacement.onHeightmap(Heightmap.Types.OCEAN_FLOOR_WG),
+                                RandomOffsetPlacement.vertical(UniformInt.of(-16, 0)),
+                                BlockPredicateFilter.forPredicate(BlockPredicate.insideWorld(new Vec3i(0, 0, 0))),
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(ModFeatureWorldGen.MOSSY_STONES_LUSH_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(ModFeatureWorldGen.MOSSY_STONES),
+                        List.of(
+                                NoiseBasedCountPlacement.of(5, 2, 0.1),
+                                InSquarePlacement.spread(),
+                                HeightRangePlacement.uniform(VerticalAnchor.bottom(), VerticalAnchor.top()),
+                                EnvironmentScanPlacement.scanningFor(Direction.DOWN, BlockPredicate.matchesTag(ModBlockTags.STONES_OVERWORLD),
+                                        BlockPredicate.insideWorld(new Vec3i(0, 0, 0)), 32),
                                 BiomeFilter.biome()
                         )
                 )

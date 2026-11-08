@@ -18,10 +18,7 @@ import net.neoforged.neoforge.common.world.BiomeModifier;
 import net.neoforged.neoforge.common.world.BiomeModifiers;
 import net.neoforged.neoforge.registries.NeoForgeRegistries;
 import winterstern.stonewall.Constants;
-import winterstern.stonewall.configConditions.DisableVanillaDirtBlobsCondition;
-import winterstern.stonewall.configConditions.DisableVanillaStoneBlobsCondition;
-import winterstern.stonewall.configConditions.EnableCustomOreVeinsCondition;
-import winterstern.stonewall.configConditions.EnableCustomStoneGenerationCondition;
+import winterstern.stonewall.configConditions.*;
 import winterstern.stonewall.init.registry.ModBiomeTags;
 import winterstern.stonewall.worldgen.ModFeatureWorldGen;
 
@@ -44,6 +41,8 @@ public final class StonewallNeoForgeBiomeModifiers extends DatapackBuiltinEntrie
     private static final ResourceKey<BiomeModifier> DRIPSTONE_VEIN_MODIFIER = biomeModifierKey("dripstone_vein");
 
     private static final ResourceKey<BiomeModifier> STONE_CUSTOM_GENERATION = biomeModifierKey("stone_custom_generation");
+    private static final ResourceKey<BiomeModifier> MOSSY_STONE_GENERATION = biomeModifierKey("mossy_stone_generation");
+    private static final ResourceKey<BiomeModifier> LUSH_MOSSY_STONE_GENERATION = biomeModifierKey("lush_mossy_stone_generation");
 
     private static final ResourceKey<BiomeModifier> REMOVE_VANILLA_STONE_BLOBS = biomeModifierKey("remove_vanilla_stone_blobs");
     private static final ResourceKey<BiomeModifier> REMOVE_VANILLA_DIRT_BLOBS = biomeModifierKey("remove_vanilla_dirt_blobs");
@@ -58,6 +57,8 @@ public final class StonewallNeoForgeBiomeModifiers extends DatapackBuiltinEntrie
                     conditions.accept(CALCITE_COAL_VEIN_MODIFIER, new EnableCustomOreVeinsCondition());
                     conditions.accept(DRIPSTONE_VEIN_MODIFIER, new EnableCustomOreVeinsCondition());
                     conditions.accept(STONE_CUSTOM_GENERATION, new EnableCustomStoneGenerationCondition());
+                    conditions.accept(MOSSY_STONE_GENERATION, new EnableMossyStoneGenerationCondition());
+                    conditions.accept(LUSH_MOSSY_STONE_GENERATION, new EnableMossyStoneGenerationCondition());
                     conditions.accept(REMOVE_VANILLA_STONE_BLOBS, new DisableVanillaStoneBlobsCondition());
                     conditions.accept(REMOVE_VANILLA_STONE_BLOBS, new DisableVanillaDirtBlobsCondition());
                 },
@@ -105,6 +106,16 @@ public final class StonewallNeoForgeBiomeModifiers extends DatapackBuiltinEntrie
                         placedFeatures.getOrThrow(ModFeatureWorldGen.CALCITE_DEPOSIT_PLACED)
                 ),
                 GenerationStep.Decoration.LOCAL_MODIFICATIONS
+        ));
+        context.register(MOSSY_STONE_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
+                biomes.getOrThrow(ModBiomeTags.GENERATES_MOSSY_STONES),
+                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.MOSSY_STONES_PLACED)),
+                GenerationStep.Decoration.UNDERGROUND_DECORATION
+        ));
+        context.register(LUSH_MOSSY_STONE_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
+                biomes.getOrThrow(ModBiomeTags.GENERATES_LUSH_MOSSY_STONES),
+                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.MOSSY_STONES_LUSH_PLACED)),
+                GenerationStep.Decoration.UNDERGROUND_DECORATION
         ));
         context.register(REMOVE_VANILLA_STONE_BLOBS, BiomeModifiers.RemoveFeaturesBiomeModifier.allSteps(
                 biomes.getOrThrow(BiomeTags.IS_OVERWORLD),

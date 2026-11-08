@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:cobbled_andesite_wall"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:andesite_tiles"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_andesite_tiles": {
@@ -28,5 +38,21 @@
     "recipes": [
       "minecraft:cobbled_andesite_wall_from_andesite_tiles_stonecutting"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:cobbled_andesite_wall"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:andesite_tiles"
+      ]
+    }
+  ]
 }

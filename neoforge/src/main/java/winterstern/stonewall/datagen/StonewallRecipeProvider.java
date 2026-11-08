@@ -4,6 +4,7 @@ import biomesoplenty.api.block.BOPBlocks;
 import biomesoplenty.api.item.BOPItems;
 import com.google.common.collect.ImmutableMap;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.BlockFamily;
 import net.minecraft.data.BlockFamily.Variant;
@@ -17,14 +18,15 @@ import net.minecraft.world.flag.FeatureFlagSet;
 import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.crafting.CookingBookCategory;
-import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.item.crafting.*;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Blocks;
 import net.neoforged.neoforge.common.Tags;
+import net.neoforged.neoforge.common.conditions.NeoForgeConditions;
 import net.rebel459.drops_backport.registry.DBBlocks;
 import net.regions_unexplored.registry.RUBlocks;
 import org.jspecify.annotations.NonNull;
+import org.jspecify.annotations.Nullable;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.ModBlockFamilies;
 import winterstern.stonewall.init.registry.ModBlocks;
@@ -49,6 +51,18 @@ public class StonewallRecipeProvider extends RecipeProvider {
 
     protected StonewallRecipeProvider(HolderLookup.Provider registries, RecipeOutput output) {
         super(registries, output);
+    }
+
+    protected RecipeOutput outputIfRegistered(ItemLike result) {
+        return this.output.withConditions(
+                NeoForgeConditions.itemRegistered(BuiltInRegistries.ITEM.getKey(result.asItem()))
+        );
+    }
+    protected RecipeOutput outputIfRegistered(ItemLike result, ItemLike resource) {
+        return this.output.withConditions(
+                NeoForgeConditions.itemRegistered(BuiltInRegistries.ITEM.getKey(result.asItem())),
+                NeoForgeConditions.itemRegistered(BuiltInRegistries.ITEM.getKey(resource.asItem()))
+        );
     }
 
     private static final Map<Variant, ModFamilyRecipeProvider> SHAPE_BUILDERS = ImmutableMap.<Variant, ModFamilyRecipeProvider>builder()
@@ -96,7 +110,7 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                 RecipeBuilder builder = recipeFunction.create(this, result, base);
                                 family.getRecipeGroupPrefix().ifPresent(prefix -> builder.group(prefix + (variant == Variant.CUT ? "" : "_" + variant.getRecipeGroup())));
                                 builder.unlockedBy((String) family.getRecipeUnlockedBy().orElseGet(() -> getHasName(base)), this.has(base));
-                                builder.save(this.output);
+                                builder.save(this.outputIfRegistered(result));
                             }
                         }
 
@@ -585,103 +599,100 @@ public class StonewallRecipeProvider extends RecipeProvider {
         this.shapeless(RecipeCategory.BUILDING_BLOCKS, result)
                 .requires(Blocks.STONE).requires(Ingredient.of(Blocks.MOSS_BLOCK, Blocks.VINE))
                 .group("making_mossy")
-                .unlockedBy(getHasName(base), this.has(base)).save(this.output, result.asItem().getDescriptionId() + "_from_moss");
+                .unlockedBy(getHasName(base), this.has(base))
+                .save(this.outputIfRegistered(result, base), result.asItem().getDescriptionId() + "_from_moss");
     }
 
     protected void button(ItemLike result, ItemLike base) {
-        this.buttonBuilder(result, Ingredient.of(base)).unlockedBy(getHasName(base), this.has(base)).save(this.output);
+        this.buttonBuilder(result, Ingredient.of(base)).unlockedBy(getHasName(base), this.has(base))
+                .save(this.outputIfRegistered(result, base));
     }
 
     protected void stairs(ItemLike result, ItemLike base) {
-        this.stairBuilder(result, Ingredient.of(base)).unlockedBy(getHasName(base), this.has(base)).save(this.output);
+        this.stairBuilder(result, Ingredient.of(base)).unlockedBy(getHasName(base), this.has(base))
+                .save(this.outputIfRegistered(result, base));
     }
 
     protected void adornedBricks(ItemLike result, ItemLike material) {
         this.shaped(RecipeCategory.BUILDING_BLOCKS, result)
                 .define('b', Tags.Items.BRICKS_NORMAL).define('m', material)
                 .pattern("bm").pattern("mb").group("adorned_bricks")
-                .unlockedBy(getHasName(material), this.has(material)).save(this.output);
+                .unlockedBy(getHasName(material), this.has(material))
+                .save(this.outputIfRegistered(result, material));
     }
 
     protected void adornedBricks(ItemLike result, TagKey<Item> material) {
         this.shaped(RecipeCategory.BUILDING_BLOCKS, result)
                 .define('b', Tags.Items.BRICKS_NORMAL).define('m', material)
                 .pattern("bm").pattern("mb").group("adorned_bricks")
-                .unlockedBy("has" + material.toString(), this.has(material)).save(this.output);
-    }
-
-    protected void fence(ItemLike result, ItemLike material, ItemLike stick) {
-        this.shaped(RecipeCategory.BUILDING_BLOCKS, result, 3)
-                .define('s', stick).define('m', material)
-                .pattern("msm").pattern("msm").group("fences")
-                .unlockedBy(getHasName(material), this.has(material)).save(this.output);
+                .unlockedBy("has" + material.toString(), this.has(material))
+                .save(this.outputIfRegistered(result));
     }
 
     protected void fence(ItemLike result, ItemLike material, ItemLike stick, int count) {
         this.shaped(RecipeCategory.BUILDING_BLOCKS, result, count)
                 .define('s', stick).define('m', material)
                 .pattern("msm").pattern("msm").group("fences")
-                .unlockedBy(getHasName(material), this.has(material)).save(this.output);
+                .unlockedBy(getHasName(material), this.has(material))
+                .save(this.outputIfRegistered(result, material));
     }
 
     protected void fence(ItemLike result, ItemLike material, TagKey<Item> stick, int count) {
         this.shaped(RecipeCategory.BUILDING_BLOCKS, result, count)
                 .define('s', stick).define('m', material)
                 .pattern("msm").pattern("msm").group("fences")
-                .unlockedBy(getHasName(material), this.has(material)).save(this.output);
-    }
-
-    protected void fenceGate(ItemLike result, ItemLike material, ItemLike stick) {
-        this.shaped(RecipeCategory.BUILDING_BLOCKS, result)
-                .define('s', stick).define('m', material)
-                .pattern("sms").pattern("sms").group("fences")
-                .unlockedBy(getHasName(material), this.has(material)).save(this.output);
+                .unlockedBy(getHasName(material), this.has(material))
+                .save(this.outputIfRegistered(result, material));
     }
 
     protected void fenceGate(ItemLike result, ItemLike material, ItemLike stick, int count) {
         this.shaped(RecipeCategory.BUILDING_BLOCKS, result, count)
                 .define('s', stick).define('m', material)
                 .pattern("sms").pattern("sms").group("fences")
-                .unlockedBy(getHasName(material), this.has(material)).save(this.output);
+                .unlockedBy(getHasName(material), this.has(material))
+                .save(this.outputIfRegistered(result, material));
     }
 
     protected void fenceGate(ItemLike result, ItemLike material, TagKey<Item> stick, int count) {
         this.shaped(RecipeCategory.BUILDING_BLOCKS, result, count)
                 .define('s', stick).define('m', material)
                 .pattern("sms").pattern("sms").group("fences")
-                .unlockedBy(getHasName(material), this.has(material)).save(this.output);
+                .unlockedBy(getHasName(material), this.has(material))
+                .save(this.outputIfRegistered(result, material));
     }
 
     protected void smelting(ItemLike result, ItemLike material, RecipeCategory category, CookingBookCategory cookingCategory, float experience, int cookingTime) {
         SimpleCookingRecipeBuilder.smelting(Ingredient.of(material), category, cookingCategory, result, experience, cookingTime)
                 .group("misc")
                 .unlockedBy(getHasName(material), this.has(material))
-                .save(this.output);
+                .save(this.outputIfRegistered(result, material));
     }
 
     protected void smelting(ItemLike result, ItemLike material, RecipeCategory category, CookingBookCategory cookingCategory, float experience, int cookingTime, ItemLike unlockedBy) {
         SimpleCookingRecipeBuilder.smelting(Ingredient.of(material), category, cookingCategory, result, experience, cookingTime)
                 .group("misc")
                 .unlockedBy(getHasName(unlockedBy), this.has(unlockedBy))
-                .save(this.output);
+                .save(this.outputIfRegistered(result, material));
     }
 
     protected void blasting(ItemLike result, ItemLike material, RecipeCategory category, CookingBookCategory cookingCategory, float experience, int cookingTime) {
         SimpleCookingRecipeBuilder.blasting(Ingredient.of(material), category, cookingCategory, result, experience, cookingTime)
                 .group("misc")
                 .unlockedBy(getHasName(material), this.has(material))
-                .save(this.output);
+                .save(this.outputIfRegistered(result, material));
     }
 
     protected void horizontalPane(ItemLike result, ItemLike pane, ItemLike unlockedBy) {
         this.shaped(RecipeCategory.DECORATIONS, result, 3)
                 .define('p', pane)
                 .pattern("ppp").group("horizontal_panes")
-                .unlockedBy(getHasName(unlockedBy), this.has(unlockedBy)).save(this.output);
+                .unlockedBy(getHasName(unlockedBy), this.has(unlockedBy))
+                .save(this.outputIfRegistered(result, pane));
         this.shaped(RecipeCategory.DECORATIONS, pane, 3)
                 .define('p', result)
                 .pattern("p").pattern("p").pattern("p").group("horizontal_panes_reverse")
-                .unlockedBy(getHasName(unlockedBy), this.has(unlockedBy)).save(this.output);
+                .unlockedBy(getHasName(unlockedBy), this.has(unlockedBy))
+                .save(this.outputIfRegistered(result, pane));
     }
 
     protected void coloredLamps(ItemLike result, TagKey<Item> itemTag, ItemLike dye) {
@@ -690,7 +701,7 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 .requires(itemTag)
                 .group("lamp_dyeing")
                 .unlockedBy(getHasName(Blocks.REDSTONE_LAMP), this.has(ModItemTags.LAMPS))
-                .save(this.output, result.toString() + "_from_dyeing");
+                .save(this.outputIfRegistered(result), result.toString() + "_from_dyeing");
     }
 
     protected void coloredWool(ItemLike result, TagKey<Item> itemTag, ItemLike dye) {
@@ -699,7 +710,7 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 .requires(itemTag)
                 .group("wool_dyeing")
                 .unlockedBy(getHasName(Blocks.WHITE_WOOL), this.has(ItemTags.WOOL))
-                .save(this.output, result.toString() + "_from_dyeing");
+                .save(this.outputIfRegistered(result), result.toString() + "_from_dyeing");
     }
 
     protected void prideColor(ItemLike result, ItemLike uncolored) { // Custom crafting Recipe for blocks like pride bricks
@@ -716,7 +727,8 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 .pattern("roy")
                 .pattern("pag")
                 .pattern("vbc")
-                .unlockedBy(getHasName(Blocks.BRICKS), this.has(Blocks.BRICKS)).save(this.output, result.toString() + "_from_coloring");
+                .unlockedBy(getHasName(Blocks.BRICKS), this.has(Blocks.BRICKS))
+                .save(this.outputIfRegistered(result, uncolored), result.toString() + "_from_coloring");
     }
 
     protected void pillar(ItemLike pillar, ItemLike base) {
@@ -725,7 +737,57 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 .pattern("b")
                 .pattern("b")
                 .group("pillars")
-                .unlockedBy(getHasName(base), this.has(base)).save(this.output);
+                .unlockedBy(getHasName(base), this.has(base))
+                .save(this.outputIfRegistered(pillar, base));
+    }
+
+    protected void smeltingResultFromBase(ItemLike result, ItemLike base) {
+        SimpleCookingRecipeBuilder.smelting(Ingredient.of(base), RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS, result, 0.1F, 200)
+                .unlockedBy(getHasName(base), this.has(base))
+                .save(this.outputIfRegistered(result, base));
+    }
+
+    protected void polished(RecipeCategory category, ItemLike result, ItemLike base) {
+        this.polishedBuilder(category, result, Ingredient.of(base))
+                .unlockedBy(getHasName(base), this.has(base))
+                .save(this.outputIfRegistered(result, base));
+    }
+
+    protected void oreSmelting(List<ItemLike> smeltables, RecipeCategory craftingCategory, CookingBookCategory cookingCategory, ItemLike result, float experience, int cookingTime, String group) {
+        this.oreCooking(SmeltingRecipe::new, smeltables, craftingCategory, cookingCategory, result, experience, cookingTime, group, "_from_smelting");
+    }
+
+    protected void oreBlasting(List<ItemLike> smeltables, RecipeCategory craftingCategory, CookingBookCategory cookingCategory, ItemLike result, float experience, int cookingTime, String group) {
+        this.oreCooking(BlastingRecipe::new, smeltables, craftingCategory, cookingCategory, result, experience, cookingTime, group, "_from_blasting");
+    }
+
+    protected <T extends AbstractCookingRecipe> void oreCooking(AbstractCookingRecipe.Factory<T> factory, List<ItemLike> smeltables, RecipeCategory craftingCategory, CookingBookCategory cookingCategory, ItemLike result, float experience, int cookingTime, String group, String fromDesc) {
+        for(ItemLike item : smeltables) {
+            SimpleCookingRecipeBuilder.generic(Ingredient.of(item), craftingCategory, cookingCategory, result, experience, cookingTime, factory).group(group)
+                    .unlockedBy(getHasName(item), this.has(item))
+                    .save(this.outputIfRegistered(result, item), getItemName(result) + fromDesc + "_" + getItemName(item));
+        }
+    }
+
+    protected void oneToOneConversionRecipe(ItemLike product, ItemLike resource, @Nullable String group) {
+        this.oneToOneConversionRecipe(product, resource, group, 1);
+    }
+
+    protected void oneToOneConversionRecipe(ItemLike product, ItemLike resource, @Nullable String group, int productCount) {
+        this.shapeless(RecipeCategory.MISC, product, productCount).requires(resource).group(group)
+                .unlockedBy(getHasName(resource), this.has(resource))
+                .save(this.outputIfRegistered(product, resource), getConversionRecipeName(product, resource));
+    }
+
+    protected void stonecutterResultFromBase(RecipeCategory category, ItemLike result, ItemLike material, int count) {
+        SingleItemRecipeBuilder.stonecutting(Ingredient.of(material), category, result, count)
+                .unlockedBy(getHasName(material), this.has(material))
+                .save(this.outputIfRegistered(result, material),
+                        getConversionRecipeName(result, material) + "_stonecutting");
+    }
+
+    protected void stonecutterResultFromBase(RecipeCategory category, ItemLike result, ItemLike material) {
+        stonecutterResultFromBase(category, result, material, 1);
     }
 
     protected void buildRecipes() {
@@ -982,7 +1044,8 @@ public class StonewallRecipeProvider extends RecipeProvider {
         shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SOUL_SANDSTONE.item().get(), 1)
                 .define('s', Ingredient.of(Blocks.SOUL_SAND, Blocks.SOUL_SOIL))
                 .pattern("ss").pattern("ss")
-                .group("soul_sand").unlockedBy(getHasName(Blocks.SOUL_SAND), this.has(Blocks.SOUL_SAND)).save(output);
+                .group("soul_sand").unlockedBy(getHasName(Blocks.SOUL_SAND), this.has(Blocks.SOUL_SAND))
+                .save(outputIfRegistered(ModBlocks.SOUL_SANDSTONE.item().get()));
         smelting(ModBlocks.SMOOTH_SOUL_SANDSTONE.item().get(), ModBlocks.SOUL_SANDSTONE.item().get(), RecipeCategory.BUILDING_BLOCKS, CookingBookCategory.BLOCKS,
                 0.5F, 200);
         fence(ModBlocks.SOUL_SANDSTONE_TILE_FENCE.item().get(), ModBlocks.SOUL_SANDSTONE_TILES.item().get(), ModBlocks.SOUL_SANDSTONE.item().get(), 6);
@@ -1097,7 +1160,8 @@ public class StonewallRecipeProvider extends RecipeProvider {
         shapeless(RecipeCategory.MISC, Items.BONE, 4)
                 .requires(Ingredient.of(ModBlocks.BONE_BRICKS.item().get(), ModBlocks.BONE_MOSAIC.item().get()))
                 .group("bone_bricks")
-                .unlockedBy(getHasName(Items.BONE), this.has(Items.BONE)).save(output);
+                .unlockedBy(getHasName(Items.BONE), this.has(Items.BONE))
+                .save(outputIfRegistered(ModBlocks.BONE_BRICKS.item().get()));
 
         //Ice and Snow Set
         polished(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CUT_PACKED_ICE.item().get(), Blocks.PACKED_ICE);
@@ -1284,46 +1348,46 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 .pattern("oeo")
                 .pattern("lol")
                 .unlockedBy(getHasName(Items.ENDER_PEARL), this.has(Items.ENDER_PEARL))
-                .save(output);
+                .save(outputIfRegistered(ModItems.BIOME_CRYSTAL.get()));
         shaped(RecipeCategory.TOOLS, ModItems.BASIC_BIOME_STAFF_BASE.get())
                 .define('n', Tags.Items.INGOTS_IRON).define('a', Tags.Items.GEMS_LAPIS)
                 .pattern(" an")
                 .pattern(" na")
                 .pattern("n  ")
                 .unlockedBy(getHasName(Items.ENDER_PEARL), this.has(Items.ENDER_PEARL))
-                .save(output);
+                .save(outputIfRegistered(ModItems.BASIC_BIOME_STAFF_BASE.get()));
         shaped(RecipeCategory.TOOLS, ModItems.BASIC_BIOME_STAFF.get())
                 .define('b', ModItems.BASIC_BIOME_STAFF_BASE.get()).define('c', ModItems.BIOME_CRYSTAL.get())
                 .pattern(" c")
                 .pattern("b ")
                 .unlockedBy(getHasName(Items.ENDER_PEARL), this.has(Items.ENDER_PEARL))
-                .save(output);
+                .save(outputIfRegistered(ModItems.ADVANCED_BIOME_STAFF.get()));
         shaped(RecipeCategory.TOOLS, ModItems.ADVANCED_BIOME_STAFF_BASE.get())
                 .define('n', Tags.Items.INGOTS_GOLD).define('a', Tags.Items.GEMS_EMERALD)
                 .pattern(" an")
                 .pattern(" na")
                 .pattern("n  ")
                 .unlockedBy(getHasName(Items.ENDER_PEARL), this.has(Items.ENDER_PEARL))
-                .save(output);
+                .save(outputIfRegistered(ModItems.ADVANCED_BIOME_STAFF_BASE.get()));
         shaped(RecipeCategory.TOOLS, ModItems.ADVANCED_BIOME_STAFF.get())
                 .define('b', ModItems.ADVANCED_BIOME_STAFF_BASE.get()).define('c', ModItems.BIOME_CRYSTAL.get())
                 .pattern(" c")
                 .pattern("b ")
                 .unlockedBy(getHasName(Items.ENDER_PEARL), this.has(Items.ENDER_PEARL))
-                .save(output);
+                .save(outputIfRegistered(ModItems.ADVANCED_BIOME_STAFF.get()));
         shaped(RecipeCategory.TOOLS, ModItems.GREATER_BIOME_STAFF_BASE.get())
                 .define('n', Tags.Items.INGOTS_NETHERITE).define('a', Tags.Items.GEMS_AMETHYST)
                 .pattern(" an")
                 .pattern(" na")
                 .pattern("n  ")
                 .unlockedBy(getHasName(Items.ENDER_PEARL), this.has(Items.ENDER_PEARL))
-                .save(output);
+                .save(outputIfRegistered(ModItems.GREATER_BIOME_STAFF_BASE.get()));
         shaped(RecipeCategory.TOOLS, ModItems.GREATER_BIOME_STAFF.get())
                 .define('b', ModItems.GREATER_BIOME_STAFF_BASE.get()).define('c', ModItems.BIOME_CRYSTAL.get())
                 .pattern(" c")
                 .pattern("b ")
                 .unlockedBy(getHasName(Items.NETHERITE_INGOT), this.has(Tags.Items.INGOTS_NETHERITE))
-                .save(output);
+                .save(outputIfRegistered(ModItems.GREATER_BIOME_STAFF.get()));
         SmithingTransformRecipeBuilder.smithing(
                 Ingredient.of(Blocks.CRYING_OBSIDIAN.asItem()),
                 Ingredient.of(ModItems.GREATER_BIOME_STAFF.get()),
@@ -1331,14 +1395,14 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 RecipeCategory.TOOLS,
                 ModItems.LEGENDARY_BIOME_STAFF.get())
                 .unlocks(getHasName(ModItems.GREATER_BIOME_STAFF.get()), this.has(ModItems.GREATER_BIOME_STAFF.get()))
-                .save(output, ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath(
+                .save(outputIfRegistered(ModItems.LEGENDARY_BIOME_STAFF.get()), ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath(
                         Constants.MOD_ID, ModItems.GREATER_BIOME_STAFF.get().getDescriptionId() + "_from_smithing")));
         shapeless(RecipeCategory.MISC, ModItems.POWDERED_BIOME_CATALYST.get())
                 .requires(Items.CLAY_BALL)
                 .requires(ModItems.MALACHITE.get(), 4)
                 .requires(Items.CHORUS_FRUIT, 4)
                 .unlockedBy(getHasName(Items.CHORUS_FRUIT), this.has(Items.CHORUS_FRUIT))
-                .save(output);
+                .save(outputIfRegistered(ModItems.POWDERED_BIOME_CATALYST.get()));
         smelting(ModItems.BIOME_CATALYST.get(), ModItems.POWDERED_BIOME_CATALYST.get(), RecipeCategory.MISC, CookingBookCategory.MISC, 1.0F, 200, Items.NETHERITE_INGOT);
 
         //BOPCompat
@@ -1441,13 +1505,13 @@ public class StonewallRecipeProvider extends RecipeProvider {
 
         //Sulfur Set
         polished(RecipeCategory.BUILDING_BLOCKS, ModDBBlocks.SULFUR_TILES.item().get(), DBBlocks.SULFUR_BRICKS.getBase().asItem());
-        fence(ModDBBlocks.SULFUR_TILE_FENCE.item().get(), ModDBBlocks.SULFUR_TILES.item().get(), DBBlocks.SULFUR.getBase().asItem());
-        fenceGate(ModDBBlocks.SULFUR_TILE_FENCE_GATE.item().get(), ModDBBlocks.SULFUR_TILES.item().get(), DBBlocks.SULFUR.getBase().asItem());
+        fence(ModDBBlocks.SULFUR_TILE_FENCE.item().get(), ModDBBlocks.SULFUR_TILES.item().get(), DBBlocks.SULFUR.getBase().asItem(), 6);
+        fenceGate(ModDBBlocks.SULFUR_TILE_FENCE_GATE.item().get(), ModDBBlocks.SULFUR_TILES.item().get(), DBBlocks.SULFUR.getBase().asItem(), 2);
 
         //Cinnabar Set
         polished(RecipeCategory.BUILDING_BLOCKS, ModDBBlocks.CINNABAR_TILES.item().get(), DBBlocks.CINNABAR_BRICKS.getBase().asItem());
-        fence(ModDBBlocks.CINNABAR_TILE_FENCE.item().get(), ModDBBlocks.CINNABAR_TILES.item().get(), DBBlocks.CINNABAR.getBase().asItem());
-        fenceGate(ModDBBlocks.CINNABAR_TILE_FENCE_GATE.item().get(), ModDBBlocks.CINNABAR_TILES.item().get(), DBBlocks.CINNABAR.getBase().asItem());
+        fence(ModDBBlocks.CINNABAR_TILE_FENCE.item().get(), ModDBBlocks.CINNABAR_TILES.item().get(), DBBlocks.CINNABAR.getBase().asItem(), 6);
+        fenceGate(ModDBBlocks.CINNABAR_TILE_FENCE_GATE.item().get(), ModDBBlocks.CINNABAR_TILES.item().get(), DBBlocks.CINNABAR.getBase().asItem(), 2);
     }
 
     @Override

@@ -1,5 +1,8 @@
 {
   "values": [
-    "stonewall:mossy_stone"
+    {
+      "id": "stonewall:mossy_stone",
+      "required": false
+    }
   ]
 }

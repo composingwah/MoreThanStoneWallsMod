@@ -1,16 +1,52 @@
 {
   "values": [
-    "stonewall:magenta_wool_stairs",
-    "stonewall:magenta_wool_slab",
-    "stonewall:magenta_concrete_stairs",
-    "stonewall:magenta_concrete_slab",
-    "stonewall:magenta_concrete_wall",
-    "stonewall:magenta_terracotta_stairs",
-    "stonewall:magenta_terracotta_slab",
-    "stonewall:magenta_terracotta_wall",
-    "stonewall:magenta_horizontal_glass_pane",
-    "stonewall:magenta_lamp",
-    "stonewall:magenta_lamp_stairs",
-    "stonewall:magenta_lamp_slab"
+    {
+      "id": "stonewall:magenta_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_lamp_slab",
+      "required": false
+    }
   ]
 }

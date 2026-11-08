@@ -1,7 +1,33 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:yellow_concrete_wall"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "minecraft:yellow_concrete"
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "minecraft:yellow_concrete",
   "result": {
     "id": "stonewall:yellow_concrete_wall"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:yellow_concrete_wall"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "minecraft:yellow_concrete"
+      ]
+    }
+  ]
 }

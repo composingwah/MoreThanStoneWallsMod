@@ -1,5 +1,8 @@
 {
   "values": [
-    "minecraft:redstone_lamp"
+    {
+      "id": "minecraft:redstone_lamp",
+      "required": false
+    }
   ]
 }

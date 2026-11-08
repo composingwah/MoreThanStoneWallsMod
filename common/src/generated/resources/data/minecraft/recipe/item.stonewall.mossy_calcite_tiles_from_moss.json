@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:mossy_calcite_tiles"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:calcite_tiles"
+    }
+  ],
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "group": "making_mossy",
@@ -11,5 +21,21 @@
   ],
   "result": {
     "id": "stonewall:mossy_calcite_tiles"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:mossy_calcite_tiles"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:calcite_tiles"
+      ]
+    }
+  ]
 }

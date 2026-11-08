@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:chiseled_polished_gilded_blackstone"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:polished_gilded_blackstone"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_polished_gilded_blackstone": {
@@ -28,5 +38,21 @@
     "recipes": [
       "minecraft:chiseled_polished_gilded_blackstone_from_polished_gilded_blackstone_stonecutting"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:chiseled_polished_gilded_blackstone"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:polished_gilded_blackstone"
+      ]
+    }
+  ]
 }

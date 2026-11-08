@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:argillite_bricks"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:polished_argillite"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_polished_argillite": {
@@ -28,5 +38,21 @@
     "recipes": [
       "stonewall:argillite_bricks"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:argillite_bricks"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:polished_argillite"
+      ]
+    }
+  ]
 }

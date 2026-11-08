@@ -1,7 +1,33 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:mossy_stone_tile_wall"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "minecraft:mossy_stone_bricks"
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "minecraft:mossy_stone_bricks",
   "result": {
     "id": "stonewall:mossy_stone_tile_wall"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:mossy_stone_tile_wall"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "minecraft:mossy_stone_bricks"
+      ]
+    }
+  ]
 }

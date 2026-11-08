@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:cracked_granite_tiles"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:granite_tiles"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_granite_tiles": {
@@ -28,5 +38,21 @@
     "recipes": [
       "stonewall:cracked_granite_tiles"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:cracked_granite_tiles"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:granite_tiles"
+      ]
+    }
+  ]
 }

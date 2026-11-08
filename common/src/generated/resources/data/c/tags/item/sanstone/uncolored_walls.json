@@ -1,5 +1,8 @@
 {
   "values": [
-    "minecraft:sandstone_wall"
+    {
+      "id": "minecraft:sandstone_wall",
+      "required": false
+    }
   ]
 }

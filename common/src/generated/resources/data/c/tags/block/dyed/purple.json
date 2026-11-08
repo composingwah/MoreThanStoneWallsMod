@@ -1,16 +1,52 @@
 {
   "values": [
-    "stonewall:purple_wool_stairs",
-    "stonewall:purple_wool_slab",
-    "stonewall:purple_concrete_stairs",
-    "stonewall:purple_concrete_slab",
-    "stonewall:purple_concrete_wall",
-    "stonewall:purple_terracotta_stairs",
-    "stonewall:purple_terracotta_slab",
-    "stonewall:purple_terracotta_wall",
-    "stonewall:purple_horizontal_glass_pane",
-    "stonewall:purple_lamp",
-    "stonewall:purple_lamp_stairs",
-    "stonewall:purple_lamp_slab"
+    {
+      "id": "stonewall:purple_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_lamp_slab",
+      "required": false
+    }
   ]
 }

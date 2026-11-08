@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:sulfur_tile_fence_gate"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:sulfur_tiles"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_sulfur_tiles": {
@@ -28,5 +38,21 @@
     "recipes": [
       "stonewall:sulfur_tile_fence_gate"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:sulfur_tile_fence_gate"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:sulfur_tiles"
+      ]
+    }
+  ]
 }

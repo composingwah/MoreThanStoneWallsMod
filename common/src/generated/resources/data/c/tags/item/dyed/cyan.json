@@ -1,16 +1,52 @@
 {
   "values": [
-    "stonewall:cyan_wool_stairs",
-    "stonewall:cyan_wool_slab",
-    "stonewall:cyan_concrete_stairs",
-    "stonewall:cyan_concrete_slab",
-    "stonewall:cyan_concrete_wall",
-    "stonewall:cyan_terracotta_stairs",
-    "stonewall:cyan_terracotta_slab",
-    "stonewall:cyan_terracotta_wall",
-    "stonewall:cyan_horizontal_glass_pane",
-    "stonewall:cyan_lamp",
-    "stonewall:cyan_lamp_stairs",
-    "stonewall:cyan_lamp_slab"
+    {
+      "id": "stonewall:cyan_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_lamp_slab",
+      "required": false
+    }
   ]
 }

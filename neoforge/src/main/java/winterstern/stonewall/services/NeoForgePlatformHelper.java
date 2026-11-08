@@ -1,5 +1,6 @@
 package winterstern.stonewall.services;
 
+import net.neoforged.neoforge.data.loading.DatagenModLoader;
 import winterstern.stonewall.services.types.IPlatformHelper;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.loading.FMLLoader;
@@ -30,5 +31,10 @@ public class NeoForgePlatformHelper implements IPlatformHelper {
     public boolean isDevelopmentEnvironment() {
 
         return !FMLLoader.getCurrent().isProduction();
+    }
+
+    @Override
+    public boolean isDatagenEnvironment() {
+        return DatagenModLoader.isRunningDataGen();
     }
 }

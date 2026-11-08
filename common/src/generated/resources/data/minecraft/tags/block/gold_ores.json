@@ -1,13 +1,40 @@
 {
   "values": [
-    "stonewall:tuff_gold_ore",
-    "stonewall:granite_gold_ore",
-    "stonewall:diorite_gold_ore",
-    "stonewall:andesite_gold_ore",
-    "stonewall:dripstone_gold_ore",
-    "stonewall:calcite_gold_ore",
-    "stonewall:basalt_gold_ore",
-    "stonewall:chalk_gold_ore",
-    "stonewall:argillite_gold_ore"
+    {
+      "id": "stonewall:tuff_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_gold_ore",
+      "required": false
+    }
   ]
 }

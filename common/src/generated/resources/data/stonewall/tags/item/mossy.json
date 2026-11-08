@@ -1,6 +1,12 @@
 {
   "values": [
-    "minecraft:mossy_cobblestone",
-    "minecraft:mossy_stone_bricks"
+    {
+      "id": "minecraft:mossy_cobblestone",
+      "required": false
+    },
+    {
+      "id": "minecraft:mossy_stone_bricks",
+      "required": false
+    }
   ]
 }

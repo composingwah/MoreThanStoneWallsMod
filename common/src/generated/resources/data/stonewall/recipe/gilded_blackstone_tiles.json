@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:gilded_blackstone_tiles"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:gilded_blackstone_bricks"
+    }
+  ],
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
@@ -11,5 +21,21 @@
   "result": {
     "count": 4,
     "id": "stonewall:gilded_blackstone_tiles"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:gilded_blackstone_tiles"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:gilded_blackstone_bricks"
+      ]
+    }
+  ]
 }

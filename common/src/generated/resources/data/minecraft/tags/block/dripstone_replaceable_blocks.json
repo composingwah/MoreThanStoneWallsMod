@@ -1,9 +1,24 @@
 {
   "values": [
-    "minecraft:calcite",
-    "minecraft:dripstone_block",
-    "#c:ores_in_ground/dripstone",
-    "#c:ores_in_ground/calcite",
-    "#stonewall:mossy_stones"
+    {
+      "id": "minecraft:calcite",
+      "required": false
+    },
+    {
+      "id": "minecraft:dripstone_block",
+      "required": false
+    },
+    {
+      "id": "#c:ores_in_ground/dripstone",
+      "required": false
+    },
+    {
+      "id": "#c:ores_in_ground/calcite",
+      "required": false
+    },
+    {
+      "id": "#stonewall:mossy_stones",
+      "required": false
+    }
   ]
 }

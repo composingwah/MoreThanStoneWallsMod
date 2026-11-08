@@ -1,8 +1,34 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:cobbled_andesite_slab"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:andesite_tiles"
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "stonewall:andesite_tiles",
   "result": {
     "count": 2,
     "id": "stonewall:cobbled_andesite_slab"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:cobbled_andesite_slab"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:andesite_tiles"
+      ]
+    }
+  ]
 }

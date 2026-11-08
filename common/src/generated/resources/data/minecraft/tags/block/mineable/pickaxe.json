@@ -1,1309 +1,5224 @@
 {
   "values": [
-    "stonewall:stone_wall",
-    "stonewall:smooth_stone_stairs",
-    "stonewall:smooth_stone_wall",
-    "stonewall:smooth_stone_button",
-    "stonewall:smooth_stone_pressure_plate",
-    "stonewall:stone_tiles",
-    "stonewall:cracked_stone_tiles",
-    "stonewall:stone_tile_stairs",
-    "stonewall:stone_tile_slab",
-    "stonewall:stone_tile_wall",
-    "stonewall:stone_tile_fence",
-    "stonewall:stone_tile_fence_gate",
-    "stonewall:mossy_stone",
-    "stonewall:mossy_stone_stairs",
-    "stonewall:mossy_stone_slab",
-    "stonewall:mossy_stone_wall",
-    "stonewall:mossy_smooth_stone",
-    "stonewall:mossy_smooth_stone_stairs",
-    "stonewall:mossy_smooth_stone_slab",
-    "stonewall:mossy_smooth_stone_wall",
-    "stonewall:mossy_stone_tiles",
-    "stonewall:mossy_stone_tile_stairs",
-    "stonewall:mossy_stone_tile_slab",
-    "stonewall:mossy_stone_tile_wall",
-    "stonewall:mossy_stone_tile_fence",
-    "stonewall:mossy_stone_tile_fence_gate",
-    "stonewall:deepslate_stairs",
-    "stonewall:deepslate_slab",
-    "stonewall:deepslate_wall",
-    "stonewall:polished_deepslate_button",
-    "stonewall:polished_deepslate_pressure_plate",
-    "stonewall:deepslate_tile_fence",
-    "stonewall:deepslate_tile_fence_gate",
-    "stonewall:mossy_deepslate",
-    "stonewall:mossy_deepslate_stairs",
-    "stonewall:mossy_deepslate_slab",
-    "stonewall:mossy_deepslate_wall",
-    "stonewall:mossy_cobbled_deepslate",
-    "stonewall:mossy_cobbled_deepslate_stairs",
-    "stonewall:mossy_cobbled_deepslate_slab",
-    "stonewall:mossy_cobbled_deepslate_wall",
-    "stonewall:mossy_polished_deepslate",
-    "stonewall:mossy_polished_deepslate_stairs",
-    "stonewall:mossy_polished_deepslate_slab",
-    "stonewall:mossy_polished_deepslate_wall",
-    "stonewall:mossy_deepslate_bricks",
-    "stonewall:mossy_deepslate_brick_stairs",
-    "stonewall:mossy_deepslate_brick_slab",
-    "stonewall:mossy_deepslate_brick_wall",
-    "stonewall:mossy_deepslate_tiles",
-    "stonewall:mossy_deepslate_tile_stairs",
-    "stonewall:mossy_deepslate_tile_slab",
-    "stonewall:mossy_deepslate_tile_wall",
-    "stonewall:mossy_deepslate_tile_fence",
-    "stonewall:mossy_deepslate_tile_fence_gate",
-    "stonewall:blackstone_tiles",
-    "stonewall:cracked_blackstone_tiles",
-    "stonewall:blackstone_tile_stairs",
-    "stonewall:blackstone_tile_slab",
-    "stonewall:blackstone_tile_wall",
-    "stonewall:blackstone_tile_fence",
-    "stonewall:blackstone_tile_fence_gate",
-    "stonewall:gilded_blackstone_stairs",
-    "stonewall:gilded_blackstone_slab",
-    "stonewall:gilded_blackstone_wall",
-    "stonewall:polished_gilded_blackstone",
-    "stonewall:chiseled_polished_gilded_blackstone",
-    "stonewall:polished_gilded_blackstone_stairs",
-    "stonewall:polished_gilded_blackstone_slab",
-    "stonewall:polished_gilded_blackstone_wall",
-    "stonewall:gilded_blackstone_bricks",
-    "stonewall:cracked_gilded_blackstone_bricks",
-    "stonewall:gilded_blackstone_brick_stairs",
-    "stonewall:gilded_blackstone_brick_slab",
-    "stonewall:gilded_blackstone_brick_wall",
-    "stonewall:gilded_blackstone_tiles",
-    "stonewall:cracked_gilded_blackstone_tiles",
-    "stonewall:gilded_blackstone_tile_stairs",
-    "stonewall:gilded_blackstone_tile_slab",
-    "stonewall:gilded_blackstone_tile_wall",
-    "stonewall:gilded_blackstone_tile_fence",
-    "stonewall:gilded_blackstone_tile_fence_gate",
-    "stonewall:cobbled_tuff",
-    "stonewall:cobbled_tuff_stairs",
-    "stonewall:cobbled_tuff_slab",
-    "stonewall:cobbled_tuff_wall",
-    "stonewall:polished_tuff_button",
-    "stonewall:polished_tuff_pressure_plate",
-    "stonewall:tuff_tiles",
-    "stonewall:cracked_tuff_tiles",
-    "stonewall:tuff_tile_stairs",
-    "stonewall:tuff_tile_slab",
-    "stonewall:tuff_tile_wall",
-    "stonewall:tuff_tile_fence",
-    "stonewall:tuff_tile_fence_gate",
-    "stonewall:mossy_tuff",
-    "stonewall:mossy_tuff_stairs",
-    "stonewall:mossy_tuff_slab",
-    "stonewall:mossy_tuff_wall",
-    "stonewall:mossy_cobbled_tuff",
-    "stonewall:mossy_cobbled_tuff_stairs",
-    "stonewall:mossy_cobbled_tuff_slab",
-    "stonewall:mossy_cobbled_tuff_wall",
-    "stonewall:mossy_polished_tuff",
-    "stonewall:mossy_polished_tuff_stairs",
-    "stonewall:mossy_polished_tuff_slab",
-    "stonewall:mossy_polished_tuff_wall",
-    "stonewall:mossy_tuff_bricks",
-    "stonewall:mossy_tuff_brick_stairs",
-    "stonewall:mossy_tuff_brick_slab",
-    "stonewall:mossy_tuff_brick_wall",
-    "stonewall:mossy_tuff_tiles",
-    "stonewall:mossy_tuff_tile_stairs",
-    "stonewall:mossy_tuff_tile_slab",
-    "stonewall:mossy_tuff_tile_wall",
-    "stonewall:mossy_tuff_tile_fence",
-    "stonewall:mossy_tuff_tile_fence_gate",
-    "stonewall:cobbled_granite",
-    "stonewall:cobbled_granite_stairs",
-    "stonewall:cobbled_granite_slab",
-    "stonewall:cobbled_granite_wall",
-    "stonewall:polished_granite_wall",
-    "stonewall:polished_granite_button",
-    "stonewall:polished_granite_pressure_plate",
-    "stonewall:granite_bricks",
-    "stonewall:cracked_granite_bricks",
-    "stonewall:granite_brick_stairs",
-    "stonewall:granite_brick_slab",
-    "stonewall:granite_brick_wall",
-    "stonewall:granite_tiles",
-    "stonewall:cracked_granite_tiles",
-    "stonewall:granite_tile_stairs",
-    "stonewall:granite_tile_slab",
-    "stonewall:granite_tile_wall",
-    "stonewall:granite_tile_fence",
-    "stonewall:granite_tile_fence_gate",
-    "stonewall:mossy_granite",
-    "stonewall:mossy_granite_stairs",
-    "stonewall:mossy_granite_slab",
-    "stonewall:mossy_granite_wall",
-    "stonewall:mossy_cobbled_granite",
-    "stonewall:mossy_cobbled_granite_stairs",
-    "stonewall:mossy_cobbled_granite_slab",
-    "stonewall:mossy_cobbled_granite_wall",
-    "stonewall:mossy_polished_granite",
-    "stonewall:mossy_polished_granite_stairs",
-    "stonewall:mossy_polished_granite_slab",
-    "stonewall:mossy_polished_granite_wall",
-    "stonewall:mossy_granite_bricks",
-    "stonewall:mossy_granite_brick_stairs",
-    "stonewall:mossy_granite_brick_slab",
-    "stonewall:mossy_granite_brick_wall",
-    "stonewall:mossy_granite_tiles",
-    "stonewall:mossy_granite_tile_stairs",
-    "stonewall:mossy_granite_tile_slab",
-    "stonewall:mossy_granite_tile_wall",
-    "stonewall:mossy_granite_tile_fence",
-    "stonewall:mossy_granite_tile_fence_gate",
-    "stonewall:cobbled_diorite",
-    "stonewall:cobbled_diorite_stairs",
-    "stonewall:cobbled_diorite_slab",
-    "stonewall:cobbled_diorite_wall",
-    "stonewall:polished_diorite_wall",
-    "stonewall:polished_diorite_button",
-    "stonewall:polished_diorite_pressure_plate",
-    "stonewall:diorite_bricks",
-    "stonewall:cracked_diorite_bricks",
-    "stonewall:diorite_brick_stairs",
-    "stonewall:diorite_brick_slab",
-    "stonewall:diorite_brick_wall",
-    "stonewall:diorite_tiles",
-    "stonewall:cracked_diorite_tiles",
-    "stonewall:diorite_tile_stairs",
-    "stonewall:diorite_tile_slab",
-    "stonewall:diorite_tile_wall",
-    "stonewall:diorite_tile_fence",
-    "stonewall:diorite_tile_fence_gate",
-    "stonewall:mossy_diorite",
-    "stonewall:mossy_diorite_stairs",
-    "stonewall:mossy_diorite_slab",
-    "stonewall:mossy_diorite_wall",
-    "stonewall:mossy_cobbled_diorite",
-    "stonewall:mossy_cobbled_diorite_stairs",
-    "stonewall:mossy_cobbled_diorite_slab",
-    "stonewall:mossy_cobbled_diorite_wall",
-    "stonewall:mossy_polished_diorite",
-    "stonewall:mossy_polished_diorite_stairs",
-    "stonewall:mossy_polished_diorite_slab",
-    "stonewall:mossy_polished_diorite_wall",
-    "stonewall:mossy_diorite_bricks",
-    "stonewall:mossy_diorite_brick_stairs",
-    "stonewall:mossy_diorite_brick_slab",
-    "stonewall:mossy_diorite_brick_wall",
-    "stonewall:mossy_diorite_tiles",
-    "stonewall:mossy_diorite_tile_stairs",
-    "stonewall:mossy_diorite_tile_slab",
-    "stonewall:mossy_diorite_tile_wall",
-    "stonewall:mossy_diorite_tile_fence",
-    "stonewall:mossy_diorite_tile_fence_gate",
-    "stonewall:cobbled_andesite",
-    "stonewall:cobbled_andesite_stairs",
-    "stonewall:cobbled_andesite_slab",
-    "stonewall:cobbled_andesite_wall",
-    "stonewall:polished_andesite_wall",
-    "stonewall:polished_andesite_button",
-    "stonewall:polished_andesite_pressure_plate",
-    "stonewall:andesite_bricks",
-    "stonewall:cracked_andesite_bricks",
-    "stonewall:andesite_brick_stairs",
-    "stonewall:andesite_brick_slab",
-    "stonewall:andesite_brick_wall",
-    "stonewall:andesite_tiles",
-    "stonewall:cracked_andesite_tiles",
-    "stonewall:andesite_tile_stairs",
-    "stonewall:andesite_tile_slab",
-    "stonewall:andesite_tile_wall",
-    "stonewall:andesite_tile_fence",
-    "stonewall:andesite_tile_fence_gate",
-    "stonewall:mossy_andesite",
-    "stonewall:mossy_andesite_stairs",
-    "stonewall:mossy_andesite_slab",
-    "stonewall:mossy_andesite_wall",
-    "stonewall:mossy_cobbled_andesite",
-    "stonewall:mossy_cobbled_andesite_stairs",
-    "stonewall:mossy_cobbled_andesite_slab",
-    "stonewall:mossy_cobbled_andesite_wall",
-    "stonewall:mossy_polished_andesite",
-    "stonewall:mossy_polished_andesite_stairs",
-    "stonewall:mossy_polished_andesite_slab",
-    "stonewall:mossy_polished_andesite_wall",
-    "stonewall:mossy_andesite_bricks",
-    "stonewall:mossy_andesite_brick_stairs",
-    "stonewall:mossy_andesite_brick_slab",
-    "stonewall:mossy_andesite_brick_wall",
-    "stonewall:mossy_andesite_tiles",
-    "stonewall:mossy_andesite_tile_stairs",
-    "stonewall:mossy_andesite_tile_slab",
-    "stonewall:mossy_andesite_tile_wall",
-    "stonewall:mossy_andesite_tile_fence",
-    "stonewall:mossy_andesite_tile_fence_gate",
-    "stonewall:dripstone_slab",
-    "stonewall:dripstone_stairs",
-    "stonewall:dripstone_wall",
-    "stonewall:cobbled_dripstone",
-    "stonewall:cobbled_dripstone_stairs",
-    "stonewall:cobbled_dripstone_slab",
-    "stonewall:cobbled_dripstone_wall",
-    "stonewall:polished_dripstone",
-    "stonewall:polished_dripstone_stairs",
-    "stonewall:polished_dripstone_slab",
-    "stonewall:polished_dripstone_wall",
-    "stonewall:polished_dripstone_button",
-    "stonewall:polished_dripstone_pressure_plate",
-    "stonewall:dripstone_bricks",
-    "stonewall:cracked_dripstone_bricks",
-    "stonewall:dripstone_brick_stairs",
-    "stonewall:dripstone_brick_slab",
-    "stonewall:dripstone_brick_wall",
-    "stonewall:dripstone_tiles",
-    "stonewall:cracked_dripstone_tiles",
-    "stonewall:dripstone_tile_stairs",
-    "stonewall:dripstone_tile_slab",
-    "stonewall:dripstone_tile_wall",
-    "stonewall:dripstone_tile_fence",
-    "stonewall:dripstone_tile_fence_gate",
-    "stonewall:mossy_dripstone_block",
-    "stonewall:mossy_dripstone_stairs",
-    "stonewall:mossy_dripstone_slab",
-    "stonewall:mossy_dripstone_wall",
-    "stonewall:mossy_cobbled_dripstone",
-    "stonewall:mossy_cobbled_dripstone_stairs",
-    "stonewall:mossy_cobbled_dripstone_slab",
-    "stonewall:mossy_cobbled_dripstone_wall",
-    "stonewall:mossy_polished_dripstone",
-    "stonewall:mossy_polished_dripstone_stairs",
-    "stonewall:mossy_polished_dripstone_slab",
-    "stonewall:mossy_polished_dripstone_wall",
-    "stonewall:mossy_dripstone_bricks",
-    "stonewall:mossy_dripstone_brick_stairs",
-    "stonewall:mossy_dripstone_brick_slab",
-    "stonewall:mossy_dripstone_brick_wall",
-    "stonewall:mossy_dripstone_tiles",
-    "stonewall:mossy_dripstone_tile_stairs",
-    "stonewall:mossy_dripstone_tile_slab",
-    "stonewall:mossy_dripstone_tile_wall",
-    "stonewall:mossy_dripstone_tile_fence",
-    "stonewall:mossy_dripstone_tile_fence_gate",
-    "stonewall:calcite_slab",
-    "stonewall:calcite_stairs",
-    "stonewall:calcite_wall",
-    "stonewall:cobbled_calcite",
-    "stonewall:cobbled_calcite_stairs",
-    "stonewall:cobbled_calcite_slab",
-    "stonewall:cobbled_calcite_wall",
-    "stonewall:polished_calcite",
-    "stonewall:polished_calcite_stairs",
-    "stonewall:polished_calcite_slab",
-    "stonewall:polished_calcite_wall",
-    "stonewall:polished_calcite_button",
-    "stonewall:polished_calcite_pressure_plate",
-    "stonewall:calcite_bricks",
-    "stonewall:cracked_calcite_bricks",
-    "stonewall:calcite_brick_stairs",
-    "stonewall:calcite_brick_slab",
-    "stonewall:calcite_brick_wall",
-    "stonewall:calcite_tiles",
-    "stonewall:cracked_calcite_tiles",
-    "stonewall:calcite_tile_stairs",
-    "stonewall:calcite_tile_slab",
-    "stonewall:calcite_tile_wall",
-    "stonewall:calcite_tile_fence",
-    "stonewall:calcite_tile_fence_gate",
-    "stonewall:mossy_calcite",
-    "stonewall:mossy_calcite_stairs",
-    "stonewall:mossy_calcite_slab",
-    "stonewall:mossy_calcite_wall",
-    "stonewall:mossy_cobbled_calcite",
-    "stonewall:mossy_cobbled_calcite_stairs",
-    "stonewall:mossy_cobbled_calcite_slab",
-    "stonewall:mossy_cobbled_calcite_wall",
-    "stonewall:mossy_polished_calcite",
-    "stonewall:mossy_polished_calcite_stairs",
-    "stonewall:mossy_polished_calcite_slab",
-    "stonewall:mossy_polished_calcite_wall",
-    "stonewall:mossy_calcite_bricks",
-    "stonewall:mossy_calcite_brick_stairs",
-    "stonewall:mossy_calcite_brick_slab",
-    "stonewall:mossy_calcite_brick_wall",
-    "stonewall:mossy_calcite_tiles",
-    "stonewall:mossy_calcite_tile_stairs",
-    "stonewall:mossy_calcite_tile_slab",
-    "stonewall:mossy_calcite_tile_wall",
-    "stonewall:mossy_calcite_tile_fence",
-    "stonewall:mossy_calcite_tile_fence_gate",
-    "stonewall:smooth_basalt_stairs",
-    "stonewall:smooth_basalt_slab",
-    "stonewall:smooth_basalt_wall",
-    "stonewall:basalt_stairs",
-    "stonewall:basalt_slab",
-    "stonewall:basalt_wall",
-    "stonewall:polished_basalt_stairs",
-    "stonewall:polished_basalt_slab",
-    "stonewall:polished_basalt_wall",
-    "stonewall:polished_basalt_button",
-    "stonewall:polished_basalt_pressure_plate",
-    "stonewall:basalt_bricks",
-    "stonewall:cracked_basalt_bricks",
-    "stonewall:basalt_brick_stairs",
-    "stonewall:basalt_brick_slab",
-    "stonewall:basalt_brick_wall",
-    "stonewall:basalt_tiles",
-    "stonewall:cracked_basalt_tiles",
-    "stonewall:basalt_tile_stairs",
-    "stonewall:basalt_tile_slab",
-    "stonewall:basalt_tile_wall",
-    "stonewall:basalt_tile_fence",
-    "stonewall:basalt_tile_fence_gate",
-    "stonewall:end_stone_stairs",
-    "stonewall:end_stone_slab",
-    "stonewall:end_stone_wall",
-    "stonewall:smooth_end_stone",
-    "stonewall:smooth_end_stone_stairs",
-    "stonewall:smooth_end_stone_slab",
-    "stonewall:smooth_end_stone_wall",
-    "stonewall:smooth_end_stone_button",
-    "stonewall:smooth_end_stone_pressure_plate",
-    "stonewall:end_stone_tiles",
-    "stonewall:cracked_end_stone_tiles",
-    "stonewall:end_stone_tile_stairs",
-    "stonewall:end_stone_tile_slab",
-    "stonewall:end_stone_tile_wall",
-    "stonewall:end_stone_tile_fence",
-    "stonewall:end_stone_tile_fence_gate",
-    "stonewall:netherrack_stairs",
-    "stonewall:netherrack_slab",
-    "stonewall:netherrack_wall",
-    "stonewall:polished_netherrack",
-    "stonewall:polished_netherrack_stairs",
-    "stonewall:polished_netherrack_slab",
-    "stonewall:polished_netherrack_wall",
-    "stonewall:polished_netherrack_button",
-    "stonewall:polished_netherrack_pressure_plate",
-    "stonewall:netherrack_bricks",
-    "stonewall:netherrack_brick_stairs",
-    "stonewall:netherrack_brick_slab",
-    "stonewall:netherrack_brick_wall",
-    "stonewall:netherrack_tiles",
-    "stonewall:netherrack_tile_stairs",
-    "stonewall:netherrack_tile_slab",
-    "stonewall:netherrack_tile_wall",
-    "stonewall:netherrack_tile_fence",
-    "stonewall:netherrack_tile_fence_gate",
-    "stonewall:magma_stairs",
-    "stonewall:magma_slab",
-    "stonewall:magma_wall",
-    "stonewall:polished_magma_block",
-    "stonewall:polished_magma_stairs",
-    "stonewall:polished_magma_slab",
-    "stonewall:polished_magma_wall",
-    "stonewall:magma_bricks",
-    "stonewall:magma_brick_stairs",
-    "stonewall:magma_brick_slab",
-    "stonewall:magma_brick_wall",
-    "stonewall:magma_tiles",
-    "stonewall:magma_tile_stairs",
-    "stonewall:magma_tile_slab",
-    "stonewall:magma_tile_wall",
-    "stonewall:magma_tile_fence",
-    "stonewall:magma_tile_fence_gate",
-    "stonewall:packed_mud_stairs",
-    "stonewall:packed_mud_slab",
-    "stonewall:packed_mud_wall",
-    "stonewall:fired_mud_block",
-    "stonewall:fired_mud_stairs",
-    "stonewall:fired_mud_slab",
-    "stonewall:fired_mud_wall",
-    "stonewall:fired_mud_button",
-    "stonewall:fired_mud_pressure_plate",
-    "stonewall:mud_tiles",
-    "stonewall:cracked_mud_tiles",
-    "stonewall:mud_tile_stairs",
-    "stonewall:mud_tile_slab",
-    "stonewall:mud_tile_wall",
-    "stonewall:mud_tile_fence",
-    "stonewall:mud_tile_gence_gate",
-    "stonewall:smooth_sandstone_wall",
-    "stonewall:cut_sandstone_stairs",
-    "stonewall:cut_sandstone_wall",
-    "stonewall:cut_sandstone_button",
-    "stonewall:cut_sandstone_pressure_plate",
-    "stonewall:sandstone_bricks",
-    "stonewall:cracked_sandstone_bricks",
-    "stonewall:sandstone_brick_stairs",
-    "stonewall:sandstone_brick_slab",
-    "stonewall:sandstone_brick_wall",
-    "stonewall:sandstone_tiles",
-    "stonewall:cracked_sandstone_tiles",
-    "stonewall:sandstone_tile_stairs",
-    "stonewall:sandstone_tile_slab",
-    "stonewall:sandstone_tile_wall",
-    "stonewall:sandstone_tile_fence",
-    "stonewall:sandstone_tile_fence_gate",
-    "stonewall:smooth_red_sandstone_wall",
-    "stonewall:cut_red_sandstone_stairs",
-    "stonewall:cut_red_sandstone_wall",
-    "stonewall:cut_red_sandstone_button",
-    "stonewall:cut_red_sandstone_pressure_plate",
-    "stonewall:red_sandstone_bricks",
-    "stonewall:cracked_red_sandstone_bricks",
-    "stonewall:red_sandstone_brick_stairs",
-    "stonewall:red_sandstone_brick_slab",
-    "stonewall:red_sandstone_brick_wall",
-    "stonewall:red_sandstone_tiles",
-    "stonewall:cracked_red_sandstone_tiles",
-    "stonewall:red_sandstone_tile_stairs",
-    "stonewall:red_sandstone_tile_slab",
-    "stonewall:red_sandstone_tile_wall",
-    "stonewall:red_sandstone_tile_fence",
-    "stonewall:red_sandstone_tile_fence_gate",
-    "stonewall:soul_sandstone",
-    "stonewall:chiseled_soul_sandstone",
-    "stonewall:soul_sandstone_stairs",
-    "stonewall:soul_sandstone_slab",
-    "stonewall:soul_sandstone_wall",
-    "stonewall:smooth_soul_sandstone",
-    "stonewall:smooth_soul_sandstone_stairs",
-    "stonewall:smooth_soul_sandstone_slab",
-    "stonewall:smooth_soul_sandstone_wall",
-    "stonewall:cut_soul_sandstone",
-    "stonewall:cut_soul_sandstone_stairs",
-    "stonewall:cut_soul_sandstone_slab",
-    "stonewall:cut_soul_sandstone_wall",
-    "stonewall:cut_soul_sandstone_button",
-    "stonewall:cut_soul_sandstone_pressure_plate",
-    "stonewall:soul_sandstone_bricks",
-    "stonewall:cracked_soul_sandstone_bricks",
-    "stonewall:soul_sandstone_brick_stairs",
-    "stonewall:soul_sandstone_brick_slab",
-    "stonewall:soul_sandstone_brick_wall",
-    "stonewall:soul_sandstone_tiles",
-    "stonewall:cracked_soul_sandstone_tiles",
-    "stonewall:soul_sandstone_tile_stairs",
-    "stonewall:soul_sandstone_tile_slab",
-    "stonewall:soul_sandstone_tile_wall",
-    "stonewall:soul_sandstone_tile_fence",
-    "stonewall:soul_sandstone_tile_fence_gate",
-    "stonewall:polished_prismarine",
-    "stonewall:polished_prismarine_stairs",
-    "stonewall:polished_prismarine_slab",
-    "stonewall:polished_prismarine_wall",
-    "stonewall:polished_prismarine_button",
-    "stonewall:polished_prismarine_pressure_plate",
-    "stonewall:prismarine_brick_wall",
-    "stonewall:prismarine_tiles",
-    "stonewall:cracked_prismarine_tiles",
-    "stonewall:prismarine_tile_stairs",
-    "stonewall:prismarine_tile_slab",
-    "stonewall:prismarine_tile_wall",
-    "stonewall:prismarine_tile_fence",
-    "stonewall:prismarine_tile_fence_gate",
-    "stonewall:dark_prismarine_wall",
-    "stonewall:obsidian_stairs",
-    "stonewall:obsidian_slab",
-    "stonewall:obsidian_wall",
-    "stonewall:polished_obsidian",
-    "stonewall:polished_obsidian_stairs",
-    "stonewall:polished_obsidian_slab",
-    "stonewall:polished_obsidian_wall",
-    "stonewall:polished_obsidian_button",
-    "stonewall:polished_obsidian_pressure_plate",
-    "stonewall:obsidian_bricks",
-    "stonewall:obsidian_brick_stairs",
-    "stonewall:obsidian_brick_slab",
-    "stonewall:obsidian_brick_wall",
-    "stonewall:obsidian_tiles",
-    "stonewall:obsidian_tile_stairs",
-    "stonewall:obsidian_tile_slab",
-    "stonewall:obsidian_tile_wall",
-    "stonewall:obsidian_tile_fence",
-    "stonewall:obsidian_tile_fence_gate",
-    "stonewall:crying_obsidian_stairs",
-    "stonewall:crying_obsidian_slab",
-    "stonewall:crying_obsidian_wall",
-    "stonewall:polished_crying_obsidian",
-    "stonewall:polished_crying_obsidian_stairs",
-    "stonewall:polished_crying_obsidian_slab",
-    "stonewall:polished_crying_obsidian_wall",
-    "stonewall:crying_obsidian_bricks",
-    "stonewall:crying_obsidian_brick_stairs",
-    "stonewall:crying_obsidian_brick_slab",
-    "stonewall:crying_obsidian_brick_wall",
-    "stonewall:crying_obsidian_tiles",
-    "stonewall:crying_obsidian_tile_stairs",
-    "stonewall:crying_obsidian_tile_slab",
-    "stonewall:crying_obsidian_tile_wall",
-    "stonewall:crying_obsidian_tile_fence",
-    "stonewall:crying_obsidian_tile_fence_gate",
-    "stonewall:brick_fence",
-    "stonewall:brick_fence_gate",
-    "stonewall:pride_bricks",
-    "stonewall:pride_brick_stairs",
-    "stonewall:pride_brick_slab",
-    "stonewall:pride_brick_wall",
-    "stonewall:pride_brick_fence",
-    "stonewall:pride_brick_fence_gate",
-    "stonewall:hardened_resin_bricks",
-    "stonewall:hardened_resin_brick_stairs",
-    "stonewall:hardened_resin_brick_slab",
-    "stonewall:hardened_resin_brick_wall",
-    "stonewall:resin_brick_fence",
-    "stonewall:resin_brick_fence_gate",
-    "stonewall:nether_brick_fence_gate",
-    "stonewall:red_nether_brick_fence",
-    "stonewall:red_nether_brick_fence_gate",
-    "stonewall:purpur_wall",
-    "stonewall:purpur_fence",
-    "stonewall:purpur_gence_gate",
-    "stonewall:smooth_quartz_wall",
-    "stonewall:quartz_wall",
-    "stonewall:quartz_fence",
-    "stonewall:quartz_fence_gate",
-    "stonewall:quartz_button",
-    "stonewall:quartz_pressure_plate",
-    "stonewall:quartz_brick_stairs",
-    "stonewall:quartz_brick_slab",
-    "stonewall:quartz_brick_wall",
-    "stonewall:quartz_adorned_bricks",
-    "stonewall:quartz_adorned_brick_stairs",
-    "stonewall:quartz_adorned_brick_slab",
-    "stonewall:quartz_adorned_brick_wall",
-    "stonewall:quartz_adorned_brick_fence",
-    "stonewall:quartz_adorned_brick_fence_gate",
-    "stonewall:chiseled_lapis_block",
-    "stonewall:lapis_stairs",
-    "stonewall:lapis_slab",
-    "stonewall:lapis_wall",
-    "stonewall:lapis_fence",
-    "stonewall:lapis_fence_gate",
-    "stonewall:lapis_button",
-    "stonewall:lapis_pressure_plate",
-    "stonewall:lapis_bricks",
-    "stonewall:lapis_brick_stairs",
-    "stonewall:lapis_brick_slab",
-    "stonewall:lapis_brick_wall",
-    "stonewall:lapis_adorned_bricks",
-    "stonewall:lapis_adorned_brick_stairs",
-    "stonewall:lapis_adorned_brick_slab",
-    "stonewall:lapis_adorned_brick_wall",
-    "stonewall:lapis_adorned_brick_fence",
-    "stonewall:lapis_adorned_brick_fence_gate",
-    "stonewall:redstone_stairs",
-    "stonewall:redstone_slab",
-    "stonewall:redstone_wall",
-    "stonewall:redstone_button",
-    "stonewall:redstone_pressure_plate",
-    "stonewall:polished_redstone_block",
-    "stonewall:chiseled_redstone_block",
-    "stonewall:polished_redstone_stairs",
-    "stonewall:polished_redstone_slab",
-    "stonewall:polished_redstone_wall",
-    "stonewall:polished_redstone_fence",
-    "stonewall:polished_redstone_fence_gate",
-    "stonewall:polished_redstone_button",
-    "stonewall:polished_redstone_pressure_plate",
-    "stonewall:polished_redstone_bricks",
-    "stonewall:polished_redstone_brick_stairs",
-    "stonewall:polished_redstone_brick_slab",
-    "stonewall:polished_redstone_brick_wall",
-    "stonewall:redstone_adorned_bricks",
-    "stonewall:redstone_adorned_brick_stairs",
-    "stonewall:redstone_adorned_brick_slab",
-    "stonewall:redstone_adorned_brick_wall",
-    "stonewall:redstone_adorned_brick_fence",
-    "stonewall:redstone_adorned_brick_fence_gate",
-    "stonewall:coal_stairs",
-    "stonewall:coal_slab",
-    "stonewall:coal_wall",
-    "stonewall:polished_coal_block",
-    "stonewall:chiseled_coal_block",
-    "stonewall:polished_coal_stairs",
-    "stonewall:polished_coal_slab",
-    "stonewall:polished_coal_wall",
-    "stonewall:polished_coal_fence",
-    "stonewall:polished_coal_fence_gate",
-    "stonewall:polished_coal_button",
-    "stonewall:polished_coal_pressure_plate",
-    "stonewall:polished_coal_bricks",
-    "stonewall:polished_coal_brick_stairs",
-    "stonewall:polished_coal_brick_slab",
-    "stonewall:polished_coal_brick_wall",
-    "stonewall:coal_adorned_bricks",
-    "stonewall:coal_adorned_brick_stairs",
-    "stonewall:coal_adorned_brick_slab",
-    "stonewall:coal_adorned_brick_wall",
-    "stonewall:coal_adorned_brick_fence",
-    "stonewall:coal_adorned_brick_fence_gate",
-    "stonewall:malachite_block",
-    "stonewall:chiseled_malachite_block",
-    "stonewall:malachite_stairs",
-    "stonewall:malachite_slab",
-    "stonewall:malachite_wall",
-    "stonewall:malachite_fence",
-    "stonewall:malachite_fence_gate",
-    "stonewall:malachite_button",
-    "stonewall:malachite_pressure_plate",
-    "stonewall:malachite_door",
-    "stonewall:malachite_trapdoor",
-    "stonewall:malachite_bricks",
-    "stonewall:malachite_brick_slab",
-    "stonewall:malachite_brick_stairs",
-    "stonewall:malachite_brick_wall",
-    "stonewall:malachite_adorned_bricks",
-    "stonewall:malachite_adorned_brick_slab",
-    "stonewall:malachite_adorned_brick_stairs",
-    "stonewall:malachite_adorned_brick_wall",
-    "stonewall:malachite_adorned_brick_fence",
-    "stonewall:malachite_adorned_brick_fence_gate",
-    "stonewall:bone_stairs",
-    "stonewall:bone_slab",
-    "stonewall:bone_wall",
-    "stonewall:bone_bricks",
-    "stonewall:bone_brick_stairs",
-    "stonewall:bone_brick_slab",
-    "stonewall:bone_brick_wall",
-    "stonewall:bone_fence",
-    "stonewall:bone_fence_gate",
-    "stonewall:bone_mosaic",
-    "stonewall:bone_mosaic_stairs",
-    "stonewall:bone_mosaic_slab",
-    "stonewall:bone_mosaic_wall",
-    "stonewall:bone_mosaic_pressure_plate",
-    "stonewall:bone_mosaic_button",
-    "stonewall:amethyst_stairs",
-    "stonewall:amethyst_slab",
-    "stonewall:amethyst_wall",
-    "stonewall:polished_amethyst_block",
-    "stonewall:chiseled_amethyst_block",
-    "stonewall:polished_amethyst_stairs",
-    "stonewall:polished_amethyst_slab",
-    "stonewall:polished_amethyst_wall",
-    "stonewall:polished_amethyst_fence",
-    "stonewall:polished_amethyst_fence_gate",
-    "stonewall:polished_amethyst_button",
-    "stonewall:polished_amethyst_pressure_plate",
-    "stonewall:polished_amethyst_bricks",
-    "stonewall:polished_amethyst_brick_stairs",
-    "stonewall:polished_amethyst_brick_slab",
-    "stonewall:polished_amethyst_brick_wall",
-    "stonewall:amethyst_adorned_bricks",
-    "stonewall:amethyst_adorned_brick_stairs",
-    "stonewall:amethyst_adorned_brick_slab",
-    "stonewall:amethyst_adorned_brick_wall",
-    "stonewall:amethyst_adorned_brick_fence",
-    "stonewall:amethyst_adorned_brick_fence_gate",
-    "stonewall:raw_iron_stairs",
-    "stonewall:raw_iron_slab",
-    "stonewall:raw_iron_wall",
-    "stonewall:raw_copper_stairs",
-    "stonewall:raw_copper_slab",
-    "stonewall:raw_copper_wall",
-    "stonewall:raw_gold_stairs",
-    "stonewall:raw_gold_slab",
-    "stonewall:raw_gold_wall",
-    "stonewall:packed_ice_stairs",
-    "stonewall:packed_ice_slab",
-    "stonewall:packed_ice_wall",
-    "stonewall:cut_packed_ice",
-    "stonewall:cut_packed_ice_stairs",
-    "stonewall:cut_packed_ice_slab",
-    "stonewall:cut_packed_ice_wall",
-    "stonewall:packed_ice_bricks",
-    "stonewall:packed_ice_brick_stairs",
-    "stonewall:packed_ice_brick_slab",
-    "stonewall:packed_ice_brick_wall",
-    "stonewall:blue_ice_stairs",
-    "stonewall:blue_ice_slab",
-    "stonewall:blue_ice_wall",
-    "stonewall:cut_blue_ice",
-    "stonewall:cut_blue_ice_stairs",
-    "stonewall:cut_blue_ice_slab",
-    "stonewall:cut_blue_ice_wall",
-    "stonewall:blue_ice_bricks",
-    "stonewall:blue_ice_brick_stairs",
-    "stonewall:blue_ice_brick_slab",
-    "stonewall:blue_ice_brick_wall",
-    "stonewall:packed_snow",
-    "stonewall:packed_snow_stairs",
-    "stonewall:packed_snow_slab",
-    "stonewall:packed_snow_wall",
-    "stonewall:cut_packed_snow",
-    "stonewall:cut_packed_snow_stairs",
-    "stonewall:cut_packed_snow_slab",
-    "stonewall:cut_packed_snow_wall",
-    "stonewall:packed_snow_bricks",
-    "stonewall:packed_snow_brick_stairs",
-    "stonewall:packed_snow_brick_slab",
-    "stonewall:packed_snow_brick_wall",
-    "stonewall:tuff_coal_ore",
-    "stonewall:tuff_coal_ore",
-    "stonewall:granite_coal_ore",
-    "stonewall:granite_coal_ore",
-    "stonewall:diorite_coal_ore",
-    "stonewall:diorite_coal_ore",
-    "stonewall:andesite_coal_ore",
-    "stonewall:andesite_coal_ore",
-    "stonewall:dripstone_coal_ore",
-    "stonewall:dripstone_coal_ore",
-    "stonewall:calcite_coal_ore",
-    "stonewall:calcite_coal_ore",
-    "stonewall:basalt_coal_ore",
-    "stonewall:basalt_coal_ore",
-    "stonewall:tuff_iron_ore",
-    "stonewall:tuff_iron_ore",
-    "stonewall:granite_iron_ore",
-    "stonewall:granite_iron_ore",
-    "stonewall:diorite_iron_ore",
-    "stonewall:diorite_iron_ore",
-    "stonewall:andesite_iron_ore",
-    "stonewall:andesite_iron_ore",
-    "stonewall:dripstone_iron_ore",
-    "stonewall:dripstone_iron_ore",
-    "stonewall:calcite_iron_ore",
-    "stonewall:calcite_iron_ore",
-    "stonewall:basalt_iron_ore",
-    "stonewall:basalt_iron_ore",
-    "stonewall:tuff_copper_ore",
-    "stonewall:tuff_copper_ore",
-    "stonewall:granite_copper_ore",
-    "stonewall:granite_copper_ore",
-    "stonewall:diorite_copper_ore",
-    "stonewall:diorite_copper_ore",
-    "stonewall:andesite_copper_ore",
-    "stonewall:andesite_copper_ore",
-    "stonewall:dripstone_copper_ore",
-    "stonewall:dripstone_copper_ore",
-    "stonewall:calcite_copper_ore",
-    "stonewall:calcite_copper_ore",
-    "stonewall:basalt_copper_ore",
-    "stonewall:basalt_copper_ore",
-    "stonewall:tuff_gold_ore",
-    "stonewall:tuff_gold_ore",
-    "stonewall:granite_gold_ore",
-    "stonewall:granite_gold_ore",
-    "stonewall:diorite_gold_ore",
-    "stonewall:diorite_gold_ore",
-    "stonewall:andesite_gold_ore",
-    "stonewall:andesite_gold_ore",
-    "stonewall:dripstone_gold_ore",
-    "stonewall:dripstone_gold_ore",
-    "stonewall:calcite_gold_ore",
-    "stonewall:calcite_gold_ore",
-    "stonewall:basalt_gold_ore",
-    "stonewall:basalt_gold_ore",
-    "stonewall:tuff_redstone_ore",
-    "stonewall:tuff_redstone_ore",
-    "stonewall:granite_redstone_ore",
-    "stonewall:granite_redstone_ore",
-    "stonewall:diorite_redstone_ore",
-    "stonewall:diorite_redstone_ore",
-    "stonewall:andesite_redstone_ore",
-    "stonewall:andesite_redstone_ore",
-    "stonewall:dripstone_redstone_ore",
-    "stonewall:dripstone_redstone_ore",
-    "stonewall:calcite_redstone_ore",
-    "stonewall:calcite_redstone_ore",
-    "stonewall:basalt_redstone_ore",
-    "stonewall:basalt_redstone_ore",
-    "stonewall:tuff_emerald_ore",
-    "stonewall:tuff_emerald_ore",
-    "stonewall:granite_emerald_ore",
-    "stonewall:granite_emerald_ore",
-    "stonewall:diorite_emerald_ore",
-    "stonewall:diorite_emerald_ore",
-    "stonewall:andesite_emerald_ore",
-    "stonewall:andesite_emerald_ore",
-    "stonewall:dripstone_emerald_ore",
-    "stonewall:dripstone_emerald_ore",
-    "stonewall:calcite_emerald_ore",
-    "stonewall:calcite_emerald_ore",
-    "stonewall:basalt_emerald_ore",
-    "stonewall:basalt_emerald_ore",
-    "stonewall:tuff_lapis_ore",
-    "stonewall:tuff_lapis_ore",
-    "stonewall:granite_lapis_ore",
-    "stonewall:granite_lapis_ore",
-    "stonewall:diorite_lapis_ore",
-    "stonewall:diorite_lapis_ore",
-    "stonewall:andesite_lapis_ore",
-    "stonewall:andesite_lapis_ore",
-    "stonewall:dripstone_lapis_ore",
-    "stonewall:dripstone_lapis_ore",
-    "stonewall:calcite_lapis_ore",
-    "stonewall:calcite_lapis_ore",
-    "stonewall:basalt_lapis_ore",
-    "stonewall:basalt_lapis_ore",
-    "stonewall:tuff_diamond_ore",
-    "stonewall:tuff_diamond_ore",
-    "stonewall:granite_diamond_ore",
-    "stonewall:granite_diamond_ore",
-    "stonewall:diorite_diamond_ore",
-    "stonewall:diorite_diamond_ore",
-    "stonewall:andesite_diamond_ore",
-    "stonewall:andesite_diamond_ore",
-    "stonewall:dripstone_diamond_ore",
-    "stonewall:dripstone_diamond_ore",
-    "stonewall:calcite_diamond_ore",
-    "stonewall:calcite_diamond_ore",
-    "stonewall:basalt_diamond_ore",
-    "stonewall:basalt_diamond_ore",
-    "stonewall:malachite_ore",
-    "stonewall:malachite_ore",
-    "stonewall:deepslate_malachite_ore",
-    "stonewall:deepslate_malachite_ore",
-    "stonewall:tuff_malachite_ore",
-    "stonewall:tuff_malachite_ore",
-    "stonewall:granite_malachite_ore",
-    "stonewall:granite_malachite_ore",
-    "stonewall:diorite_malachite_ore",
-    "stonewall:diorite_malachite_ore",
-    "stonewall:andesite_malachite_ore",
-    "stonewall:andesite_malachite_ore",
-    "stonewall:dripstone_malachite_ore",
-    "stonewall:dripstone_malachite_ore",
-    "stonewall:calcite_malachite_ore",
-    "stonewall:calcite_malachite_ore",
-    "stonewall:basalt_malachite_ore",
-    "stonewall:basalt_malachite_ore",
-    "stonewall:white_wool_stairs",
-    "stonewall:light_gray_wool_stairs",
-    "stonewall:gray_wool_stairs",
-    "stonewall:black_wool_stairs",
-    "stonewall:brown_wool_stairs",
-    "stonewall:red_wool_stairs",
-    "stonewall:orange_wool_stairs",
-    "stonewall:yellow_wool_stairs",
-    "stonewall:lime_wool_stairs",
-    "stonewall:green_wool_stairs",
-    "stonewall:cyan_wool_stairs",
-    "stonewall:light_blue_wool_stairs",
-    "stonewall:blue_wool_stairs",
-    "stonewall:purple_wool_stairs",
-    "stonewall:magenta_wool_stairs",
-    "stonewall:pink_wool_stairs",
-    "stonewall:white_wool_slab",
-    "stonewall:light_gray_wool_slab",
-    "stonewall:gray_wool_slab",
-    "stonewall:black_wool_slab",
-    "stonewall:brown_wool_slab",
-    "stonewall:red_wool_slab",
-    "stonewall:orange_wool_slab",
-    "stonewall:yellow_wool_slab",
-    "stonewall:lime_wool_slab",
-    "stonewall:green_wool_slab",
-    "stonewall:cyan_wool_slab",
-    "stonewall:light_blue_wool_slab",
-    "stonewall:blue_wool_slab",
-    "stonewall:purple_wool_slab",
-    "stonewall:magenta_wool_slab",
-    "stonewall:pink_wool_slab",
-    "stonewall:white_concrete_stairs",
-    "stonewall:light_gray_concrete_stairs",
-    "stonewall:gray_concrete_stairs",
-    "stonewall:black_concrete_stairs",
-    "stonewall:brown_concrete_stairs",
-    "stonewall:red_concrete_stairs",
-    "stonewall:orange_concrete_stairs",
-    "stonewall:yellow_concrete_stairs",
-    "stonewall:lime_concrete_stairs",
-    "stonewall:green_concrete_stairs",
-    "stonewall:cyan_concrete_stairs",
-    "stonewall:light_blue_concrete_stairs",
-    "stonewall:blue_concrete_stairs",
-    "stonewall:purple_concrete_stairs",
-    "stonewall:magenta_concrete_stairs",
-    "stonewall:pink_concrete_stairs",
-    "stonewall:white_concrete_slab",
-    "stonewall:light_gray_concrete_slab",
-    "stonewall:gray_concrete_slab",
-    "stonewall:black_concrete_slab",
-    "stonewall:brown_concrete_slab",
-    "stonewall:red_concrete_slab",
-    "stonewall:orange_concrete_slab",
-    "stonewall:yellow_concrete_slab",
-    "stonewall:lime_concrete_slab",
-    "stonewall:green_concrete_slab",
-    "stonewall:cyan_concrete_slab",
-    "stonewall:light_blue_concrete_slab",
-    "stonewall:blue_concrete_slab",
-    "stonewall:purple_concrete_slab",
-    "stonewall:magenta_concrete_slab",
-    "stonewall:pink_concrete_slab",
-    "stonewall:white_concrete_wall",
-    "stonewall:light_gray_concrete_wall",
-    "stonewall:gray_concrete_wall",
-    "stonewall:black_concrete_wall",
-    "stonewall:brown_concrete_wall",
-    "stonewall:red_concrete_wall",
-    "stonewall:orange_concrete_wall",
-    "stonewall:yellow_concrete_wall",
-    "stonewall:lime_concrete_wall",
-    "stonewall:green_concrete_wall",
-    "stonewall:cyan_concrete_wall",
-    "stonewall:light_blue_concrete_wall",
-    "stonewall:blue_concrete_wall",
-    "stonewall:purple_concrete_wall",
-    "stonewall:magenta_concrete_wall",
-    "stonewall:pink_concrete_wall",
-    "stonewall:terracotta_stairs",
-    "stonewall:white_terracotta_stairs",
-    "stonewall:light_gray_terracotta_stairs",
-    "stonewall:gray_terracotta_stairs",
-    "stonewall:black_terracotta_stairs",
-    "stonewall:brown_terracotta_stairs",
-    "stonewall:red_terracotta_stairs",
-    "stonewall:orange_terracotta_stairs",
-    "stonewall:yellow_terracotta_stairs",
-    "stonewall:lime_terracotta_stairs",
-    "stonewall:green_terracotta_stairs",
-    "stonewall:cyan_terracotta_stairs",
-    "stonewall:light_blue_terracotta_stairs",
-    "stonewall:blue_terracotta_stairs",
-    "stonewall:purple_terracotta_stairs",
-    "stonewall:magenta_terracotta_stairs",
-    "stonewall:pink_terracotta_stairs",
-    "stonewall:terracotta_slab",
-    "stonewall:white_terracotta_slab",
-    "stonewall:light_gray_terracotta_slab",
-    "stonewall:gray_terracotta_slab",
-    "stonewall:black_terracotta_slab",
-    "stonewall:brown_terracotta_slab",
-    "stonewall:red_terracotta_slab",
-    "stonewall:orange_terracotta_slab",
-    "stonewall:yellow_terracotta_slab",
-    "stonewall:lime_terracotta_slab",
-    "stonewall:green_terracotta_slab",
-    "stonewall:cyan_terracotta_slab",
-    "stonewall:light_blue_terracotta_slab",
-    "stonewall:blue_terracotta_slab",
-    "stonewall:purple_terracotta_slab",
-    "stonewall:magenta_terracotta_slab",
-    "stonewall:pink_terracotta_slab",
-    "stonewall:terracotta_wall",
-    "stonewall:white_terracotta_wall",
-    "stonewall:light_gray_terracotta_wall",
-    "stonewall:gray_terracotta_wall",
-    "stonewall:black_terracotta_wall",
-    "stonewall:brown_terracotta_wall",
-    "stonewall:red_terracotta_wall",
-    "stonewall:orange_terracotta_wall",
-    "stonewall:yellow_terracotta_wall",
-    "stonewall:lime_terracotta_wall",
-    "stonewall:green_terracotta_wall",
-    "stonewall:cyan_terracotta_wall",
-    "stonewall:light_blue_terracotta_wall",
-    "stonewall:blue_terracotta_wall",
-    "stonewall:purple_terracotta_wall",
-    "stonewall:magenta_terracotta_wall",
-    "stonewall:pink_terracotta_wall",
-    "stonewall:horizontal_glass_pane",
-    "stonewall:white_horizontal_glass_pane",
-    "stonewall:light_gray_horizontal_glass_pane",
-    "stonewall:gray_horizontal_glass_pane",
-    "stonewall:black_horizontal_glass_pane",
-    "stonewall:brown_horizontal_glass_pane",
-    "stonewall:red_horizontal_glass_pane",
-    "stonewall:orange_horizontal_glass_pane",
-    "stonewall:yellow_horizontal_glass_pane",
-    "stonewall:lime_horizontal_glass_pane",
-    "stonewall:green_horizontal_glass_pane",
-    "stonewall:cyan_horizontal_glass_pane",
-    "stonewall:light_blue_horizontal_glass_pane",
-    "stonewall:blue_horizontal_glass_pane",
-    "stonewall:purple_horizontal_glass_pane",
-    "stonewall:magenta_horizontal_glass_pane",
-    "stonewall:pink_horizontal_glass_pane",
-    "stonewall:white_lamp",
-    "stonewall:light_gray_lamp",
-    "stonewall:gray_lamp",
-    "stonewall:black_lamp",
-    "stonewall:brown_lamp",
-    "stonewall:red_lamp",
-    "stonewall:orange_lamp",
-    "stonewall:yellow_lamp",
-    "stonewall:lime_lamp",
-    "stonewall:green_lamp",
-    "stonewall:cyan_lamp",
-    "stonewall:light_blue_lamp",
-    "stonewall:blue_lamp",
-    "stonewall:purple_lamp",
-    "stonewall:magenta_lamp",
-    "stonewall:pink_lamp",
-    "stonewall:redstone_lamp_stairs",
-    "stonewall:white_lamp_stairs",
-    "stonewall:light_gray_lamp_stairs",
-    "stonewall:gray_lamp_stairs",
-    "stonewall:black_lamp_stairs",
-    "stonewall:brown_lamp_stairs",
-    "stonewall:red_lamp_stairs",
-    "stonewall:orange_lamp_stairs",
-    "stonewall:yellow_lamp_stairs",
-    "stonewall:lime_lamp_stairs",
-    "stonewall:green_lamp_stairs",
-    "stonewall:cyan_lamp_stairs",
-    "stonewall:light_blue_lamp_stairs",
-    "stonewall:blue_lamp_stairs",
-    "stonewall:purple_lamp_stairs",
-    "stonewall:magenta_lamp_stairs",
-    "stonewall:pink_lamp_stairs",
-    "stonewall:redstone_lamp_slab",
-    "stonewall:white_lamp_slab",
-    "stonewall:light_gray_lamp_slab",
-    "stonewall:gray_lamp_slab",
-    "stonewall:black_lamp_slab",
-    "stonewall:brown_lamp_slab",
-    "stonewall:red_lamp_slab",
-    "stonewall:orange_lamp_slab",
-    "stonewall:yellow_lamp_slab",
-    "stonewall:lime_lamp_slab",
-    "stonewall:green_lamp_slab",
-    "stonewall:cyan_lamp_slab",
-    "stonewall:light_blue_lamp_slab",
-    "stonewall:blue_lamp_slab",
-    "stonewall:purple_lamp_slab",
-    "stonewall:magenta_lamp_slab",
-    "stonewall:pink_lamp_slab",
-    "stonewall:smooth_white_sandstone_wall",
-    "stonewall:cut_white_sandstone_stairs",
-    "stonewall:cut_white_sandstone_wall",
-    "stonewall:cut_white_sandstone_button",
-    "stonewall:cut_white_sandstone_pressure_plate",
-    "stonewall:white_sandstone_bricks",
-    "stonewall:cracked_white_sandstone_bricks",
-    "stonewall:white_sandstone_brick_stairs",
-    "stonewall:white_sandstone_brick_slab",
-    "stonewall:white_sandstone_brick_wall",
-    "stonewall:white_sandstone_tiles",
-    "stonewall:cracked_white_sandstone_tiles",
-    "stonewall:white_sandstone_tile_stairs",
-    "stonewall:white_sandstone_tile_slab",
-    "stonewall:white_sandstone_tile_wall",
-    "stonewall:white_sandstone_tile_fence",
-    "stonewall:white_sandstone_tile_fence_gate",
-    "stonewall:smooth_orange_sandstone_wall",
-    "stonewall:cut_orange_sandstone_stairs",
-    "stonewall:cut_orange_sandstone_wall",
-    "stonewall:cut_orange_sandstone_button",
-    "stonewall:cut_orange_sandstone_pressure_plate",
-    "stonewall:orange_sandstone_bricks",
-    "stonewall:cracked_orange_sandstone_bricks",
-    "stonewall:orange_sandstone_brick_stairs",
-    "stonewall:orange_sandstone_brick_slab",
-    "stonewall:orange_sandstone_brick_wall",
-    "stonewall:orange_sandstone_tiles",
-    "stonewall:cracked_orange_sandstone_tiles",
-    "stonewall:orange_sandstone_tile_stairs",
-    "stonewall:orange_sandstone_tile_slab",
-    "stonewall:orange_sandstone_tile_wall",
-    "stonewall:orange_sandstone_tile_fence",
-    "stonewall:orange_sandstone_tile_fence_gate",
-    "stonewall:smooth_black_sandstone_wall",
-    "stonewall:cut_black_sandstone_stairs",
-    "stonewall:cut_black_sandstone_wall",
-    "stonewall:cut_black_sandstone_button",
-    "stonewall:cut_black_sandstone_pressure_plate",
-    "stonewall:black_sandstone_bricks",
-    "stonewall:cracked_black_sandstone_bricks",
-    "stonewall:black_sandstone_brick_stairs",
-    "stonewall:black_sandstone_brick_slab",
-    "stonewall:black_sandstone_brick_wall",
-    "stonewall:black_sandstone_tiles",
-    "stonewall:cracked_black_sandstone_tiles",
-    "stonewall:black_sandstone_tile_stairs",
-    "stonewall:black_sandstone_tile_slab",
-    "stonewall:black_sandstone_tile_wall",
-    "stonewall:black_sandstone_tile_fence",
-    "stonewall:black_sandstone_tile_fence_gate",
-    "stonewall:brimstone_stairs",
-    "stonewall:brimstone_slab",
-    "stonewall:brimstone_wall",
-    "stonewall:smooth_brimstone",
-    "stonewall:smooth_brimstone_stairs",
-    "stonewall:smooth_brimstone_slab",
-    "stonewall:smooth_brimstone_wall",
-    "stonewall:smooth_brimstone_button",
-    "stonewall:smooth_brimstone_pressure_plate",
-    "stonewall:brimstone_tiles",
-    "stonewall:brimstone_tile_stairs",
-    "stonewall:brimstone_tile_slab",
-    "stonewall:brimstone_tile_wall",
-    "stonewall:brimstone_tile_fence",
-    "stonewall:brimstone_tile_fence_gate",
-    "stonewall:rose_quartz_stairs",
-    "stonewall:rose_quartz_slab",
-    "stonewall:rose_quartz_wall",
-    "stonewall:polished_rose_quartz_block",
-    "stonewall:chiseled_rose_quartz_block",
-    "stonewall:polished_rose_quartz_stairs",
-    "stonewall:polished_rose_quartz_slab",
-    "stonewall:polished_rose_quartz_wall",
-    "stonewall:polished_rose_quartz_fence",
-    "stonewall:polished_rose_quartz_fence_gate",
-    "stonewall:polished_rose_quartz_button",
-    "stonewall:polished_rose_quartz_pressure_plate",
-    "stonewall:polished_rose_quartz_bricks",
-    "stonewall:polished_rose_quartz_brick_stairs",
-    "stonewall:polished_rose_quartz_brick_slab",
-    "stonewall:polished_rose_quartz_brick_wall",
-    "stonewall:rose_quartz_adorned_bricks",
-    "stonewall:rose_quartz_adorned_brick_stairs",
-    "stonewall:rose_quartz_adorned_brick_slab",
-    "stonewall:rose_quartz_adorned_brick_wall",
-    "stonewall:rose_quartz_adorned_brick_fence",
-    "stonewall:rose_quartz_adorned_brick_fence_gate",
-    "stonewall:chalk_wall",
-    "stonewall:cobbled_chalk",
-    "stonewall:cobbled_chalk_stairs",
-    "stonewall:cobbled_chalk_slab",
-    "stonewall:cobbled_chalk_wall",
-    "stonewall:polished_chalk_wall",
-    "stonewall:polished_chalk_button",
-    "stonewall:polished_chalk_pressure_plate",
-    "stonewall:chalk_brick_wall",
-    "stonewall:chalk_tiles",
-    "stonewall:chalk_tile_stairs",
-    "stonewall:chalk_tile_slab",
-    "stonewall:chalk_tile_wall",
-    "stonewall:chalk_tile_fence",
-    "stonewall:chalk_tile_fence_gate",
-    "stonewall:mossy_chalk",
-    "stonewall:mossy_chalk_stairs",
-    "stonewall:mossy_chalk_slab",
-    "stonewall:mossy_chalk_wall",
-    "stonewall:mossy_cobbled_chalk",
-    "stonewall:mossy_cobbled_chalk_stairs",
-    "stonewall:mossy_cobbled_chalk_slab",
-    "stonewall:mossy_cobbled_chalk_wall",
-    "stonewall:mossy_polished_chalk",
-    "stonewall:mossy_polished_chalk_stairs",
-    "stonewall:mossy_polished_chalk_slab",
-    "stonewall:mossy_polished_chalk_wall",
-    "stonewall:mossy_chalk_bricks",
-    "stonewall:mossy_chalk_brick_stairs",
-    "stonewall:mossy_chalk_brick_slab",
-    "stonewall:mossy_chalk_brick_wall",
-    "stonewall:mossy_chalk_pillar",
-    "stonewall:mossy_chalk_tiles",
-    "stonewall:mossy_chalk_tile_stairs",
-    "stonewall:mossy_chalk_tile_slab",
-    "stonewall:mossy_chalk_tile_wall",
-    "stonewall:mossy_chalk_tile_fence",
-    "stonewall:mossy_chalk_tile_fence_gate",
-    "stonewall:argillite_stairs",
-    "stonewall:argillite_slab",
-    "stonewall:argillite_wall",
-    "stonewall:cobbled_argillite",
-    "stonewall:cobbled_argillite_stairs",
-    "stonewall:cobbled_argillite_slab",
-    "stonewall:cobbled_argillite_wall",
-    "stonewall:polished_argillite",
-    "stonewall:polished_argillite_stairs",
-    "stonewall:polished_argillite_slab",
-    "stonewall:polished_argillite_wall",
-    "stonewall:polished_argillite_button",
-    "stonewall:polished_argillite_pressure_plate",
-    "stonewall:argillite_bricks",
-    "stonewall:argillite_brick_stairs",
-    "stonewall:argillite_brick_slab",
-    "stonewall:argillite_brick_wall",
-    "stonewall:argillite_tiles",
-    "stonewall:argillite_tile_stairs",
-    "stonewall:argillite_tile_slab",
-    "stonewall:argillite_tile_wall",
-    "stonewall:argillite_tile_fence",
-    "stonewall:argillite_tile_fence_gate",
-    "stonewall:mossy_argillite",
-    "stonewall:mossy_argillite_stairs",
-    "stonewall:mossy_argillite_slab",
-    "stonewall:mossy_argillite_wall",
-    "stonewall:mossy_cobbled_argillite",
-    "stonewall:mossy_cobbled_argillite_stairs",
-    "stonewall:mossy_cobbled_argillite_slab",
-    "stonewall:mossy_cobbled_argillite_wall",
-    "stonewall:mossy_polished_argillite",
-    "stonewall:mossy_polished_argillite_stairs",
-    "stonewall:mossy_polished_argillite_slab",
-    "stonewall:mossy_polished_argillite_wall",
-    "stonewall:mossy_argillite_bricks",
-    "stonewall:mossy_argillite_brick_stairs",
-    "stonewall:mossy_argillite_brick_slab",
-    "stonewall:mossy_argillite_brick_wall",
-    "stonewall:mossy_argillite_tiles",
-    "stonewall:mossy_argillite_tile_stairs",
-    "stonewall:mossy_argillite_tile_slab",
-    "stonewall:mossy_argillite_tile_wall",
-    "stonewall:mossy_argillite_tile_fence",
-    "stonewall:mossy_argillite_tile_fence_gate",
-    "stonewall:cobalt_obsidian_stairs",
-    "stonewall:cobalt_obsidian_slab",
-    "stonewall:cobalt_obsidian_wall",
-    "stonewall:polished_cobalt_obsidian",
-    "stonewall:polished_cobalt_obsidian_stairs",
-    "stonewall:polished_cobalt_obsidian_slab",
-    "stonewall:polished_cobalt_obsidian_wall",
-    "stonewall:cobalt_obsidian_bricks",
-    "stonewall:cobalt_obsidian_brick_stairs",
-    "stonewall:cobalt_obsidian_brick_slab",
-    "stonewall:cobalt_obsidian_brick_wall",
-    "stonewall:cobalt_obsidian_tiles",
-    "stonewall:cobalt_obsidian_tile_stairs",
-    "stonewall:cobalt_obsidian_tile_slab",
-    "stonewall:cobalt_obsidian_tile_wall",
-    "stonewall:cobalt_obsidian_tile_fence",
-    "stonewall:cobalt_obsidian_tile_fence_gate",
-    "stonewall:chalk_coal_ore",
-    "stonewall:chalk_coal_ore",
-    "stonewall:argillite_coal_ore",
-    "stonewall:argillite_coal_ore",
-    "stonewall:chalk_iron_ore",
-    "stonewall:chalk_iron_ore",
-    "stonewall:argillite_iron_ore",
-    "stonewall:argillite_iron_ore",
-    "stonewall:chalk_copper_ore",
-    "stonewall:chalk_copper_ore",
-    "stonewall:argillite_copper_ore",
-    "stonewall:argillite_copper_ore",
-    "stonewall:chalk_gold_ore",
-    "stonewall:chalk_gold_ore",
-    "stonewall:argillite_gold_ore",
-    "stonewall:argillite_gold_ore",
-    "stonewall:chalk_redstone_ore",
-    "stonewall:chalk_redstone_ore",
-    "stonewall:argillite_redstone_ore",
-    "stonewall:argillite_redstone_ore",
-    "stonewall:chalk_emerald_ore",
-    "stonewall:chalk_emerald_ore",
-    "stonewall:argillite_emerald_ore",
-    "stonewall:argillite_emerald_ore",
-    "stonewall:chalk_lapis_ore",
-    "stonewall:chalk_lapis_ore",
-    "stonewall:argillite_lapis_ore",
-    "stonewall:argillite_lapis_ore",
-    "stonewall:chalk_diamond_ore",
-    "stonewall:chalk_diamond_ore",
-    "stonewall:argillite_diamond_ore",
-    "stonewall:argillite_diamond_ore",
-    "stonewall:chalk_malachite_ore",
-    "stonewall:chalk_malachite_ore",
-    "stonewall:argillite_malachite_ore",
-    "stonewall:argillite_malachite_ore",
-    "stonewall:polished_sulfur_button",
-    "stonewall:polished_sulfur_pressure_plate",
-    "stonewall:sulfur_tiles",
-    "stonewall:sulfur_tile_stairs",
-    "stonewall:sulfur_tile_slab",
-    "stonewall:sulfur_tile_wall",
-    "stonewall:sulfur_tile_fence",
-    "stonewall:sulfur_tile_fence_gate",
-    "stonewall:polished_cinnabar_button",
-    "stonewall:polished_cinnabar_pressure_plate",
-    "stonewall:cinnabar_tiles",
-    "stonewall:cinnabar_tile_stairs",
-    "stonewall:cinnabar_tile_slab",
-    "stonewall:cinnabar_tile_wall",
-    "stonewall:cinnabar_tile_fence",
-    "stonewall:cinnabar_tile_fence_gate"
+    {
+      "id": "stonewall:stone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_stone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_stone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_stone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_stone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:stone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_stone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:stone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:stone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:stone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:stone_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:stone_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_stone",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_stone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_stone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_stone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_smooth_stone",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_smooth_stone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_smooth_stone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_smooth_stone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_stone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_stone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_stone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_stone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_stone_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_stone_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:deepslate_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:deepslate_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:deepslate_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_deepslate_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_deepslate_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:deepslate_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:deepslate_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_deepslate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_deepslate_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_deepslate_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_deepslate_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_deepslate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_deepslate_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_deepslate_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_deepslate_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:blackstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_blackstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:blackstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:blackstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:blackstone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:blackstone_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:blackstone_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:gilded_blackstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:gilded_blackstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:gilded_blackstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_gilded_blackstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_polished_gilded_blackstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_gilded_blackstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_gilded_blackstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_gilded_blackstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:gilded_blackstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_gilded_blackstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:gilded_blackstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:gilded_blackstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:gilded_blackstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:gilded_blackstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_gilded_blackstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:gilded_blackstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:gilded_blackstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:gilded_blackstone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:gilded_blackstone_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:gilded_blackstone_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_tuff",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_tuff_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_tuff_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_tuff_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_tuff_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_tuff_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_tuff_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_tuff",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_tuff_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_tuff_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_tuff_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_tuff",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_tuff_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_tuff_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_tuff_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_granite",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_granite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_granite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_granite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_granite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_granite_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_granite_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_granite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_granite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_granite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_granite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_granite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_granite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_granite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_granite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_granite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_granite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_diorite",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_diorite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_diorite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_diorite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_diorite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_diorite_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_diorite_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_diorite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_diorite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_diorite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_diorite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_diorite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_diorite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_diorite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_diorite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_diorite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_diorite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_andesite",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_andesite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_andesite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_andesite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_andesite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_andesite_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_andesite_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_andesite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_andesite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_andesite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_andesite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_andesite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_andesite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_andesite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_andesite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_andesite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_andesite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_dripstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_dripstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_dripstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_dripstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_dripstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_dripstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_dripstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_dripstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_dripstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_dripstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_dripstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_dripstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_dripstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_dripstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_dripstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_dripstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_dripstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_dripstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_dripstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_dripstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_calcite",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_calcite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_calcite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_calcite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_calcite",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_calcite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_calcite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_calcite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_calcite_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_calcite_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_calcite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_calcite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_calcite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_calcite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_calcite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_calcite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_calcite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_calcite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_calcite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_calcite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_basalt_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_basalt_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_basalt_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_basalt_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_basalt_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_basalt_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_basalt_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_basalt_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_basalt_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_basalt_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:end_stone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:end_stone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:end_stone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_end_stone",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_end_stone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_end_stone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_end_stone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_end_stone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_end_stone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:end_stone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_end_stone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:end_stone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:end_stone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:end_stone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:end_stone_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:end_stone_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_netherrack",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_netherrack_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_netherrack_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_netherrack_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_netherrack_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_netherrack_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:magma_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:magma_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:magma_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_magma_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_magma_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_magma_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_magma_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:magma_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:magma_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:magma_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:magma_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:magma_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:magma_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:magma_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:magma_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:magma_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:magma_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_mud_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_mud_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_mud_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:fired_mud_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:fired_mud_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:fired_mud_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:fired_mud_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:fired_mud_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:fired_mud_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mud_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_mud_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mud_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mud_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mud_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mud_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:mud_tile_gence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_sandstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_red_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_red_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_red_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_red_sandstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_red_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_red_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_red_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_soul_sandstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_soul_sandstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_soul_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_soul_sandstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_soul_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_soul_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_soul_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:prismarine_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:prismarine_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_prismarine_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:prismarine_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:prismarine_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:prismarine_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:prismarine_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:prismarine_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:dark_prismarine_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_obsidian",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_obsidian_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_obsidian_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_obsidian_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_obsidian_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_obsidian_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_crying_obsidian",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_crying_obsidian_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_crying_obsidian_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_crying_obsidian_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:brick_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:brick_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:pride_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:pride_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:pride_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:pride_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:pride_brick_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:pride_brick_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:hardened_resin_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:hardened_resin_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:hardened_resin_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:hardened_resin_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:resin_brick_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:resin_brick_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:nether_brick_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_nether_brick_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_nether_brick_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:purpur_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:purpur_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:purpur_gence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_quartz_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:quartz_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:quartz_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:quartz_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:quartz_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:quartz_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:quartz_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:quartz_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:quartz_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:quartz_adorned_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:quartz_adorned_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:quartz_adorned_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:quartz_adorned_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:quartz_adorned_brick_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:quartz_adorned_brick_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_lapis_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_adorned_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_adorned_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_adorned_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_adorned_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_adorned_brick_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_adorned_brick_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_redstone_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_adorned_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_adorned_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_adorned_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_adorned_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_adorned_brick_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_adorned_brick_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:coal_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:coal_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:coal_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_coal_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_coal_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_coal_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_coal_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_coal_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_coal_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_coal_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_coal_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_coal_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_coal_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_coal_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_coal_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_coal_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:coal_adorned_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:coal_adorned_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:coal_adorned_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:coal_adorned_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:coal_adorned_brick_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:coal_adorned_brick_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_malachite_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_door",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_trapdoor",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_adorned_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_adorned_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_adorned_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_adorned_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_adorned_brick_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_adorned_brick_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:bone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:bone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:bone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:bone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:bone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:bone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:bone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:bone_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:bone_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:bone_mosaic",
+      "required": false
+    },
+    {
+      "id": "stonewall:bone_mosaic_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:bone_mosaic_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:bone_mosaic_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:bone_mosaic_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:bone_mosaic_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:amethyst_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:amethyst_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:amethyst_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_amethyst_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:amethyst_adorned_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:amethyst_adorned_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:amethyst_adorned_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:amethyst_adorned_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:amethyst_adorned_brick_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:amethyst_adorned_brick_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_iron_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_iron_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_iron_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_copper_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_copper_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_copper_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_gold_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_gold_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_gold_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_ice_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_ice_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_ice_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_packed_ice",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_packed_ice_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_packed_ice_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_packed_ice_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_ice_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_ice_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_ice_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_ice_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_ice_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_ice_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_ice_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_blue_ice",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_blue_ice_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_blue_ice_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_blue_ice_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_ice_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_ice_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_ice_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_ice_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_packed_snow",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_packed_snow_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_packed_snow_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_packed_snow_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:deepslate_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:deepslate_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_gray_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:gray_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:lime_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:green_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_blue_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_gray_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:gray_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:lime_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:green_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_blue_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_gray_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:gray_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:lime_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:green_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_blue_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_gray_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:gray_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:lime_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:green_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_blue_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_gray_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:gray_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:lime_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:green_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_blue_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_gray_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:gray_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:lime_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:green_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_blue_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_gray_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:gray_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:lime_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:green_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_blue_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_gray_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:gray_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:lime_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:green_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_blue_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_gray_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:gray_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:lime_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:green_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_blue_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_gray_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:gray_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:lime_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:green_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_blue_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_gray_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:gray_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:lime_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:green_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_blue_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_gray_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:gray_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:lime_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:green_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_blue_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_white_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_white_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_white_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_white_sandstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_white_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_white_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_sandstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_sandstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_sandstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_white_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_sandstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_sandstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_sandstone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_sandstone_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_sandstone_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_orange_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_orange_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_orange_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_orange_sandstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_orange_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_orange_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_sandstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_sandstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_sandstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_orange_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_sandstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_sandstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_sandstone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_sandstone_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_sandstone_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_black_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_black_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_black_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_black_sandstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_black_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_black_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_sandstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_sandstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_sandstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_black_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_sandstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_sandstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_sandstone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_sandstone_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_sandstone_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:brimstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:brimstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:brimstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_brimstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_brimstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_brimstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_brimstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_brimstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_brimstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:brimstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:brimstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:brimstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:brimstone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:brimstone_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:brimstone_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:rose_quartz_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:rose_quartz_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:rose_quartz_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_rose_quartz_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:rose_quartz_adorned_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:rose_quartz_adorned_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:rose_quartz_adorned_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:rose_quartz_adorned_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:rose_quartz_adorned_brick_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:rose_quartz_adorned_brick_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_chalk",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_chalk_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_chalk_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_chalk_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_chalk_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_chalk_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_chalk_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_chalk",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_chalk_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_chalk_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_chalk_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_chalk",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_chalk_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_chalk_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_chalk_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk_pillar",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_argillite",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_argillite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_argillite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_argillite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_argillite",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_argillite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_argillite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_argillite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_argillite_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_argillite_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_argillite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_argillite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_argillite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_argillite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_argillite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_argillite_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_argillite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_argillite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_cobalt_obsidian",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_cobalt_obsidian_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_cobalt_obsidian_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_cobalt_obsidian_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_sulfur_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_sulfur_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:sulfur_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:sulfur_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:sulfur_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:sulfur_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:sulfur_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:sulfur_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_cinnabar_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_cinnabar_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:cinnabar_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cinnabar_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cinnabar_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cinnabar_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cinnabar_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:cinnabar_tile_fence_gate",
+      "required": false
+    }
   ]
 }

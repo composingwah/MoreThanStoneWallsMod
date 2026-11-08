@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:smooth_brimstone_pressure_plate"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_smooth_brimstone": {
@@ -28,5 +34,14 @@
     "recipes": [
       "stonewall:smooth_brimstone_pressure_plate"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:smooth_brimstone_pressure_plate"
+      ]
+    }
+  ]
 }

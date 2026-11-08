@@ -1,6 +1,12 @@
 {
   "values": [
-    "minecraft:tuff",
-    "stonewall:mossy_tuff"
+    {
+      "id": "minecraft:tuff",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff",
+      "required": false
+    }
   ]
 }

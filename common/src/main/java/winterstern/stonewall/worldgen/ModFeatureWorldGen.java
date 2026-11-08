@@ -22,6 +22,8 @@ public final class ModFeatureWorldGen {
     public static final ResourceKey<ConfiguredFeature<?, ?>> DRIPSTONE_DEPOSIT = configuredFeatureKey("dripstone_deposit");
     public static final ResourceKey<ConfiguredFeature<?, ?>> CALCITE_DEPOSIT = configuredFeatureKey("calcite_deposit");
 
+    public static final ResourceKey<ConfiguredFeature<?, ?>> MOSSY_STONES = configuredFeatureKey("mossy_stones");
+
     public static final ResourceKey<PlacedFeature> MALACHITE_ORE_PLACED_OVERWORLD = placedFeatureKey("malachite_ore_placed");
     public static final ResourceKey<PlacedFeature> MALACHITE_ORE_PLACED_DRIPSTONE_CAVE = placedFeatureKey("malachite_ore_dripstone_cave_placed");
 
@@ -36,6 +38,9 @@ public final class ModFeatureWorldGen {
     public static final ResourceKey<PlacedFeature> BASALT_DEPOSIT_PLACED = placedFeatureKey("basalt_deposit_placed");
     public static final ResourceKey<PlacedFeature> DRIPSTONE_DEPOSIT_PLACED = placedFeatureKey("dripstone_deposit_placed");
     public static final ResourceKey<PlacedFeature> CALCITE_DEPOSIT_PLACED = placedFeatureKey("calcite_deposit_placed");
+
+    public static final ResourceKey<PlacedFeature> MOSSY_STONES_PLACED = placedFeatureKey("mossy_stones_placed");
+    public static final ResourceKey<PlacedFeature> MOSSY_STONES_LUSH_PLACED = placedFeatureKey("mossy_stones_placed_lush");
 
     private ModFeatureWorldGen() {
     }

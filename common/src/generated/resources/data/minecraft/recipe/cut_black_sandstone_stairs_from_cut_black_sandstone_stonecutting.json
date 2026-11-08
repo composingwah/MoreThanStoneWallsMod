@@ -1,7 +1,33 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:cut_black_sandstone_stairs"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "biomesoplenty:cut_black_sandstone"
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "biomesoplenty:cut_black_sandstone",
   "result": {
     "id": "stonewall:cut_black_sandstone_stairs"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:cut_black_sandstone_stairs"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "biomesoplenty:cut_black_sandstone"
+      ]
+    }
+  ]
 }

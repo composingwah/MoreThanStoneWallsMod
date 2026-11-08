@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:tuff_tile_fence"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:tuff_tiles"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_the_recipe": {
@@ -28,5 +38,21 @@
     "recipes": [
       "stonewall:tuff_tile_fence"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:tuff_tile_fence"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:tuff_tiles"
+      ]
+    }
+  ]
 }

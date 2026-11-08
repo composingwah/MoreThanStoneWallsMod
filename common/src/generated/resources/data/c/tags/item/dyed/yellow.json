@@ -1,16 +1,52 @@
 {
   "values": [
-    "stonewall:yellow_wool_stairs",
-    "stonewall:yellow_wool_slab",
-    "stonewall:yellow_concrete_stairs",
-    "stonewall:yellow_concrete_slab",
-    "stonewall:yellow_concrete_wall",
-    "stonewall:yellow_terracotta_stairs",
-    "stonewall:yellow_terracotta_slab",
-    "stonewall:yellow_terracotta_wall",
-    "stonewall:yellow_horizontal_glass_pane",
-    "stonewall:yellow_lamp",
-    "stonewall:yellow_lamp_stairs",
-    "stonewall:yellow_lamp_slab"
+    {
+      "id": "stonewall:yellow_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_lamp_slab",
+      "required": false
+    }
   ]
 }

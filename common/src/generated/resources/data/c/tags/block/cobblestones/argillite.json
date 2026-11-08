@@ -1,6 +1,12 @@
 {
   "values": [
-    "stonewall:cobbled_argillite",
-    "stonewall:mossy_cobbled_argillite"
+    {
+      "id": "stonewall:cobbled_argillite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_argillite",
+      "required": false
+    }
   ]
 }

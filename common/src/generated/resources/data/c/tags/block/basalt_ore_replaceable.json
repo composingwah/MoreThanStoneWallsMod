@@ -1,5 +1,8 @@
 {
   "values": [
-    "minecraft:smooth_basalt"
+    {
+      "id": "minecraft:smooth_basalt",
+      "required": false
+    }
   ]
 }

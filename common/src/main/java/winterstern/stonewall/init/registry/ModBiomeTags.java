@@ -14,6 +14,8 @@ public class ModBiomeTags {
     public static final TagKey<Biome> GENERATES_DRIPSTONE_MALACHITE = create("generates_dripstone_malachite");
     public static final TagKey<Biome> GENERATES_CALCITE_COAL_VEINS = create("generates_calcite_coal_veins");
     public static final TagKey<Biome> GENERATES_DRIPSTONE_VEINS = create("generates_dripstone_veins");
+    public static final TagKey<Biome> GENERATES_MOSSY_STONES = create("generates_mossy_stones");
+    public static final TagKey<Biome> GENERATES_LUSH_MOSSY_STONES = create("generates_lush_mossy_stones");
 
     public static TagKey<Biome> create(String name) {
         return TagKey.create(Registries.BIOME, Constants.id(name));

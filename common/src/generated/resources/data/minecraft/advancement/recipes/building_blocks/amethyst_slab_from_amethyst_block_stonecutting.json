@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:amethyst_slab"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "minecraft:amethyst_block"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_amethyst_block": {
@@ -28,5 +38,21 @@
     "recipes": [
       "minecraft:amethyst_slab_from_amethyst_block_stonecutting"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:amethyst_slab"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "minecraft:amethyst_block"
+      ]
+    }
+  ]
 }

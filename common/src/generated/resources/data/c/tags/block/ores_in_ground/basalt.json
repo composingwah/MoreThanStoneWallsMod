@@ -1,13 +1,40 @@
 {
   "values": [
-    "stonewall:basalt_coal_ore",
-    "stonewall:basalt_iron_ore",
-    "stonewall:basalt_copper_ore",
-    "stonewall:basalt_gold_ore",
-    "stonewall:basalt_redstone_ore",
-    "stonewall:basalt_emerald_ore",
-    "stonewall:basalt_lapis_ore",
-    "stonewall:basalt_diamond_ore",
-    "stonewall:basalt_malachite_ore"
+    {
+      "id": "stonewall:basalt_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_malachite_ore",
+      "required": false
+    }
   ]
 }

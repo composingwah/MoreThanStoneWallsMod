@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:polished_redstone_block"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "minecraft:redstone_block"
+    }
+  ],
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "key": {
@@ -11,5 +21,21 @@
   "result": {
     "count": 4,
     "id": "stonewall:polished_redstone_block"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:polished_redstone_block"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "minecraft:redstone_block"
+      ]
+    }
+  ]
 }

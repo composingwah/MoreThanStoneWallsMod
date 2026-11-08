@@ -1,87 +1,336 @@
 {
   "values": [
-    "stonewall:tuff_coal_ore",
-    "stonewall:granite_coal_ore",
-    "stonewall:diorite_coal_ore",
-    "stonewall:andesite_coal_ore",
-    "stonewall:dripstone_coal_ore",
-    "stonewall:calcite_coal_ore",
-    "stonewall:basalt_coal_ore",
-    "stonewall:tuff_iron_ore",
-    "stonewall:granite_iron_ore",
-    "stonewall:diorite_iron_ore",
-    "stonewall:andesite_iron_ore",
-    "stonewall:dripstone_iron_ore",
-    "stonewall:calcite_iron_ore",
-    "stonewall:basalt_iron_ore",
-    "stonewall:tuff_copper_ore",
-    "stonewall:granite_copper_ore",
-    "stonewall:diorite_copper_ore",
-    "stonewall:andesite_copper_ore",
-    "stonewall:dripstone_copper_ore",
-    "stonewall:calcite_copper_ore",
-    "stonewall:basalt_copper_ore",
-    "stonewall:tuff_gold_ore",
-    "stonewall:granite_gold_ore",
-    "stonewall:diorite_gold_ore",
-    "stonewall:andesite_gold_ore",
-    "stonewall:dripstone_gold_ore",
-    "stonewall:calcite_gold_ore",
-    "stonewall:basalt_gold_ore",
-    "stonewall:tuff_redstone_ore",
-    "stonewall:granite_redstone_ore",
-    "stonewall:diorite_redstone_ore",
-    "stonewall:andesite_redstone_ore",
-    "stonewall:dripstone_redstone_ore",
-    "stonewall:calcite_redstone_ore",
-    "stonewall:basalt_redstone_ore",
-    "stonewall:tuff_emerald_ore",
-    "stonewall:granite_emerald_ore",
-    "stonewall:diorite_emerald_ore",
-    "stonewall:andesite_emerald_ore",
-    "stonewall:dripstone_emerald_ore",
-    "stonewall:calcite_emerald_ore",
-    "stonewall:basalt_emerald_ore",
-    "stonewall:tuff_lapis_ore",
-    "stonewall:granite_lapis_ore",
-    "stonewall:diorite_lapis_ore",
-    "stonewall:andesite_lapis_ore",
-    "stonewall:dripstone_lapis_ore",
-    "stonewall:calcite_lapis_ore",
-    "stonewall:basalt_lapis_ore",
-    "stonewall:tuff_diamond_ore",
-    "stonewall:granite_diamond_ore",
-    "stonewall:diorite_diamond_ore",
-    "stonewall:andesite_diamond_ore",
-    "stonewall:dripstone_diamond_ore",
-    "stonewall:calcite_diamond_ore",
-    "stonewall:basalt_diamond_ore",
-    "stonewall:malachite_ore",
-    "stonewall:deepslate_malachite_ore",
-    "stonewall:tuff_malachite_ore",
-    "stonewall:granite_malachite_ore",
-    "stonewall:diorite_malachite_ore",
-    "stonewall:andesite_malachite_ore",
-    "stonewall:dripstone_malachite_ore",
-    "stonewall:calcite_malachite_ore",
-    "stonewall:basalt_malachite_ore",
-    "stonewall:chalk_coal_ore",
-    "stonewall:argillite_coal_ore",
-    "stonewall:chalk_iron_ore",
-    "stonewall:argillite_iron_ore",
-    "stonewall:chalk_copper_ore",
-    "stonewall:argillite_copper_ore",
-    "stonewall:chalk_gold_ore",
-    "stonewall:argillite_gold_ore",
-    "stonewall:chalk_redstone_ore",
-    "stonewall:argillite_redstone_ore",
-    "stonewall:chalk_emerald_ore",
-    "stonewall:argillite_emerald_ore",
-    "stonewall:chalk_lapis_ore",
-    "stonewall:argillite_lapis_ore",
-    "stonewall:chalk_diamond_ore",
-    "stonewall:argillite_diamond_ore",
-    "stonewall:chalk_malachite_ore",
-    "stonewall:argillite_malachite_ore"
+    {
+      "id": "stonewall:tuff_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:deepslate_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_malachite_ore",
+      "required": false
+    }
   ]
 }

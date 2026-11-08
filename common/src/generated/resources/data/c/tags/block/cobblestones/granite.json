@@ -1,6 +1,12 @@
 {
   "values": [
-    "stonewall:cobbled_granite",
-    "stonewall:mossy_cobbled_granite"
+    {
+      "id": "stonewall:cobbled_granite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_granite",
+      "required": false
+    }
   ]
 }

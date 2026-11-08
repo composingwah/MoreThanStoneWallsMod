@@ -1,27 +1,96 @@
 {
   "values": [
-    "stonewall:soul_sandstone",
-    "stonewall:chiseled_soul_sandstone",
-    "stonewall:soul_sandstone_stairs",
-    "stonewall:soul_sandstone_slab",
-    "stonewall:soul_sandstone_wall",
-    "stonewall:smooth_soul_sandstone",
-    "stonewall:smooth_soul_sandstone_stairs",
-    "stonewall:smooth_soul_sandstone_slab",
-    "stonewall:smooth_soul_sandstone_wall",
-    "stonewall:cut_soul_sandstone",
-    "stonewall:cut_soul_sandstone_stairs",
-    "stonewall:cut_soul_sandstone_slab",
-    "stonewall:cut_soul_sandstone_wall",
-    "stonewall:soul_sandstone_bricks",
-    "stonewall:cracked_soul_sandstone_bricks",
-    "stonewall:soul_sandstone_brick_stairs",
-    "stonewall:soul_sandstone_brick_slab",
-    "stonewall:soul_sandstone_brick_wall",
-    "stonewall:soul_sandstone_tiles",
-    "stonewall:cracked_soul_sandstone_tiles",
-    "stonewall:soul_sandstone_tile_stairs",
-    "stonewall:soul_sandstone_tile_slab",
-    "stonewall:soul_sandstone_tile_wall"
+    {
+      "id": "stonewall:soul_sandstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_soul_sandstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_soul_sandstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_soul_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_soul_sandstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_soul_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_soul_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_soul_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_tile_wall",
+      "required": false
+    }
   ]
 }

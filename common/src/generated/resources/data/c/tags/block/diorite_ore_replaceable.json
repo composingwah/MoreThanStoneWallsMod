@@ -1,6 +1,12 @@
 {
   "values": [
-    "minecraft:diorite",
-    "stonewall:mossy_diorite"
+    {
+      "id": "minecraft:diorite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite",
+      "required": false
+    }
   ]
 }

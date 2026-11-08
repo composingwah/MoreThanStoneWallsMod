@@ -1,7 +1,33 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:mossy_polished_deepslate_stairs"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:mossy_deepslate"
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "stonewall:mossy_deepslate",
   "result": {
     "id": "stonewall:mossy_polished_deepslate_stairs"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:mossy_polished_deepslate_stairs"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:mossy_deepslate"
+      ]
+    }
+  ]
 }

@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:raw_iron_stairs"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "minecraft:raw_iron_block"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_raw_iron_block": {
@@ -28,5 +38,21 @@
     "recipes": [
       "minecraft:raw_iron_stairs_from_raw_iron_block_stonecutting"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:raw_iron_stairs"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "minecraft:raw_iron_block"
+      ]
+    }
+  ]
 }

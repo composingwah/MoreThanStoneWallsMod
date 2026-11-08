@@ -1,5 +1,8 @@
 {
   "values": [
-    "stonewall:deepslate_malachite_ore"
+    {
+      "id": "stonewall:deepslate_malachite_ore",
+      "required": false
+    }
   ]
 }

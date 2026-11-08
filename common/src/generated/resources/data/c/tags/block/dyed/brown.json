@@ -1,16 +1,52 @@
 {
   "values": [
-    "stonewall:brown_wool_stairs",
-    "stonewall:brown_wool_slab",
-    "stonewall:brown_concrete_stairs",
-    "stonewall:brown_concrete_slab",
-    "stonewall:brown_concrete_wall",
-    "stonewall:brown_terracotta_stairs",
-    "stonewall:brown_terracotta_slab",
-    "stonewall:brown_terracotta_wall",
-    "stonewall:brown_horizontal_glass_pane",
-    "stonewall:brown_lamp",
-    "stonewall:brown_lamp_stairs",
-    "stonewall:brown_lamp_slab"
+    {
+      "id": "stonewall:brown_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_lamp_slab",
+      "required": false
+    }
   ]
 }

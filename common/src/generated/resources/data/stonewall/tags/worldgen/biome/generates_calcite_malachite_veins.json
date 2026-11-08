@@ -1,8 +1,20 @@
 {
   "values": [
-    "minecraft:meadow",
-    "minecraft:stony_peaks",
-    "minecraft:desert",
-    "#c:is_desert"
+    {
+      "id": "minecraft:meadow",
+      "required": false
+    },
+    {
+      "id": "minecraft:stony_peaks",
+      "required": false
+    },
+    {
+      "id": "minecraft:desert",
+      "required": false
+    },
+    {
+      "id": "#c:is_desert",
+      "required": false
+    }
   ]
 }

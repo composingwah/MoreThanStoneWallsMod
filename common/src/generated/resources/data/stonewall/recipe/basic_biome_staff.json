@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:advanced_biome_staff"
+    }
+  ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
@@ -11,5 +17,14 @@
   ],
   "result": {
     "id": "stonewall:basic_biome_staff"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:advanced_biome_staff"
+      ]
+    }
+  ]
 }

@@ -25,4 +25,7 @@ public class ConfigConditionRegistrar {
 
     public static final DeferredHolder<MapCodec<? extends ICondition>, MapCodec<EnableCustomStoneGenerationCondition>> CUSTOM_STONE_GENERATION_ENABLE =
             CONDITION_CODECS.register("enable_custom_stone_generation", () -> EnableCustomStoneGenerationCondition.CODEC);
+
+    public static final DeferredHolder<MapCodec<? extends ICondition>, MapCodec<EnableMossyStoneGenerationCondition>> MOSSY_STONE_GENERATION_ENABLE =
+            CONDITION_CODECS.register("enable_mossy_stone_generation", () -> EnableMossyStoneGenerationCondition.CODEC);
 }

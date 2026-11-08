@@ -1,15 +1,48 @@
 {
   "values": [
-    "stonewall:malachite_ore",
-    "stonewall:deepslate_malachite_ore",
-    "stonewall:tuff_malachite_ore",
-    "stonewall:granite_malachite_ore",
-    "stonewall:diorite_malachite_ore",
-    "stonewall:andesite_malachite_ore",
-    "stonewall:dripstone_malachite_ore",
-    "stonewall:calcite_malachite_ore",
-    "stonewall:basalt_malachite_ore",
-    "stonewall:chalk_malachite_ore",
-    "stonewall:argillite_malachite_ore"
+    {
+      "id": "stonewall:malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:deepslate_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_malachite_ore",
+      "required": false
+    }
   ]
 }

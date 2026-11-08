@@ -1,7 +1,16 @@
 {
   "values": [
-    "minecraft:swamp",
-    "minecraft:mangrove_swamp",
-    "#c:is_swamp"
+    {
+      "id": "minecraft:swamp",
+      "required": false
+    },
+    {
+      "id": "minecraft:mangrove_swamp",
+      "required": false
+    },
+    {
+      "id": "#c:is_swamp",
+      "required": false
+    }
   ]
 }

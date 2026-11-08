@@ -1,13 +1,40 @@
 {
   "values": [
-    "stonewall:tuff_redstone_ore",
-    "stonewall:granite_redstone_ore",
-    "stonewall:diorite_redstone_ore",
-    "stonewall:andesite_redstone_ore",
-    "stonewall:dripstone_redstone_ore",
-    "stonewall:calcite_redstone_ore",
-    "stonewall:basalt_redstone_ore",
-    "stonewall:chalk_redstone_ore",
-    "stonewall:argillite_redstone_ore"
+    {
+      "id": "stonewall:tuff_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_redstone_ore",
+      "required": false
+    }
   ]
 }

@@ -1,6 +1,12 @@
 {
   "values": [
-    "minecraft:calcite",
-    "stonewall:mossy_calcite"
+    {
+      "id": "minecraft:calcite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite",
+      "required": false
+    }
   ]
 }

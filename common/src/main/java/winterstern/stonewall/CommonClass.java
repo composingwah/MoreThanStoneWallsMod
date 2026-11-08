@@ -17,16 +17,13 @@ public class CommonClass {
         return Services.PLATFORM.isModLoaded(Constants.FZZY_CONFIG_ID);
     }
     public static boolean bopLoaded() {
-        if (ConfigAccess.bopCompat()) return Services.PLATFORM.isModLoaded(Constants.BOP_ID);
-        return false;
+        return Services.PLATFORM.isModLoaded(Constants.BOP_ID);
     }
     public static boolean regionsUELoaded() {
-        if (ConfigAccess.ruCompat()) return Services.PLATFORM.isModLoaded(Constants.REGIONS_UE_ID);
-        return false;
+        return Services.PLATFORM.isModLoaded(Constants.REGIONS_UE_ID);
     }
     public static boolean dropsBackportLoaded() {
-        if (ConfigAccess.dbpCompat()) return Services.PLATFORM.isModLoaded(Constants.DROPS_BP);
-        return false;
+        return Services.PLATFORM.isModLoaded(Constants.DROPS_BP);
     }
 
 
@@ -46,17 +43,17 @@ public class CommonClass {
         } else Constants.LOG.info("Fzzy Config not found, not using config may cause crashes in certain circumstances");
         ModSoundEvents.load();
         ModBlocks.load();
-        if (bopLoaded()) {
+        if (bopLoaded() && ConfigAccess.bopCompat()) {
             ModBOPBlocks.load();
 
             Constants.LOG.info("Biomes O'Plenty found, loading compatibility blocks");
         }
-        if (regionsUELoaded()) {
+        if (regionsUELoaded() && ConfigAccess.ruCompat()) {
             ModRUBlocks.load();
 
             Constants.LOG.info("Regions Unexplored found, loading compatibility blocks");
         }
-        if (dropsBackportLoaded()) {
+        if (dropsBackportLoaded() && ConfigAccess.dbpCompat()) {
             ModDBBlocks.load();
 
             Constants.LOG.info("Drops Backport found, loading compativility blocks");

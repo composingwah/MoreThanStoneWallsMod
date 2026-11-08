@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:polished_redstone_wall"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:polished_redstone_block"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_polished_redstone_block": {
@@ -28,5 +38,21 @@
     "recipes": [
       "minecraft:polished_redstone_wall_from_polished_redstone_block_stonecutting"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:polished_redstone_wall"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:polished_redstone_block"
+      ]
+    }
+  ]
 }

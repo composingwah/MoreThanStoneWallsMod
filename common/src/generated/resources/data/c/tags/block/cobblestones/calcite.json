@@ -1,6 +1,12 @@
 {
   "values": [
-    "stonewall:cobbled_calcite",
-    "stonewall:mossy_cobbled_calcite"
+    {
+      "id": "stonewall:cobbled_calcite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_calcite",
+      "required": false
+    }
   ]
 }

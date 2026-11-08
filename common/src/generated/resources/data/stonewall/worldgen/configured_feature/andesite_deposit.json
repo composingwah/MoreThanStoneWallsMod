@@ -5,7 +5,7 @@
     "minY": -15,
     "offset": 30,
     "rarity": 0.4,
-    "replaceable": "#minecraft:stone_ore_replaceables",
+    "replaceable": "#minecraft:base_stone_overworld",
     "rock": {
       "Name": "minecraft:andesite"
     },

@@ -1,6 +1,12 @@
 {
   "values": [
-    "regions_unexplored:chalk",
-    "stonewall:mossy_chalk"
+    {
+      "id": "regions_unexplored:chalk",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk",
+      "required": false
+    }
   ]
 }

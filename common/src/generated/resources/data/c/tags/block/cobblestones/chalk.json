@@ -1,6 +1,12 @@
 {
   "values": [
-    "stonewall:cobbled_chalk",
-    "stonewall:mossy_cobbled_chalk"
+    {
+      "id": "stonewall:cobbled_chalk",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_chalk",
+      "required": false
+    }
   ]
 }

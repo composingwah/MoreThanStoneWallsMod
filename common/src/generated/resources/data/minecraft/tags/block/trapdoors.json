@@ -1,5 +1,8 @@
 {
   "values": [
-    "stonewall:malachite_trapdoor"
+    {
+      "id": "stonewall:malachite_trapdoor",
+      "required": false
+    }
   ]
 }

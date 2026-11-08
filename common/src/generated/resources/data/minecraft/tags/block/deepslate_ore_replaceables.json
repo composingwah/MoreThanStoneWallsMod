@@ -1,5 +1,8 @@
 {
   "values": [
-    "stonewall:mossy_deepslate"
+    {
+      "id": "stonewall:mossy_deepslate",
+      "required": false
+    }
   ]
 }

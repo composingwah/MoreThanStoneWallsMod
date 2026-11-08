@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:mossy_chalk"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:mossy_cobbled_chalk"
+    }
+  ],
   "type": "minecraft:smelting",
   "category": "blocks",
   "cookingtime": 200,
@@ -7,5 +17,21 @@
   "ingredient": "stonewall:mossy_cobbled_chalk",
   "result": {
     "id": "stonewall:mossy_chalk"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:mossy_chalk"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:mossy_cobbled_chalk"
+      ]
+    }
+  ]
 }

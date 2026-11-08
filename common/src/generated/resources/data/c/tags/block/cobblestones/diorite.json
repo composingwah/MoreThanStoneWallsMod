@@ -1,6 +1,12 @@
 {
   "values": [
-    "stonewall:cobbled_diorite",
-    "stonewall:mossy_cobbled_diorite"
+    {
+      "id": "stonewall:cobbled_diorite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_diorite",
+      "required": false
+    }
   ]
 }

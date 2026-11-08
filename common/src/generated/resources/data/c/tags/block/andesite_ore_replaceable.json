@@ -1,6 +1,12 @@
 {
   "values": [
-    "minecraft:andesite",
-    "stonewall:mossy_andesite"
+    {
+      "id": "minecraft:andesite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite",
+      "required": false
+    }
   ]
 }

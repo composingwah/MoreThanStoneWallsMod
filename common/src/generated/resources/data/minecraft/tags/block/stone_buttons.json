@@ -1,38 +1,140 @@
 {
   "values": [
-    "stonewall:smooth_stone_button",
-    "stonewall:polished_deepslate_button",
-    "stonewall:polished_tuff_button",
-    "stonewall:polished_granite_button",
-    "stonewall:polished_diorite_button",
-    "stonewall:polished_andesite_button",
-    "stonewall:polished_dripstone_button",
-    "stonewall:polished_calcite_button",
-    "stonewall:polished_basalt_button",
-    "stonewall:smooth_end_stone_button",
-    "stonewall:polished_netherrack_button",
-    "stonewall:fired_mud_button",
-    "stonewall:cut_sandstone_button",
-    "stonewall:cut_red_sandstone_button",
-    "stonewall:cut_soul_sandstone_button",
-    "stonewall:polished_prismarine_button",
-    "stonewall:polished_obsidian_button",
-    "stonewall:quartz_button",
-    "stonewall:lapis_button",
-    "stonewall:redstone_button",
-    "stonewall:polished_redstone_button",
-    "stonewall:polished_coal_button",
-    "stonewall:malachite_button",
-    "stonewall:bone_mosaic_button",
-    "stonewall:polished_amethyst_button",
-    "stonewall:cut_white_sandstone_button",
-    "stonewall:cut_orange_sandstone_button",
-    "stonewall:cut_black_sandstone_button",
-    "stonewall:smooth_brimstone_button",
-    "stonewall:polished_rose_quartz_button",
-    "stonewall:polished_chalk_button",
-    "stonewall:polished_argillite_button",
-    "stonewall:polished_sulfur_button",
-    "stonewall:polished_cinnabar_button"
+    {
+      "id": "stonewall:smooth_stone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_deepslate_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_tuff_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_granite_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_diorite_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_andesite_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_dripstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_calcite_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_basalt_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_end_stone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_netherrack_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:fired_mud_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_sandstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_red_sandstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_obsidian_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:quartz_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_coal_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:bone_mosaic_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_white_sandstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_orange_sandstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_black_sandstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_brimstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_chalk_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_argillite_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_sulfur_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_cinnabar_button",
+      "required": false
+    }
   ]
 }

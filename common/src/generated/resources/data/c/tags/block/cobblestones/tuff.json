@@ -1,6 +1,12 @@
 {
   "values": [
-    "stonewall:cobbled_tuff",
-    "stonewall:mossy_cobbled_tuff"
+    {
+      "id": "stonewall:cobbled_tuff",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_tuff",
+      "required": false
+    }
   ]
 }

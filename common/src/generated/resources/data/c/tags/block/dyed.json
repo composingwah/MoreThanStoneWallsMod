@@ -1,20 +1,68 @@
 {
   "values": [
-    "#c:dyed/white",
-    "#c:dyed/light_gray",
-    "#c:dyed/gray",
-    "#c:dyed/black",
-    "#c:dyed/brown",
-    "#c:dyed/red",
-    "#c:dyed/orange",
-    "#c:dyed/yellow",
-    "#c:dyed/lime",
-    "#c:dyed/green",
-    "#c:dyed/cyan",
-    "#c:dyed/light_blue",
-    "#c:dyed/blue",
-    "#c:dyed/purple",
-    "#c:dyed/magenta",
-    "#c:dyed/pink"
+    {
+      "id": "#c:dyed/white",
+      "required": false
+    },
+    {
+      "id": "#c:dyed/light_gray",
+      "required": false
+    },
+    {
+      "id": "#c:dyed/gray",
+      "required": false
+    },
+    {
+      "id": "#c:dyed/black",
+      "required": false
+    },
+    {
+      "id": "#c:dyed/brown",
+      "required": false
+    },
+    {
+      "id": "#c:dyed/red",
+      "required": false
+    },
+    {
+      "id": "#c:dyed/orange",
+      "required": false
+    },
+    {
+      "id": "#c:dyed/yellow",
+      "required": false
+    },
+    {
+      "id": "#c:dyed/lime",
+      "required": false
+    },
+    {
+      "id": "#c:dyed/green",
+      "required": false
+    },
+    {
+      "id": "#c:dyed/cyan",
+      "required": false
+    },
+    {
+      "id": "#c:dyed/light_blue",
+      "required": false
+    },
+    {
+      "id": "#c:dyed/blue",
+      "required": false
+    },
+    {
+      "id": "#c:dyed/purple",
+      "required": false
+    },
+    {
+      "id": "#c:dyed/magenta",
+      "required": false
+    },
+    {
+      "id": "#c:dyed/pink",
+      "required": false
+    }
   ]
 }

@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:polished_coal_block"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "minecraft:coal_block"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_coal_block": {
@@ -28,5 +38,21 @@
     "recipes": [
       "stonewall:polished_coal_block"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:polished_coal_block"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "minecraft:coal_block"
+      ]
+    }
+  ]
 }

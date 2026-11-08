@@ -29,4 +29,9 @@ public class FabricPlatformHelper implements IPlatformHelper {
 
         return FabricLoader.getInstance().isDevelopmentEnvironment();
     }
+
+    @Override
+    public boolean isDatagenEnvironment() {
+        return System.getProperty("fabric-api.datagen") != null;
+    }
 }

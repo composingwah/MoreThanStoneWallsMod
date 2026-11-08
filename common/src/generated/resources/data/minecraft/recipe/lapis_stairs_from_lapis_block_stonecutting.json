@@ -1,7 +1,33 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:lapis_stairs"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "minecraft:lapis_block"
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "minecraft:lapis_block",
   "result": {
     "id": "stonewall:lapis_stairs"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:lapis_stairs"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "minecraft:lapis_block"
+      ]
+    }
+  ]
 }

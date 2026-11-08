@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:mossy_cobbled_dripstone_slab"
+    }
+  ],
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
@@ -10,5 +16,14 @@
   "result": {
     "count": 6,
     "id": "stonewall:mossy_cobbled_dripstone_slab"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:mossy_cobbled_dripstone_slab"
+      ]
+    }
+  ]
 }

@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:lapis_fence"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "minecraft:lapis_block"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_lapis_block": {
@@ -28,5 +38,21 @@
     "recipes": [
       "stonewall:lapis_fence"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:lapis_fence"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "minecraft:lapis_block"
+      ]
+    }
+  ]
 }

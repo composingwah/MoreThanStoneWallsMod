@@ -1,9 +1,5 @@
 package winterstern.stonewall.services.types;
 
-import net.minecraft.world.entity.player.Player;
-
-import java.util.function.Consumer;
-
 public interface IPlatformHelper {
 
     /**
@@ -29,6 +25,13 @@ public interface IPlatformHelper {
      * @return True if in a development environment, false otherwise.
      */
     boolean isDevelopmentEnvironment();
+
+    /**
+     * Check if the game is currently in a datagen environment.
+     *
+     * @return True if in a development environment, false otherwise.
+     */
+    boolean isDatagenEnvironment();
 
     /**
      * Gets the name of the environment type as a string.

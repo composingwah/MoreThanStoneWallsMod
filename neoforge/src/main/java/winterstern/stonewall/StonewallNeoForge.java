@@ -9,10 +9,7 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import winterstern.stonewall.configConditions.ConfigConditionRegistrar;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
-import winterstern.stonewall.worldgen.CustomStoneGenerationConfig;
-import winterstern.stonewall.worldgen.CustomStoneGenerationFeature;
-import winterstern.stonewall.worldgen.SmallNoiseVeinConfig;
-import winterstern.stonewall.worldgen.SmallNoiseVeinFeature;
+import winterstern.stonewall.worldgen.*;
 
 @Mod(Constants.MOD_ID)
 public class StonewallNeoForge {
@@ -26,6 +23,9 @@ public class StonewallNeoForge {
     public static final DeferredHolder<Feature<?>, CustomStoneGenerationFeature> CUSTOM_STONE_GENERATION_FEATURE =
             FEATURES.register("custom_stone_generation_feature",
                     () -> new CustomStoneGenerationFeature(CustomStoneGenerationConfig.CODEC));
+    public static final DeferredHolder<Feature<?>, MossyStoneGenerationFeature> MOSSY_STONES_FEATURE =
+            FEATURES.register("mossy_stones_feature",
+                    () -> new MossyStoneGenerationFeature(MossyStoneGenerationConfig.CODEC));
 
     public StonewallNeoForge(IEventBus eventBus) {
 

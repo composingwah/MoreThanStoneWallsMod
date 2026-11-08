@@ -36,9 +36,9 @@ public class ConfigAccess {
     }
 
     public static boolean generateRUOreVariants() {
-        if (!generateMoreOreVariants()) return false;
-        if (CommonClass.fzzyConfigLoaded() && CommonClass.regionsUELoaded()) return ModConfigs.stonewallConfig.worldgenSection.generateRegionsUnexploredOreVariants.get();
-        return CommonClass.regionsUELoaded();
+        if (!generateMoreOreVariants() || !ruCompat()) return false;
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.worldgenSection.generateRegionsUnexploredOreVariants.get();
+        return true;
     }
 
     public static boolean generateCustomOreVeins() {
@@ -65,15 +65,24 @@ public class ConfigAccess {
         return true;
     }
 
+    public static boolean mossyStoneGeneration() {
+        if (worldgenChangesDisabled()) return false;
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.worldgenSection.mossyExposedStones.get();
+        return true;
+    }
+
     public static boolean bopCompat() {
+        if (!CommonClass.bopLoaded()) return false;
         if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.compatibilitySection.bopCompatibility.get();
         return true;
     }
     public static boolean ruCompat() {
+        if (!CommonClass.regionsUELoaded()) return false;
         if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.compatibilitySection.ruCompatibility.get();
         return true;
     }
     public static boolean dbpCompat() {
+        if (!CommonClass.dropsBackportLoaded()) return false;
         if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.compatibilitySection.dbpCompatibility.get();
         return true;
     }

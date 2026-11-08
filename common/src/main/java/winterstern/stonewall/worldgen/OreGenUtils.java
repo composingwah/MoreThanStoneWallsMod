@@ -36,7 +36,7 @@ public class OreGenUtils { // Basically a class of helper methods used in mixins
             return null;
         }
 
-        if (ConfigAccess.generateRUOreVariants()) {
+        if (ConfigAccess.generateRUOreVariants() && ConfigAccess.ruCompat()) {
             List<OreConfiguration.TargetBlockState> ruTargets = null;
 
             for (var target : targets) {
@@ -67,9 +67,6 @@ public class OreGenUtils { // Basically a class of helper methods used in mixins
     public static final RuleTest DRIPSTONE_ORE_GENERATE = new TagMatchTest(ModBlockTags.DRIPSTONE_ORE_REPLACEABLE);
     public static final RuleTest CALCITE_ORE_GENERATE = new TagMatchTest(ModBlockTags.CALCITE_ORE_REPLACEABLE);
     public static final RuleTest BASALT_ORE_GENERATE = new TagMatchTest(ModBlockTags.BASALT_ORE_REPLACEABLE);
-
-    public static final RuleTest CHALK_ORE_GENERATE = new TagMatchTest(ModBlockTags.CHALK_ORE_REPLACEABLE);
-    public static final RuleTest ARGILLITE_ORE_GENERATE = new TagMatchTest(ModBlockTags.ARGILLITE_ORE_REPLACEABLE);
 
     private static List<OreConfiguration.TargetBlockState> getNewTargetsByBlock(Block block) {
         // Expands Ore Configuration rules for each supported ore separately
@@ -177,55 +174,61 @@ public class OreGenUtils { // Basically a class of helper methods used in mixins
 
     private static List<OreConfiguration.TargetBlockState> getRUTargetsByBlock(Block block) {
         // Extra list for when Chalk and Argilite from Regions Unexplored also should generate Ore inside them
-        if (block == Blocks.COAL_ORE) {
+
+        if (!ConfigAccess.ruCompat()) return null;
+
+        final RuleTest CHALK_ORE_GENERATE = new TagMatchTest(ModBlockTags.CHALK_ORE_REPLACEABLE);
+        final RuleTest ARGILLITE_ORE_GENERATE = new TagMatchTest(ModBlockTags.ARGILLITE_ORE_REPLACEABLE);
+
+        if (block == Blocks.COAL_ORE && ConfigAccess.ruCompat()) {
             return List.of(
                     OreConfiguration.target(CHALK_ORE_GENERATE, ModRUBlocks.CHALK_COAL_ORE.defaultBlockState()),
                     OreConfiguration.target(ARGILLITE_ORE_GENERATE, ModRUBlocks.ARGILLITE_COAL_ORE.defaultBlockState())
             );
         }
-        if (block == Blocks.IRON_ORE) {
+        if (block == Blocks.IRON_ORE && ConfigAccess.ruCompat()) {
             return List.of(
                     OreConfiguration.target(CHALK_ORE_GENERATE, ModRUBlocks.CHALK_IRON_ORE.defaultBlockState()),
                     OreConfiguration.target(ARGILLITE_ORE_GENERATE, ModRUBlocks.ARGILLITE_IRON_ORE.defaultBlockState())
             );
         }
-        if (block == Blocks.GOLD_ORE) {
+        if (block == Blocks.GOLD_ORE && ConfigAccess.ruCompat()) {
             return List.of(
                     OreConfiguration.target(CHALK_ORE_GENERATE, ModRUBlocks.CHALK_GOLD_ORE.defaultBlockState()),
                     OreConfiguration.target(ARGILLITE_ORE_GENERATE, ModRUBlocks.ARGILLITE_GOLD_ORE.defaultBlockState())
             );
         }
-        if (block == Blocks.COPPER_ORE) {
+        if (block == Blocks.COPPER_ORE && ConfigAccess.ruCompat()) {
             return List.of(
                     OreConfiguration.target(CHALK_ORE_GENERATE, ModRUBlocks.CHALK_COPPER_ORE.defaultBlockState()),
                     OreConfiguration.target(ARGILLITE_ORE_GENERATE, ModRUBlocks.ARGILLITE_COPPER_ORE.defaultBlockState())
             );
         }
-        if (block == Blocks.REDSTONE_ORE) {
+        if (block == Blocks.REDSTONE_ORE && ConfigAccess.ruCompat()) {
             return List.of(
                     OreConfiguration.target(CHALK_ORE_GENERATE, ModRUBlocks.CHALK_REDSTONE_ORE.defaultBlockState()),
                     OreConfiguration.target(ARGILLITE_ORE_GENERATE, ModRUBlocks.ARGILLITE_REDSTONE_ORE.defaultBlockState())
             );
         }
-        if (block == Blocks.LAPIS_ORE) {
+        if (block == Blocks.LAPIS_ORE && ConfigAccess.ruCompat()) {
             return List.of(
                     OreConfiguration.target(CHALK_ORE_GENERATE, ModRUBlocks.CHALK_LAPIS_ORE.defaultBlockState()),
                     OreConfiguration.target(ARGILLITE_ORE_GENERATE, ModRUBlocks.ARGILLITE_LAPIS_ORE.defaultBlockState())
             );
         }
-        if (block == Blocks.DIAMOND_ORE) {
+        if (block == Blocks.DIAMOND_ORE && ConfigAccess.ruCompat()) {
             return List.of(
                     OreConfiguration.target(CHALK_ORE_GENERATE, ModRUBlocks.CHALK_DIAMOND_ORE.defaultBlockState()),
                     OreConfiguration.target(ARGILLITE_ORE_GENERATE, ModRUBlocks.ARGILLITE_DIAMOND_ORE.defaultBlockState())
             );
         }
-        if (block == Blocks.EMERALD_ORE) {
+        if (block == Blocks.EMERALD_ORE && ConfigAccess.ruCompat()) {
             return List.of(
                     OreConfiguration.target(CHALK_ORE_GENERATE, ModRUBlocks.CHALK_EMERALD_ORE.defaultBlockState()),
                     OreConfiguration.target(ARGILLITE_ORE_GENERATE, ModRUBlocks.ARGILLITE_EMERALD_ORE.defaultBlockState())
             );
         }
-        if (block == ModBlocks.MALACHITE_ORE.block().get()) {
+        if (block == ModBlocks.MALACHITE_ORE.block().get() && ConfigAccess.ruCompat()) {
             return List.of(
                     OreConfiguration.target(CHALK_ORE_GENERATE, ModRUBlocks.CHALK_MALACHITE_ORE.defaultBlockState()),
                     OreConfiguration.target(ARGILLITE_ORE_GENERATE, ModRUBlocks.ARGILLITE_MALACHITE_ORE.defaultBlockState())
@@ -237,6 +240,7 @@ public class OreGenUtils { // Basically a class of helper methods used in mixins
     public static BlockState withCustomOresFiltered(BlockState ore) {
         // Used in SmallNoiseVeinFeature to replace custom Ores with their vanilla counterparts, if More Ore Variants are disabled
         if (ConfigAccess.generateMoreOreVariants()) {
+            if (!ConfigAccess.ruCompat()) return ore;
             if (ConfigAccess.generateRUOreVariants()) return ore;
             if (ore.is(ModBlockTags.ORES_IN_GROUND_CHALK)) return RUBlocks.CHALK.get().defaultBlockState();
             if (ore.is(ModBlockTags.ORES_IN_GROUND_ARGILLITE)) return RUBlocks.ARGILLITE.get().defaultBlockState();

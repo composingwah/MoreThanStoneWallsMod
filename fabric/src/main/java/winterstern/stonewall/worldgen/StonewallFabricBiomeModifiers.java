@@ -9,7 +9,6 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.BiomeTags;
 import net.minecraft.world.level.levelgen.GenerationStep;
-import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.config.ConfigAccess;
 import winterstern.stonewall.init.registry.ModBiomeTags;
@@ -81,6 +80,18 @@ public final class StonewallFabricBiomeModifiers { // Modifies Biomes so that th
                     BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
                     GenerationStep.Decoration.LOCAL_MODIFICATIONS,
                     ModFeatureWorldGen.CALCITE_DEPOSIT_PLACED
+            );
+        }
+        if (ConfigAccess.mossyStoneGeneration()) {
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(ModBiomeTags.GENERATES_MOSSY_STONES),
+                    GenerationStep.Decoration.UNDERGROUND_DECORATION,
+                    ModFeatureWorldGen.MOSSY_STONES_PLACED
+            );
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(ModBiomeTags.GENERATES_LUSH_MOSSY_STONES),
+                    GenerationStep.Decoration.UNDERGROUND_DECORATION,
+                    ModFeatureWorldGen.MOSSY_STONES_LUSH_PLACED
             );
         }
         if (ConfigAccess.disableVanillaStoneBlobs()) {

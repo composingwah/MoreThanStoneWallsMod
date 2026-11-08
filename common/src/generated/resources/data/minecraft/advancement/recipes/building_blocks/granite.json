@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "minecraft:granite"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:cobbled_granite"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_cobbled_granite": {
@@ -28,5 +38,21 @@
     "recipes": [
       "minecraft:granite"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "minecraft:granite"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:cobbled_granite"
+      ]
+    }
+  ]
 }

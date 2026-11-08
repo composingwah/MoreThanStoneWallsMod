@@ -1,7 +1,33 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:smooth_quartz_wall"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "minecraft:smooth_quartz"
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "minecraft:smooth_quartz",
   "result": {
     "id": "stonewall:smooth_quartz_wall"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:smooth_quartz_wall"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "minecraft:smooth_quartz"
+      ]
+    }
+  ]
 }

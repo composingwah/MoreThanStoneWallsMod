@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:argillite_brick_wall"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_argillite_bricks": {
@@ -28,5 +34,14 @@
     "recipes": [
       "stonewall:argillite_brick_wall"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:argillite_brick_wall"
+      ]
+    }
+  ]
 }

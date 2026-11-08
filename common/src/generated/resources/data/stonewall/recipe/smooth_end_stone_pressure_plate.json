@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:smooth_end_stone_pressure_plate"
+    }
+  ],
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "key": {
@@ -9,5 +15,14 @@
   ],
   "result": {
     "id": "stonewall:smooth_end_stone_pressure_plate"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:smooth_end_stone_pressure_plate"
+      ]
+    }
+  ]
 }

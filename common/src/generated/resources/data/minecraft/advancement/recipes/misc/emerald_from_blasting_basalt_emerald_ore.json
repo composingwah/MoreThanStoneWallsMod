@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "minecraft:emerald"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:basalt_emerald_ore"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_basalt_emerald_ore": {
@@ -28,5 +38,21 @@
     "recipes": [
       "minecraft:emerald_from_blasting_basalt_emerald_ore"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "minecraft:emerald"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:basalt_emerald_ore"
+      ]
+    }
+  ]
 }

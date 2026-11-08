@@ -1,5 +1,8 @@
 {
   "values": [
-    "stonewall:malachite"
+    {
+      "id": "stonewall:malachite",
+      "required": false
+    }
   ]
 }

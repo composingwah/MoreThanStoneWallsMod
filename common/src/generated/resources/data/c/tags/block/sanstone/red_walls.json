@@ -1,5 +1,24 @@
 {
   "values": [
-    "minecraft:red_sandstone_wall"
+    {
+      "id": "stonewall:smooth_red_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_red_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "minecraft:red_sandstone_wall",
+      "required": false
+    }
   ]
 }

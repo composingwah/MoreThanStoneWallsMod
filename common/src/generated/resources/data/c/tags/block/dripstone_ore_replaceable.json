@@ -1,6 +1,12 @@
 {
   "values": [
-    "minecraft:dripstone_block",
-    "stonewall:mossy_dripstone_block"
+    {
+      "id": "minecraft:dripstone_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_block",
+      "required": false
+    }
   ]
 }

@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:polished_rose_quartz_bricks"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:polished_rose_quartz_block"
+    }
+  ],
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
@@ -11,5 +21,21 @@
   "result": {
     "count": 4,
     "id": "stonewall:polished_rose_quartz_bricks"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:polished_rose_quartz_bricks"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:polished_rose_quartz_block"
+      ]
+    }
+  ]
 }

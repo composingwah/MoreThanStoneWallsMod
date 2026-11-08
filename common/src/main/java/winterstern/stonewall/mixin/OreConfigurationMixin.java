@@ -1,14 +1,13 @@
 package winterstern.stonewall.mixin;
 
 
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.levelgen.feature.configurations.OreConfiguration;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyVariable;
-import winterstern.stonewall.Constants;
 import winterstern.stonewall.config.ConfigAccess;
-import winterstern.stonewall.init.registry.ModConfigs;import winterstern.stonewall.services.Services;import winterstern.stonewall.worldgen.OreGenUtils;
+import winterstern.stonewall.services.Services;
+import winterstern.stonewall.worldgen.OreGenUtils;
 
 import java.util.List;
 
@@ -20,6 +19,7 @@ public class OreConfigurationMixin {
             at = @At("HEAD"), argsOnly = true, name = "targetBlockStates"
     )
     private static List<OreConfiguration.TargetBlockState> modifyTargets(List<OreConfiguration.TargetBlockState> targetBlockStates) {
+        if (Services.PLATFORM.isDatagenEnvironment()) return targetBlockStates;
         if (Services.PLATFORM.isInitialized()) { // Prevents errors if mod is not yet initialized
             if (ConfigAccess.generateMoreOreVariants()) { // if vanilla Ore generation should be touched
                 var newTargets = OreGenUtils.getNewTargets(targetBlockStates);

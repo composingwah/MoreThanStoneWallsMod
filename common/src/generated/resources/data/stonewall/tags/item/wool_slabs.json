@@ -1,20 +1,68 @@
 {
   "values": [
-    "stonewall:white_wool_slab",
-    "stonewall:light_gray_wool_slab",
-    "stonewall:gray_wool_slab",
-    "stonewall:black_wool_slab",
-    "stonewall:brown_wool_slab",
-    "stonewall:red_wool_slab",
-    "stonewall:orange_wool_slab",
-    "stonewall:yellow_wool_slab",
-    "stonewall:lime_wool_slab",
-    "stonewall:green_wool_slab",
-    "stonewall:cyan_wool_slab",
-    "stonewall:light_blue_wool_slab",
-    "stonewall:blue_wool_slab",
-    "stonewall:purple_wool_slab",
-    "stonewall:magenta_wool_slab",
-    "stonewall:pink_wool_slab"
+    {
+      "id": "stonewall:white_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_gray_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:gray_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:lime_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:green_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_blue_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_wool_slab",
+      "required": false
+    }
   ]
 }

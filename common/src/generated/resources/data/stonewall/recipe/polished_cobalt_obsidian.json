@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:polished_cobalt_obsidian"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "regions_unexplored:cobalt_obsidian"
+    }
+  ],
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
@@ -11,5 +21,21 @@
   "result": {
     "count": 4,
     "id": "stonewall:polished_cobalt_obsidian"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:polished_cobalt_obsidian"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "regions_unexplored:cobalt_obsidian"
+      ]
+    }
+  ]
 }

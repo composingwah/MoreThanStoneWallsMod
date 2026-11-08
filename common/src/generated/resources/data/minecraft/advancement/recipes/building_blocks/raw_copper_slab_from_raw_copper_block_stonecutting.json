@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:raw_copper_slab"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "minecraft:raw_copper_block"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_raw_copper_block": {
@@ -28,5 +38,21 @@
     "recipes": [
       "minecraft:raw_copper_slab_from_raw_copper_block_stonecutting"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:raw_copper_slab"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "minecraft:raw_copper_block"
+      ]
+    }
+  ]
 }

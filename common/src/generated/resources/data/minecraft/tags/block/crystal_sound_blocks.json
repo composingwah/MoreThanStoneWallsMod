@@ -1,36 +1,132 @@
 {
   "values": [
-    "stonewall:amethyst_stairs",
-    "stonewall:amethyst_slab",
-    "stonewall:amethyst_wall",
-    "stonewall:polished_amethyst_block",
-    "stonewall:chiseled_amethyst_block",
-    "stonewall:polished_amethyst_stairs",
-    "stonewall:polished_amethyst_slab",
-    "stonewall:polished_amethyst_wall",
-    "stonewall:polished_amethyst_fence",
-    "stonewall:polished_amethyst_fence_gate",
-    "stonewall:polished_amethyst_button",
-    "stonewall:polished_amethyst_pressure_plate",
-    "stonewall:polished_amethyst_bricks",
-    "stonewall:polished_amethyst_brick_stairs",
-    "stonewall:polished_amethyst_brick_slab",
-    "stonewall:polished_amethyst_brick_wall",
-    "stonewall:rose_quartz_stairs",
-    "stonewall:rose_quartz_slab",
-    "stonewall:rose_quartz_wall",
-    "stonewall:polished_rose_quartz_block",
-    "stonewall:chiseled_rose_quartz_block",
-    "stonewall:polished_rose_quartz_stairs",
-    "stonewall:polished_rose_quartz_slab",
-    "stonewall:polished_rose_quartz_wall",
-    "stonewall:polished_rose_quartz_fence",
-    "stonewall:polished_rose_quartz_fence_gate",
-    "stonewall:polished_rose_quartz_button",
-    "stonewall:polished_rose_quartz_pressure_plate",
-    "stonewall:polished_rose_quartz_bricks",
-    "stonewall:polished_rose_quartz_brick_stairs",
-    "stonewall:polished_rose_quartz_brick_slab",
-    "stonewall:polished_rose_quartz_brick_wall"
+    {
+      "id": "stonewall:amethyst_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:amethyst_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:amethyst_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_amethyst_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:rose_quartz_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:rose_quartz_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:rose_quartz_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_rose_quartz_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_brick_wall",
+      "required": false
+    }
   ]
 }

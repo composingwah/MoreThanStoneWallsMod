@@ -1,14 +1,44 @@
 {
   "values": [
-    "stonewall:mossy_stone",
-    "stonewall:mossy_deepslate",
-    "stonewall:mossy_tuff",
-    "stonewall:mossy_granite",
-    "stonewall:mossy_diorite",
-    "stonewall:mossy_andesite",
-    "stonewall:mossy_calcite",
-    "stonewall:mossy_dripstone_block",
-    "stonewall:mossy_chalk",
-    "stonewall:mossy_argillite"
+    {
+      "id": "stonewall:mossy_stone",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite",
+      "required": false
+    }
   ]
 }

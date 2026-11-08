@@ -13,7 +13,6 @@ import me.fzzyhmstrs.fzzy_config.validation.number.ValidatedNumber;
 import net.minecraft.resources.Identifier;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.Constants;
-import winterstern.stonewall.services.Services;
 
 @Translatable.Name("Stonewall Configuration")
 @RootConfig
@@ -84,6 +83,11 @@ public class StonewallConfig extends Config {
         @Desc("If true, removes generation of vanilla blobs of dirt and gravel in the underground. On Fabric a complete restart is neccessary for changes to take effect!")
         @RequiresAction(action = Action.RELOAD_DATA)
         public ValidatedBoolean disableVanillaDirtBlobs = new ValidatedBoolean(true);
+
+        @Name("Mossy stone generation")
+        @Desc("Naturally generates mossy stones in a few places, replacing the normal stones")
+        @RequiresAction(action = Action.RELOAD_DATA)
+        public ValidatedBoolean mossyExposedStones = new ValidatedBoolean(true);
     }
 
     @Name("Compatibility Settings")

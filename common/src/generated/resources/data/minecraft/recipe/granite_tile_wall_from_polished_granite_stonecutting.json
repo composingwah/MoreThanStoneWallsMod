@@ -1,7 +1,33 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:granite_tile_wall"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "minecraft:polished_granite"
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "minecraft:polished_granite",
   "result": {
     "id": "stonewall:granite_tile_wall"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:granite_tile_wall"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "minecraft:polished_granite"
+      ]
+    }
+  ]
 }

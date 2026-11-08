@@ -1,7 +1,33 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:calcite_brick_wall"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:calcite_bricks"
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "stonewall:calcite_bricks",
   "result": {
     "id": "stonewall:calcite_brick_wall"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:calcite_brick_wall"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:calcite_bricks"
+      ]
+    }
+  ]
 }

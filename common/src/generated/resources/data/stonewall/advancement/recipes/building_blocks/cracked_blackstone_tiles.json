@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:cracked_blackstone_tiles"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:blackstone_tiles"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_blackstone_tiles": {
@@ -28,5 +38,21 @@
     "recipes": [
       "stonewall:cracked_blackstone_tiles"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:cracked_blackstone_tiles"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:blackstone_tiles"
+      ]
+    }
+  ]
 }

@@ -1,7 +1,33 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:cut_white_sandstone_wall"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "biomesoplenty:cut_white_sandstone"
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "biomesoplenty:cut_white_sandstone",
   "result": {
     "id": "stonewall:cut_white_sandstone_wall"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:cut_white_sandstone_wall"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "biomesoplenty:cut_white_sandstone"
+      ]
+    }
+  ]
 }

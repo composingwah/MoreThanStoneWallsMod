@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:white_sandstone_bricks"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "biomesoplenty:cut_white_sandstone"
+    }
+  ],
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
@@ -11,5 +21,21 @@
   "result": {
     "count": 4,
     "id": "stonewall:white_sandstone_bricks"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:white_sandstone_bricks"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "biomesoplenty:cut_white_sandstone"
+      ]
+    }
+  ]
 }

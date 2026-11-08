@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "minecraft:copper_nugget"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:malachite"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_malachite": {
@@ -28,5 +38,21 @@
     "recipes": [
       "minecraft:copper_nugget_from_smelting_malachite"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "minecraft:copper_nugget"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:malachite"
+      ]
+    }
+  ]
 }

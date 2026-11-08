@@ -39,6 +39,13 @@ neoForge {
         }
     }
 }
+tasks.named('runData') { finalizedBy 'addFabricConditions' }
+tasks.register('addFabricConditions', JavaExec) {
+    dependsOn 'runData'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'winterstern.stonewall.datagen.FabricConditionPostProcessor'
+    args rootProject.project(':common').file('src/generated/resources/').getAbsolutePath()
+}
 
 dependencies {
     implementation "me.fzzyhmstrs:fzzy_config:${fzzy_config_version}+neoforge"

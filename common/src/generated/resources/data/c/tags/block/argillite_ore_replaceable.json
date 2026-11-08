@@ -1,6 +1,12 @@
 {
   "values": [
-    "regions_unexplored:argillite",
-    "stonewall:mossy_argillite"
+    {
+      "id": "regions_unexplored:argillite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite",
+      "required": false
+    }
   ]
 }

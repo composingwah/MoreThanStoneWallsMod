@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:obsidian_brick_slab"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:polished_obsidian"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_polished_obsidian": {
@@ -28,5 +38,21 @@
     "recipes": [
       "minecraft:obsidian_brick_slab_from_polished_obsidian_stonecutting"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:obsidian_brick_slab"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:polished_obsidian"
+      ]
+    }
+  ]
 }

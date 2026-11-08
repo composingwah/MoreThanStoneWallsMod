@@ -1,57 +1,216 @@
 {
   "values": [
-    "stonewall:obsidian_stairs",
-    "stonewall:obsidian_slab",
-    "stonewall:obsidian_wall",
-    "stonewall:polished_obsidian",
-    "stonewall:polished_obsidian_stairs",
-    "stonewall:polished_obsidian_slab",
-    "stonewall:polished_obsidian_wall",
-    "stonewall:polished_obsidian_button",
-    "stonewall:polished_obsidian_pressure_plate",
-    "stonewall:obsidian_bricks",
-    "stonewall:obsidian_brick_stairs",
-    "stonewall:obsidian_brick_slab",
-    "stonewall:obsidian_brick_wall",
-    "stonewall:obsidian_tiles",
-    "stonewall:obsidian_tile_stairs",
-    "stonewall:obsidian_tile_slab",
-    "stonewall:obsidian_tile_wall",
-    "stonewall:obsidian_tile_fence",
-    "stonewall:obsidian_tile_fence_gate",
-    "stonewall:crying_obsidian_stairs",
-    "stonewall:crying_obsidian_slab",
-    "stonewall:crying_obsidian_wall",
-    "stonewall:polished_crying_obsidian",
-    "stonewall:polished_crying_obsidian_stairs",
-    "stonewall:polished_crying_obsidian_slab",
-    "stonewall:polished_crying_obsidian_wall",
-    "stonewall:crying_obsidian_bricks",
-    "stonewall:crying_obsidian_brick_stairs",
-    "stonewall:crying_obsidian_brick_slab",
-    "stonewall:crying_obsidian_brick_wall",
-    "stonewall:crying_obsidian_tiles",
-    "stonewall:crying_obsidian_tile_stairs",
-    "stonewall:crying_obsidian_tile_slab",
-    "stonewall:crying_obsidian_tile_wall",
-    "stonewall:crying_obsidian_tile_fence",
-    "stonewall:crying_obsidian_tile_fence_gate",
-    "stonewall:cobalt_obsidian_stairs",
-    "stonewall:cobalt_obsidian_slab",
-    "stonewall:cobalt_obsidian_wall",
-    "stonewall:polished_cobalt_obsidian",
-    "stonewall:polished_cobalt_obsidian_stairs",
-    "stonewall:polished_cobalt_obsidian_slab",
-    "stonewall:polished_cobalt_obsidian_wall",
-    "stonewall:cobalt_obsidian_bricks",
-    "stonewall:cobalt_obsidian_brick_stairs",
-    "stonewall:cobalt_obsidian_brick_slab",
-    "stonewall:cobalt_obsidian_brick_wall",
-    "stonewall:cobalt_obsidian_tiles",
-    "stonewall:cobalt_obsidian_tile_stairs",
-    "stonewall:cobalt_obsidian_tile_slab",
-    "stonewall:cobalt_obsidian_tile_wall",
-    "stonewall:cobalt_obsidian_tile_fence",
-    "stonewall:cobalt_obsidian_tile_fence_gate"
+    {
+      "id": "stonewall:obsidian_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_obsidian",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_obsidian_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_obsidian_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_obsidian_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_obsidian_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_obsidian_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:obsidian_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_crying_obsidian",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_crying_obsidian_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_crying_obsidian_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_crying_obsidian_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:crying_obsidian_tile_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_cobalt_obsidian",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_cobalt_obsidian_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_cobalt_obsidian_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_cobalt_obsidian_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobalt_obsidian_tile_fence_gate",
+      "required": false
+    }
   ]
 }

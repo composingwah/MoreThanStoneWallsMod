@@ -1,18 +1,60 @@
 {
   "values": [
-    "stonewall:red_wool_stairs",
-    "stonewall:red_wool_slab",
-    "stonewall:red_concrete_stairs",
-    "stonewall:red_concrete_slab",
-    "stonewall:red_concrete_wall",
-    "stonewall:red_terracotta_stairs",
-    "stonewall:red_terracotta_slab",
-    "stonewall:red_terracotta_wall",
-    "stonewall:red_horizontal_glass_pane",
-    "stonewall:red_lamp",
-    "stonewall:redstone_lamp_stairs",
-    "stonewall:red_lamp_stairs",
-    "stonewall:redstone_lamp_slab",
-    "stonewall:red_lamp_slab"
+    {
+      "id": "stonewall:red_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_concrete_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_concrete_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_terracotta_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_terracotta_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_terracotta_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_horizontal_glass_pane",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_lamp_slab",
+      "required": false
+    }
   ]
 }

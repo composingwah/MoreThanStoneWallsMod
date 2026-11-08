@@ -1,7 +1,33 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:mossy_cobbled_granite_wall"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:mossy_granite_tiles"
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "stonewall:mossy_granite_tiles",
   "result": {
     "id": "stonewall:mossy_cobbled_granite_wall"
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:mossy_cobbled_granite_wall"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:mossy_granite_tiles"
+      ]
+    }
+  ]
 }

@@ -1,15 +1,48 @@
 {
   "values": [
-    "stonewall:netherrack_stairs",
-    "stonewall:netherrack_slab",
-    "stonewall:polished_netherrack",
-    "stonewall:polished_netherrack_stairs",
-    "stonewall:polished_netherrack_slab",
-    "stonewall:netherrack_bricks",
-    "stonewall:netherrack_brick_stairs",
-    "stonewall:netherrack_brick_slab",
-    "stonewall:netherrack_tiles",
-    "stonewall:netherrack_tile_stairs",
-    "stonewall:netherrack_tile_slab"
+    {
+      "id": "stonewall:netherrack_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_netherrack",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_netherrack_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_netherrack_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:netherrack_tile_slab",
+      "required": false
+    }
   ]
 }

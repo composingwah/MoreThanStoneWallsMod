@@ -1,13 +1,40 @@
 {
   "values": [
-    "stonewall:tuff_iron_ore",
-    "stonewall:granite_iron_ore",
-    "stonewall:diorite_iron_ore",
-    "stonewall:andesite_iron_ore",
-    "stonewall:dripstone_iron_ore",
-    "stonewall:calcite_iron_ore",
-    "stonewall:basalt_iron_ore",
-    "stonewall:chalk_iron_ore",
-    "stonewall:argillite_iron_ore"
+    {
+      "id": "stonewall:tuff_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_iron_ore",
+      "required": false
+    }
   ]
 }

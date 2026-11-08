@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:cut_blue_ice_wall"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:cut_blue_ice"
+    }
+  ],
   "parent": "minecraft:recipes/root",
   "criteria": {
     "has_cut_blue_ice": {
@@ -28,5 +38,21 @@
     "recipes": [
       "minecraft:cut_blue_ice_wall_from_cut_blue_ice_stonecutting"
     ]
-  }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:cut_blue_ice_wall"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:cut_blue_ice"
+      ]
+    }
+  ]
 }
