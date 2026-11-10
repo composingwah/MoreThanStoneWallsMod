@@ -55,6 +55,7 @@ public class ModBlockTags {
     public static final TagKey<Block> ARGILLITE_ORE_REPLACEABLE = createCommon("argillite_ore_replaceable");
 
     public static final TagKey<Block> STONES_OVERWORLD = create("stones_overworld");
+    public static final TagKey<Block> NATURAL_UNDERGROUND_BLOCKS = create("natural_underground_block");
 
     public static final TagKey<Block> LAMPS = create("lamps");
 

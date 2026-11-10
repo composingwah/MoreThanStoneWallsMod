@@ -26,6 +26,9 @@ public class StonewallNeoForge {
     public static final DeferredHolder<Feature<?>, MossyStoneGenerationFeature> MOSSY_STONES_FEATURE =
             FEATURES.register("mossy_stones_feature",
                     () -> new MossyStoneGenerationFeature(MossyStoneGenerationConfig.CODEC));
+    public static final DeferredHolder<Feature<?>, CaveFloorGenerationFeature> CAVE_FLOOR_FEATURE =
+            FEATURES.register("cave_floor_feature",
+                    () -> new CaveFloorGenerationFeature(CaveFloorGenerationConfig.CODEC));
 
     public StonewallNeoForge(IEventBus eventBus) {
 

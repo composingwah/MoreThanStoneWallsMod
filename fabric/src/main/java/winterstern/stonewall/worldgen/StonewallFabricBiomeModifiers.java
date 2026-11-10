@@ -82,6 +82,28 @@ public final class StonewallFabricBiomeModifiers { // Modifies Biomes so that th
                     ModFeatureWorldGen.CALCITE_DEPOSIT_PLACED
             );
         }
+        if (ConfigAccess.customCaveFloorGeneration()) {
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(ModBiomeTags.GENERATES_CAVE_DIRT),
+                    GenerationStep.Decoration.UNDERGROUND_DECORATION,
+                    ModFeatureWorldGen.CAVE_DIRT_PLACED
+            );
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(ModBiomeTags.GENERATES_CAVE_GRAVEL),
+                    GenerationStep.Decoration.UNDERGROUND_DECORATION,
+                    ModFeatureWorldGen.CAVE_GRAVEL_PLACED
+            );
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(ModBiomeTags.GENERATES_CAVE_MUD),
+                    GenerationStep.Decoration.UNDERGROUND_DECORATION,
+                    ModFeatureWorldGen.CAVE_MUD_PLACED
+            );
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(ModBiomeTags.GENERATES_CAVE_COARSE_DIRT),
+                    GenerationStep.Decoration.UNDERGROUND_DECORATION,
+                    ModFeatureWorldGen.CAVE_COARSE_DIRT_PLACED
+            );
+        }
         if (ConfigAccess.mossyStoneGeneration()) {
             BiomeModifications.addFeature(
                     BiomeSelectors.tag(ModBiomeTags.GENERATES_MOSSY_STONES),

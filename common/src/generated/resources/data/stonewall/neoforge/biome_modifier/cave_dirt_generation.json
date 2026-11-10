@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#stonewall:generates_cave_dirt",
+  "features": "stonewall:cave_dirt_placed",
+  "step": "underground_decoration"
+}

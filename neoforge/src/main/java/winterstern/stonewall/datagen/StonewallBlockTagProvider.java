@@ -1,5 +1,6 @@
 package winterstern.stonewall.datagen;
 
+import biomesoplenty.api.block.BOPBlocks;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
@@ -7,7 +8,10 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
+import net.rebel459.drops_backport.registry.DBBlocks;
+import net.rebel459.drops_backport.tag.DBBlockTags;
 import net.regions_unexplored.registry.RUBlocks;
+import net.regions_unexplored.registry.tag.RUBlockTags;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.block.*;
@@ -375,14 +379,91 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 .addOptionalTag(ModBlockTags.MOSSY_STONES);
         tag(BlockTags.BATS_SPAWNABLE_ON).addOptional(Blocks.CALCITE).addOptional(Blocks.DRIPSTONE_BLOCK)
                 .addOptionalTag(ModBlockTags.MOSSY_STONES);
-        tag(ModBlockTags.STONES_OVERWORLD).addOptionalTag(BlockTags.BASE_STONE_OVERWORLD)
+        tag(ModBlockTags.STONES_OVERWORLD)
+                .addOptionalTag(BlockTags.BASE_STONE_OVERWORLD)
+                .addOptionalTag(ModBlockTags.MOSSY_STONES)
+                .addOptionalTag(Tags.Blocks.STONES)
                 .addOptional(Blocks.TUFF)
                 .addOptional(Blocks.GRANITE)
                 .addOptional(Blocks.DIORITE)
                 .addOptional(Blocks.ANDESITE)
                 .addOptional(Blocks.DRIPSTONE_BLOCK)
                 .addOptional(Blocks.CALCITE)
+                .addOptional(Blocks.SMOOTH_BASALT)
                 .addOptional(RUBlocks.ARGILLITE.get())
                 .addOptional(RUBlocks.CHALK.get());
+        tag(ModBlockTags.NATURAL_UNDERGROUND_BLOCKS)
+                .addOptionalTag(ModBlockTags.STONES_OVERWORLD)
+                .addOptionalTag(BlockTags.BASE_STONE_OVERWORLD)
+                .addOptionalTag(BlockTags.OVERWORLD_CARVER_REPLACEABLES)
+                .addOptionalTag(BlockTags.DRIPSTONE_REPLACEABLE)
+                .addOptionalTag(BlockTags.COAL_ORES)
+                .addOptionalTag(BlockTags.COPPER_ORES)
+                .addOptionalTag(BlockTags.IRON_ORES)
+                .addOptionalTag(BlockTags.GOLD_ORES)
+                .addOptionalTag(BlockTags.LAPIS_ORES)
+                .addOptionalTag(BlockTags.EMERALD_ORES)
+                .addOptionalTag(BlockTags.DIAMOND_ORES)
+                .addOptionalTag(BlockTags.REDSTONE_ORES)
+                .addOptionalTag(ModBlockTags.MALACHITE_ORES)
+                .addOptionalTag(BlockTags.TERRACOTTA)
+                .addOptionalTag(BlockTags.DIRT)
+                .addOptionalTag(BlockTags.SAND)
+                .addOptionalTag(BlockTags.BASE_STONE_NETHER)
+                .addOptionalTag(BlockTags.NETHER_CARVER_REPLACEABLES)
+                .addOptionalTag(BlockTags.MOSS_REPLACEABLE)
+                .addOptionalTag(BlockTags.MOSS_BLOCKS)
+                .addOptionalTag(Tags.Blocks.ORES)
+                .addOptionalTag(Tags.Blocks.STONES)
+                .addOptionalTag(Tags.Blocks.GRAVELS)
+                .addOptionalTag(Tags.Blocks.SANDS)
+                .addOptionalTag(Tags.Blocks.SANDSTONE_BLOCKS)
+                .addOptionalTag(Tags.Blocks.NETHERRACKS)
+                .addOptionalTag(Tags.Blocks.OBSIDIANS)
+                .addOptionalTag(Tags.Blocks.END_STONES)
+                .addOptionalTag(Tags.Blocks.COBBLESTONES)
+                .addOptionalTag(RUBlockTags.PEAT_ALL)
+                .addOptionalTag(RUBlockTags.SILT_ALL)
+                .addOptionalTag(RUBlockTags.DIRT_AND_PODZOL)
+                .addOptional(Blocks.SANDSTONE)
+                .addOptional(Blocks.RED_SANDSTONE)
+                .addOptional(Blocks.DIRT)
+                .addOptional(Blocks.GRAVEL)
+                .addOptional(Blocks.COARSE_DIRT)
+                .addOptional(Blocks.MUD)
+                .addOptional(Blocks.PODZOL)
+                .addOptional(Blocks.GRASS_BLOCK)
+                .addOptional(Blocks.MYCELIUM)
+                .addOptional(Blocks.SNOW_BLOCK)
+                .addOptional(Blocks.PACKED_ICE)
+                .addOptional(Blocks.BLUE_ICE)
+                .addOptional(Blocks.BASALT)
+                .addOptional(Blocks.BLACKSTONE)
+                .addOptional(Blocks.GILDED_BLACKSTONE)
+                .addOptional(Blocks.MAGMA_BLOCK)
+                .addOptional(Blocks.CRIMSON_NYLIUM)
+                .addOptional(Blocks.WARPED_NYLIUM)
+                .addOptional(Blocks.BONE_BLOCK)
+                .addOptional(DBBlocks.SULFUR.getBase().asBlock())
+                .addOptional(DBBlocks.POTENT_SULFUR.asBlock())
+                .addOptional(DBBlocks.CINNABAR.getBase().asBlock())
+                .addOptional(RUBlocks.MOSSY_STONE.get())
+                .addOptional(RUBlocks.STONE_GRASS_BLOCK.get())
+                .addOptional(RUBlocks.ARGILLITE_GRASS_BLOCK.get())
+                .addOptional(RUBlocks.CHALK_GRASS_BLOCK.get())
+                .addOptional(RUBlocks.DEEPSLATE_GRASS_BLOCK.get())
+                .addOptional(RUBlocks.PRISMOSS.get())
+                .addOptional(RUBlocks.DEEPSLATE_PRISMOSS.get())
+                .addOptional(RUBlocks.BRIMSPROUT_NYLIUM.get())
+                .addOptional(RUBlocks.MYCOTOXIC_NYLIUM.get())
+                .addOptional(RUBlocks.DEEPSLATE_VIRIDESCENT_NYLIUM.get())
+                .addOptional(RUBlocks.VIRIDESCENT_NYLIUM.get())
+                .addOptional(RUBlocks.GLISTERING_NYLIUM.get())
+                .addOptional(RUBlocks.COBALT_NYLIUM.get())
+                .addOptional(RUBlocks.ALPHA_GRASS_BLOCK.get())
+                .addOptional(RUBlocks.OVERGROWN_BONE_BLOCK.get())
+                .addOptional(BOPBlocks.GLOWING_MOSS_BLOCK)
+                .addOptional(BOPBlocks.BRIMSTONE)
+                .addOptional(BOPBlocks.MOSSY_BLACK_SAND);
     }
 }

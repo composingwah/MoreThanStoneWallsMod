@@ -1,0 +1,15 @@
+{
+  "type": "stonewall:cave_floor_feature",
+  "config": {
+    "fuzziness": 0.4,
+    "material": {
+      "Name": "minecraft:gravel"
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 14,
+      "min_inclusive": 2
+    },
+    "replaceable": "#stonewall:stones_overworld"
+  }
+}

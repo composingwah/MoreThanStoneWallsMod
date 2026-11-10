@@ -65,6 +65,12 @@ public class ConfigAccess {
         return true;
     }
 
+    public static Boolean customCaveFloorGeneration() {
+        if (worldgenChangesDisabled()) return false;
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.worldgenSection.customCaveFloorGeneration.get();
+        return true;
+    }
+
     public static boolean mossyStoneGeneration() {
         if (worldgenChangesDisabled()) return false;
         if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.worldgenSection.mossyExposedStones.get();

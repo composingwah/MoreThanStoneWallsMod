@@ -7,7 +7,9 @@ import net.minecraft.data.tags.BiomeTagsProvider;
 import net.minecraft.tags.BiomeTags;
 import net.minecraft.world.level.biome.Biomes;
 import net.neoforged.neoforge.common.Tags;
+import net.rebel459.drops_backport.registry.DBBiomes;
 import net.regions_unexplored.registry.data.RUBiomes;
+import net.regions_unexplored.registry.tag.RUBiomeTags;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.registry.ModBiomeTags;
@@ -42,7 +44,8 @@ public class StonewallBiomeTagProvider extends BiomeTagsProvider {
                 .addOptional(Biomes.MANGROVE_SWAMP)
                 .addOptionalTag(Tags.Biomes.IS_SWAMP);
         tag(ModBiomeTags.GENERATES_MOSSY_STONES)
-                .addOptionalTags(Tags.Biomes.IS_TEMPERATE_OVERWORLD,
+                .addOptionalTags(
+                        Tags.Biomes.IS_TEMPERATE_OVERWORLD,
                         Tags.Biomes.IS_PLAINS,
                         Tags.Biomes.IS_FOREST,
                         BiomeTags.IS_FOREST,
@@ -66,6 +69,61 @@ public class StonewallBiomeTagProvider extends BiomeTagsProvider {
                 .addOptional(Biomes.WINDSWEPT_FOREST);
         tag(ModBiomeTags.GENERATES_LUSH_MOSSY_STONES)
                 .addOptional(Biomes.LUSH_CAVES)
+                .addOptional(RUBiomes.ANCIENT_DELTA);
+        tag(ModBiomeTags.GENERATES_CAVE_DIRT)
+                .addOptionalTags(
+                        RUBiomeTags.SURFACE_PEAT,
+                        RUBiomeTags.SURFACE_SILT,
+                        Tags.Biomes.IS_TEMPERATE_OVERWORLD,
+                        Tags.Biomes.IS_PLAINS,
+                        Tags.Biomes.IS_FOREST,
+                        BiomeTags.IS_RIVER,
+                        BiomeTags.IS_FOREST,
+                        BiomeTags.IS_JUNGLE,
+                        Tags.Biomes.IS_JUNGLE,
+                        Tags.Biomes.IS_SWAMP,
+                        Tags.Biomes.IS_TAIGA,
+                        Tags.Biomes.IS_CONIFEROUS_TREE,
+                        Tags.Biomes.IS_FLORAL)
+                .addOptional(Biomes.MUSHROOM_FIELDS)
+                .addOptional(Biomes.WINDSWEPT_FOREST)
+                .addOptional(DBBiomes.DAPPLED_FOREST);
+        tag(ModBiomeTags.GENERATES_CAVE_MUD)
+                .addOptionalTags(
+                        BiomeTags.IS_RIVER,
+                        BiomeTags.IS_OCEAN,
+                        Tags.Biomes.IS_AQUATIC,
+                        Tags.Biomes.IS_WET,
+                        Tags.Biomes.IS_SWAMP)
+                .addOptional(Biomes.MUSHROOM_FIELDS);
+        tag(ModBiomeTags.GENERATES_CAVE_COARSE_DIRT)
+                .addOptionalTags(
+                        BiomeTags.IS_BADLANDS,
+                        Tags.Biomes.IS_DESERT,
+                        Tags.Biomes.IS_BADLANDS,
+                        Tags.Biomes.IS_SAVANNA,
+                        Tags.Biomes.IS_DRY_OVERWORLD,
+                        Tags.Biomes.IS_HOT_OVERWORLD);
+        tag(ModBiomeTags.GENERATES_CAVE_GRAVEL)
+                .addOptionalTags(
+                        ModBiomeTags.GENERATES_CAVE_DIRT,
+                        ModBiomeTags.GENERATES_CAVE_MUD,
+                        ModBiomeTags.GENERATES_CAVE_COARSE_DIRT,
+                        BiomeTags.IS_HILL,
+                        BiomeTags.IS_MOUNTAIN,
+                        Tags.Biomes.IS_OVERWORLD
+                );
+        tag(ModBiomeTags.NO_CUSTOM_CAVE_FLOOR)
+                .addOptional(Biomes.LUSH_CAVES)
+                .addOptional(Biomes.DRIPSTONE_CAVES)
+                .addOptional(DBBiomes.SULFUR_CAVES)
+                .addOptional(BOPBiomes.GLOWING_GROTTO)
+                .addOptional(BOPBiomes.VOLCANO)
+                .addOptional(RUBiomes.INFERNO)
+                .addOptional(RUBiomes.REMOVED_SCORCHING_CAVES)
+                .addOptional(RUBiomes.REDSTONE_CAVES)
+                .addOptional(RUBiomes.PRISMACHASM)
+                .addOptional(RUBiomes.BIOSHROOM_CAVES)
                 .addOptional(RUBiomes.ANCIENT_DELTA);
     }
 }

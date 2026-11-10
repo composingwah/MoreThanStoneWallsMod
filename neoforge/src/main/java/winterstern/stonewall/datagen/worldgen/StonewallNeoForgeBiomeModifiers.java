@@ -44,6 +44,11 @@ public final class StonewallNeoForgeBiomeModifiers extends DatapackBuiltinEntrie
     private static final ResourceKey<BiomeModifier> MOSSY_STONE_GENERATION = biomeModifierKey("mossy_stone_generation");
     private static final ResourceKey<BiomeModifier> LUSH_MOSSY_STONE_GENERATION = biomeModifierKey("lush_mossy_stone_generation");
 
+    private static final ResourceKey<BiomeModifier> CAVE_DIRT_GENERATION = biomeModifierKey("cave_dirt_generation");
+    private static final ResourceKey<BiomeModifier> CAVE_GRAVEL_GENERATION = biomeModifierKey("cave_gravel_generation");
+    private static final ResourceKey<BiomeModifier> CAVE_MUD_GENERATION = biomeModifierKey("cave_mud_generation");
+    private static final ResourceKey<BiomeModifier> CAVE_COARSE_DIRT_GENERATION = biomeModifierKey("cave_coarse_dirt_generation");
+
     private static final ResourceKey<BiomeModifier> REMOVE_VANILLA_STONE_BLOBS = biomeModifierKey("remove_vanilla_stone_blobs");
     private static final ResourceKey<BiomeModifier> REMOVE_VANILLA_DIRT_BLOBS = biomeModifierKey("remove_vanilla_dirt_blobs");
 
@@ -106,6 +111,26 @@ public final class StonewallNeoForgeBiomeModifiers extends DatapackBuiltinEntrie
                         placedFeatures.getOrThrow(ModFeatureWorldGen.CALCITE_DEPOSIT_PLACED)
                 ),
                 GenerationStep.Decoration.LOCAL_MODIFICATIONS
+        ));
+        context.register(CAVE_DIRT_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
+                biomes.getOrThrow(ModBiomeTags.GENERATES_CAVE_DIRT),
+                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.CAVE_DIRT_PLACED)),
+                GenerationStep.Decoration.UNDERGROUND_DECORATION
+        ));
+        context.register(CAVE_GRAVEL_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
+                biomes.getOrThrow(ModBiomeTags.GENERATES_CAVE_GRAVEL),
+                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.CAVE_GRAVEL_PLACED)),
+                GenerationStep.Decoration.UNDERGROUND_DECORATION
+        ));
+        context.register(CAVE_MUD_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
+                biomes.getOrThrow(ModBiomeTags.GENERATES_CAVE_MUD),
+                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.CAVE_MUD_PLACED)),
+                GenerationStep.Decoration.UNDERGROUND_DECORATION
+        ));
+        context.register(CAVE_COARSE_DIRT_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
+                biomes.getOrThrow(ModBiomeTags.GENERATES_CAVE_COARSE_DIRT),
+                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.CAVE_COARSE_DIRT_PLACED)),
+                GenerationStep.Decoration.UNDERGROUND_DECORATION
         ));
         context.register(MOSSY_STONE_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
                 biomes.getOrThrow(ModBiomeTags.GENERATES_MOSSY_STONES),

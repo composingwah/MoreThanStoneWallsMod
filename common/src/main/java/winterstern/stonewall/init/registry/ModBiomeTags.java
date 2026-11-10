@@ -8,7 +8,7 @@ import winterstern.stonewall.Constants;
 
 public class ModBiomeTags {
     private ModBiomeTags() {
-}
+    }
 
     public static final TagKey<Biome> GENERATES_CALCITE_MALACHITE_VEINS = create("generates_calcite_malachite_veins");
     public static final TagKey<Biome> GENERATES_DRIPSTONE_MALACHITE = create("generates_dripstone_malachite");
@@ -16,10 +16,15 @@ public class ModBiomeTags {
     public static final TagKey<Biome> GENERATES_DRIPSTONE_VEINS = create("generates_dripstone_veins");
     public static final TagKey<Biome> GENERATES_MOSSY_STONES = create("generates_mossy_stones");
     public static final TagKey<Biome> GENERATES_LUSH_MOSSY_STONES = create("generates_lush_mossy_stones");
-
+    public static final TagKey<Biome> GENERATES_CAVE_DIRT = create("generates_cave_dirt");
+    public static final TagKey<Biome> GENERATES_CAVE_GRAVEL = create("generates_cave_gravel");
+    public static final TagKey<Biome> GENERATES_CAVE_MUD = create("generates_cave_mud");
+    public static final TagKey<Biome> GENERATES_CAVE_COARSE_DIRT = create("generates_cave_coarse_dirt");
+    public static final TagKey<Biome> NO_CUSTOM_CAVE_FLOOR = create("no_custom_cave_floor");
     public static TagKey<Biome> create(String name) {
         return TagKey.create(Registries.BIOME, Constants.id(name));
     }
+
     public static TagKey<Biome> createCommon(String name) {
         return TagKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("c", name));
     }

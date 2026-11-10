@@ -84,6 +84,11 @@ public class StonewallConfig extends Config {
         @RequiresAction(action = Action.RELOAD_DATA)
         public ValidatedBoolean disableVanillaDirtBlobs = new ValidatedBoolean(true);
 
+        @Name("Enable custom dirt/gravel generation")
+        @Desc("Replacement for vanilla dirt/gravel generation, for less spotty undergrounds")
+        @RequiresAction(action = Action.RELOAD_DATA)
+        public ValidatedBoolean customCaveFloorGeneration = new ValidatedBoolean(true);
+
         @Name("Mossy stone generation")
         @Desc("Naturally generates mossy stones in a few places, replacing the normal stones")
         @RequiresAction(action = Action.RELOAD_DATA)

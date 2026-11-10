@@ -22,10 +22,7 @@ import winterstern.stonewall.StonewallNeoForge;
 import winterstern.stonewall.init.registry.ModBiomeTags;
 import winterstern.stonewall.init.registry.ModBlockTags;
 import winterstern.stonewall.init.registry.ModBlocks;
-import winterstern.stonewall.worldgen.CustomStoneGenerationConfig;
-import winterstern.stonewall.worldgen.ModFeatureWorldGen;
-import winterstern.stonewall.worldgen.MossyStoneGenerationConfig;
-import winterstern.stonewall.worldgen.SmallNoiseVeinConfig;
+import winterstern.stonewall.worldgen.*;
 
 import java.util.List;
 
@@ -153,6 +150,50 @@ public final class StonewallFeatureProvider {
                         0.08F, 0.6F, 10, 15, 2
                 )
         ));
+        context.register(ModFeatureWorldGen.CAVE_DIRT, new ConfiguredFeature<>(
+                StonewallNeoForge.CAVE_FLOOR_FEATURE.get(),
+                new CaveFloorGenerationConfig(
+                        Blocks.DIRT.defaultBlockState(),
+                        blocks.getOrThrow(ModBlockTags.STONES_OVERWORLD),
+                        UniformInt.of(3, 12),
+                        16,
+                        320,
+                        0.05F
+                )
+        ));
+        context.register(ModFeatureWorldGen.CAVE_GRAVEL, new ConfiguredFeature<>(
+                StonewallNeoForge.CAVE_FLOOR_FEATURE.get(),
+                new CaveFloorGenerationConfig(
+                        Blocks.GRAVEL.defaultBlockState(),
+                        blocks.getOrThrow(ModBlockTags.STONES_OVERWORLD),
+                        UniformInt.of(2, 14),
+                        -63,
+                        320,
+                        0.4F
+                )
+        ));
+        context.register(ModFeatureWorldGen.CAVE_MUD, new ConfiguredFeature<>(
+                StonewallNeoForge.CAVE_FLOOR_FEATURE.get(),
+                new CaveFloorGenerationConfig(
+                        Blocks.MUD.defaultBlockState(),
+                        blocks.getOrThrow(ModBlockTags.STONES_OVERWORLD),
+                        UniformInt.of(3, 12),
+                        0,
+                        320,
+                        0.1F
+                )
+        ));
+        context.register(ModFeatureWorldGen.CAVE_COARSE_DIRT, new ConfiguredFeature<>(
+                StonewallNeoForge.CAVE_FLOOR_FEATURE.get(),
+                new CaveFloorGenerationConfig(
+                        Blocks.COARSE_DIRT.defaultBlockState(),
+                        blocks.getOrThrow(ModBlockTags.STONES_OVERWORLD),
+                        UniformInt.of(2, 10),
+                        16,
+                        320,
+                        0.15F
+                )
+        ));
         context.register(ModFeatureWorldGen.MOSSY_STONES, new ConfiguredFeature<>(
                 StonewallNeoForge.MOSSY_STONES_FEATURE.get(),
                 new MossyStoneGenerationConfig(
@@ -278,6 +319,54 @@ public final class StonewallFeatureProvider {
                 new PlacedFeature(
                         configuredFeatures.getOrThrow(ModFeatureWorldGen.CALCITE_DEPOSIT),
                         List.of(
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(ModFeatureWorldGen.CAVE_DIRT_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(ModFeatureWorldGen.CAVE_DIRT),
+                        List.of(
+                                CountPlacement.of(UniformInt.of(1, 4)),
+                                RarityFilter.onAverageOnceEvery(4),
+                                InSquarePlacement.spread(),
+                                HeightmapPlacement.onHeightmap(Heightmap.Types.OCEAN_FLOOR_WG),
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(ModFeatureWorldGen.CAVE_GRAVEL_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(ModFeatureWorldGen.CAVE_GRAVEL),
+                        List.of(
+                                CountPlacement.of(UniformInt.of(0, 18)),
+                                RarityFilter.onAverageOnceEvery(5),
+                                InSquarePlacement.spread(),
+                                HeightmapPlacement.onHeightmap(Heightmap.Types.OCEAN_FLOOR_WG),
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(ModFeatureWorldGen.CAVE_MUD_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(ModFeatureWorldGen.CAVE_MUD),
+                        List.of(
+                                CountPlacement.of(UniformInt.of(0, 6)),
+                                RarityFilter.onAverageOnceEvery(9),
+                                InSquarePlacement.spread(),
+                                HeightmapPlacement.onHeightmap(Heightmap.Types.OCEAN_FLOOR_WG),
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(ModFeatureWorldGen.CAVE_COARSE_DIRT_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(ModFeatureWorldGen.CAVE_COARSE_DIRT),
+                        List.of(
+                                CountPlacement.of(UniformInt.of(1, 12)),
+                                RarityFilter.onAverageOnceEvery(6),
+                                InSquarePlacement.spread(),
+                                HeightmapPlacement.onHeightmap(Heightmap.Types.OCEAN_FLOOR_WG),
                                 BiomeFilter.biome()
                         )
                 )

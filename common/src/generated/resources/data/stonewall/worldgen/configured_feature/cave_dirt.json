@@ -1,0 +1,16 @@
+{
+  "type": "stonewall:cave_floor_feature",
+  "config": {
+    "fuzziness": 0.05,
+    "material": {
+      "Name": "minecraft:dirt"
+    },
+    "minY": 16,
+    "radius": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 12,
+      "min_inclusive": 3
+    },
+    "replaceable": "#stonewall:stones_overworld"
+  }
+}
