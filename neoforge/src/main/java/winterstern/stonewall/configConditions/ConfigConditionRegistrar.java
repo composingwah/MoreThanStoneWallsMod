@@ -28,4 +28,10 @@ public class ConfigConditionRegistrar {
 
     public static final DeferredHolder<MapCodec<? extends ICondition>, MapCodec<EnableMossyStoneGenerationCondition>> MOSSY_STONE_GENERATION_ENABLE =
             CONDITION_CODECS.register("enable_mossy_stone_generation", () -> EnableMossyStoneGenerationCondition.CODEC);
+
+    public static final DeferredHolder<MapCodec<? extends ICondition>, MapCodec<EnableCaveDirtCondition>> CAVE_DIRT_GENERATION_ENABLE =
+            CONDITION_CODECS.register("enable_cave_dirt_generation", () -> EnableCaveDirtCondition.CODEC);
+
+    public static final DeferredHolder<MapCodec<? extends ICondition>, MapCodec<EnableStonyCliffsCondition>> STONY_CLIFFS_GENERATION_ENABLE =
+            CONDITION_CODECS.register("enable_stony_cliffs_generation", () -> EnableStonyCliffsCondition.CODEC);
 }

@@ -1,0 +1,14 @@
+{
+  "type": "stonewall:stony_cliffs_feature",
+  "config": {
+    "biomeBlacklist": "#stonewall:stony_cliffs_blacklist",
+    "biomeWhitelist": "#minecraft:is_overworld",
+    "lowerMaterial": {
+      "Name": "minecraft:stone"
+    },
+    "replaceable": "#stonewall:stony_cliffs_replaceable",
+    "topMaterial": {
+      "Name": "minecraft:stone"
+    }
+  }
+}

@@ -77,6 +77,12 @@ public class ConfigAccess {
         return true;
     }
 
+    public static boolean stonyCliffs() {
+        if (worldgenChangesDisabled()) return false;
+        if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.worldgenSection.stonyCliffs.get();
+        return true;
+    }
+
     public static boolean bopCompat() {
         if (!CommonClass.bopLoaded()) return false;
         if (CommonClass.fzzyConfigLoaded()) return ModConfigs.stonewallConfig.compatibilitySection.bopCompatibility.get();

@@ -21,6 +21,8 @@ public class ModBiomeTags {
     public static final TagKey<Biome> GENERATES_CAVE_MUD = create("generates_cave_mud");
     public static final TagKey<Biome> GENERATES_CAVE_COARSE_DIRT = create("generates_cave_coarse_dirt");
     public static final TagKey<Biome> NO_CUSTOM_CAVE_FLOOR = create("no_custom_cave_floor");
+    public static final TagKey<Biome> STONY_CLIFFS_BLACKLIST = create("stony_cliffs_blacklist");
+    public static final TagKey<Biome> STONY_CLIFFS_WHITELIST = create("stony_cliffs_whitelist");
     public static TagKey<Biome> create(String name) {
         return TagKey.create(Registries.BIOME, Constants.id(name));
     }

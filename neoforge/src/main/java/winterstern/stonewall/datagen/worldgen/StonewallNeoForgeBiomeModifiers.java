@@ -49,6 +49,8 @@ public final class StonewallNeoForgeBiomeModifiers extends DatapackBuiltinEntrie
     private static final ResourceKey<BiomeModifier> CAVE_MUD_GENERATION = biomeModifierKey("cave_mud_generation");
     private static final ResourceKey<BiomeModifier> CAVE_COARSE_DIRT_GENERATION = biomeModifierKey("cave_coarse_dirt_generation");
 
+    private static final ResourceKey<BiomeModifier> STONY_CLIFFS_GENERATION = biomeModifierKey("stony_cliffs_generation");
+
     private static final ResourceKey<BiomeModifier> REMOVE_VANILLA_STONE_BLOBS = biomeModifierKey("remove_vanilla_stone_blobs");
     private static final ResourceKey<BiomeModifier> REMOVE_VANILLA_DIRT_BLOBS = biomeModifierKey("remove_vanilla_dirt_blobs");
 
@@ -64,6 +66,11 @@ public final class StonewallNeoForgeBiomeModifiers extends DatapackBuiltinEntrie
                     conditions.accept(STONE_CUSTOM_GENERATION, new EnableCustomStoneGenerationCondition());
                     conditions.accept(MOSSY_STONE_GENERATION, new EnableMossyStoneGenerationCondition());
                     conditions.accept(LUSH_MOSSY_STONE_GENERATION, new EnableMossyStoneGenerationCondition());
+                    conditions.accept(CAVE_DIRT_GENERATION, new EnableCaveDirtCondition());
+                    conditions.accept(CAVE_GRAVEL_GENERATION, new EnableCaveDirtCondition());
+                    conditions.accept(CAVE_MUD_GENERATION, new EnableCaveDirtCondition());
+                    conditions.accept(CAVE_COARSE_DIRT_GENERATION, new EnableCaveDirtCondition());
+                    conditions.accept(STONY_CLIFFS_GENERATION, new EnableStonyCliffsCondition());
                     conditions.accept(REMOVE_VANILLA_STONE_BLOBS, new DisableVanillaStoneBlobsCondition());
                     conditions.accept(REMOVE_VANILLA_STONE_BLOBS, new DisableVanillaDirtBlobsCondition());
                 },
@@ -141,6 +148,11 @@ public final class StonewallNeoForgeBiomeModifiers extends DatapackBuiltinEntrie
                 biomes.getOrThrow(ModBiomeTags.GENERATES_LUSH_MOSSY_STONES),
                 HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.MOSSY_STONES_LUSH_PLACED)),
                 GenerationStep.Decoration.UNDERGROUND_DECORATION
+        ));
+        context.register(STONY_CLIFFS_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
+                biomes.getOrThrow(BiomeTags.IS_OVERWORLD),
+                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.STONY_CLIFFS_PLACED)),
+                GenerationStep.Decoration.RAW_GENERATION
         ));
         context.register(REMOVE_VANILLA_STONE_BLOBS, BiomeModifiers.RemoveFeaturesBiomeModifier.allSteps(
                 biomes.getOrThrow(BiomeTags.IS_OVERWORLD),

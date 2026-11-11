@@ -9,7 +9,6 @@ import net.minecraft.world.level.block.Blocks;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import net.rebel459.drops_backport.registry.DBBlocks;
-import net.rebel459.drops_backport.tag.DBBlockTags;
 import net.regions_unexplored.registry.RUBlocks;
 import net.regions_unexplored.registry.tag.RUBlockTags;
 import org.jspecify.annotations.NonNull;
@@ -465,5 +464,27 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 .addOptional(BOPBlocks.GLOWING_MOSS_BLOCK)
                 .addOptional(BOPBlocks.BRIMSTONE)
                 .addOptional(BOPBlocks.MOSSY_BLACK_SAND);
+        tag(ModBlockTags.STONY_CLIFFS_REPLACEABLE)
+                .addOptionalTag(BlockTags.DIRT)
+                .addOptionalTag(Tags.Blocks.GRAVELS)
+                .addOptionalTag(Tags.Blocks.SANDS)
+                .addOptionalTag(Tags.Blocks.SANDSTONE_BLOCKS)
+                .addOptionalTag(RUBlockTags.SILT_ALL)
+                .addOptionalTag(RUBlockTags.PEAT_ALL)
+                .addOptionalTag(RUBlockTags.DIRT_AND_PODZOL)
+                .addOptional(Blocks.DIRT)
+                .addOptional(Blocks.COARSE_DIRT)
+                .addOptional(Blocks.GRASS_BLOCK)
+                .addOptional(Blocks.GRAVEL)
+                .addOptional(Blocks.SAND)
+                .addOptional(Blocks.MUD)
+                .addOptional(Blocks.PODZOL)
+                .addOptional(Blocks.MYCELIUM)
+                .addOptional(BOPBlocks.MOSSY_BLACK_SAND)
+                .addOptional(BOPBlocks.BLACK_SAND)
+                .addOptional(BOPBlocks.ORANGE_SAND)
+                .addOptional(BOPBlocks.WHITE_SAND)
+                .addOptional(RUBlocks.ASHEN_DIRT.get())
+                .addOptional(RUBlocks.ASHEN_GRASS.get());
     }
 }

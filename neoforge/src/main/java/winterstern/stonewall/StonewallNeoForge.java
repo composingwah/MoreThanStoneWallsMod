@@ -29,6 +29,9 @@ public class StonewallNeoForge {
     public static final DeferredHolder<Feature<?>, CaveFloorGenerationFeature> CAVE_FLOOR_FEATURE =
             FEATURES.register("cave_floor_feature",
                     () -> new CaveFloorGenerationFeature(CaveFloorGenerationConfig.CODEC));
+    public static final DeferredHolder<Feature<?>, BetterCliffFacesFeature> STONY_CLIFFS_FEATURE =
+            FEATURES.register("stony_cliffs_feature",
+                    () -> new BetterCliffFacesFeature(BetterCliffFacesConfig.CODEC));
 
     public StonewallNeoForge(IEventBus eventBus) {
 

@@ -125,5 +125,31 @@ public class StonewallBiomeTagProvider extends BiomeTagsProvider {
                 .addOptional(RUBiomes.PRISMACHASM)
                 .addOptional(RUBiomes.BIOSHROOM_CAVES)
                 .addOptional(RUBiomes.ANCIENT_DELTA);
+        tag(ModBiomeTags.STONY_CLIFFS_BLACKLIST)
+                .addOptionalTag(BiomeTags.IS_END)
+                .addOptionalTag(BiomeTags.IS_NETHER)
+                .addOptionalTag(BiomeTags.IS_BADLANDS)
+                .addOptionalTag(Tags.Biomes.IS_CAVE)
+                .addOptionalTag(Tags.Biomes.IS_NETHER)
+                .addOptionalTag(Tags.Biomes.IS_END)
+                .addOptionalTag(Tags.Biomes.IS_BADLANDS)
+                .addOptionalTag(Tags.Biomes.IS_DESERT)
+                .addOptionalTag(Tags.Biomes.IS_SANDY)
+                .addOptionalTag(Tags.Biomes.IS_UNDERGROUND)
+                .addOptional(Biomes.WINDSWEPT_SAVANNA)
+                .addOptional(Biomes.DESERT)
+                .addOptional(Biomes.BADLANDS)
+                .addOptional(Biomes.ERODED_BADLANDS)
+                .addOptional(Biomes.WOODED_BADLANDS)
+                .addOptional(DBBiomes.SULFUR_CAVES)
+                .addOptional(BOPBiomes.VOLCANO)
+                .addOptional(BOPBiomes.HOT_SPRINGS)
+                .addOptional(BOPBiomes.CRAG)
+                .addOptional(BOPBiomes.WASTELAND)
+                .addOptional(RUBiomes.CHALK_CLIFFS);
+        tag(ModBiomeTags.STONY_CLIFFS_WHITELIST)
+                .addOptional(BOPBiomes.DRYLAND)
+                .addOptional(BOPBiomes.WASTELAND_STEPPE);
+
     }
 }

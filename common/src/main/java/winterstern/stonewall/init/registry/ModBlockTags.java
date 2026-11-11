@@ -57,6 +57,8 @@ public class ModBlockTags {
     public static final TagKey<Block> STONES_OVERWORLD = create("stones_overworld");
     public static final TagKey<Block> NATURAL_UNDERGROUND_BLOCKS = create("natural_underground_block");
 
+    public static final TagKey<Block> STONY_CLIFFS_REPLACEABLE = create("stony_cliffs_replaceable");
+
     public static final TagKey<Block> LAMPS = create("lamps");
 
     public static TagKey<Block> create(String name) {

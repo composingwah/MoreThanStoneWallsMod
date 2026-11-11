@@ -20,7 +20,7 @@ public final class ModFeatureWorldGen {
     public static final ResourceKey<ConfiguredFeature<?, ?>> DIORITE_INTRUSION = configuredFeatureKey("diorite_intrusion");
     public static final ResourceKey<ConfiguredFeature<?, ?>> ANDESITE_DEPOSIT = configuredFeatureKey("andesite_deposit");
     public static final ResourceKey<ConfiguredFeature<?, ?>> TUFF_DEPOSIT = configuredFeatureKey("tuff_deposit");
-    ;
+
     public static final ResourceKey<ConfiguredFeature<?, ?>> BASALT_DEPOSIT = configuredFeatureKey("basalt_deposit");
     public static final ResourceKey<ConfiguredFeature<?, ?>> DRIPSTONE_DEPOSIT = configuredFeatureKey("dripstone_deposit");
     public static final ResourceKey<ConfiguredFeature<?, ?>> CALCITE_DEPOSIT = configuredFeatureKey("calcite_deposit");
@@ -31,6 +31,8 @@ public final class ModFeatureWorldGen {
     public static final ResourceKey<ConfiguredFeature<?, ?>> CAVE_COARSE_DIRT = configuredFeatureKey("cave_coarse_dirt");
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> MOSSY_STONES = configuredFeatureKey("mossy_stones");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> STONY_CLIFFS = configuredFeatureKey("stony_cliffs");
 
 
     public static final ResourceKey<PlacedFeature> NO_OP_PF = placedFeatureKey("no_op_pf");
@@ -57,6 +59,8 @@ public final class ModFeatureWorldGen {
 
     public static final ResourceKey<PlacedFeature> MOSSY_STONES_PLACED = placedFeatureKey("mossy_stones_placed");
     public static final ResourceKey<PlacedFeature> MOSSY_STONES_LUSH_PLACED = placedFeatureKey("mossy_stones_placed_lush");
+
+    public static final ResourceKey<PlacedFeature> STONY_CLIFFS_PLACED = placedFeatureKey("stony_cliffs_placed");
 
     private ModFeatureWorldGen() {
     }

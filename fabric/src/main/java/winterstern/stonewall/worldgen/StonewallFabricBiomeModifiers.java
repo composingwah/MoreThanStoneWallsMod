@@ -116,6 +116,13 @@ public final class StonewallFabricBiomeModifiers { // Modifies Biomes so that th
                     ModFeatureWorldGen.MOSSY_STONES_LUSH_PLACED
             );
         }
+        if (ConfigAccess.stonyCliffs()) {
+            BiomeModifications.addFeature(
+                    BiomeSelectors.foundInOverworld(),
+                    GenerationStep.Decoration.RAW_GENERATION,
+                    ModFeatureWorldGen.STONY_CLIFFS_PLACED
+            );
+        }
         if (ConfigAccess.disableVanillaStoneBlobs()) {
             BiomeModifications.create(Identifier.fromNamespaceAndPath(Constants.MOD_ID, "remove_vanilla_stone_blobs"))
                     .add(ModificationPhase.REMOVALS,

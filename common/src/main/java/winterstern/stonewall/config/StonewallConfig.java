@@ -93,6 +93,11 @@ public class StonewallConfig extends Config {
         @Desc("Naturally generates mossy stones in a few places, replacing the normal stones")
         @RequiresAction(action = Action.RELOAD_DATA)
         public ValidatedBoolean mossyExposedStones = new ValidatedBoolean(true);
+
+        @Name("Stony cliffs")
+        @Desc("Replaces unsightly dirt cliffs with much more realistic stony cliffs")
+        @RequiresAction(action = Action.RELOAD_DATA)
+        public ValidatedBoolean stonyCliffs = new ValidatedBoolean(true);
     }
 
     @Name("Compatibility Settings")

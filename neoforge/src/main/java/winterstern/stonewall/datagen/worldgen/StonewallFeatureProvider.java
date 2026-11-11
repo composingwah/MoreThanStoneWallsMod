@@ -200,6 +200,16 @@ public final class StonewallFeatureProvider {
                         10, 0.7F
                 )
         ));
+        context.register(ModFeatureWorldGen.STONY_CLIFFS, new ConfiguredFeature<>(
+                StonewallNeoForge.STONY_CLIFFS_FEATURE.get(),
+                new BetterCliffFacesConfig(
+                        Blocks.STONE.defaultBlockState(),
+                        Blocks.STONE.defaultBlockState(),
+                        blocks.getOrThrow(ModBlockTags.STONY_CLIFFS_REPLACEABLE),
+                        biomes.getOrThrow(ModBiomeTags.STONY_CLIFFS_WHITELIST),
+                        biomes.getOrThrow(ModBiomeTags.STONY_CLIFFS_BLACKLIST)
+                )
+        ));
     }
 
     public static void bootstrapPlacedFeatures(BootstrapContext<PlacedFeature> context) {
@@ -393,6 +403,15 @@ public final class StonewallFeatureProvider {
                                 HeightRangePlacement.uniform(VerticalAnchor.bottom(), VerticalAnchor.top()),
                                 EnvironmentScanPlacement.scanningFor(Direction.DOWN, BlockPredicate.matchesTag(ModBlockTags.STONES_OVERWORLD),
                                         BlockPredicate.insideWorld(new Vec3i(0, 0, 0)), 32),
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(ModFeatureWorldGen.STONY_CLIFFS_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(ModFeatureWorldGen.STONY_CLIFFS),
+                        List.of(
+                                HeightmapPlacement.onHeightmap(Heightmap.Types.WORLD_SURFACE_WG),
                                 BiomeFilter.biome()
                         )
                 )

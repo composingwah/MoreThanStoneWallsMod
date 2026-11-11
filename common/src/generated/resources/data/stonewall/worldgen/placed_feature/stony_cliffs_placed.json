@@ -1,0 +1,12 @@
+{
+  "feature": "stonewall:stony_cliffs",
+  "placement": [
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}
