@@ -25,6 +25,18 @@ public class StonewallFabric implements ModInitializer {
                 Constants.id("custom_stone_generation_feature"),
                 new CustomStoneGenerationFeature(CustomStoneGenerationConfig.CODEC)
         );
+        Registry.register(BuiltInRegistries.FEATURE,
+                Constants.id("cave_floor_feature"),
+                new CaveFloorGenerationFeature(CaveFloorGenerationConfig.CODEC)
+        );
+        Registry.register(BuiltInRegistries.FEATURE,
+                Constants.id("mossy_stones_feature"),
+                new MossyStoneGenerationFeature(MossyStoneGenerationConfig.CODEC)
+        );
+        Registry.register(BuiltInRegistries.FEATURE,
+                Constants.id("stony_cliffs_feature"),
+                new BetterCliffFacesFeature(BetterCliffFacesConfig.CODEC)
+        );
         StonewallFabricBiomeModifiers.load();
     }
 }

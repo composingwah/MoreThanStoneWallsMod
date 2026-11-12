@@ -4,8 +4,8 @@ import it.unimi.dsi.fastutil.objects.Object2ObjectArrayMap;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.properties.WoodType;
-import net.rebel459.drops_backport.registry.DBBlocks;
 import net.rebel459.drops_backport.sound.DBSoundTypes;
+import winterstern.stonewall.init.various.LazySoundType;
 
 import java.util.Map;
 import java.util.stream.Stream;
@@ -22,11 +22,11 @@ public record ModDBWoodTypes() {
     }
 
     public static final WoodType SULFUR = ModDBWoodTypes.register(new WoodType(
-                    "sulfur", DBBlocks.SULFUR_BRICKS.getBlockSetType().get(), DBSoundTypes.SULFUR.get(), SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
+                    "sulfur", ModDBBlockSetTypes.SULFUR, new LazySoundType(DBSoundTypes.SULFUR), SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
             )
     );
     public static final WoodType CINNABAR = ModDBWoodTypes.register(new WoodType(
-                    "cinnabar", DBBlocks.CINNABAR_BRICKS.getBlockSetType().get(), DBSoundTypes.CINNABAR.get(), SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
+                    "cinnabar", ModDBBlockSetTypes.CINNABAR, new LazySoundType(DBSoundTypes.CINNABAR), SoundType.CHERRY_WOOD_HANGING_SIGN, SoundEvents.CHERRY_WOOD_FENCE_GATE_CLOSE, SoundEvents.CHERRY_WOOD_FENCE_GATE_OPEN
             )
     );
 }

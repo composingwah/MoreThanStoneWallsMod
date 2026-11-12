@@ -2,7 +2,7 @@
   "type": "stonewall:stony_cliffs_feature",
   "config": {
     "biomeBlacklist": "#stonewall:stony_cliffs_blacklist",
-    "biomeWhitelist": "#minecraft:is_overworld",
+    "biomeWhitelist": "#stonewall:stony_cliffs_whitelist",
     "lowerMaterial": {
       "Name": "minecraft:stone"
     },

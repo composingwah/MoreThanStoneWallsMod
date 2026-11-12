@@ -13,6 +13,10 @@
       "required": false
     },
     {
+      "id": "#c:sandstone/blocks",
+      "required": false
+    },
+    {
       "id": "#regions_unexplored:silt/all",
       "required": false
     },

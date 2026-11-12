@@ -1,6 +1,5 @@
 package winterstern.stonewall.init.registry.compat.BOP;
 
-import biomesoplenty.api.block.BOPBlocks;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
@@ -42,10 +41,20 @@ public final class ModBOPBlocks {
                         .ofFullCopy(base.get())
                         .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
     }
+    static BlockWithItemRegistryHandle<ModBlock> block(String name, BlockBehaviour.Properties properties) {
+        return block(name, _ ->
+                new ModBlock(properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
     static BlockWithItemRegistryHandle<ModStairBlock> stairs(String name, Supplier<Block> base) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
                 new ModStairBlock(BlockBehaviour.Properties
                         .ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
+    static BlockWithItemRegistryHandle<ModStairBlock> stairs(String name, BlockBehaviour.Properties properties) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModStairBlock(properties
                         .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
     }
     static BlockWithItemRegistryHandle<ModSlabBlock> slab(String name, Supplier<Block> base) {
@@ -54,10 +63,20 @@ public final class ModBOPBlocks {
                         .ofFullCopy(base.get())
                         .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
     }
+    static BlockWithItemRegistryHandle<ModSlabBlock> slab(String name, BlockBehaviour.Properties properties) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModSlabBlock(properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
     static BlockWithItemRegistryHandle<ModWallBlock> wall(String name, Supplier<Block> base) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
                 new ModWallBlock(BlockBehaviour.Properties
                         .ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
+    static BlockWithItemRegistryHandle<ModWallBlock> wall(String name, BlockBehaviour.Properties properties) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModWallBlock(properties
                         .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
     }
     static BlockWithItemRegistryHandle<ModFenceBlock> fence(String name, Supplier<Block> base) {
@@ -87,6 +106,17 @@ public final class ModBOPBlocks {
     static BlockWithItemRegistryHandle<ModButtonBlock> button(String name, Supplier<Block> base) {
         return button(name, base, BlockSetType.STONE);
     }
+    static BlockWithItemRegistryHandle<ModButtonBlock> button(String name, BlockBehaviour.Properties properties, BlockSetType type, int pressedTime) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModButtonBlock(type, pressedTime, properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
+    static BlockWithItemRegistryHandle<ModButtonBlock> button(String name, BlockBehaviour.Properties properties, BlockSetType type) {
+        return button(name, properties, type, 20);
+    }
+    static BlockWithItemRegistryHandle<ModButtonBlock> button(String name, BlockBehaviour.Properties properties) {
+        return button(name, properties, BlockSetType.STONE);
+    }
     static BlockWithItemRegistryHandle<ModPressurePlateBlock> pressurePlate(String name, Supplier<Block> base, BlockSetType type, int time) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
                 new ModPressurePlateBlock(type, BlockBehaviour.Properties.ofFullCopy((BlockBehaviour) base.get())
@@ -97,6 +127,17 @@ public final class ModBOPBlocks {
     }
     static BlockWithItemRegistryHandle<ModPressurePlateBlock> pressurePlate(String name, Supplier<Block> base) {
         return pressurePlate(name, base, BlockSetType.STONE);
+    }
+    static BlockWithItemRegistryHandle<ModPressurePlateBlock> pressurePlate(String name, BlockBehaviour.Properties properties, BlockSetType type, int time) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModPressurePlateBlock(type, properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), time));
+    }
+    static BlockWithItemRegistryHandle<ModPressurePlateBlock> pressurePlate(String name, BlockBehaviour.Properties properties, BlockSetType type) {
+        return pressurePlate(name, properties, type, 20);
+    }
+    static BlockWithItemRegistryHandle<ModPressurePlateBlock> pressurePlate(String name, BlockBehaviour.Properties properties) {
+        return pressurePlate(name, properties, BlockSetType.STONE);
     }
     static BlockWithItemRegistryHandle<ModAmethystBlock> gemBlock(String name, Supplier<Block> base) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
@@ -111,9 +152,21 @@ public final class ModBOPBlocks {
                         .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
         );
     }
+    static BlockWithItemRegistryHandle<ModAmethystBlock> gemBlock(String name, BlockBehaviour.Properties properties) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModAmethystBlock(properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+        );
+    }
     static BlockWithItemRegistryHandle<ModAmethystStairBlock> gemStairs(String name, Supplier<Block> base) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
                 new ModAmethystStairBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+        );
+    }
+    static BlockWithItemRegistryHandle<ModAmethystStairBlock> gemStairs(String name, BlockBehaviour.Properties properties) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModAmethystStairBlock(properties
                         .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
         );
     }
@@ -123,9 +176,21 @@ public final class ModBOPBlocks {
                         .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
         );
     }
+    static BlockWithItemRegistryHandle<ModAmethystSlabBlock> gemSlab(String name, BlockBehaviour.Properties properties) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModAmethystSlabBlock(properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+        );
+    }
     static BlockWithItemRegistryHandle<ModAmethystWallBlock> gemWall(String name, Supplier<Block> base) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
                 new ModAmethystWallBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+        );
+    }
+    static BlockWithItemRegistryHandle<ModAmethystWallBlock> gemWall(String name, BlockBehaviour.Properties properties) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModAmethystWallBlock(properties
                         .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
         );
     }
@@ -147,19 +212,49 @@ public final class ModBOPBlocks {
     //White Sandstone Blocks
 
     public static final BlockWithItemRegistryHandle<ModWallBlock> SMOOTH_WHITE_SANDSTONE_WALL =
-            wall("smooth_white_sandstone_wall", () -> BOPBlocks.SMOOTH_BLACK_SANDSTONE);
+            wall("smooth_white_sandstone_wall", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(2.0F, 6.0F)
+            );
 
     public static final BlockWithItemRegistryHandle<ModStairBlock> CUT_WHITE_SANDSTONE_STAIRS =
-            stairs("cut_white_sandstone_stairs", () -> BOPBlocks.CUT_WHITE_SANDSTONE);
+            stairs("cut_white_sandstone_stairs", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.8F)
+            );
     public static final BlockWithItemRegistryHandle<ModWallBlock> CUT_WHITE_SANDSTONE_WALL =
-            wall("cut_white_sandstone_wall", () -> BOPBlocks.CUT_WHITE_SANDSTONE);
+            wall("cut_white_sandstone_wall", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.8F)
+            );
     public static final BlockWithItemRegistryHandle<ModButtonBlock> CUT_WHITE_SANDSTONE_BUTTON =
-            button("cut_white_sandstone_button", () -> BOPBlocks.CUT_WHITE_SANDSTONE);
+            button("cut_white_sandstone_button", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.8F)
+            );
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> CUT_WHITE_SANDSTONE_PRESSURE_PLATE =
-            pressurePlate("cut_white_sandstone_pressure_plate", () -> BOPBlocks.CUT_WHITE_SANDSTONE);
+            pressurePlate("cut_white_sandstone_pressure_plate", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.8F)
+            );
 
     public static final BlockWithItemRegistryHandle<ModBlock> WHITE_SANDSTONE_BRICKS =
-            block("white_sandstone_bricks", () -> BOPBlocks.CUT_WHITE_SANDSTONE);
+            block("white_sandstone_bricks", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.0F)
+            );
     public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_WHITE_SANDSTONE_BRICKS =
             block("cracked_white_sandstone_bricks", () -> ModBOPBlocks.WHITE_SANDSTONE_BRICKS.block().get());
     public static final BlockWithItemRegistryHandle<ModStairBlock> WHITE_SANDSTONE_BRICK_STAIRS =
@@ -187,19 +282,49 @@ public final class ModBOPBlocks {
     //Orange Sandstone Blocks
 
     public static final BlockWithItemRegistryHandle<ModWallBlock> SMOOTH_ORANGE_SANDSTONE_WALL =
-            wall("smooth_orange_sandstone_wall", () -> BOPBlocks.SMOOTH_BLACK_SANDSTONE);
+            wall("smooth_orange_sandstone_wall", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(2.0F, 6.0F)
+            );
 
     public static final BlockWithItemRegistryHandle<ModStairBlock> CUT_ORANGE_SANDSTONE_STAIRS =
-            stairs("cut_orange_sandstone_stairs", () -> BOPBlocks.CUT_ORANGE_SANDSTONE);
+            stairs("cut_orange_sandstone_stairs", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.8F)
+            );
     public static final BlockWithItemRegistryHandle<ModWallBlock> CUT_ORANGE_SANDSTONE_WALL =
-            wall("cut_orange_sandstone_wall", () -> BOPBlocks.CUT_ORANGE_SANDSTONE);
+            wall("cut_orange_sandstone_wall", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.8F)
+            );
     public static final BlockWithItemRegistryHandle<ModButtonBlock> CUT_ORANGE_SANDSTONE_BUTTON =
-            button("cut_orange_sandstone_button", () -> BOPBlocks.CUT_ORANGE_SANDSTONE);
+            button("cut_orange_sandstone_button", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.8F)
+            );
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> CUT_ORANGE_SANDSTONE_PRESSURE_PLATE =
-            pressurePlate("cut_orange_sandstone_pressure_plate", () -> BOPBlocks.CUT_ORANGE_SANDSTONE);
+            pressurePlate("cut_orange_sandstone_pressure_plate", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.8F)
+            );
 
     public static final BlockWithItemRegistryHandle<ModBlock> ORANGE_SANDSTONE_BRICKS =
-            block("orange_sandstone_bricks", () -> BOPBlocks.CUT_ORANGE_SANDSTONE);
+            block("orange_sandstone_bricks", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.0F)
+            );
     public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_ORANGE_SANDSTONE_BRICKS =
             block("cracked_orange_sandstone_bricks", () -> ModBOPBlocks.ORANGE_SANDSTONE_BRICKS.block().get());
     public static final BlockWithItemRegistryHandle<ModStairBlock> ORANGE_SANDSTONE_BRICK_STAIRS =
@@ -227,19 +352,49 @@ public final class ModBOPBlocks {
     //Black Sandstone Blocks
 
     public static final BlockWithItemRegistryHandle<ModWallBlock> SMOOTH_BLACK_SANDSTONE_WALL =
-            wall("smooth_black_sandstone_wall", () -> BOPBlocks.SMOOTH_BLACK_SANDSTONE);
+            wall("smooth_black_sandstone_wall", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(2.0F, 6.0F)
+            );
 
     public static final BlockWithItemRegistryHandle<ModStairBlock> CUT_BLACK_SANDSTONE_STAIRS =
-            stairs("cut_black_sandstone_stairs", () -> BOPBlocks.CUT_BLACK_SANDSTONE);
+            stairs("cut_black_sandstone_stairs", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.8F)
+            );
     public static final BlockWithItemRegistryHandle<ModWallBlock> CUT_BLACK_SANDSTONE_WALL =
-            wall("cut_black_sandstone_wall", () -> BOPBlocks.CUT_BLACK_SANDSTONE);
+            wall("cut_black_sandstone_wall", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.8F)
+            );
     public static final BlockWithItemRegistryHandle<ModButtonBlock> CUT_BLACK_SANDSTONE_BUTTON =
-            button("cut_black_sandstone_button", () -> BOPBlocks.CUT_BLACK_SANDSTONE);
+            button("cut_black_sandstone_button", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.8F)
+            );
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> CUT_BLACK_SANDSTONE_PRESSURE_PLATE =
-            pressurePlate("cut_black_sandstone_pressure_plate", () -> BOPBlocks.CUT_BLACK_SANDSTONE);
+            pressurePlate("cut_black_sandstone_pressure_plate", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.8F)
+            );
 
     public static final BlockWithItemRegistryHandle<ModBlock> BLACK_SANDSTONE_BRICKS =
-            block("black_sandstone_bricks", () -> BOPBlocks.CUT_BLACK_SANDSTONE);
+            block("black_sandstone_bricks", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.QUARTZ)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.0F)
+            );
     public static final BlockWithItemRegistryHandle<ModBlock> CRACKED_BLACK_SANDSTONE_BRICKS =
             block("cracked_black_sandstone_bricks", () -> ModBOPBlocks.BLACK_SANDSTONE_BRICKS.block().get());
     public static final BlockWithItemRegistryHandle<ModStairBlock> BLACK_SANDSTONE_BRICK_STAIRS =
@@ -267,14 +422,34 @@ public final class ModBOPBlocks {
     //Brimstone Blocks
 
     public static final BlockWithItemRegistryHandle<ModStairBlock> BRIMSTONE_STAIRS =
-            stairs("brimstone_stairs", () -> BOPBlocks.BRIMSTONE);
+            stairs("brimstone_stairs", BlockBehaviour.Properties.of()
+                            .instrument(NoteBlockInstrument.BASEDRUM)
+                            .mapColor(MapColor.COLOR_YELLOW)
+                            .requiresCorrectToolForDrops()
+                            .strength(0.5F)
+                    );
     public static final BlockWithItemRegistryHandle<ModSlabBlock> BRIMSTONE_SLAB =
-            slab("brimstone_slab", () -> BOPBlocks.BRIMSTONE);
+            slab("brimstone_slab", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.5F)
+            );
     public static final BlockWithItemRegistryHandle<ModWallBlock> BRIMSTONE_WALL =
-            wall("brimstone_wall", () -> BOPBlocks.BRIMSTONE);
+            wall("brimstone_wall", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .requiresCorrectToolForDrops()
+                    .strength(0.5F)
+            );
 
     public static final BlockWithItemRegistryHandle<ModBlock> SMOOTH_BRIMSTONE =
-            block("smooth_brimstone", () -> BOPBlocks.BRIMSTONE_BRICKS);
+            block("smooth_brimstone", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.5F, 6.0F)
+            );
     public static final BlockWithItemRegistryHandle<ModStairBlock> SMOOTH_BRIMSTONE_STAIRS =
             stairs("smooth_brimstone_stairs", () -> ModBOPBlocks.SMOOTH_BRIMSTONE.block().get());
     public static final BlockWithItemRegistryHandle<ModSlabBlock> SMOOTH_BRIMSTONE_SLAB =
@@ -287,7 +462,12 @@ public final class ModBOPBlocks {
             pressurePlate("smooth_brimstone_pressure_plate", () -> ModBOPBlocks.SMOOTH_BRIMSTONE.block().get(), ModBlockSetTypes.STONES);
 
     public static final BlockWithItemRegistryHandle<ModBlock> BRIMSTONE_TILES =
-            block("brimstone_tiles", () -> BOPBlocks.BRIMSTONE_BRICKS);
+            block("brimstone_tiles", BlockBehaviour.Properties.of()
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .requiresCorrectToolForDrops()
+                    .strength(1.0F, 3.0F)
+            );
     public static final BlockWithItemRegistryHandle<ModStairBlock> BRIMSTONE_TILE_STAIRS =
             stairs("brimstone_tile_stairs", () -> ModBOPBlocks.BRIMSTONE_TILES.block().get());
     public static final BlockWithItemRegistryHandle<ModSlabBlock> BRIMSTONE_TILE_SLAB =
@@ -302,16 +482,46 @@ public final class ModBOPBlocks {
     //Rose Quartz Blocks
 
     public static final BlockWithItemRegistryHandle<ModAmethystStairBlock> ROSE_QUARTZ_STAIRS =
-            gemStairs("rose_quartz_stairs", () -> BOPBlocks.ROSE_QUARTZ_BLOCK);
+            gemStairs("rose_quartz_stairs", BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.CRIMSON_STEM)
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+                    .lightLevel((state) -> 10)
+            );
     public static final BlockWithItemRegistryHandle<ModAmethystSlabBlock> ROSE_QUARTZ_SLAB =
-            gemSlab("rose_quartz_slab", () -> BOPBlocks.ROSE_QUARTZ_BLOCK);
+            gemSlab("rose_quartz_slab", BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.CRIMSON_STEM)
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+                    .lightLevel((state) -> 10)
+            );
     public static final BlockWithItemRegistryHandle<ModAmethystWallBlock> ROSE_QUARTZ_WALL =
-            gemWall("rose_quartz_wall", () -> BOPBlocks.ROSE_QUARTZ_BLOCK);
+            gemWall("rose_quartz_wall", BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.CRIMSON_STEM)
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+                    .lightLevel((state) -> 10)
+            );
 
     public static final BlockWithItemRegistryHandle<ModAmethystBlock> POLISHED_ROSE_QUARTZ_BLOCK =
-            gemBlock("polished_rose_quartz_block", () -> BOPBlocks.ROSE_QUARTZ_BLOCK, 6);
+            gemBlock("polished_rose_quartz_block", BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.CRIMSON_STEM)
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+                    .lightLevel((state) -> 6)
+            );
     public static final BlockWithItemRegistryHandle<ModAmethystBlock> CHISELED_ROSE_QUARTZ_BLOCK =
-            gemBlock("chiseled_rose_quartz_block", () -> ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get(), 11);
+            gemBlock("chiseled_rose_quartz_block", BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.CRIMSON_STEM)
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+                    .lightLevel((state) -> 11)
+            );
     public static final BlockWithItemRegistryHandle<ModAmethystStairBlock> POLISHED_ROSE_QUARTZ_STAIRS =
             gemStairs("polished_rose_quartz_stairs", () -> ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get());
     public static final BlockWithItemRegistryHandle<ModAmethystSlabBlock> POLISHED_ROSE_QUARTZ_SLAB =
@@ -328,7 +538,13 @@ public final class ModBOPBlocks {
             pressurePlate("polished_rose_quartz_pressure_plate", () -> ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get(), ModBlockSetTypes.AMETHYST);
 
     public static final BlockWithItemRegistryHandle<ModAmethystBlock> POLISHED_ROSE_QUARTZ_BRICKS =
-            gemBlock("polished_rose_quartz_bricks", () -> ModBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get(), 4);
+            gemBlock("polished_rose_quartz_bricks", BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.CRIMSON_STEM)
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+                    .lightLevel((state) -> 4)
+            );
     public static final BlockWithItemRegistryHandle<ModAmethystStairBlock> POLISHED_ROSE_QUARTZ_BRICK_STAIRS =
             gemStairs("polished_rose_quartz_brick_stairs", () -> ModBOPBlocks.POLISHED_ROSE_QUARTZ_BRICKS.block().get());
     public static final BlockWithItemRegistryHandle<ModAmethystSlabBlock> POLISHED_ROSE_QUARTZ_BRICK_SLAB =

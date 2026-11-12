@@ -11,6 +11,8 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.Items;
 import winterstern.stonewall.worldgen.ModFeatureWorldGen;
 
+import java.util.Objects;
+
 public class CommonClass {
 
     public static boolean fzzyConfigLoaded() {

@@ -148,6 +148,8 @@ public class StonewallBiomeTagProvider extends BiomeTagsProvider {
                 .addOptional(BOPBiomes.WASTELAND)
                 .addOptional(RUBiomes.CHALK_CLIFFS);
         tag(ModBiomeTags.STONY_CLIFFS_WHITELIST)
+                .addOptional(RUBiomes.DRY_BUSHLAND)
+                .addOptional(RUBiomes.OLD_GROWTH_FOREST)
                 .addOptional(BOPBiomes.DRYLAND)
                 .addOptional(BOPBiomes.WASTELAND_STEPPE);
 

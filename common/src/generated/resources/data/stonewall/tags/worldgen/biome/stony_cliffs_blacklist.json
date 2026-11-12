@@ -41,10 +41,6 @@
       "required": false
     },
     {
-      "id": "#c:is_wasteland",
-      "required": false
-    },
-    {
       "id": "minecraft:windswept_savanna",
       "required": false
     },
@@ -78,6 +74,10 @@
     },
     {
       "id": "biomesoplenty:crag",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:wasteland",
       "required": false
     },
     {

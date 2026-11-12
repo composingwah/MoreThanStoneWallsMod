@@ -12,7 +12,6 @@ import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.block.state.properties.WoodType;
 import net.minecraft.world.level.material.MapColor;
-import net.regions_unexplored.registry.RUBlocks;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.block.*;
 import winterstern.stonewall.init.block.cryingObsidian.ModCryingObsidianSlabBlock;
@@ -48,11 +47,21 @@ public final class ModRUBlocks {
                         .ofFullCopy(base.get())
                         .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
     }
+    static BlockWithItemRegistryHandle<ModBlock> block(String name, BlockBehaviour.Properties properties) {
+        return block(name, _ ->
+                new ModBlock(properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
 
     static BlockWithItemRegistryHandle<ModStairBlock> stairs(String name, Supplier<Block> base) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
                 new ModStairBlock(BlockBehaviour.Properties
                         .ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
+    static BlockWithItemRegistryHandle<ModStairBlock> stairs(String name, BlockBehaviour.Properties properties) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModStairBlock(properties
                         .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
     }
 
@@ -62,11 +71,21 @@ public final class ModRUBlocks {
                         .ofFullCopy(base.get())
                         .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
     }
+    static BlockWithItemRegistryHandle<ModSlabBlock> slab(String name, BlockBehaviour.Properties properties) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModSlabBlock(properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
 
     static BlockWithItemRegistryHandle<ModWallBlock> wall(String name, Supplier<Block> base) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
                 new ModWallBlock(BlockBehaviour.Properties
                         .ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
+    static BlockWithItemRegistryHandle<ModWallBlock> wall(String name, BlockBehaviour.Properties properties) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModWallBlock(properties
                         .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
     }
 
@@ -94,13 +113,23 @@ public final class ModRUBlocks {
                         .ofFullCopy(base.get())
                         .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
     }
-
     static BlockWithItemRegistryHandle<ModButtonBlock> button(String name, Supplier<Block> base, BlockSetType type) {
         return button(name, base, type, 20);
     }
-
     static BlockWithItemRegistryHandle<ModButtonBlock> button(String name, Supplier<Block> base) {
         return button(name, base, BlockSetType.STONE);
+    }
+
+    static BlockWithItemRegistryHandle<ModButtonBlock> button(String name, BlockBehaviour.Properties properties, BlockSetType type, int pressedTime) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModButtonBlock(type, pressedTime, properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name)))));
+    }
+    static BlockWithItemRegistryHandle<ModButtonBlock> button(String name, BlockBehaviour.Properties properties, BlockSetType type) {
+        return button(name, properties, type, 20);
+    }
+    static BlockWithItemRegistryHandle<ModButtonBlock> button(String name, BlockBehaviour.Properties properties) {
+        return button(name, properties, BlockSetType.STONE);
     }
 
     static BlockWithItemRegistryHandle<ModPressurePlateBlock> pressurePlate(String name, Supplier<Block> base, BlockSetType type, int time) {
@@ -108,13 +137,23 @@ public final class ModRUBlocks {
                 new ModPressurePlateBlock(type, BlockBehaviour.Properties.ofFullCopy((BlockBehaviour) base.get())
                         .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), time));
     }
-
     static BlockWithItemRegistryHandle<ModPressurePlateBlock> pressurePlate(String name, Supplier<Block> base, BlockSetType type) {
         return pressurePlate(name, base, type, 20);
     }
-
     static BlockWithItemRegistryHandle<ModPressurePlateBlock> pressurePlate(String name, Supplier<Block> base) {
         return pressurePlate(name, base, BlockSetType.STONE);
+    }
+
+    static BlockWithItemRegistryHandle<ModPressurePlateBlock> pressurePlate(String name, BlockBehaviour.Properties properties, BlockSetType type, int time) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new ModPressurePlateBlock(type, properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), time));
+    }
+    static BlockWithItemRegistryHandle<ModPressurePlateBlock> pressurePlate(String name, BlockBehaviour.Properties properties, BlockSetType type) {
+        return pressurePlate(name, properties, type, 20);
+    }
+    static BlockWithItemRegistryHandle<ModPressurePlateBlock> pressurePlate(String name, BlockBehaviour.Properties properties) {
+        return pressurePlate(name, properties, BlockSetType.STONE);
     }
 
     static BlockWithItemRegistryHandle<ModExperienceBlock> ores(String name, IntProvider intProvider, float strength) {
@@ -186,10 +225,24 @@ public final class ModRUBlocks {
     //Chalk
 
     public static final BlockWithItemRegistryHandle<ModWallBlock> CHALK_WALL =
-            wall("chalk_wall", RUBlocks.CHALK);
+            wall("chalk_wall",
+                    BlockBehaviour.Properties.of()
+                            .mapColor(MapColor.STONE)
+                            .instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.TUFF)
+                            .strength(0.5F)
+                            .requiresCorrectToolForDrops()
+                    );
 
     public static final BlockWithItemRegistryHandle<ModBlock> COBBLED_CHALK =
-            block("cobbled_chalk", RUBlocks.POLISHED_CHALK);
+            block("cobbled_chalk",
+                    BlockBehaviour.Properties.of()
+                            .mapColor(MapColor.STONE)
+                            .instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.TUFF)
+                            .strength(0.5F)
+                            .requiresCorrectToolForDrops()
+            );
     public static final BlockWithItemRegistryHandle<ModStairBlock> COBBLED_CHALK_STAIRS =
             stairs("cobbled_chalk_stairs", () -> ModRUBlocks.COBBLED_CHALK.block().get());
     public static final BlockWithItemRegistryHandle<ModSlabBlock> COBBLED_CHALK_SLAB =
@@ -198,17 +251,52 @@ public final class ModRUBlocks {
             wall("cobbled_chalk_wall", () -> ModRUBlocks.COBBLED_CHALK.block().get());
 
     public static final BlockWithItemRegistryHandle<ModWallBlock> POLISHED_CHALK_WALL =
-            wall("polished_chalk_wall", RUBlocks.POLISHED_CHALK);
+            wall("polished_chalk_wall",
+                    BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.STONE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.TUFF)
+                    .strength(0.5F)
+                    .requiresCorrectToolForDrops()
+            );
     public static final BlockWithItemRegistryHandle<ModButtonBlock> POLISHED_CHALK_BUTTON =
-            button("polished_chalk_button", RUBlocks.POLISHED_CHALK, ModBlockSetTypes.TUFF);
+            button("polished_chalk_button",
+                    BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.STONE)
+                    .instrument(NoteBlockInstrument.BASEDRUM)
+                    .sound(SoundType.TUFF)
+                    .strength(0.5F)
+                    .requiresCorrectToolForDrops(),
+                    ModBlockSetTypes.TUFF);
     public static final BlockWithItemRegistryHandle<ModPressurePlateBlock> POLISHED_CHALK_PRESSURE_PLATE =
-            pressurePlate("polished_chalk_pressure_plate", RUBlocks.POLISHED_CHALK, ModBlockSetTypes.TUFF);
+            pressurePlate("polished_chalk_pressure_plate",
+                    BlockBehaviour.Properties.of()
+                            .mapColor(MapColor.STONE)
+                            .instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.TUFF)
+                            .strength(0.5F)
+                            .requiresCorrectToolForDrops(),
+                    ModBlockSetTypes.TUFF);
 
     public static final BlockWithItemRegistryHandle<ModWallBlock> CHALK_BRICK_WALL =
-            wall("chalk_brick_wall", RUBlocks.CHALK_BRICKS);
+            wall("chalk_brick_wall",
+                    BlockBehaviour.Properties.of()
+                            .mapColor(MapColor.STONE)
+                            .instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.TUFF)
+                            .strength(0.5F)
+                            .requiresCorrectToolForDrops()
+            );
 
     public static final BlockWithItemRegistryHandle<ModBlock> CHALK_TILES =
-            block("chalk_tiles", RUBlocks.CHALK_BRICKS);
+            block("chalk_tiles",
+                    BlockBehaviour.Properties.of()
+                            .mapColor(MapColor.STONE)
+                            .instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.TUFF)
+                            .strength(0.5F)
+                            .requiresCorrectToolForDrops()
+            );
     public static final BlockWithItemRegistryHandle<ModStairBlock> CHALK_TILE_STAIRS =
             stairs("chalk_tile_stairs", () -> ModRUBlocks.CHALK_TILES.block().get());
     public static final BlockWithItemRegistryHandle<ModSlabBlock> CHALK_TILE_SLAB =
@@ -223,7 +311,14 @@ public final class ModRUBlocks {
     //Mossy Chalk Blocks
 
     public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_CHALK =
-            block("mossy_chalk", RUBlocks.CHALK);
+            block("mossy_chalk",
+                    BlockBehaviour.Properties.of()
+                            .mapColor(MapColor.STONE)
+                            .instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.TUFF)
+                            .strength(0.5F)
+                            .requiresCorrectToolForDrops()
+            );
     public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_CHALK_STAIRS =
             stairs("mossy_chalk_stairs", () -> ModRUBlocks.MOSSY_CHALK.block().get());
     public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_CHALK_SLAB =
@@ -241,7 +336,14 @@ public final class ModRUBlocks {
             wall("mossy_cobbled_chalk_wall", () -> ModRUBlocks.MOSSY_COBBLED_CHALK.block().get());
 
     public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_POLISHED_CHALK =
-            block("mossy_polished_chalk", RUBlocks.POLISHED_CHALK);
+            block("mossy_polished_chalk",
+                    BlockBehaviour.Properties.of()
+                            .mapColor(MapColor.STONE)
+                            .instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.TUFF)
+                            .strength(0.5F)
+                            .requiresCorrectToolForDrops()
+            );
     public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_POLISHED_CHALK_STAIRS =
             stairs("mossy_polished_chalk_stairs", () -> ModRUBlocks.MOSSY_POLISHED_CHALK.block().get());
     public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_POLISHED_CHALK_SLAB =
@@ -250,7 +352,14 @@ public final class ModRUBlocks {
             wall("mossy_polished_chalk_wall", () -> ModRUBlocks.MOSSY_POLISHED_CHALK.block().get());
 
     public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_CHALK_BRICKS =
-            block("mossy_chalk_bricks", RUBlocks.CHALK_BRICKS);
+            block("mossy_chalk_bricks",
+                    BlockBehaviour.Properties.of()
+                            .mapColor(MapColor.STONE)
+                            .instrument(NoteBlockInstrument.BASEDRUM)
+                            .sound(SoundType.TUFF)
+                            .strength(0.5F)
+                            .requiresCorrectToolForDrops()
+            );
     public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_CHALK_BRICK_STAIRS =
             stairs("mossy_chalk_brick_stairs", () -> ModRUBlocks.MOSSY_CHALK_BRICKS.block().get());
     public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_CHALK_BRICK_SLAB =
@@ -260,13 +369,13 @@ public final class ModRUBlocks {
     public static final BlockWithItemRegistryHandle<ModRotatedPillarBlock> MOSSY_CHALK_PILLAR =
             Services.REGISTRY.registerBlockWithItem("mossy_chalk_pillar", properties ->
                     new ModRotatedPillarBlock(
-                            BlockBehaviour.Properties
-                                    .ofFullCopy(RUBlocks.CHALK_PILLAR.get())
-                                    .setId(ResourceKey.create(
-                                                    Registries.BLOCK, Identifier.fromNamespaceAndPath(
-                                                            Constants.MOD_ID, "mossy_chalk_pillar")
-                                            )
-                                    )
+                            BlockBehaviour.Properties.of()
+                                    .mapColor(MapColor.STONE)
+                                    .instrument(NoteBlockInstrument.BASEDRUM)
+                                    .sound(SoundType.TUFF)
+                                    .strength(0.5F)
+                                    .requiresCorrectToolForDrops()
+                                    .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, "mossy_chalk_pillar")))
                     )
             );
 
@@ -286,22 +395,30 @@ public final class ModRUBlocks {
     //Argilite
 
     public static final BlockWithItemRegistryHandle<ModStairBlock> ARGILLITE_STAIRS =
-            stairs("argillite_stairs", RUBlocks.ARGILLITE);
+            stairs("argillite_stairs",
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.STONE)
+                            .mapColor(MapColor.TERRACOTTA_ORANGE)
+                            .sound(SoundType.CALCITE)
+            );
     public static final BlockWithItemRegistryHandle<ModSlabBlock> ARGILLITE_SLAB =
-            slab("argillite_slab", RUBlocks.ARGILLITE);
+            slab("argillite_slab",
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.STONE)
+                            .mapColor(MapColor.TERRACOTTA_ORANGE)
+                            .sound(SoundType.CALCITE)
+            );
     public static final BlockWithItemRegistryHandle<ModWallBlock> ARGILLITE_WALL =
-            wall("argillite_wall", RUBlocks.ARGILLITE);
+            wall("argillite_wall",
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.STONE)
+                            .mapColor(MapColor.TERRACOTTA_ORANGE)
+                            .sound(SoundType.CALCITE)
+            );
 
     public static final BlockWithItemRegistryHandle<ModBlock> COBBLED_ARGILLITE =
-            block("cobbled_argillite", properties -> new ModBlock(
-                    BlockBehaviour.Properties.ofFullCopy(RUBlocks.ARGILLITE.get())
-                            .strength(1.0F)
-                            .setId(ResourceKey.create(
-                                            Registries.BLOCK, Identifier.fromNamespaceAndPath(
-                                                    Constants.MOD_ID, "cobbled_argillite")
-                                    )
-                            )
-            ));
+            block("cobbled_argillite",
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.STONE)
+                            .mapColor(MapColor.TERRACOTTA_ORANGE)
+                            .sound(SoundType.CALCITE)
+            );
     public static final BlockWithItemRegistryHandle<ModStairBlock> COBBLED_ARGILLITE_STAIRS =
             stairs("cobbled_argillite_stairs", () -> ModRUBlocks.COBBLED_ARGILLITE.block().get());
     public static final BlockWithItemRegistryHandle<ModSlabBlock> COBBLED_ARGILLITE_SLAB =
@@ -310,15 +427,11 @@ public final class ModRUBlocks {
             wall("cobbled_argillite_wall", () -> ModRUBlocks.COBBLED_ARGILLITE.block().get());
 
     public static final BlockWithItemRegistryHandle<ModBlock> POLISHED_ARGILLITE =
-            block("polished_argillite", properties -> new ModBlock(
-                    BlockBehaviour.Properties.ofFullCopy(RUBlocks.ARGILLITE.get())
-                            .strength(1.2F)
-                            .setId(ResourceKey.create(
-                                            Registries.BLOCK, Identifier.fromNamespaceAndPath(
-                                                    Constants.MOD_ID, "polished_argillite")
-                                    )
-                            )
-            ));
+            block("polished_argillite",
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.STONE)
+                            .mapColor(MapColor.TERRACOTTA_ORANGE)
+                            .sound(SoundType.CALCITE)
+            );
     public static final BlockWithItemRegistryHandle<ModStairBlock> POLISHED_ARGILLITE_STAIRS =
             stairs("polished_argillite_stairs", () -> ModRUBlocks.POLISHED_ARGILLITE.block().get());
     public static final BlockWithItemRegistryHandle<ModSlabBlock> POLISHED_ARGILLITE_SLAB =
@@ -355,7 +468,11 @@ public final class ModRUBlocks {
     //Mossy Argilite Blocks
 
     public static final BlockWithItemRegistryHandle<ModBlock> MOSSY_ARGILLITE =
-            block("mossy_argillite", RUBlocks.ARGILLITE);
+            block("mossy_argillite",
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.STONE)
+                            .mapColor(MapColor.TERRACOTTA_ORANGE)
+                            .sound(SoundType.CALCITE)
+            );
     public static final BlockWithItemRegistryHandle<ModStairBlock> MOSSY_ARGILLITE_STAIRS =
             stairs("mossy_argillite_stairs", () -> ModRUBlocks.MOSSY_ARGILLITE.block().get());
     public static final BlockWithItemRegistryHandle<ModSlabBlock> MOSSY_ARGILLITE_SLAB =
@@ -416,7 +533,12 @@ public final class ModRUBlocks {
                     properties -> new ModCryingObsidianWallBlock(properties, 0));
 
     public static final BlockWithItemRegistryHandle<ModBlock> POLISHED_COBALT_OBSIDIAN =
-            block("polished_cobalt_obsidian", RUBlocks.COBALT_OBSIDIAN);
+            block("polished_cobalt_obsidian",
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.OBSIDIAN)
+                            .mapColor(MapColor.COLOR_BLACK)
+                            .requiresCorrectToolForDrops()
+                            .strength(50.0F, 1200.0F)
+            );
     public static final BlockWithItemRegistryHandle<ModStairBlock> POLISHED_COBALT_OBSIDIAN_STAIRS =
             stairs("polished_cobalt_obsidian_stairs", () -> ModRUBlocks.POLISHED_COBALT_OBSIDIAN.block().get());
     public static final BlockWithItemRegistryHandle<ModSlabBlock> POLISHED_COBALT_OBSIDIAN_SLAB =
