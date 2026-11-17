@@ -19,23 +19,23 @@ public class StonewallFabric implements ModInitializer {
         CommonClass.init();
         Registry.register(BuiltInRegistries.FEATURE,
                 Constants.id("small_noise_vein_feature"),
-                new SmallNoiseVeinFeature(SmallNoiseVeinConfig.CODEC)
+                new SWSmallNoiseVeinFeature(SWSmallNoiseVeinConfig.CODEC)
         );
         Registry.register(BuiltInRegistries.FEATURE,
                 Constants.id("custom_stone_generation_feature"),
-                new CustomStoneGenerationFeature(CustomStoneGenerationConfig.CODEC)
+                new SWCustomStoneGenerationFeature(SWCustomStoneGenerationConfig.CODEC)
         );
         Registry.register(BuiltInRegistries.FEATURE,
                 Constants.id("cave_floor_feature"),
-                new CaveFloorGenerationFeature(CaveFloorGenerationConfig.CODEC)
+                new SWCaveFloorGenerationFeature(SWCaveFloorGenerationConfig.CODEC)
         );
         Registry.register(BuiltInRegistries.FEATURE,
                 Constants.id("mossy_stones_feature"),
-                new MossyStoneGenerationFeature(MossyStoneGenerationConfig.CODEC)
+                new SWMossyStoneGenerationFeature(SWMossyStoneGenerationConfig.CODEC)
         );
         Registry.register(BuiltInRegistries.FEATURE,
                 Constants.id("stony_cliffs_feature"),
-                new BetterCliffFacesFeature(BetterCliffFacesConfig.CODEC)
+                new SWBetterCliffFacesFeature(SWBetterCliffFacesConfig.CODEC)
         );
         StonewallFabricBiomeModifiers.load();
     }

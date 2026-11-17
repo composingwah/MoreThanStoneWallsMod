@@ -35,6 +35,10 @@
     {
       "id": "stonewall:argillite_emerald_ore",
       "required": false
+    },
+    {
+      "id": "stonewall:travertine_emerald_ore",
+      "required": false
     }
   ]
 }

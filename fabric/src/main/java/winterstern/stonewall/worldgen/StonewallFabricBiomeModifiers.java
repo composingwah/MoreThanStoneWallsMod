@@ -10,8 +10,8 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.BiomeTags;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import winterstern.stonewall.Constants;
-import winterstern.stonewall.config.ConfigAccess;
-import winterstern.stonewall.init.registry.ModBiomeTags;
+import winterstern.stonewall.config.SWConfigAccess;
+import winterstern.stonewall.init.registry.SWBiomeTags;
 
 public final class StonewallFabricBiomeModifiers { // Modifies Biomes so that they place the specified features
     private StonewallFabricBiomeModifiers() {
@@ -21,112 +21,112 @@ public final class StonewallFabricBiomeModifiers { // Modifies Biomes so that th
         BiomeModifications.addFeature(
                 BiomeSelectors.foundInOverworld(),
                 GenerationStep.Decoration.UNDERGROUND_ORES,
-                ModFeatureWorldGen.MALACHITE_ORE_PLACED_OVERWORLD
+                StonewallFeatureWorldGen.MALACHITE_ORE_PLACED_OVERWORLD
         );
         BiomeModifications.addFeature(
-                BiomeSelectors.tag(ModBiomeTags.GENERATES_DRIPSTONE_MALACHITE),
+                BiomeSelectors.tag(SWBiomeTags.GENERATES_DRIPSTONE_MALACHITE),
                 GenerationStep.Decoration.UNDERGROUND_ORES,
-                ModFeatureWorldGen.MALACHITE_ORE_PLACED_DRIPSTONE_CAVE
+                StonewallFeatureWorldGen.MALACHITE_ORE_PLACED_DRIPSTONE_CAVE
         );
-        if (ConfigAccess.generateCustomOreVeins()) {
+        if (SWConfigAccess.generateCustomOreVeins()) {
             BiomeModifications.addFeature(
-                    BiomeSelectors.tag(ModBiomeTags.GENERATES_CALCITE_MALACHITE_VEINS),
+                    BiomeSelectors.tag(SWBiomeTags.GENERATES_CALCITE_MALACHITE_VEINS),
                     GenerationStep.Decoration.LOCAL_MODIFICATIONS,
-                    ModFeatureWorldGen.CALCITE_MALACHITE_VEINS_PLACED
+                    StonewallFeatureWorldGen.CALCITE_MALACHITE_VEINS_PLACED
             );
             BiomeModifications.addFeature(
-                    BiomeSelectors.tag(ModBiomeTags.GENERATES_CALCITE_COAL_VEINS),
+                    BiomeSelectors.tag(SWBiomeTags.GENERATES_CALCITE_COAL_VEINS),
                     GenerationStep.Decoration.LOCAL_MODIFICATIONS,
-                    ModFeatureWorldGen.CALCITE_COAL_VEINS_PLACED
+                    StonewallFeatureWorldGen.CALCITE_COAL_VEINS_PLACED
             );
             BiomeModifications.addFeature(
-                    BiomeSelectors.tag(ModBiomeTags.GENERATES_DRIPSTONE_VEINS),
+                    BiomeSelectors.tag(SWBiomeTags.GENERATES_DRIPSTONE_VEINS),
                     GenerationStep.Decoration.LOCAL_MODIFICATIONS,
-                    ModFeatureWorldGen.DRIPSTONE_VEINS_PLACED
+                    StonewallFeatureWorldGen.DRIPSTONE_VEINS_PLACED
             );
         }
-        if (ConfigAccess.customStoneGeneration()) {
+        if (SWConfigAccess.customStoneGeneration()) {
             BiomeModifications.addFeature(
                     BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
                     GenerationStep.Decoration.LOCAL_MODIFICATIONS,
-                    ModFeatureWorldGen.GRANITE_INTRUSION_PLACED
+                    StonewallFeatureWorldGen.GRANITE_INTRUSION_PLACED
             );
             BiomeModifications.addFeature(
                     BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
                     GenerationStep.Decoration.LOCAL_MODIFICATIONS,
-                    ModFeatureWorldGen.DIORITE_INTRUSION_PLACED
+                    StonewallFeatureWorldGen.DIORITE_INTRUSION_PLACED
             );
             BiomeModifications.addFeature(
                     BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
                     GenerationStep.Decoration.LOCAL_MODIFICATIONS,
-                    ModFeatureWorldGen.ANDESITE_DEPOSIT_PLACED
+                    StonewallFeatureWorldGen.ANDESITE_DEPOSIT_PLACED
             );
             BiomeModifications.addFeature(
                     BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
                     GenerationStep.Decoration.LOCAL_MODIFICATIONS,
-                    ModFeatureWorldGen.TUFF_DEPOSIT_PLACED
+                    StonewallFeatureWorldGen.TUFF_DEPOSIT_PLACED
             );
             BiomeModifications.addFeature(
                     BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
                     GenerationStep.Decoration.LOCAL_MODIFICATIONS,
-                    ModFeatureWorldGen.BASALT_DEPOSIT_PLACED
+                    StonewallFeatureWorldGen.BASALT_DEPOSIT_PLACED
             );
             BiomeModifications.addFeature(
                     BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
                     GenerationStep.Decoration.LOCAL_MODIFICATIONS,
-                    ModFeatureWorldGen.DRIPSTONE_DEPOSIT_PLACED
+                    StonewallFeatureWorldGen.DRIPSTONE_DEPOSIT_PLACED
             );
             BiomeModifications.addFeature(
                     BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
                     GenerationStep.Decoration.LOCAL_MODIFICATIONS,
-                    ModFeatureWorldGen.CALCITE_DEPOSIT_PLACED
+                    StonewallFeatureWorldGen.CALCITE_DEPOSIT_PLACED
             );
         }
-        if (ConfigAccess.customCaveFloorGeneration()) {
+        if (SWConfigAccess.customCaveFloorGeneration()) {
             BiomeModifications.addFeature(
-                    BiomeSelectors.tag(ModBiomeTags.GENERATES_CAVE_DIRT),
+                    BiomeSelectors.tag(SWBiomeTags.GENERATES_CAVE_DIRT),
                     GenerationStep.Decoration.UNDERGROUND_DECORATION,
-                    ModFeatureWorldGen.CAVE_DIRT_PLACED
+                    StonewallFeatureWorldGen.CAVE_DIRT_PLACED
             );
             BiomeModifications.addFeature(
-                    BiomeSelectors.tag(ModBiomeTags.GENERATES_CAVE_GRAVEL),
+                    BiomeSelectors.tag(SWBiomeTags.GENERATES_CAVE_GRAVEL),
                     GenerationStep.Decoration.UNDERGROUND_DECORATION,
-                    ModFeatureWorldGen.CAVE_GRAVEL_PLACED
+                    StonewallFeatureWorldGen.CAVE_GRAVEL_PLACED
             );
             BiomeModifications.addFeature(
-                    BiomeSelectors.tag(ModBiomeTags.GENERATES_CAVE_MUD),
+                    BiomeSelectors.tag(SWBiomeTags.GENERATES_CAVE_MUD),
                     GenerationStep.Decoration.UNDERGROUND_DECORATION,
-                    ModFeatureWorldGen.CAVE_MUD_PLACED
+                    StonewallFeatureWorldGen.CAVE_MUD_PLACED
             );
             BiomeModifications.addFeature(
-                    BiomeSelectors.tag(ModBiomeTags.GENERATES_CAVE_COARSE_DIRT),
+                    BiomeSelectors.tag(SWBiomeTags.GENERATES_CAVE_COARSE_DIRT),
                     GenerationStep.Decoration.UNDERGROUND_DECORATION,
-                    ModFeatureWorldGen.CAVE_COARSE_DIRT_PLACED
-            );
-        }
-        if (ConfigAccess.mossyStoneGeneration()) {
-            BiomeModifications.addFeature(
-                    BiomeSelectors.tag(ModBiomeTags.GENERATES_MOSSY_STONES),
-                    GenerationStep.Decoration.UNDERGROUND_DECORATION,
-                    ModFeatureWorldGen.MOSSY_STONES_PLACED
-            );
-            BiomeModifications.addFeature(
-                    BiomeSelectors.tag(ModBiomeTags.GENERATES_LUSH_MOSSY_STONES),
-                    GenerationStep.Decoration.UNDERGROUND_DECORATION,
-                    ModFeatureWorldGen.MOSSY_STONES_LUSH_PLACED
+                    StonewallFeatureWorldGen.CAVE_COARSE_DIRT_PLACED
             );
         }
-        if (ConfigAccess.stonyCliffs()) {
+        if (SWConfigAccess.mossyStoneGeneration()) {
             BiomeModifications.addFeature(
-                    BiomeSelectors.foundInOverworld(),
+                    BiomeSelectors.tag(SWBiomeTags.GENERATES_MOSSY_STONES),
+                    GenerationStep.Decoration.UNDERGROUND_DECORATION,
+                    StonewallFeatureWorldGen.MOSSY_STONES_PLACED
+            );
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(SWBiomeTags.GENERATES_LUSH_MOSSY_STONES),
+                    GenerationStep.Decoration.UNDERGROUND_DECORATION,
+                    StonewallFeatureWorldGen.MOSSY_STONES_LUSH_PLACED
+            );
+        }
+        if (SWConfigAccess.stonyCliffs()) {
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(SWBiomeTags.OVERWORLD_BIOMES),
                     GenerationStep.Decoration.RAW_GENERATION,
-                    ModFeatureWorldGen.STONY_CLIFFS_PLACED
+                    StonewallFeatureWorldGen.STONY_CLIFFS_PLACED
             );
         }
-        if (ConfigAccess.disableVanillaStoneBlobs()) {
+        if (SWConfigAccess.disableVanillaStoneBlobs()) {
             BiomeModifications.create(Identifier.fromNamespaceAndPath(Constants.MOD_ID, "remove_vanilla_stone_blobs"))
                     .add(ModificationPhase.REMOVALS,
-                            BiomeSelectors.foundInOverworld(),
+                            BiomeSelectors.tag(SWBiomeTags.OVERWORLD_BIOMES),
                             context -> {
                                 BiomeModificationContext.GenerationSettingsContext genSettings = context.getGenerationSettings();
                                 GenerationStep.Decoration step = GenerationStep.Decoration.UNDERGROUND_ORES;
@@ -144,10 +144,10 @@ public final class StonewallFabricBiomeModifiers { // Modifies Biomes so that th
                             }
                     );
         }
-        if (ConfigAccess.disableVanillaDirtBlobs()) {
+        if (SWConfigAccess.disableVanillaDirtBlobs()) {
             BiomeModifications.create(Identifier.fromNamespaceAndPath(Constants.MOD_ID, "remove_vanilla_dirt_blobs"))
                     .add(ModificationPhase.REMOVALS,
-                            BiomeSelectors.foundInOverworld(),
+                            BiomeSelectors.tag(SWBiomeTags.OVERWORLD_BIOMES),
                             context -> {
                                 BiomeModificationContext.GenerationSettingsContext genSettings = context.getGenerationSettings();
                                 GenerationStep.Decoration step = GenerationStep.Decoration.UNDERGROUND_ORES;

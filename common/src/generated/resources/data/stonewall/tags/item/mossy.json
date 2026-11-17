@@ -7,6 +7,18 @@
     {
       "id": "minecraft:mossy_stone_bricks",
       "required": false
+    },
+    {
+      "id": "regions_unexplored:mossy_stone",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:mossy_travertine_bricks",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:mossy_cobbled_travertine",
+      "required": false
     }
   ]
 }

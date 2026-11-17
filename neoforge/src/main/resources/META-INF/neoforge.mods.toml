@@ -60,6 +60,24 @@ type = "OPTIONAL"
 versionRange = "[${drops_backport_version},)"
 ordering = "AFTER"
 side = "BOTH"
+[[dependencies.${mod_id}]]
+modId = "natures_spirit"
+type = "OPTIONAL"
+versionRange = "[${natures_spirit_version},)"
+ordering = "AFTER"
+side = "BOTH"
+[[dependencies.${mod_id}]]
+modId = "forbidden_arcanus"
+type = "OPTIONAL"
+versionRange = "[${forbidden_arcanus_version},)"
+ordering = "AFTER"
+side = "BOTH"
+[[dependencies.${mod_id}]]
+modId = "occultism"
+type = "OPTIONAL"
+versionRange = "[${occultism_version},)"
+ordering = "AFTER"
+side = "BOTH"
 
 [modproperties.fzzy_config]
 fzzy_config="${mod_id}"

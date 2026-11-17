@@ -1,17 +1,16 @@
 package winterstern.stonewall;
 
-import winterstern.stonewall.config.ConfigAccess;
-import winterstern.stonewall.init.data.ModDataComponents;
+import winterstern.stonewall.config.SWConfigAccess;
+import winterstern.stonewall.init.data.SWDataComponents;
 import winterstern.stonewall.init.registry.*;
-import winterstern.stonewall.init.registry.compat.BOP.ModBOPBlocks;
-import winterstern.stonewall.init.registry.compat.DropsBackport.ModDBBlocks;
-import winterstern.stonewall.init.registry.compat.RU.ModRUBlocks;
+import winterstern.stonewall.init.registry.compat.BiomesOPlenty.SWCompatBOPBlocks;
+import winterstern.stonewall.init.registry.compat.DropsBackport.SWCompatDBBlocks;
+import winterstern.stonewall.init.registry.compat.NaturesSpirit.SWCompatNSBlocks;
+import winterstern.stonewall.init.registry.compat.RegionsUnexplored.SWCompatRUBlocks;
 import winterstern.stonewall.services.Services;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.Items;
-import winterstern.stonewall.worldgen.ModFeatureWorldGen;
-
-import java.util.Objects;
+import winterstern.stonewall.worldgen.StonewallFeatureWorldGen;
 
 public class CommonClass {
 
@@ -25,7 +24,10 @@ public class CommonClass {
         return Services.PLATFORM.isModLoaded(Constants.REGIONS_UE_ID);
     }
     public static boolean dropsBackportLoaded() {
-        return Services.PLATFORM.isModLoaded(Constants.DROPS_BP);
+        return Services.PLATFORM.isModLoaded(Constants.DROPS_BP_ID);
+    }
+    public static boolean naturesSpiritLoaded() {
+        return Services.PLATFORM.isModLoaded(Constants.NATURES_SPIRIT_ID);
     }
 
 
@@ -39,30 +41,35 @@ public class CommonClass {
             Constants.LOG.info("Hello to stonewall");
         }
         if (fzzyConfigLoaded()) {
-            ModConfigs.load();
+            SWConfigs.load();
 
             Constants.LOG.info("Fzzy Config found, generating config");
         } else Constants.LOG.info("Fzzy Config not found, not using config may cause crashes in certain circumstances");
-        ModSoundEvents.load();
-        ModBlocks.load();
-        if (bopLoaded() && ConfigAccess.bopCompat()) {
-            ModBOPBlocks.load();
+        SWSoundEvents.load();
+        SWBlocks.load();
+        if (bopLoaded() && SWConfigAccess.bopCompat()) {
+            SWCompatBOPBlocks.load();
 
             Constants.LOG.info("Biomes O'Plenty found, loading compatibility blocks");
         }
-        if (regionsUELoaded() && ConfigAccess.ruCompat()) {
-            ModRUBlocks.load();
+        if (regionsUELoaded() && SWConfigAccess.ruCompat()) {
+            SWCompatRUBlocks.load();
 
             Constants.LOG.info("Regions Unexplored found, loading compatibility blocks");
         }
-        if (dropsBackportLoaded() && ConfigAccess.dbpCompat()) {
-            ModDBBlocks.load();
+        if (dropsBackportLoaded() && SWConfigAccess.dbpCompat()) {
+            SWCompatDBBlocks.load();
 
-            Constants.LOG.info("Drops Backport found, loading compativility blocks");
+            Constants.LOG.info("Drops Backport found, loading compatibility blocks");
         }
-        ModItems.load();
-        ModTabs.load();
-        ModFeatureWorldGen.load();
-        ModDataComponents.load();
+        if (naturesSpiritLoaded() && SWConfigAccess.naturesSpiritCompat()) {
+            SWCompatNSBlocks.load();
+
+            Constants.LOG.info("Nature's Spirit found, loading compatibility blocks");
+        }
+        SWItems.load();
+        SWTabs.load();
+        StonewallFeatureWorldGen.load();
+        SWDataComponents.load();
     }
 }

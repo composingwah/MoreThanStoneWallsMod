@@ -17,21 +17,21 @@ public class StonewallNeoForge {
     public static final DeferredRegister<Feature<?>> FEATURES =
             DeferredRegister.create(BuiltInRegistries.FEATURE, Constants.MOD_ID);
 
-    public static final DeferredHolder<Feature<?>, SmallNoiseVeinFeature> NOISE_VEIN_FEATURE =
+    public static final DeferredHolder<Feature<?>, SWSmallNoiseVeinFeature> NOISE_VEIN_FEATURE =
             FEATURES.register("small_noise_vein_feature",
-                    () -> new SmallNoiseVeinFeature(SmallNoiseVeinConfig.CODEC));
-    public static final DeferredHolder<Feature<?>, CustomStoneGenerationFeature> CUSTOM_STONE_GENERATION_FEATURE =
+                    () -> new SWSmallNoiseVeinFeature(SWSmallNoiseVeinConfig.CODEC));
+    public static final DeferredHolder<Feature<?>, SWCustomStoneGenerationFeature> CUSTOM_STONE_GENERATION_FEATURE =
             FEATURES.register("custom_stone_generation_feature",
-                    () -> new CustomStoneGenerationFeature(CustomStoneGenerationConfig.CODEC));
-    public static final DeferredHolder<Feature<?>, MossyStoneGenerationFeature> MOSSY_STONES_FEATURE =
+                    () -> new SWCustomStoneGenerationFeature(SWCustomStoneGenerationConfig.CODEC));
+    public static final DeferredHolder<Feature<?>, SWMossyStoneGenerationFeature> MOSSY_STONES_FEATURE =
             FEATURES.register("mossy_stones_feature",
-                    () -> new MossyStoneGenerationFeature(MossyStoneGenerationConfig.CODEC));
-    public static final DeferredHolder<Feature<?>, CaveFloorGenerationFeature> CAVE_FLOOR_FEATURE =
+                    () -> new SWMossyStoneGenerationFeature(SWMossyStoneGenerationConfig.CODEC));
+    public static final DeferredHolder<Feature<?>, SWCaveFloorGenerationFeature> CAVE_FLOOR_FEATURE =
             FEATURES.register("cave_floor_feature",
-                    () -> new CaveFloorGenerationFeature(CaveFloorGenerationConfig.CODEC));
-    public static final DeferredHolder<Feature<?>, BetterCliffFacesFeature> STONY_CLIFFS_FEATURE =
+                    () -> new SWCaveFloorGenerationFeature(SWCaveFloorGenerationConfig.CODEC));
+    public static final DeferredHolder<Feature<?>, SWBetterCliffFacesFeature> STONY_CLIFFS_FEATURE =
             FEATURES.register("stony_cliffs_feature",
-                    () -> new BetterCliffFacesFeature(BetterCliffFacesConfig.CODEC));
+                    () -> new SWBetterCliffFacesFeature(SWBetterCliffFacesConfig.CODEC));
 
     public StonewallNeoForge(IEventBus eventBus) {
 

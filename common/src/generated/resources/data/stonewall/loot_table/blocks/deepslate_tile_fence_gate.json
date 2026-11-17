@@ -1,4 +1,11 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:block",
+      "value": "stonewall:deepslate_tile_fence_gate"
+    }
+  ],
   "type": "minecraft:block",
   "pools": [
     {
@@ -17,5 +24,14 @@
       "rolls": 1.0
     }
   ],
-  "random_sequence": "stonewall:blocks/deepslate_tile_fence_gate"
+  "random_sequence": "stonewall:blocks/deepslate_tile_fence_gate",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:block",
+      "values": [
+        "stonewall:deepslate_tile_fence_gate"
+      ]
+    }
+  ]
 }

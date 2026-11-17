@@ -287,6 +287,14 @@
     {
       "id": "biomesoplenty:mossy_black_sand",
       "required": false
+    },
+    {
+      "id": "natures_spirit:chert",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:travertine",
+      "required": false
     }
   ]
 }

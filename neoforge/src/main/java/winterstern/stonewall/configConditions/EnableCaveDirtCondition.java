@@ -2,14 +2,14 @@ package winterstern.stonewall.configConditions;
 
 import com.mojang.serialization.MapCodec;
 import net.neoforged.neoforge.common.conditions.ICondition;
-import winterstern.stonewall.config.ConfigAccess;
+import winterstern.stonewall.config.SWConfigAccess;
 
 public record EnableCaveDirtCondition() implements ICondition {
     public static final MapCodec<EnableCaveDirtCondition> CODEC = MapCodec.unit(new EnableCaveDirtCondition());
 
     @Override
     public boolean test(IContext context) {
-        return ConfigAccess.customCaveFloorGeneration();
+        return SWConfigAccess.customCaveFloorGeneration();
     }
 
     @Override

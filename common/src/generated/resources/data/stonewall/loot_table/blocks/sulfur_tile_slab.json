@@ -1,4 +1,11 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:block",
+      "value": "stonewall:sulfur_tile_slab"
+    }
+  ],
   "type": "minecraft:block",
   "pools": [
     {
@@ -31,5 +38,14 @@
       "rolls": 1.0
     }
   ],
-  "random_sequence": "stonewall:blocks/sulfur_tile_slab"
+  "random_sequence": "stonewall:blocks/sulfur_tile_slab",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:block",
+      "values": [
+        "stonewall:sulfur_tile_slab"
+      ]
+    }
+  ]
 }

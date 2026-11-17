@@ -143,6 +143,18 @@
     {
       "id": "stonewall:polished_cinnabar_button",
       "required": false
+    },
+    {
+      "id": "stonewall:polished_travertine_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_chert_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_pink_sandstone_button",
+      "required": false
     }
   ]
 }

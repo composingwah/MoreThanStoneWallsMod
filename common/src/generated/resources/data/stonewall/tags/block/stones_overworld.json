@@ -47,6 +47,14 @@
     {
       "id": "regions_unexplored:chalk",
       "required": false
+    },
+    {
+      "id": "natures_spirit:chert",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:travertine",
+      "required": false
     }
   ]
 }

@@ -151,6 +151,26 @@
     {
       "id": "stonewall:argillite_malachite_ore",
       "required": false
+    },
+    {
+      "id": "stonewall:travertine_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:travertine_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:travertine_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:travertine_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chert_malachite_ore",
+      "required": false
     }
   ]
 }

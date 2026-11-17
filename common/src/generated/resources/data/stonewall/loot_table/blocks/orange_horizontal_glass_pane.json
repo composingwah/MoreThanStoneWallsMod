@@ -1,4 +1,11 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:block",
+      "value": "stonewall:orange_horizontal_glass_pane"
+    }
+  ],
   "type": "minecraft:block",
   "pools": [
     {
@@ -29,5 +36,14 @@
       "rolls": 1.0
     }
   ],
-  "random_sequence": "stonewall:blocks/orange_horizontal_glass_pane"
+  "random_sequence": "stonewall:blocks/orange_horizontal_glass_pane",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:block",
+      "values": [
+        "stonewall:orange_horizontal_glass_pane"
+      ]
+    }
+  ]
 }

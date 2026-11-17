@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:cut_pink_sandstone_pressure_plate"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "natures_spirit:cut_pink_sandstone"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "stonewall:cut_pink_sandstone_pressure_plate"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:cut_pink_sandstone_pressure_plate"
+      ]
+    }
+  ]
+}

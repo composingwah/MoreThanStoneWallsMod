@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/pink_sandstone_tile_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/pink_sandstone_tiles"
+    },
+    "type=top": {
+      "model": "stonewall:block/pink_sandstone_tile_slab_top"
+    }
+  }
+}

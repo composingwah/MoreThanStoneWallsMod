@@ -1,10 +1,6 @@
 {
   "values": [
     {
-      "id": "#minecraft:dirt",
-      "required": false
-    },
-    {
       "id": "#c:gravels",
       "required": false
     },

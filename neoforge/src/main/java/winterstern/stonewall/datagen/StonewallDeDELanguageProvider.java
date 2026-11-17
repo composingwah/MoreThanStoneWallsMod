@@ -7,8 +7,8 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.LanguageProvider;
 import winterstern.stonewall.Constants;
-import winterstern.stonewall.init.registry.ModItems;
-import winterstern.stonewall.init.registry.ModTabs;
+import winterstern.stonewall.init.registry.SWItems;
+import winterstern.stonewall.init.registry.SWTabs;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
 
 public class StonewallDeDELanguageProvider extends LanguageProvider {
@@ -226,6 +226,8 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             } else {
                 translatedmaterial = translatedvariant.replace("white sandstone", "weißer sandstein");
             }
+        } else if (translatedvariant.contains("pink sandstone")) {
+                translatedmaterial = translatedvariant.replace("pink sandstone", "rosa sandstein");
         } else if (translatedvariant.contains("sandstone")) {
             translatedmaterial = translatedvariant.replace("sandstone", "sandstein");
         } else if (translatedvariant.contains("brimstone")) {
@@ -262,8 +264,6 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             translatedmaterial = translatedvariant.replace("granite", "granit");
         } else if (translatedvariant.contains("tuff")) {
             translatedmaterial = translatedvariant.replace("tuff", "tuffstein");
-        } else if (translatedvariant.contains("granite")) {
-            translatedmaterial = translatedvariant.replace("granite", "granit");
         } else if (translatedvariant.contains("gilded blackstone")) {
             if (isFeminine(translatedvariant) || isPlural(translatedvariant)) {
                 translatedmaterial = translatedvariant.replace("gilded blackstone", "golddurchzogene schwarzstein");
@@ -306,6 +306,10 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             translatedmaterial = translatedvariant.replace("sulfur", "schwefel");
         } else if (translatedvariant.contains("cinnabar")) {
             translatedmaterial = translatedvariant.replace("cinnabar", "zinnober");
+        } else if (translatedvariant.contains("travertine")) {
+            translatedmaterial = translatedvariant.replace("travertine", "kalktuff");
+        } else if (translatedvariant.contains("chert")) {
+            translatedmaterial = translatedvariant.replace("chert", "hornstein");
         } else {
             translatedmaterial = translatedvariant;
         }
@@ -421,6 +425,10 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
                 translatedqualifier = translatedmaterial.replace("chalk ", "kreide -");
             } else if (translatedmaterial.contains("argillite ")) {
                 translatedqualifier = translatedmaterial.replace("argillite ", "argillit -");
+            } else if (translatedmaterial.contains("travertine ")) {
+                translatedqualifier = translatedmaterial.replace("travertine ", "kalktuff -");
+            } else if (translatedmaterial.contains("chert ")) {
+                translatedqualifier = translatedmaterial.replace("chert ", "hornstein -");
             } else {
                 translatedqualifier = translatedmaterial;
             }
@@ -635,23 +643,23 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
         getKnownItems().forEach(
                 item -> {
                     if (item.getDescriptionId().contains("biome")) {
-                        if (item == ModItems.BIOME_CRYSTAL.get()) this.add(item, "Biomkristall");
-                        if (item == ModItems.POWDERED_BIOME_CATALYST.get()) this.add(item, "Biomkatalysatorpulver");
-                        if (item == ModItems.BIOME_CATALYST.get()) this.add(item, "Biomkatalysator");
-                        if (item == ModItems.BASIC_BIOME_STAFF_BASE.get()) this.add(item, "Einfacher Biomwandlergriff");
-                        if (item == ModItems.ADVANCED_BIOME_STAFF_BASE.get()) this.add(item, "Fortgeschrittener Biomwandlergriff");
-                        if (item == ModItems.GREATER_BIOME_STAFF_BASE.get()) this.add(item, "Mächtiger Biomwandlergriff");
-                        if (item == ModItems.BASIC_BIOME_STAFF.get()) this.add(item, "Einfacher Biomwandler");
-                        if (item == ModItems.ADVANCED_BIOME_STAFF.get()) this.add(item, "Fortgeschrittener Biomwandler");
-                        if (item == ModItems.GREATER_BIOME_STAFF.get()) this.add(item, "Mächtiger Biomwandler");
-                        if (item == ModItems.LEGENDARY_BIOME_STAFF.get()) this.add(item, "Legendärer Biomwandler");
+                        if (item == SWItems.BIOME_CRYSTAL.get()) this.add(item, "Biomkristall");
+                        if (item == SWItems.POWDERED_BIOME_CATALYST.get()) this.add(item, "Biomkatalysatorpulver");
+                        if (item == SWItems.BIOME_CATALYST.get()) this.add(item, "Biomkatalysator");
+                        if (item == SWItems.BASIC_BIOME_STAFF_BASE.get()) this.add(item, "Einfacher Biomwandlergriff");
+                        if (item == SWItems.ADVANCED_BIOME_STAFF_BASE.get()) this.add(item, "Fortgeschrittener Biomwandlergriff");
+                        if (item == SWItems.GREATER_BIOME_STAFF_BASE.get()) this.add(item, "Mächtiger Biomwandlergriff");
+                        if (item == SWItems.BASIC_BIOME_STAFF.get()) this.add(item, "Einfacher Biomwandler");
+                        if (item == SWItems.ADVANCED_BIOME_STAFF.get()) this.add(item, "Fortgeschrittener Biomwandler");
+                        if (item == SWItems.GREATER_BIOME_STAFF.get()) this.add(item, "Mächtiger Biomwandler");
+                        if (item == SWItems.LEGENDARY_BIOME_STAFF.get()) this.add(item, "Legendärer Biomwandler");
                     } else {
                         this.add(item, translateString(item.getDescriptionId()));
                     }
                 }
         );
 
-        add(ModTabs.STONEWALL_TAB.get().getDisplayName(), "Stonewall");
+        add(SWTabs.STONEWALL_TAB.get().getDisplayName(), "Stonewall");
 
 
         add("stonewall.biomeStaff.biomeStaffDisabled", "Der Biomwandler ist aktuell funktionslos");

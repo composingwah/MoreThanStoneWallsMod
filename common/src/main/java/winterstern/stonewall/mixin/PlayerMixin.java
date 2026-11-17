@@ -7,7 +7,7 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
-import winterstern.stonewall.init.item.BiomeStaffItem;
+import winterstern.stonewall.init.item.SWBiomeStaffItem;
 
 
 @Mixin(Player.class)
@@ -18,7 +18,7 @@ public class PlayerMixin {
         Player player = (Player) (Object) this;
         ItemStack stack = player.getMainHandItem();
 
-        if (stack.getItem() instanceof BiomeStaffItem && player.isShiftKeyDown()) {
+        if (stack.getItem() instanceof SWBiomeStaffItem && player.isShiftKeyDown()) {
             ci.cancel();
         }
     }

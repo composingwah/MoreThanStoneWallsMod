@@ -35,6 +35,10 @@
     {
       "id": "stonewall:argillite_redstone_ore",
       "required": false
+    },
+    {
+      "id": "stonewall:travertine_redstone_ore",
+      "required": false
     }
   ]
 }

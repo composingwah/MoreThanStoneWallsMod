@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:mossy_chert_bricks"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:mossy_polished_chert"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:mossy_polished_chert",
+  "result": {
+    "id": "stonewall:mossy_chert_bricks"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:mossy_chert_bricks"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:mossy_polished_chert"
+      ]
+    }
+  ]
+}

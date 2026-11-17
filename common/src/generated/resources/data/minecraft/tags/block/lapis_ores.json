@@ -35,6 +35,10 @@
     {
       "id": "stonewall:argillite_lapis_ore",
       "required": false
+    },
+    {
+      "id": "stonewall:travertine_lapis_ore",
+      "required": false
     }
   ]
 }

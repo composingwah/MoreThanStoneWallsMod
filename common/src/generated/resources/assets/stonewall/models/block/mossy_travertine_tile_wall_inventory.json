@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "stonewall:block/natures_spirit_compat/mossy_travertine_tiles"
+  }
+}

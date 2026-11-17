@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "stonewall:block/natures_spirit_compat/cobbled_chert",
+    "side": "stonewall:block/natures_spirit_compat/cobbled_chert",
+    "top": "stonewall:block/natures_spirit_compat/cobbled_chert"
+  }
+}

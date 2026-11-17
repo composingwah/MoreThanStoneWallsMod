@@ -7,7 +7,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.LanguageProvider;
 import winterstern.stonewall.Constants;
-import winterstern.stonewall.init.registry.ModTabs;
+import winterstern.stonewall.init.registry.SWTabs;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
 
 public class StonewallEnUSLanguageProvider extends LanguageProvider {
@@ -86,7 +86,7 @@ public class StonewallEnUSLanguageProvider extends LanguageProvider {
                 }
         );
 
-        add(ModTabs.STONEWALL_TAB.get().getDisplayName(), "Stonewall");
+        add(SWTabs.STONEWALL_TAB.get().getDisplayName(), "Stonewall");
 
         add("stonewall.biomeStaff.biomeStaffDisabled", "The Biome Staff features are currently disabled");
         add("stonewall.biomeStaff.hoverTextStart", "Saved biome: ");

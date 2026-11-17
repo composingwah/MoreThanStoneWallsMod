@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_fence_gate_wall_open",
+  "textures": {
+    "texture": "stonewall:block/natures_spirit_compat/mossy_chert_tiles"
+  }
+}

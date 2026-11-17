@@ -2,15 +2,14 @@ package winterstern.stonewall.configConditions;
 
 import com.mojang.serialization.MapCodec;
 import net.neoforged.neoforge.common.conditions.ICondition;
-import winterstern.stonewall.config.ConfigAccess;
-import winterstern.stonewall.worldgen.OreGenUtils;
+import winterstern.stonewall.config.SWConfigAccess;
 
 public record DisableVanillaDirtBlobsCondition() implements ICondition {
     public static final MapCodec<DisableVanillaDirtBlobsCondition> CODEC = MapCodec.unit(new DisableVanillaDirtBlobsCondition());
 
     @Override
     public boolean test(IContext context) {
-        return ConfigAccess.disableVanillaDirtBlobs();
+        return SWConfigAccess.disableVanillaDirtBlobs();
     }
 
     @Override

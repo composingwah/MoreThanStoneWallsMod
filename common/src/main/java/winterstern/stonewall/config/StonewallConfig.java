@@ -64,6 +64,10 @@ public class StonewallConfig extends Config {
         @Desc("If regions unexplored is installed, should chalk and argillite ores generate")
         public ValidatedBoolean generateRegionsUnexploredOreVariants = new ValidatedBoolean(true);
 
+        @Name("Nature's Spirit ore variants")
+        @Desc("If nature's spirit is installed, should travertine ores generate (vanilla chert ores are provided through nature's spirit itself)")
+        public ValidatedBoolean generateNaturesSpiritOreVariants = new ValidatedBoolean(true);
+
         @Name("Custom ore veins")
         @Desc("Wether any custom ore vein should generate. On Fabric a complete restart is neccessary for changes to take effect!")
         @RequiresAction(action = Action.RELOAD_DATA)
@@ -107,17 +111,21 @@ public class StonewallConfig extends Config {
 
     public static class CompatibilitySection extends ConfigSection {
 
-        @Name("Biomes O'Plenty compatibility blocks")
+        @Name("Biomes O'Plenty compatibility")
         @Desc("If false, disables additions to the BOP-Blocksets. Does nothing if Biomes O'Plenty is not loaded")
         public ValidatedBoolean bopCompatibility = new ValidatedBoolean(true);
 
-        @Name("Regions Unexplored compatibility blocks")
+        @Name("Regions Unexplored compatibility")
         @Desc("If false, disables additions to the RU-Blocksets. Does nothing if Regions Unexplored is not loaded")
         public ValidatedBoolean ruCompatibility = new ValidatedBoolean(true);
 
-        @Name("DropsBackport compatibility blocks")
+        @Name("DropsBackport compatibility")
         @Desc("If false, disables additions to the backported Blocksets. Does nothing if DropsBackport is not loaded")
         public ValidatedBoolean dbpCompatibility = new ValidatedBoolean(true);
+
+        @Name("Natures Spirit compatibility")
+        @Desc("If false, disables additions to the Natures Spirit Blocksets. Does nothing if DropsBackport is not loaded")
+        public ValidatedBoolean naturesSpiritCompatibility = new ValidatedBoolean(true);
     }
 
     @Override

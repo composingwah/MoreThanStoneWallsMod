@@ -7,10 +7,8 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.OreVeinifier;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
-import winterstern.stonewall.config.ConfigAccess;
-import winterstern.stonewall.init.registry.ModBlocks;
-import winterstern.stonewall.init.registry.ModConfigs;
-import winterstern.stonewall.worldgen.OreGenUtils;
+import winterstern.stonewall.config.SWConfigAccess;
+import winterstern.stonewall.init.registry.SWBlocks;
 
 @Mixin(OreVeinifier.class)
 public class OreVeinifierMixin {
@@ -22,14 +20,14 @@ public class OreVeinifierMixin {
     private static BlockState modifyVeinBlock(BlockState original, @Local(name = "veinType") OreVeinifier.VeinType veinType) {
         if (original == null) return null; // defaultState
 
-        if (ConfigAccess.generateMoreOreVariants()) { // if vanilla Ore generation should be touched
+        if (SWConfigAccess.generateMoreOreVariants()) { // if vanilla Ore generation should be touched
             return switch (veinType) {
                 case COPPER -> {
-                    if (original.is(Blocks.COPPER_ORE)) yield ModBlocks.GRANITE_COPPER_ORE.defaultBlockState();
+                    if (original.is(Blocks.COPPER_ORE)) yield SWBlocks.GRANITE_COPPER_ORE.defaultBlockState();
                     yield original; // GRANITE filler and RAW_COPPER
                 }
                 case IRON -> {
-                    if (original.is(Blocks.DEEPSLATE_IRON_ORE)) yield ModBlocks.TUFF_IRON_ORE.defaultBlockState();
+                    if (original.is(Blocks.DEEPSLATE_IRON_ORE)) yield SWBlocks.TUFF_IRON_ORE.defaultBlockState();
                     yield original; // TUFF filler and RAW_IRON
                 }
             };

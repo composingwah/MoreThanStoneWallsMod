@@ -135,6 +135,18 @@
     {
       "id": "stonewall:polished_cinnabar_pressure_plate",
       "required": false
+    },
+    {
+      "id": "stonewall:polished_travertine_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_chert_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_pink_sandstone_pressure_plate",
+      "required": false
     }
   ]
 }

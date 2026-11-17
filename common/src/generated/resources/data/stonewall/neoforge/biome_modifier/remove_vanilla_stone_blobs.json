@@ -8,7 +8,7 @@
     }
   ],
   "type": "neoforge:remove_features",
-  "biomes": "#minecraft:is_overworld",
+  "biomes": "#stonewall:overworld_biomes",
   "features": [
     "minecraft:ore_granite_upper",
     "minecraft:ore_granite_lower",

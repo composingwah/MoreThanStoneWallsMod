@@ -37,6 +37,12 @@ dependencies {
 
     compileOnly "maven.modrinth:drops-backport:$drops_backport_version-neoforge"
     compileOnly "maven.modrinth:unified-api:$unified_api_version-neoforge"
+
+    compileOnly "maven.modrinth:WBvnqHfV:fXzcxJN1"
+
+    //compileOnly "maven.modrinth:MdlnLS7Q:sJkHLj3l"
+
+    //compileOnly "maven.modrinth:sbJh4AZw:IVezDjyi"
 }
 
 configurations {

@@ -1,0 +1,31 @@
+package winterstern.stonewall.init.block.redstone;
+
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.block.PoweredBlock;
+import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.material.MapColor;
+
+public class SWRedstoneBlock extends PoweredBlock {
+    private static boolean never(BlockState state, BlockGetter blockGetter, BlockPos blockPos) {
+        return false;
+    }
+
+    private final int signalStrength;
+
+    public SWRedstoneBlock(Properties properties, int signal) {
+        super(properties
+                .mapColor(MapColor.FIRE)
+                .sound(SoundType.METAL)
+                .isRedstoneConductor(SWRedstoneBlock::never)
+                .requiresCorrectToolForDrops()
+                .strength(5.0F, 6.0F));
+        signalStrength = signal;
+    }
+
+    protected int getSignal(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+        return signalStrength;
+    }
+}

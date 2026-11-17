@@ -959,6 +959,66 @@
     {
       "id": "stonewall:cinnabar_tile_wall",
       "required": false
+    },
+    {
+      "id": "stonewall:travertine_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_travertine_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_travertine_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_travertine_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:chert_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_chert_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chert_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_chert_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_chert_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chert_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chert_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_pink_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_pink_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_sandstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_sandstone_tile_wall",
+      "required": false
     }
   ]
 }

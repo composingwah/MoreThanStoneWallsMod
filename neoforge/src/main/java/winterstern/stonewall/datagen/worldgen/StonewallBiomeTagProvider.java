@@ -12,7 +12,7 @@ import net.regions_unexplored.registry.data.RUBiomes;
 import net.regions_unexplored.registry.tag.RUBiomeTags;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.Constants;
-import winterstern.stonewall.init.registry.ModBiomeTags;
+import winterstern.stonewall.init.registry.SWBiomeTags;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -23,14 +23,18 @@ public class StonewallBiomeTagProvider extends BiomeTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.@NonNull Provider provider) {
-        tag(ModBiomeTags.GENERATES_DRIPSTONE_MALACHITE)
+        tag(SWBiomeTags.OVERWORLD_BIOMES)
+                .addOptionalTag(BiomeTags.IS_OVERWORLD)
+                .addOptionalTag(Tags.Biomes.IS_OVERWORLD)
+                .addOptionalTag(RUBiomeTags.ALL_OVERWORLD);
+        tag(SWBiomeTags.GENERATES_DRIPSTONE_MALACHITE)
                 .addOptional(Biomes.DRIPSTONE_CAVES);
-        tag(ModBiomeTags.GENERATES_CALCITE_MALACHITE_VEINS)
+        tag(SWBiomeTags.GENERATES_CALCITE_MALACHITE_VEINS)
                 .addOptional(Biomes.MEADOW)
                 .addOptional(Biomes.STONY_PEAKS)
                 .addOptional(Biomes.DESERT)
                 .addOptionalTag(Tags.Biomes.IS_DESERT);
-        tag(ModBiomeTags.GENERATES_CALCITE_COAL_VEINS)
+        tag(SWBiomeTags.GENERATES_CALCITE_COAL_VEINS)
                 .addOptional(Biomes.LUSH_CAVES)
                 .addOptional(Biomes.BIRCH_FOREST)
                 .addOptional(Biomes.OLD_GROWTH_BIRCH_FOREST)
@@ -39,11 +43,11 @@ public class StonewallBiomeTagProvider extends BiomeTagsProvider {
                 .addOptional(Biomes.BAMBOO_JUNGLE)
                 .addOptional(Biomes.SPARSE_JUNGLE)
                 .addOptionalTag(BiomeTags.IS_JUNGLE);
-        tag(ModBiomeTags.GENERATES_DRIPSTONE_VEINS)
+        tag(SWBiomeTags.GENERATES_DRIPSTONE_VEINS)
                 .addOptional(Biomes.SWAMP)
                 .addOptional(Biomes.MANGROVE_SWAMP)
                 .addOptionalTag(Tags.Biomes.IS_SWAMP);
-        tag(ModBiomeTags.GENERATES_MOSSY_STONES)
+        tag(SWBiomeTags.GENERATES_MOSSY_STONES)
                 .addOptionalTags(
                         Tags.Biomes.IS_TEMPERATE_OVERWORLD,
                         Tags.Biomes.IS_PLAINS,
@@ -67,10 +71,10 @@ public class StonewallBiomeTagProvider extends BiomeTagsProvider {
                 .addOptional(Biomes.WINDSWEPT_GRAVELLY_HILLS)
                 .addOptional(Biomes.WINDSWEPT_HILLS)
                 .addOptional(Biomes.WINDSWEPT_FOREST);
-        tag(ModBiomeTags.GENERATES_LUSH_MOSSY_STONES)
+        tag(SWBiomeTags.GENERATES_LUSH_MOSSY_STONES)
                 .addOptional(Biomes.LUSH_CAVES)
                 .addOptional(RUBiomes.ANCIENT_DELTA);
-        tag(ModBiomeTags.GENERATES_CAVE_DIRT)
+        tag(SWBiomeTags.GENERATES_CAVE_DIRT)
                 .addOptionalTags(
                         RUBiomeTags.SURFACE_PEAT,
                         RUBiomeTags.SURFACE_SILT,
@@ -88,7 +92,7 @@ public class StonewallBiomeTagProvider extends BiomeTagsProvider {
                 .addOptional(Biomes.MUSHROOM_FIELDS)
                 .addOptional(Biomes.WINDSWEPT_FOREST)
                 .addOptional(DBBiomes.DAPPLED_FOREST);
-        tag(ModBiomeTags.GENERATES_CAVE_MUD)
+        tag(SWBiomeTags.GENERATES_CAVE_MUD)
                 .addOptionalTags(
                         BiomeTags.IS_RIVER,
                         BiomeTags.IS_OCEAN,
@@ -96,7 +100,7 @@ public class StonewallBiomeTagProvider extends BiomeTagsProvider {
                         Tags.Biomes.IS_WET,
                         Tags.Biomes.IS_SWAMP)
                 .addOptional(Biomes.MUSHROOM_FIELDS);
-        tag(ModBiomeTags.GENERATES_CAVE_COARSE_DIRT)
+        tag(SWBiomeTags.GENERATES_CAVE_COARSE_DIRT)
                 .addOptionalTags(
                         BiomeTags.IS_BADLANDS,
                         Tags.Biomes.IS_DESERT,
@@ -104,16 +108,16 @@ public class StonewallBiomeTagProvider extends BiomeTagsProvider {
                         Tags.Biomes.IS_SAVANNA,
                         Tags.Biomes.IS_DRY_OVERWORLD,
                         Tags.Biomes.IS_HOT_OVERWORLD);
-        tag(ModBiomeTags.GENERATES_CAVE_GRAVEL)
+        tag(SWBiomeTags.GENERATES_CAVE_GRAVEL)
                 .addOptionalTags(
-                        ModBiomeTags.GENERATES_CAVE_DIRT,
-                        ModBiomeTags.GENERATES_CAVE_MUD,
-                        ModBiomeTags.GENERATES_CAVE_COARSE_DIRT,
+                        SWBiomeTags.GENERATES_CAVE_DIRT,
+                        SWBiomeTags.GENERATES_CAVE_MUD,
+                        SWBiomeTags.GENERATES_CAVE_COARSE_DIRT,
                         BiomeTags.IS_HILL,
                         BiomeTags.IS_MOUNTAIN,
                         Tags.Biomes.IS_OVERWORLD
                 );
-        tag(ModBiomeTags.NO_CUSTOM_CAVE_FLOOR)
+        tag(SWBiomeTags.NO_CUSTOM_CAVE_FLOOR)
                 .addOptional(Biomes.LUSH_CAVES)
                 .addOptional(Biomes.DRIPSTONE_CAVES)
                 .addOptional(DBBiomes.SULFUR_CAVES)
@@ -125,7 +129,7 @@ public class StonewallBiomeTagProvider extends BiomeTagsProvider {
                 .addOptional(RUBiomes.PRISMACHASM)
                 .addOptional(RUBiomes.BIOSHROOM_CAVES)
                 .addOptional(RUBiomes.ANCIENT_DELTA);
-        tag(ModBiomeTags.STONY_CLIFFS_BLACKLIST)
+        tag(SWBiomeTags.STONY_CLIFFS_BLACKLIST)
                 .addOptionalTag(BiomeTags.IS_END)
                 .addOptionalTag(BiomeTags.IS_NETHER)
                 .addOptionalTag(BiomeTags.IS_BADLANDS)
@@ -147,7 +151,7 @@ public class StonewallBiomeTagProvider extends BiomeTagsProvider {
                 .addOptional(BOPBiomes.CRAG)
                 .addOptional(BOPBiomes.WASTELAND)
                 .addOptional(RUBiomes.CHALK_CLIFFS);
-        tag(ModBiomeTags.STONY_CLIFFS_WHITELIST)
+        tag(SWBiomeTags.STONY_CLIFFS_WHITELIST)
                 .addOptional(RUBiomes.DRY_BUSHLAND)
                 .addOptional(RUBiomes.OLD_GROWTH_FOREST)
                 .addOptional(BOPBiomes.DRYLAND)

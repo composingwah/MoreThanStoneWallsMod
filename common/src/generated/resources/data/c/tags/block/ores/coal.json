@@ -35,6 +35,10 @@
     {
       "id": "stonewall:argillite_coal_ore",
       "required": false
+    },
+    {
+      "id": "stonewall:travertine_coal_ore",
+      "required": false
     }
   ]
 }

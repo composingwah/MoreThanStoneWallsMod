@@ -1,4 +1,11 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:block",
+      "value": "stonewall:mossy_cobbled_tuff"
+    }
+  ],
   "type": "minecraft:block",
   "pools": [
     {
@@ -17,5 +24,14 @@
       "rolls": 1.0
     }
   ],
-  "random_sequence": "stonewall:blocks/mossy_cobbled_tuff"
+  "random_sequence": "stonewall:blocks/mossy_cobbled_tuff",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:block",
+      "values": [
+        "stonewall:mossy_cobbled_tuff"
+      ]
+    }
+  ]
 }

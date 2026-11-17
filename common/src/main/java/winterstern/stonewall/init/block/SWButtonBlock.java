@@ -1,0 +1,16 @@
+package winterstern.stonewall.init.block;
+
+import net.minecraft.world.level.block.ButtonBlock;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
+import net.minecraft.world.level.material.PushReaction;
+
+public class SWButtonBlock extends ButtonBlock {
+    public SWButtonBlock(BlockSetType type, int ticksToStayPressed, Properties properties) {
+        super(type,
+                ticksToStayPressed,
+                properties
+                        .pushReaction(PushReaction.DESTROY)
+                        .noCollision()
+        );
+    }
+}

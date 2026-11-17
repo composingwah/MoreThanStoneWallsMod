@@ -111,6 +111,22 @@
     {
       "id": "stonewall:cracked_black_sandstone_tiles",
       "required": false
+    },
+    {
+      "id": "stonewall:pink_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_pink_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_pink_sandstone_tiles",
+      "required": false
     }
   ]
 }

@@ -967,6 +967,50 @@
     {
       "id": "stonewall:cinnabar_tile_slab",
       "required": false
+    },
+    {
+      "id": "stonewall:mossy_travertine_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_travertine_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_travertine_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cobbled_chert_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chert_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_chert_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_chert_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chert_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chert_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_sandstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_sandstone_tile_slab",
+      "required": false
     }
   ]
 }

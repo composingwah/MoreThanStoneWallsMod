@@ -5,7 +5,7 @@
     }
   ],
   "type": "neoforge:add_features",
-  "biomes": "#minecraft:is_overworld",
+  "biomes": "#stonewall:overworld_biomes",
   "features": "stonewall:stony_cliffs_placed",
   "step": "raw_generation"
 }

@@ -247,6 +247,26 @@
     {
       "id": "stonewall:cinnabar_tile_fence",
       "required": false
+    },
+    {
+      "id": "stonewall:travertine_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_travertine_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:chert_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chert_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_sandstone_tile_fence",
+      "required": false
     }
   ]
 }

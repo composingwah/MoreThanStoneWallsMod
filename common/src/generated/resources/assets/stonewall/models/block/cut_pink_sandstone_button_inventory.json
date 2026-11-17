@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_inventory",
+  "textures": {
+    "texture": "natures_spirit:block/cut_pink_sandstone"
+  }
+}

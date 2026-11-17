@@ -67,6 +67,14 @@
     {
       "id": "stonewall:mossy_cobbled_argillite",
       "required": false
+    },
+    {
+      "id": "stonewall:cobbled_chert",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_chert",
+      "required": false
     }
   ]
 }

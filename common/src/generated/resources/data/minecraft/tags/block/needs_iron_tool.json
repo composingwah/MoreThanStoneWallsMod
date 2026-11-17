@@ -215,6 +215,30 @@
     {
       "id": "stonewall:argillite_diamond_ore",
       "required": false
+    },
+    {
+      "id": "stonewall:travertine_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:travertine_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:travertine_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:travertine_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:travertine_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:travertine_diamond_ore",
+      "required": false
     }
   ]
 }

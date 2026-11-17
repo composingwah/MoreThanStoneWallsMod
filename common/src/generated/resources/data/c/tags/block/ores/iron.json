@@ -35,6 +35,10 @@
     {
       "id": "stonewall:argillite_iron_ore",
       "required": false
+    },
+    {
+      "id": "stonewall:travertine_iron_ore",
+      "required": false
     }
   ]
 }

@@ -12,7 +12,7 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
-import winterstern.stonewall.init.item.BiomeStaffItem;
+import winterstern.stonewall.init.item.SWBiomeStaffItem;
 
 @Mixin(ServerGamePacketListenerImpl.class)
 public class ServerGamePacketListenerImplMixin {
@@ -40,7 +40,7 @@ public class ServerGamePacketListenerImplMixin {
         if (wasUse) return;
 
         ItemStack stack = this.player.getItemInHand(packet.getHand());
-        if (stack.getItem() instanceof BiomeStaffItem biomeStaffItem && this.player.isShiftKeyDown()) {
+        if (stack.getItem() instanceof SWBiomeStaffItem biomeStaffItem && this.player.isShiftKeyDown()) {
             biomeStaffItem.biomeStaffSwing(stack, this.player);
         }
     }

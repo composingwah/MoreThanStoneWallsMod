@@ -19,8 +19,8 @@ import net.neoforged.neoforge.common.world.BiomeModifiers;
 import net.neoforged.neoforge.registries.NeoForgeRegistries;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.configConditions.*;
-import winterstern.stonewall.init.registry.ModBiomeTags;
-import winterstern.stonewall.worldgen.ModFeatureWorldGen;
+import winterstern.stonewall.init.registry.SWBiomeTags;
+import winterstern.stonewall.worldgen.StonewallFeatureWorldGen;
 
 import java.util.Set;
 import java.util.concurrent.CompletableFuture;
@@ -83,79 +83,79 @@ public final class StonewallNeoForgeBiomeModifiers extends DatapackBuiltinEntrie
 
         context.register(MALACHITE_ORE_MODIFIER, new BiomeModifiers.AddFeaturesBiomeModifier(
                 biomes.getOrThrow(BiomeTags.IS_OVERWORLD),
-                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.MALACHITE_ORE_PLACED_OVERWORLD)),
+                HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.MALACHITE_ORE_PLACED_OVERWORLD)),
                 GenerationStep.Decoration.UNDERGROUND_ORES
         ));
         context.register(MALACHITE_ORE_MODIFIER_DRIPSTONE_CAVE, new BiomeModifiers.AddFeaturesBiomeModifier(
-                biomes.getOrThrow(ModBiomeTags.GENERATES_DRIPSTONE_MALACHITE),
-                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.MALACHITE_ORE_PLACED_DRIPSTONE_CAVE)),
+                biomes.getOrThrow(SWBiomeTags.GENERATES_DRIPSTONE_MALACHITE),
+                HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.MALACHITE_ORE_PLACED_DRIPSTONE_CAVE)),
                 GenerationStep.Decoration.UNDERGROUND_ORES
         ));
         context.register(CALCITE_MALACHITE_VEIN_MODIFIER, new BiomeModifiers.AddFeaturesBiomeModifier(
-                biomes.getOrThrow(ModBiomeTags.GENERATES_CALCITE_MALACHITE_VEINS),
-                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.CALCITE_MALACHITE_VEINS_PLACED)),
+                biomes.getOrThrow(SWBiomeTags.GENERATES_CALCITE_MALACHITE_VEINS),
+                HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.CALCITE_MALACHITE_VEINS_PLACED)),
                 GenerationStep.Decoration.LOCAL_MODIFICATIONS
         ));
         context.register(CALCITE_COAL_VEIN_MODIFIER, new BiomeModifiers.AddFeaturesBiomeModifier(
-                biomes.getOrThrow(ModBiomeTags.GENERATES_CALCITE_COAL_VEINS),
-                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.CALCITE_COAL_VEINS_PLACED)),
+                biomes.getOrThrow(SWBiomeTags.GENERATES_CALCITE_COAL_VEINS),
+                HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.CALCITE_COAL_VEINS_PLACED)),
                 GenerationStep.Decoration.LOCAL_MODIFICATIONS
         ));
         context.register(DRIPSTONE_VEIN_MODIFIER, new BiomeModifiers.AddFeaturesBiomeModifier(
-                biomes.getOrThrow(ModBiomeTags.GENERATES_DRIPSTONE_VEINS),
-                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.DRIPSTONE_VEINS_PLACED)),
+                biomes.getOrThrow(SWBiomeTags.GENERATES_DRIPSTONE_VEINS),
+                HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.DRIPSTONE_VEINS_PLACED)),
                 GenerationStep.Decoration.LOCAL_MODIFICATIONS
         ));
         context.register(STONE_CUSTOM_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
                 biomes.getOrThrow(BiomeTags.IS_OVERWORLD),
                 HolderSet.direct(
-                        placedFeatures.getOrThrow(ModFeatureWorldGen.GRANITE_INTRUSION_PLACED),
-                        placedFeatures.getOrThrow(ModFeatureWorldGen.DIORITE_INTRUSION_PLACED),
-                        placedFeatures.getOrThrow(ModFeatureWorldGen.ANDESITE_DEPOSIT_PLACED),
-                        placedFeatures.getOrThrow(ModFeatureWorldGen.TUFF_DEPOSIT_PLACED),
-                        placedFeatures.getOrThrow(ModFeatureWorldGen.BASALT_DEPOSIT_PLACED),
-                        placedFeatures.getOrThrow(ModFeatureWorldGen.DRIPSTONE_DEPOSIT_PLACED),
-                        placedFeatures.getOrThrow(ModFeatureWorldGen.CALCITE_DEPOSIT_PLACED)
+                        placedFeatures.getOrThrow(StonewallFeatureWorldGen.GRANITE_INTRUSION_PLACED),
+                        placedFeatures.getOrThrow(StonewallFeatureWorldGen.DIORITE_INTRUSION_PLACED),
+                        placedFeatures.getOrThrow(StonewallFeatureWorldGen.ANDESITE_DEPOSIT_PLACED),
+                        placedFeatures.getOrThrow(StonewallFeatureWorldGen.TUFF_DEPOSIT_PLACED),
+                        placedFeatures.getOrThrow(StonewallFeatureWorldGen.BASALT_DEPOSIT_PLACED),
+                        placedFeatures.getOrThrow(StonewallFeatureWorldGen.DRIPSTONE_DEPOSIT_PLACED),
+                        placedFeatures.getOrThrow(StonewallFeatureWorldGen.CALCITE_DEPOSIT_PLACED)
                 ),
                 GenerationStep.Decoration.LOCAL_MODIFICATIONS
         ));
         context.register(CAVE_DIRT_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
-                biomes.getOrThrow(ModBiomeTags.GENERATES_CAVE_DIRT),
-                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.CAVE_DIRT_PLACED)),
+                biomes.getOrThrow(SWBiomeTags.GENERATES_CAVE_DIRT),
+                HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.CAVE_DIRT_PLACED)),
                 GenerationStep.Decoration.UNDERGROUND_DECORATION
         ));
         context.register(CAVE_GRAVEL_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
-                biomes.getOrThrow(ModBiomeTags.GENERATES_CAVE_GRAVEL),
-                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.CAVE_GRAVEL_PLACED)),
+                biomes.getOrThrow(SWBiomeTags.GENERATES_CAVE_GRAVEL),
+                HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.CAVE_GRAVEL_PLACED)),
                 GenerationStep.Decoration.UNDERGROUND_DECORATION
         ));
         context.register(CAVE_MUD_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
-                biomes.getOrThrow(ModBiomeTags.GENERATES_CAVE_MUD),
-                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.CAVE_MUD_PLACED)),
+                biomes.getOrThrow(SWBiomeTags.GENERATES_CAVE_MUD),
+                HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.CAVE_MUD_PLACED)),
                 GenerationStep.Decoration.UNDERGROUND_DECORATION
         ));
         context.register(CAVE_COARSE_DIRT_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
-                biomes.getOrThrow(ModBiomeTags.GENERATES_CAVE_COARSE_DIRT),
-                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.CAVE_COARSE_DIRT_PLACED)),
+                biomes.getOrThrow(SWBiomeTags.GENERATES_CAVE_COARSE_DIRT),
+                HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.CAVE_COARSE_DIRT_PLACED)),
                 GenerationStep.Decoration.UNDERGROUND_DECORATION
         ));
         context.register(MOSSY_STONE_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
-                biomes.getOrThrow(ModBiomeTags.GENERATES_MOSSY_STONES),
-                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.MOSSY_STONES_PLACED)),
+                biomes.getOrThrow(SWBiomeTags.GENERATES_MOSSY_STONES),
+                HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.MOSSY_STONES_PLACED)),
                 GenerationStep.Decoration.UNDERGROUND_DECORATION
         ));
         context.register(LUSH_MOSSY_STONE_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
-                biomes.getOrThrow(ModBiomeTags.GENERATES_LUSH_MOSSY_STONES),
-                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.MOSSY_STONES_LUSH_PLACED)),
+                biomes.getOrThrow(SWBiomeTags.GENERATES_LUSH_MOSSY_STONES),
+                HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.MOSSY_STONES_LUSH_PLACED)),
                 GenerationStep.Decoration.UNDERGROUND_DECORATION
         ));
         context.register(STONY_CLIFFS_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
-                biomes.getOrThrow(BiomeTags.IS_OVERWORLD),
-                HolderSet.direct(placedFeatures.getOrThrow(ModFeatureWorldGen.STONY_CLIFFS_PLACED)),
+                biomes.getOrThrow(SWBiomeTags.OVERWORLD_BIOMES),
+                HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.STONY_CLIFFS_PLACED)),
                 GenerationStep.Decoration.RAW_GENERATION
         ));
         context.register(REMOVE_VANILLA_STONE_BLOBS, BiomeModifiers.RemoveFeaturesBiomeModifier.allSteps(
-                biomes.getOrThrow(BiomeTags.IS_OVERWORLD),
+                biomes.getOrThrow(SWBiomeTags.OVERWORLD_BIOMES),
                 HolderSet.direct(
                         placedFeatures.getOrThrow(ResourceKey.create(Registries.PLACED_FEATURE,
                                 Identifier.withDefaultNamespace("ore_granite_upper"))),
@@ -174,7 +174,7 @@ public final class StonewallNeoForgeBiomeModifiers extends DatapackBuiltinEntrie
                 )
         ));
         context.register(REMOVE_VANILLA_DIRT_BLOBS, BiomeModifiers.RemoveFeaturesBiomeModifier.allSteps(
-                biomes.getOrThrow(BiomeTags.IS_OVERWORLD),
+                biomes.getOrThrow(SWBiomeTags.OVERWORLD_BIOMES),
                 HolderSet.direct(
                         placedFeatures.getOrThrow(ResourceKey.create(Registries.PLACED_FEATURE,
                                 Identifier.withDefaultNamespace("ore_dirt"))),

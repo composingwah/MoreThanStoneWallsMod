@@ -59,6 +59,16 @@ dependencies {
 
     implementation "maven.modrinth:drops-backport:$drops_backport_version-neoforge"
     implementation "maven.modrinth:unified-api:$unified_api_version-neoforge"
+
+    implementation "maven.modrinth:WBvnqHfV:fXzcxJN1"
+
+    //runtimeOnly "maven.modrinth:HsdNFinx:l4EKYaUc"
+    //implementation "maven.modrinth:MdlnLS7Q:sJkHLj3l"
+
+    //runtimeOnly "maven.modrinth:692GClaE:aFWelvHM"
+    //runtimeOnly "maven.modrinth:8BmcQJ2H:xfVfPcoC"
+    //runtimeOnly "maven.modrinth:vvuO3ImH:dRnRThvD"
+    //implementation "maven.modrinth:sbJh4AZw:IVezDjyi"
 }
 
 // Implement mcgradleconventions loader attribute

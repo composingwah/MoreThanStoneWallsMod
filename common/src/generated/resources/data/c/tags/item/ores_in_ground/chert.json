@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "natures_spirit:chert_coal_ore",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:chert_copper_ore",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:chert_iron_ore",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:chert_gold_ore",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:chert_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:chert_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:chert_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:chert_diamond_ore",
+      "required": false
+    }
+  ]
+}
