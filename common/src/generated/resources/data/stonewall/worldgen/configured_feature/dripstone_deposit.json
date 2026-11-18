@@ -11,7 +11,7 @@
       "Name": "minecraft:dripstone_block"
     },
     "rockSizeModifier": 4.0,
-    "stretchFactorXZ": 8.0,
-    "stretchFactorY": 1.5
+    "stretchFactorXZ": 10.0,
+    "stretchFactorY": 1.3
   }
 }

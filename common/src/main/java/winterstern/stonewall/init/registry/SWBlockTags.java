@@ -69,6 +69,8 @@ public class SWBlockTags {
 
     public static final TagKey<Block> STONY_CLIFFS_REPLACEABLE = create("stony_cliffs_replaceable");
 
+    public static final TagKey<Block> PACKED_SNOW_REPLACEABLE = create("packed_snow_replaceable");
+
     public static final TagKey<Block> LAMPS = create("lamps");
 
     public static TagKey<Block> create(String name) {

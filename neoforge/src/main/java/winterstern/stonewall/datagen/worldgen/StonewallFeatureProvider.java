@@ -15,6 +15,7 @@ import net.minecraft.world.level.levelgen.VerticalAnchor;
 import net.minecraft.world.level.levelgen.blockpredicates.BlockPredicate;
 import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
 import net.minecraft.world.level.levelgen.feature.Feature;
+import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
 import net.minecraft.world.level.levelgen.feature.configurations.OreConfiguration;
 import net.minecraft.world.level.levelgen.placement.*;
 import net.minecraft.world.level.levelgen.structure.templatesystem.TagMatchTest;
@@ -93,7 +94,7 @@ public final class StonewallFeatureProvider {
                         Blocks.GRANITE.defaultBlockState(),
                         blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
                         10, -15, 319,
-                        0.3F, 0.4F, 7, 12, 12
+                        0.3F, 0.4F, 7, 15, 14
                 )
         ));
         context.register(StonewallFeatureWorldGen.DIORITE_INTRUSION, new ConfiguredFeature<>(
@@ -102,7 +103,7 @@ public final class StonewallFeatureProvider {
                         Blocks.DIORITE.defaultBlockState(),
                         blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
                         20, -15, 319,
-                        0.3F, 0.4F, 6, 4, 10
+                        0.3F, 0.4F, 6, 8, 10
                 )
         ));
         context.register(StonewallFeatureWorldGen.ANDESITE_DEPOSIT, new ConfiguredFeature<>(
@@ -111,7 +112,7 @@ public final class StonewallFeatureProvider {
                         Blocks.ANDESITE.defaultBlockState(),
                         blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
                         30, -15, 319,
-                        0.4F, 0.3F, 7, 12, 2.5F
+                        0.4F, 0.3F, 7, 14, 3
                 )
         ));
         context.register(StonewallFeatureWorldGen.TUFF_DEPOSIT, new ConfiguredFeature<>(
@@ -138,7 +139,7 @@ public final class StonewallFeatureProvider {
                         Blocks.DRIPSTONE_BLOCK.defaultBlockState(),
                         blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
                         60, 16, 160,
-                        0.15F, 0.1F, 4, 8, 1.5F
+                        0.15F, 0.1F, 4, 10, 1.3F
                 )
         ));
         context.register(StonewallFeatureWorldGen.CALCITE_DEPOSIT, new ConfiguredFeature<>(
@@ -147,7 +148,7 @@ public final class StonewallFeatureProvider {
                         Blocks.SMOOTH_BASALT.defaultBlockState(),
                         blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
                         70, -30, 319,
-                        0.08F, 0.6F, 10, 15, 2
+                        0.08F, 0.6F, 10, 15, 3
                 )
         ));
         context.register(StonewallFeatureWorldGen.CAVE_DIRT, new ConfiguredFeature<>(
@@ -209,6 +210,10 @@ public final class StonewallFeatureProvider {
                         biomes.getOrThrow(SWBiomeTags.STONY_CLIFFS_WHITELIST),
                         biomes.getOrThrow(SWBiomeTags.STONY_CLIFFS_BLACKLIST)
                 )
+        ));
+        context.register(StonewallFeatureWorldGen.PACKED_SNOW, new ConfiguredFeature<>(
+                StonewallNeoForge.PACKED_SNOW_FEATURE.get(),
+                new NoneFeatureConfiguration()
         ));
     }
 
@@ -411,7 +416,16 @@ public final class StonewallFeatureProvider {
                 new PlacedFeature(
                         configuredFeatures.getOrThrow(StonewallFeatureWorldGen.STONY_CLIFFS),
                         List.of(
-                                HeightmapPlacement.onHeightmap(Heightmap.Types.WORLD_SURFACE_WG),
+                                HeightmapPlacement.onHeightmap(Heightmap.Types.OCEAN_FLOOR_WG),
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(StonewallFeatureWorldGen.PACKED_SNOW_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(StonewallFeatureWorldGen.PACKED_SNOW),
+                        List.of(
+                                HeightmapPlacement.onHeightmap(Heightmap.Types.OCEAN_FLOOR_WG),
                                 BiomeFilter.biome()
                         )
                 )

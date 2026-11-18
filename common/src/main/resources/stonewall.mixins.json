@@ -7,7 +7,8 @@
     "OreConfigurationMixin",
     "OreVeinifierMixin",
     "ServerGamePacketListenerImplMixin",
-    "PlayerMixin"
+    "PlayerMixin",
+    "IcebergFeatureMixin"
   ],
   "client": [
     "MixinMinecraft"

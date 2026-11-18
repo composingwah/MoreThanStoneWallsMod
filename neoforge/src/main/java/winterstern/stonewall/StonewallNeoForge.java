@@ -3,6 +3,7 @@ package winterstern.stonewall;
 
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.level.levelgen.feature.Feature;
+import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -32,6 +33,9 @@ public class StonewallNeoForge {
     public static final DeferredHolder<Feature<?>, SWBetterCliffFacesFeature> STONY_CLIFFS_FEATURE =
             FEATURES.register("stony_cliffs_feature",
                     () -> new SWBetterCliffFacesFeature(SWBetterCliffFacesConfig.CODEC));
+    public static final DeferredHolder<Feature<?>, SWPackedSnowGenerationFeature> PACKED_SNOW_FEATURE =
+            FEATURES.register("packed_snow_feature",
+                    () -> new SWPackedSnowGenerationFeature(NoneFeatureConfiguration.CODEC));
 
     public StonewallNeoForge(IEventBus eventBus) {
 

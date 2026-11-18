@@ -51,6 +51,8 @@ public final class StonewallNeoForgeBiomeModifiers extends DatapackBuiltinEntrie
 
     private static final ResourceKey<BiomeModifier> STONY_CLIFFS_GENERATION = biomeModifierKey("stony_cliffs_generation");
 
+    private static final ResourceKey<BiomeModifier> PACKED_SNOW_GENERATION = biomeModifierKey("packed_snow_generation");
+
     private static final ResourceKey<BiomeModifier> REMOVE_VANILLA_STONE_BLOBS = biomeModifierKey("remove_vanilla_stone_blobs");
     private static final ResourceKey<BiomeModifier> REMOVE_VANILLA_DIRT_BLOBS = biomeModifierKey("remove_vanilla_dirt_blobs");
 
@@ -73,6 +75,7 @@ public final class StonewallNeoForgeBiomeModifiers extends DatapackBuiltinEntrie
                     conditions.accept(STONY_CLIFFS_GENERATION, new EnableStonyCliffsCondition());
                     conditions.accept(REMOVE_VANILLA_STONE_BLOBS, new DisableVanillaStoneBlobsCondition());
                     conditions.accept(REMOVE_VANILLA_STONE_BLOBS, new DisableVanillaDirtBlobsCondition());
+                    conditions.accept(PACKED_SNOW_GENERATION, new EnablePackedSnowCondition());
                 },
                 Set.of(Constants.MOD_ID));
     }
@@ -152,6 +155,11 @@ public final class StonewallNeoForgeBiomeModifiers extends DatapackBuiltinEntrie
         context.register(STONY_CLIFFS_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
                 biomes.getOrThrow(SWBiomeTags.OVERWORLD_BIOMES),
                 HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.STONY_CLIFFS_PLACED)),
+                GenerationStep.Decoration.RAW_GENERATION
+        ));
+        context.register(PACKED_SNOW_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
+                biomes.getOrThrow(SWBiomeTags.OVERWORLD_BIOMES),
+                HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.PACKED_SNOW_PLACED)),
                 GenerationStep.Decoration.RAW_GENERATION
         ));
         context.register(REMOVE_VANILLA_STONE_BLOBS, BiomeModifiers.RemoveFeaturesBiomeModifier.allSteps(

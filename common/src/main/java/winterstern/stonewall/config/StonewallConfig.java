@@ -102,6 +102,11 @@ public class StonewallConfig extends Config {
         @Desc("Replaces unsightly dirt cliffs with much more realistic stony cliffs")
         @RequiresAction(action = Action.RELOAD_DATA)
         public ValidatedBoolean stonyCliffs = new ValidatedBoolean(true);
+
+        @Name("Packed Snow generation")
+        @Desc("If Packed Snow should generate in locations such as Icebergs, Mountaintops")
+        @RequiresAction(action = Action.RELOAD_DATA)
+        public ValidatedBoolean packedSnowGeneration = new ValidatedBoolean(true);
     }
 
     @Name("Compatibility Settings")

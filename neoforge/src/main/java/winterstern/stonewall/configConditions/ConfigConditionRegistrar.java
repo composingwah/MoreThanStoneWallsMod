@@ -34,4 +34,7 @@ public class ConfigConditionRegistrar {
 
     public static final DeferredHolder<MapCodec<? extends ICondition>, MapCodec<EnableStonyCliffsCondition>> STONY_CLIFFS_GENERATION_ENABLE =
             CONDITION_CODECS.register("enable_stony_cliffs_generation", () -> EnableStonyCliffsCondition.CODEC);
+
+    public static final DeferredHolder<MapCodec<? extends ICondition>, MapCodec<EnablePackedSnowCondition>> PACKED_SNOW_GENERATION_ENABLE =
+            CONDITION_CODECS.register("enable_packed_snow_generation", () -> EnablePackedSnowCondition.CODEC);
 }

@@ -24,6 +24,9 @@ public class SWBiomeTags {
     public static final TagKey<Biome> NO_CUSTOM_CAVE_FLOOR = create("no_custom_cave_floor");
     public static final TagKey<Biome> STONY_CLIFFS_BLACKLIST = create("stony_cliffs_blacklist");
     public static final TagKey<Biome> STONY_CLIFFS_WHITELIST = create("stony_cliffs_whitelist");
+    public static final TagKey<Biome> HAS_ICEBERGS = create("has_icebergs");
+    public static final TagKey<Biome> GENERATES_PACKED_SNOW = create("generates_packed_snow");
+    public static final TagKey<Biome> SPARSE_PACKED_SNOW = create("sparse_packed_snow");
     public static TagKey<Biome> create(String name) {
         return TagKey.create(Registries.BIOME, Constants.id(name));
     }

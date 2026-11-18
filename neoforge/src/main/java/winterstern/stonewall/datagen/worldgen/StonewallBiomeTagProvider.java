@@ -1,6 +1,7 @@
 package winterstern.stonewall.datagen.worldgen;
 
 import biomesoplenty.api.biome.BOPBiomes;
+import net.hibiscus.naturespirit.registration.NSBiomes;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.BiomeTagsProvider;
@@ -156,6 +157,28 @@ public class StonewallBiomeTagProvider extends BiomeTagsProvider {
                 .addOptional(RUBiomes.OLD_GROWTH_FOREST)
                 .addOptional(BOPBiomes.DRYLAND)
                 .addOptional(BOPBiomes.WASTELAND_STEPPE);
+        tag(SWBiomeTags.HAS_ICEBERGS)
+                .addOptional(Biomes.FROZEN_OCEAN)
+                .addOptional(Biomes.DEEP_FROZEN_OCEAN);
+        tag(SWBiomeTags.GENERATES_PACKED_SNOW)
+                .addOptional(Biomes.SNOWY_SLOPES)
+                .addOptional(Biomes.FROZEN_PEAKS)
+                .addOptional(Biomes.JAGGED_PEAKS)
+                .addOptional(Biomes.ICE_SPIKES)
+                .addOptional(NSBiomes.SNOWCAPPED_RED_PEAKS)
+                .addOptional(BOPBiomes.COLD_DESERT);
+        tag(SWBiomeTags.SPARSE_PACKED_SNOW)
+                .addOptional(Biomes.WINDSWEPT_HILLS)
+                .addOptional(Biomes.WINDSWEPT_GRAVELLY_HILLS)
+                .addOptional(Biomes.GROVE)
+                .addOptional(BOPBiomes.MUSKEG)
+                .addOptional(BOPBiomes.SNOWY_FIR_CLEARING)
+                .addOptional(BOPBiomes.TUNDRA)
+                .addOptional(RUBiomes.REMOVED_FROZEN_TUNDRA)
+                .addOptional(RUBiomes.ICY_HEIGHTS)
+                .addOptional(RUBiomes.SPIRES)
+                .addOptional(NSBiomes.TUNDRA)
+                .addOptional(NSBiomes.BOREAL_TAIGA);
 
     }
 }

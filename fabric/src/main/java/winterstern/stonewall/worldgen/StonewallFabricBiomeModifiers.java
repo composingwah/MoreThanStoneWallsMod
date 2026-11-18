@@ -123,6 +123,13 @@ public final class StonewallFabricBiomeModifiers { // Modifies Biomes so that th
                     StonewallFeatureWorldGen.STONY_CLIFFS_PLACED
             );
         }
+        if (SWConfigAccess.packedSnowGeneration()) {
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(SWBiomeTags.OVERWORLD_BIOMES),
+                    GenerationStep.Decoration.RAW_GENERATION,
+                    StonewallFeatureWorldGen.PACKED_SNOW_PLACED
+            );
+        }
         if (SWConfigAccess.disableVanillaStoneBlobs()) {
             BiomeModifications.create(Identifier.fromNamespaceAndPath(Constants.MOD_ID, "remove_vanilla_stone_blobs"))
                     .add(ModificationPhase.REMOVALS,

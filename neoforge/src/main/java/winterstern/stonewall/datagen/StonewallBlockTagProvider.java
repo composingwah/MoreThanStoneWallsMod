@@ -338,6 +338,15 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
         );
 
         // Adds blocks to tags manually
+        tag(BlockTags.FOXES_SPAWNABLE_ON).addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(BlockTags.GOATS_SPAWNABLE_ON).addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(BlockTags.RABBITS_SPAWNABLE_ON).addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(BlockTags.WOLVES_SPAWNABLE_ON).addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(BlockTags.OVERWORLD_CARVER_REPLACEABLES).addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(BlockTags.GEODE_INVALID_BLOCKS).addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(BlockTags.AZALEA_ROOT_REPLACEABLE).addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(BlockTags.ICE_SPIKE_REPLACEABLE).addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(BlockTags.AZALEA_GROWS_ON).addOptional(SWBlocks.PACKED_SNOW.block().get());
         tag(SWBlockTags.SANDSTONE_WALLS).addOptional(Blocks.SANDSTONE_WALL).addOptional(Blocks.RED_SANDSTONE_WALL);
         tag(SWBlockTags.UNCOLORED_SANDSTONE_WALLS).addOptional(Blocks.SANDSTONE_WALL);
         tag(SWBlockTags.RED_SANDSTONE_WALLS).addOptional(Blocks.RED_SANDSTONE_WALL);
@@ -503,9 +512,6 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 .addOptional(NSBlocks.CHERT.getBase().get())
                 .addOptional(NSBlocks.TRAVERTINE.getBase().get());
         tag(SWBlockTags.STONY_CLIFFS_REPLACEABLE)
-                .addOptionalTag(Tags.Blocks.GRAVELS)
-                .addOptionalTag(Tags.Blocks.SANDS)
-                .addOptionalTag(Tags.Blocks.SANDSTONE_BLOCKS)
                 .addOptionalTag(RUBlockTags.SILT_ALL)
                 .addOptionalTag(RUBlockTags.PEAT_ALL)
                 .addOptionalTag(RUBlockTags.DIRT_AND_PODZOL)
@@ -523,5 +529,25 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 .addOptional(BOPBlocks.WHITE_SAND)
                 .addOptional(RUBlocks.ASHEN_DIRT.get())
                 .addOptional(RUBlocks.ASHEN_GRASS.get());
+        tag(SWBlockTags.PACKED_SNOW_REPLACEABLE)
+                .addOptional(Blocks.SNOW_BLOCK)
+                .addOptional(Blocks.PACKED_ICE)
+                .addOptional(Blocks.BLUE_ICE)
+                .addOptional(Blocks.POWDER_SNOW)
+                .addOptional(Blocks.GRAVEL)
+                .addOptional(Blocks.MOSS_BLOCK)
+                .addOptionalTag(RUBlockTags.SILT_ALL)
+                .addOptionalTag(RUBlockTags.PEAT_ALL)
+                .addOptionalTag(RUBlockTags.DIRT_AND_PODZOL)
+                .addOptional(Blocks.DIRT)
+                .addOptional(Blocks.COARSE_DIRT)
+                .addOptional(Blocks.GRASS_BLOCK)
+                .addOptional(Blocks.GRAVEL)
+                .addOptional(Blocks.SAND)
+                .addOptional(Blocks.MUD)
+                .addOptional(Blocks.PODZOL)
+                .addOptional(Blocks.MYCELIUM)
+                .addOptional(Blocks.STONE)
+                .addOptional(NSBlocks.RED_MOSS_BLOCK.get());
     }
 }

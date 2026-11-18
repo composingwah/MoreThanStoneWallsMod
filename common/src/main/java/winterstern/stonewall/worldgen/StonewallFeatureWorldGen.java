@@ -34,6 +34,8 @@ public final class StonewallFeatureWorldGen {
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> STONY_CLIFFS = configuredFeatureKey("stony_cliffs");
 
+    public static final ResourceKey<ConfiguredFeature<?, ?>> PACKED_SNOW = configuredFeatureKey("packed_snow");
+
 
     public static final ResourceKey<PlacedFeature> NO_OP_PF = placedFeatureKey("no_op_pf");
 
@@ -61,6 +63,8 @@ public final class StonewallFeatureWorldGen {
     public static final ResourceKey<PlacedFeature> MOSSY_STONES_LUSH_PLACED = placedFeatureKey("mossy_stones_placed_lush");
 
     public static final ResourceKey<PlacedFeature> STONY_CLIFFS_PLACED = placedFeatureKey("stony_cliffs_placed");
+
+    public static final ResourceKey<PlacedFeature> PACKED_SNOW_PLACED = placedFeatureKey("packed_snow_placed");
 
     private StonewallFeatureWorldGen() {
     }

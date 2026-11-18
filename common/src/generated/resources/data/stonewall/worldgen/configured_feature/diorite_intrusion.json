@@ -10,7 +10,7 @@
       "Name": "minecraft:diorite"
     },
     "rockSizeModifier": 6.0,
-    "stretchFactorXZ": 4.0,
+    "stretchFactorXZ": 8.0,
     "stretchFactorY": 10.0
   }
 }

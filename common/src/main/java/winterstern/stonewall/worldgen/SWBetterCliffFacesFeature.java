@@ -1,6 +1,7 @@
 package winterstern.stonewall.worldgen;
 
 import com.mojang.serialization.Codec;
+import net.hibiscus.naturespirit.registration.NSBlocks;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderSet;
@@ -62,8 +63,19 @@ public class SWBetterCliffFacesFeature extends Feature<SWBetterCliffFacesConfig>
                         BlockState currentBlock = level.getBlockState(placePos);
                         if (currentBlock.is(Blocks.SNOW_BLOCK) || currentBlock.is(Blocks.POWDER_SNOW)) continue;
                         if (!currentBlock.is(replaceable)) break;
-                        if (dy == 0) level.setBlock(placePos, topMaterial, 2);
-                        else level.setBlock(placePos, lowerMaterial, 2);
+                        boolean placeNormal = true;
+                        if (SWConfigAccess.naturesSpiritCompat()) {
+                            if (level.getBlockState(placePos.below()).is(NSBlocks.CHERT.getBase().get())) {
+                                placeNormal = false;
+                                level.setBlock(placePos, NSBlocks.CHERT.getBase().get().defaultBlockState(), 2);
+                            }
+                            if (level.getBlockState(placePos.below()).is(NSBlocks.TRAVERTINE.getBase().get())) {
+                                placeNormal = false;
+                                level.setBlock(placePos, NSBlocks.TRAVERTINE.getBase().get().defaultBlockState(), 2);
+                            }
+                        }
+                        if (dy == 0 && placeNormal) level.setBlock(placePos, topMaterial, 2);
+                        else if (placeNormal) level.setBlock(placePos, lowerMaterial, 2);
                         placed = true;
                     }
                     continue;
@@ -72,6 +84,7 @@ public class SWBetterCliffFacesFeature extends Feature<SWBetterCliffFacesConfig>
                 for (int dy = 0; dy <= 8; dy++) {
                     BlockPos placePos = testPos.offset(0, -dy, 0);
                     BlockState currentBlock = level.getBlockState(placePos);
+                    if (currentBlock.is(Blocks.SNOW_BLOCK) || currentBlock.is(Blocks.POWDER_SNOW)) continue;
                     if (!currentBlock.is(replaceable)) break;
                     if (dy == 0 && !verySteep(testPos, level)) level.setBlock(placePos, topMaterial, 2);
                     else level.setBlock(placePos, lowerMaterial, 2);
