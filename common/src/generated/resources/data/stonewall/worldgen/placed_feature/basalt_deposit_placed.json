@@ -1,8 +1,0 @@
-{
-  "feature": "stonewall:basalt_deposit",
-  "placement": [
-    {
-      "type": "minecraft:biome"
-    }
-  ]
-}

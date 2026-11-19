@@ -156,6 +156,7 @@ public class StonewallBiomeTagProvider extends BiomeTagsProvider {
                 .addOptional(RUBiomes.DRY_BUSHLAND)
                 .addOptional(RUBiomes.OLD_GROWTH_FOREST)
                 .addOptional(BOPBiomes.DRYLAND)
+                .addOptional(BOPBiomes.TUNDRA)
                 .addOptional(BOPBiomes.WASTELAND_STEPPE);
         tag(SWBiomeTags.HAS_ICEBERGS)
                 .addOptional(Biomes.FROZEN_OCEAN)

@@ -16,14 +16,7 @@ public final class StonewallFeatureWorldGen {
     public static final ResourceKey<ConfiguredFeature<?, ?>> CALCITE_COAL_VEINS = configuredFeatureKey("calcite_coal_veins");
     public static final ResourceKey<ConfiguredFeature<?, ?>> DRIPSTONE_VEINS = configuredFeatureKey("dripstone_veins");
 
-    public static final ResourceKey<ConfiguredFeature<?, ?>> GRANITE_INTRUSION = configuredFeatureKey("granite_intrusion");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> DIORITE_INTRUSION = configuredFeatureKey("diorite_intrusion");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> ANDESITE_DEPOSIT = configuredFeatureKey("andesite_deposit");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> TUFF_DEPOSIT = configuredFeatureKey("tuff_deposit");
-
-    public static final ResourceKey<ConfiguredFeature<?, ?>> BASALT_DEPOSIT = configuredFeatureKey("basalt_deposit");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> DRIPSTONE_DEPOSIT = configuredFeatureKey("dripstone_deposit");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> CALCITE_DEPOSIT = configuredFeatureKey("calcite_deposit");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> STONE_VARIANTS = configuredFeatureKey("stone_variants");
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> CAVE_GRAVEL = configuredFeatureKey("cave_gravel");
     public static final ResourceKey<ConfiguredFeature<?, ?>> CAVE_DIRT = configuredFeatureKey("cave_dirt");
@@ -46,13 +39,7 @@ public final class StonewallFeatureWorldGen {
     public static final ResourceKey<PlacedFeature> CALCITE_COAL_VEINS_PLACED = placedFeatureKey("calcite_coal_veins_placed");
     public static final ResourceKey<PlacedFeature> DRIPSTONE_VEINS_PLACED = placedFeatureKey("dripstone_veins_placed");
 
-    public static final ResourceKey<PlacedFeature> GRANITE_INTRUSION_PLACED = placedFeatureKey("granite_intrusion_placed");
-    public static final ResourceKey<PlacedFeature> DIORITE_INTRUSION_PLACED = placedFeatureKey("diorite_intrusion_placed");
-    public static final ResourceKey<PlacedFeature> ANDESITE_DEPOSIT_PLACED = placedFeatureKey("andesite_deposit_placed");
-    public static final ResourceKey<PlacedFeature> TUFF_DEPOSIT_PLACED = placedFeatureKey("tuff_deposit_placed");
-    public static final ResourceKey<PlacedFeature> BASALT_DEPOSIT_PLACED = placedFeatureKey("basalt_deposit_placed");
-    public static final ResourceKey<PlacedFeature> DRIPSTONE_DEPOSIT_PLACED = placedFeatureKey("dripstone_deposit_placed");
-    public static final ResourceKey<PlacedFeature> CALCITE_DEPOSIT_PLACED = placedFeatureKey("calcite_deposit_placed");
+    public static final ResourceKey<PlacedFeature> STONE_VARIANTS_PLACED = placedFeatureKey("stone_variants_placed");
 
     public static final ResourceKey<PlacedFeature> CAVE_GRAVEL_PLACED = placedFeatureKey("cave_gravel_placed");
     public static final ResourceKey<PlacedFeature> CAVE_DIRT_PLACED = placedFeatureKey("cave_dirt_placed");

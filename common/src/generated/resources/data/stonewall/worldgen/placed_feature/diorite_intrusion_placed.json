@@ -1,8 +1,0 @@
-{
-  "feature": "stonewall:diorite_intrusion",
-  "placement": [
-    {
-      "type": "minecraft:biome"
-    }
-  ]
-}

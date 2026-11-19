@@ -5,6 +5,7 @@ import net.hibiscus.naturespirit.registration.NSBlocks;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderSet;
+import net.minecraft.tags.FluidTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.WorldGenLevel;
 import net.minecraft.world.level.biome.Biome;
@@ -16,7 +17,12 @@ import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 import org.jspecify.annotations.NonNull;
+import winterstern.stonewall.Constants;
 import winterstern.stonewall.config.SWConfigAccess;
+
+import java.util.Arrays;
+import java.util.HashSet;
+import java.util.Set;
 
 public class SWBetterCliffFacesFeature extends Feature<SWBetterCliffFacesConfig> {
     // A feature aiming to replace dirtlike blocks on cliff faces with stone
@@ -36,78 +42,127 @@ public class SWBetterCliffFacesFeature extends Feature<SWBetterCliffFacesConfig>
         ChunkAccess chunk = level.getChunk(context.origin());
         BlockState topMaterial = config.topMaterial();
         BlockState lowerMaterial = config.lowerMaterial();
-        HolderSet<Block> replaceable = config.replaceable();
         HolderSet<Biome> biomeWhitelist = config.biomeWhitelist();
         HolderSet<Biome> biomeBlacklist = config.biomeBlacklist();
 
-        int minX = chunk.getPos().getMinBlockX();
-        int maxX = chunk.getPos().getMaxBlockX();
-        int minZ = chunk.getPos().getMinBlockZ();
-        int maxZ = chunk.getPos().getMaxBlockZ();
+        boolean nsCompat = SWConfigAccess.naturesSpiritCompat();
 
+        int minX = chunk.getPos().getMinBlockX();
+        int minZ = chunk.getPos().getMinBlockZ();
+
+        int[][] heights = new int[18][18];
+        for (int x = 0; x < 18; x++) {
+            for (int z = 0; z < 18; z++) {
+                heights[x][z] = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, minX + x - 1, minZ + z - 1);
+            }
+        }
+
+        byte[] steepCache = new byte[18 * 18];
+        Arrays.fill(steepCache, (byte) -1);
 
         boolean placed = false;
 
-        for (int dx = minX; dx <= maxX; dx++) {
-            for (int dz = minZ; dz <= maxZ; dz++) {
-                int height = chunk.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, dx & 15, dz & 15);
-                BlockPos testPos = new BlockPos(dx, height, dz);
+        BlockPos.MutableBlockPos testPos = new BlockPos.MutableBlockPos();
+        BlockPos.MutableBlockPos placePos = new BlockPos.MutableBlockPos();
+        BlockPos.MutableBlockPos below = new BlockPos.MutableBlockPos();
+
+        Set<Block> replaceable = new HashSet<>();
+        config.replaceable().forEach(holder -> replaceable.add(holder.value()));
+
+        int columns = 0, biomeSkipped = 0, notSteepSkipped = 0, replaceableBreaks = 0, placedBlocks = 0;
+
+        for (int x = 1; x <= 16; x++) {
+            for (int z = 1; z <= 16; z++) {
+                int dx = minX + x - 1;
+                int dz = minZ + z - 1;
+                int height =heights[x][z];
+                testPos.set(dx, height, dz);
+
+                columns++;
 
                 Holder<Biome> currentBiome = level.getBiome(testPos);
-                if (biomeBlacklist.contains(currentBiome) && !biomeWhitelist.contains(currentBiome)) continue;
-
-                if (!steep(testPos, level, random)) {
-                    if (random.nextIntBetweenInclusive(1, 4) > steepNeighbors(testPos, level, random)) continue;
-                    for (int dy = 0; dy <= 8; dy++) {
-                        BlockPos placePos = testPos.offset(0, -dy, 0);
-                        BlockState currentBlock = level.getBlockState(placePos);
-                        if (currentBlock.is(Blocks.SNOW_BLOCK) || currentBlock.is(Blocks.POWDER_SNOW)) continue;
-                        if (!currentBlock.is(replaceable)) break;
-                        boolean placeNormal = true;
-                        if (SWConfigAccess.naturesSpiritCompat()) {
-                            if (level.getBlockState(placePos.below()).is(NSBlocks.CHERT.getBase().get())) {
-                                placeNormal = false;
-                                level.setBlock(placePos, NSBlocks.CHERT.getBase().get().defaultBlockState(), 2);
-                            }
-                            if (level.getBlockState(placePos.below()).is(NSBlocks.TRAVERTINE.getBase().get())) {
-                                placeNormal = false;
-                                level.setBlock(placePos, NSBlocks.TRAVERTINE.getBase().get().defaultBlockState(), 2);
-                            }
-                        }
-                        if (dy == 0 && placeNormal) level.setBlock(placePos, topMaterial, 2);
-                        else if (placeNormal) level.setBlock(placePos, lowerMaterial, 2);
-                        placed = true;
-                    }
+                if (biomeBlacklist.contains(currentBiome) && !biomeWhitelist.contains(currentBiome)) {
+                    biomeSkipped++;
                     continue;
                 }
 
+
+                boolean isSteep = steepCached(x, z, heights, steepCache, level, random, minX, minZ, testPos);
+                boolean skipTop;
+
+                if (!isSteep) {
+                    if (random.nextIntBetweenInclusive(1, 4) > steepNeighbors(x, z, heights, steepCache, level, random, minX, minZ, testPos)) {
+                        notSteepSkipped++;
+                        continue;
+                    }
+                    skipTop = false;
+                } else {
+                    skipTop = verySteep(x, z, heights);
+                }
+
                 for (int dy = 0; dy <= 8; dy++) {
-                    BlockPos placePos = testPos.offset(0, -dy, 0);
+                    placePos.set(dx, height - dy - 1, dz);
                     BlockState currentBlock = level.getBlockState(placePos);
                     if (currentBlock.is(Blocks.SNOW_BLOCK) || currentBlock.is(Blocks.POWDER_SNOW)) continue;
-                    if (!currentBlock.is(replaceable)) break;
-                    if (dy == 0 && !verySteep(testPos, level)) level.setBlock(placePos, topMaterial, 2);
+                    if (!replaceable.contains(currentBlock.getBlock())) {
+                        if (replaceableBreaks < 5) Constants.LOG.info("broke on {} at {}", currentBlock.getBlock(), placePos);
+                        replaceableBreaks++;
+                        break;
+                    }
+
+                    below.set(dx, height - dy - 1, dz);
+                    BlockState belowState = level.getBlockState(below);
+
+                    if (nsCompat) {
+                        if (belowState.is(NSBlocks.CHERT.getBase().get())) {
+                            level.setBlock(placePos, NSBlocks.CHERT.getBase().get().defaultBlockState(), 2);
+                            placedBlocks++;
+                            placed = true;
+                            break;
+                        }
+                        if (belowState.is(NSBlocks.TRAVERTINE.getBase().get())) {
+                            level.setBlock(placePos, NSBlocks.TRAVERTINE.getBase().get().defaultBlockState(), 2);
+                            placedBlocks++;
+                            placed = true;
+                            break;
+                        }
+                    }
+                    if (belowState.is(Blocks.TERRACOTTA)) {
+                        level.setBlock(placePos, Blocks.TERRACOTTA.defaultBlockState(), 2);
+                        placedBlocks++;
+                        placed = true;
+                        break;
+                    }
+
+                    if (dy == 0 && !skipTop) level.setBlock(placePos, topMaterial, 2);
                     else level.setBlock(placePos, lowerMaterial, 2);
+                    placedBlocks++;
                     placed = true;
                 }
             }
         }
 
+        Constants.LOG.info("columns: {}, biomeSkipped: {}, notSteepSkipped: {}, replaceableBreaks: {}, placedBlocks: {}", columns, biomeSkipped, notSteepSkipped, replaceableBreaks, placedBlocks);
+
         return placed;
     }
 
-    private boolean steep(BlockPos pos, WorldGenLevel level, RandomSource random) {
-        int height = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, pos);
+    private boolean steepCached(int x, int z, int[][] heights, byte[] cache, WorldGenLevel level, RandomSource random, int minX, int minZ, BlockPos.MutableBlockPos testPos) {
+        if (x < 1 || x > 16 || z < 1 || z > 16) return false;
+        int index = x * 18 + z;
+        if (cache[index] == -1) {
+            cache[index] = (byte) (steep(x, z, heights, level, random, minX, minZ, testPos) ? 1 : 0);
+        }
+        return cache[index] == 1;
+    }
 
-        BlockPos north = pos.north();
-        BlockPos south = pos.south();
-        BlockPos east = pos.east();
-        BlockPos west = pos.west();
+    private boolean steep(int x, int z, int[][] heights, WorldGenLevel level, RandomSource random, int minX, int minZ, BlockPos.MutableBlockPos testPos) {
+        int height = heights[x][z];
 
-        int heightNorth = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, north);
-        int heightSouth = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, south);
-        int heightEast = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, east);
-        int heightWest = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, west);
+        int heightNorth = heights[x][z-1];
+        int heightSouth = heights[x][z+1];
+        int heightEast = heights[x+1][z];
+        int heightWest = heights[x-1][z];
         int differenceNorth = heightNorth - height;
         int differenceSouth = heightSouth - height;
         int differenceEast = heightEast - height;
@@ -115,23 +170,25 @@ public class SWBetterCliffFacesFeature extends Feature<SWBetterCliffFacesConfig>
 
         if (Math.abs(heightNorth - heightSouth) >= 4) {
             if (differenceNorth <= 0) {
-                return noOverhanging(south, level, differenceSouth);
+                return noOverhanging(x, z + 1, heights, level, differenceSouth, minX, minZ, testPos);
             } else {
                 if (differenceSouth <= 0) {
-                    return noOverhanging(north, level, differenceNorth);
+                    return noOverhanging(x, z - 1, heights, level, differenceNorth, minX, minZ, testPos);
                 } else {
-                    return noOverhanging(north, level, differenceNorth) && noOverhanging(south, level, differenceSouth);
+                    return noOverhanging(x, z - 1, heights, level, differenceNorth, minX, minZ, testPos)
+                            && noOverhanging(x, z + 1, heights, level, differenceSouth, minX, minZ, testPos);
                 }
             }
         }
         if (Math.abs(heightEast - heightWest) >= 4) {
             if (differenceEast <= 0) {
-                return noOverhanging(west, level, differenceWest);
+                return noOverhanging(x - 1, z, heights, level, differenceWest, minX, minZ, testPos);
             } else {
                 if (differenceWest <= 0) {
-                    return noOverhanging(east, level, differenceEast);
+                    return noOverhanging(x + 1, z, heights, level, differenceEast, minX, minZ, testPos);
                 } else {
-                    return noOverhanging(east, level, differenceEast) && noOverhanging(west, level, differenceWest);
+                    return noOverhanging(x + 1, z, heights, level, differenceEast, minX, minZ, testPos)
+                            && noOverhanging(x - 1, z, heights, level, differenceWest, minX, minZ, testPos);
                 }
             }
         }
@@ -142,38 +199,36 @@ public class SWBetterCliffFacesFeature extends Feature<SWBetterCliffFacesConfig>
         return false;
     }
 
-    private boolean noOverhanging(BlockPos pos, WorldGenLevel level, int heightDifference) {
-        int yPos = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, pos);
-        BlockPos testPos = pos.atY(yPos);
+    private boolean noOverhanging(int x, int z, int[][] heights, WorldGenLevel level, int heightDifference, int minX, int minZ, BlockPos.MutableBlockPos testPos) {
+        int yPos = heights[x][z];
+        int worldX = minX + x - 1;
+        int worldZ = minZ + z - 1;
 
         for (int dy = 1; dy <= heightDifference; dy++) {
-            if (level.isEmptyBlock(testPos.below(dy)) || level.isWaterAt(testPos.below(dy))) return false;
+            testPos.set(worldX, yPos - dy, worldZ);
+            BlockState state = level.getBlockState(testPos);
+            if (state.isAir() || state.getFluidState().is(FluidTags.WATER)) return false;
         }
         return true;
     }
 
-    private int steepNeighbors(BlockPos pos, WorldGenLevel level, RandomSource random) {
+    private int steepNeighbors(int x, int z, int [][] heights, byte[] cache, WorldGenLevel level, RandomSource random, int minX, int minZ, BlockPos.MutableBlockPos testPos) {
         int count = 0;
-        if (steep(pos.north(), level, random)) count++;
-        if (steep(pos.south(), level, random)) count++;
-        if (steep(pos.east(), level, random)) count++;
-        if (steep(pos.west(), level, random)) count++;
+        if (steepCached(x, z - 1, heights, cache, level, random, minX, minZ, testPos)) count++;
+        if (steepCached(x, z + 1, heights, cache, level, random, minX, minZ, testPos)) count++;
+        if (steepCached(x + 1, z, heights, cache, level, random, minX, minZ, testPos)) count++;
+        if (steepCached(x - 1, z, heights, cache, level, random, minX, minZ, testPos)) count++;
         return count;
     }
 
-    private boolean verySteep(BlockPos pos, WorldGenLevel level) {
+    private boolean verySteep(int x, int z, int[][] heights) {
 
-        int height = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, pos);
+        int height = heights[x][z];
 
-        BlockPos north = pos.north();
-        BlockPos south = pos.south();
-        BlockPos east = pos.east();
-        BlockPos west = pos.west();
-
-        int heightNorth = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, north);
-        int heightSouth = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, south);
-        int heightEast = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, east);
-        int heightWest = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, west);
+        int heightNorth = heights[x][z - 1];
+        int heightSouth = heights[x][z + 1];
+        int heightEast = heights[x + 1][z];
+        int heightWest = heights[x - 1][z];
 
         if (Math.abs(heightNorth - heightSouth) >= 8) return true;
         if (Math.abs(heightEast - heightWest) >= 8) return true;

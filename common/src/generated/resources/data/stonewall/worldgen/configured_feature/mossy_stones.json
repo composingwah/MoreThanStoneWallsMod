@@ -2,6 +2,6 @@
   "type": "stonewall:mossy_stones_feature",
   "config": {
     "density": 0.7,
-    "radius": 10
+    "radius": 5
   }
 }

@@ -1,5 +1,5 @@
 {
-  "feature": "stonewall:dripstone_deposit",
+  "feature": "stonewall:stone_variants",
   "placement": [
     {
       "type": "minecraft:biome"

@@ -7,7 +7,6 @@ import net.fabricmc.fabric.api.biome.v1.ModificationPhase;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.tags.BiomeTags;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.config.SWConfigAccess;
@@ -47,39 +46,9 @@ public final class StonewallFabricBiomeModifiers { // Modifies Biomes so that th
         }
         if (SWConfigAccess.customStoneGeneration()) {
             BiomeModifications.addFeature(
-                    BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
+                    BiomeSelectors.tag(SWBiomeTags.OVERWORLD_BIOMES),
                     GenerationStep.Decoration.LOCAL_MODIFICATIONS,
-                    StonewallFeatureWorldGen.GRANITE_INTRUSION_PLACED
-            );
-            BiomeModifications.addFeature(
-                    BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
-                    GenerationStep.Decoration.LOCAL_MODIFICATIONS,
-                    StonewallFeatureWorldGen.DIORITE_INTRUSION_PLACED
-            );
-            BiomeModifications.addFeature(
-                    BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
-                    GenerationStep.Decoration.LOCAL_MODIFICATIONS,
-                    StonewallFeatureWorldGen.ANDESITE_DEPOSIT_PLACED
-            );
-            BiomeModifications.addFeature(
-                    BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
-                    GenerationStep.Decoration.LOCAL_MODIFICATIONS,
-                    StonewallFeatureWorldGen.TUFF_DEPOSIT_PLACED
-            );
-            BiomeModifications.addFeature(
-                    BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
-                    GenerationStep.Decoration.LOCAL_MODIFICATIONS,
-                    StonewallFeatureWorldGen.BASALT_DEPOSIT_PLACED
-            );
-            BiomeModifications.addFeature(
-                    BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
-                    GenerationStep.Decoration.LOCAL_MODIFICATIONS,
-                    StonewallFeatureWorldGen.DRIPSTONE_DEPOSIT_PLACED
-            );
-            BiomeModifications.addFeature(
-                    BiomeSelectors.tag(BiomeTags.IS_OVERWORLD),
-                    GenerationStep.Decoration.LOCAL_MODIFICATIONS,
-                    StonewallFeatureWorldGen.CALCITE_DEPOSIT_PLACED
+                    StonewallFeatureWorldGen.STONE_VARIANTS_PLACED
             );
         }
         if (SWConfigAccess.customCaveFloorGeneration()) {

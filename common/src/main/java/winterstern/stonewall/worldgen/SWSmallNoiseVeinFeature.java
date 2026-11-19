@@ -7,6 +7,7 @@ import net.minecraft.util.Mth;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.WorldGenLevel;
 import net.minecraft.world.level.biome.Biome;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.LegacyRandomSource;
 import net.minecraft.world.level.levelgen.WorldgenRandom;
@@ -15,8 +16,10 @@ import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 import net.minecraft.world.level.levelgen.synth.PerlinNoise;
 import winterstern.stonewall.config.SWConfigAccess;
 
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 
 public class SWSmallNoiseVeinFeature extends Feature<SWSmallNoiseVeinConfig> {
@@ -33,8 +36,19 @@ public class SWSmallNoiseVeinFeature extends Feature<SWSmallNoiseVeinConfig> {
         SWSmallNoiseVeinConfig config = context.config();
         WorldGenLevel level = context.level();
         BlockPos origin = context.origin();
-        RandomSource random = RandomSource.create(level.getSeed());
+        RandomSource random = context.random();
         HolderSet<Biome> correctBiomes = config.biomes();
+
+        int configMinY;
+        int configMaxY;
+
+        if (config.maxY() > config.minY()) {
+            configMinY = config.minY();
+            configMaxY = config.maxY();
+        } else {
+            configMinY = config.maxY();
+            configMaxY = config.minY();
+        }
 
         if (!SWConfigAccess.generateCustomOreVeins()
                 || !correctBiomes.contains(level.getBiome(origin))) return false; // does not place feature if feature disabled or origin at wrong biome
@@ -42,11 +56,23 @@ public class SWSmallNoiseVeinFeature extends Feature<SWSmallNoiseVeinConfig> {
         boolean placed = false;
         int radius = Math.clamp(config.radius(), 1, 16);
         int verticalStretch = Math.max(config.verticalStretch(), 1);
-        int minY = Math.max(Math.max(config.minY(), level.getMinY()), origin.getY() - verticalStretch);
-        int maxY = Math.min(Math.min(config.maxY(), level.getMaxY()), origin.getY() + verticalStretch);
+        int minY = Math.max(Math.max(configMinY, level.getMinY()), origin.getY() - verticalStretch);
+        int maxY = Math.min(Math.min(configMaxY, level.getMaxY()), origin.getY() + verticalStretch);
+
+        if (minY >= maxY) return false;
+
         BlockState fillerBlock = StonewallOreGenUtils.withCustomOresFiltered(config.fillerBlock());
         BlockState oreBlock = StonewallOreGenUtils.withCustomOresFiltered(config.oreBlock());
         BlockState rawOreBlock = StonewallOreGenUtils.withCustomOresFiltered(config.rawOreBlock());
+
+        float minRichness = config.minRichness();
+        float maxRichness = config.maxRichness();
+        float rawOreChance = config.rawOreChance();
+        int ox = origin.getX();
+        int oz = origin.getZ();
+
+        Set<Block> replaceable = new HashSet<>();
+        config.replaceable().forEach(holder -> replaceable.add(holder.value()));
 
         // Seeded noise from world seed and chunk position for cross-chunk-consistency
         long seed = level.getSeed();
@@ -58,57 +84,66 @@ public class SWSmallNoiseVeinFeature extends Feature<SWSmallNoiseVeinConfig> {
 
         double threshold = Math.clamp(config.threshold(), 0, 1);
 
-        double[] xScalingFactors = new double[radius * 2 + 1];
-        double[] zScalingFactors = new double[radius * 2 + 1];
-
+        double[] edgeScaling = new double[radius * 2 + 1];
         for (int i = -radius; i <= radius; i++) {
             double factor;
             if (Math.abs(i) == radius) factor = 1.4;
-            else if (Math.abs(i) +1 == radius) factor = 1.1;
+            else if (Math.abs(i) + 1 == radius) factor = 1.1;
             else factor = 1;
-            xScalingFactors[i + radius] = factor;
-            zScalingFactors[i + radius] = factor;
+            edgeScaling[i + radius] = factor;
         }
+
+        double[] nx = new double[radius * 2 + 1];
+        double[] nz = new double[radius * 2 + 1];
+        double[] ny = new double[maxY - minY + 1];
+        for (int i = -radius; i <= radius; i++) {
+            nx[i + radius] = (ox + i + 0.5) / stretchFactorXZ;
+            nz[i + radius] = (oz + i + 0.5) / stretchFactorXZ;
+        }
+        for (int dy = minY; dy <= maxY; dy++) {
+            ny[dy - minY] = (dy + 0.5) / stretchFactorY;
+        }
+
+        BlockPos.MutableBlockPos pos = new BlockPos.MutableBlockPos();
 
         for (int dy = minY; dy <= maxY; dy++) { // For every block position in the region
             double yScalingFactor;
             if (dy == minY || dy == maxY) yScalingFactor = 1.2;
             else if (dy == minY + 1 || dy == maxY -1) yScalingFactor = 1.05;
             else yScalingFactor = 1;
+            double noiseY = ny[dy - minY];
+
             for (int dx = -radius; dx <= radius; dx++) {
-                double xScalingFactor = xScalingFactors[dx + radius];
+                double xyScaling = edgeScaling[dx + radius] * yScalingFactor;
+                double noiseX = nx[dx + radius];
+
                 for (int dz = -radius; dz <= radius; dz++) {
-                    double zScalingFactor = zScalingFactors[dz + radius];
+                    double scalingFactor = xyScaling * edgeScaling[dz + radius];
 
-                    double scalingFactor = xScalingFactor * yScalingFactor * zScalingFactor;
-
-                    BlockPos pos = new BlockPos(origin.getX() + dx, dy, origin.getZ() + dz);
+                    pos.set(ox + dx, dy, oz + dz);
                     BlockState current = level.getBlockState(pos);
 
                     // If the block at the current position should not be replaced continue to the next position
-                    if (!config.replaceable().contains(current.typeHolder())
+                    if (!replaceable.contains(current.getBlock())
                             || current == rawOreBlock
                             || current == oreBlock
                             || current == fillerBlock) continue;
-
-                    double noiseX = pos.getCenter().x() / stretchFactorXZ;
-                    double noiseY = pos.getCenter().y() / stretchFactorY;
-                    double noiseZ = pos.getCenter().z() / stretchFactorXZ;
-
+                    double noiseZ = nz[dz + radius];
                     // Sampling not chunk-relative noiseValue at world coordinates
                     double noiseValue = noise.getValue(noiseX, noiseY, noiseZ);
-
                     // Approximately linearizes the noiseValue, so that each number between 0 and 1 is equally likely
                     double linearNoise = uniformNoiseValue(noiseValue);
 
                     // Scaling factor scales noise down so that values near the edge region do generate fewer blocks
-                    double scaledNoiseValue = Math.pow(linearNoise, scalingFactor);
+                    double scaledNoiseValue = scalingFactor == 1.0
+                            ? linearNoise
+                            : Math.pow(linearNoise, scalingFactor);
 
                     if (scaledNoiseValue <= threshold) { // If the scaledNoiseValue is bigger than the threshold
-                        double richness = Mth.clampedMap(scaledNoiseValue, threshold, 1, config.minRichness(), config.maxRichness());
+                        double richness = Mth.clampedMap(scaledNoiseValue, threshold, 1, minRichness, maxRichness);
                         if (random.nextFloat() < richness) {
                             // Place ore or raw ore block
-                            BlockState toPlace = random.nextFloat() < config.rawOreChance()
+                            BlockState toPlace = random.nextFloat() < rawOreChance
                                     ? rawOreBlock : oreBlock;
                             level.setBlock(pos, toPlace, 2);
                         } else {

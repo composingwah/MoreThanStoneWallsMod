@@ -88,68 +88,48 @@ public final class StonewallFeatureProvider {
                         0.1F, 0.5F, 0.3F, 0.9F
                 )
         ));
-        context.register(StonewallFeatureWorldGen.GRANITE_INTRUSION, new ConfiguredFeature<>(
+        context.register(StonewallFeatureWorldGen.STONE_VARIANTS, new ConfiguredFeature<>(
            StonewallNeoForge.CUSTOM_STONE_GENERATION_FEATURE.get(),
-                new SWCustomStoneGenerationConfig(
-                        Blocks.GRANITE.defaultBlockState(),
-                        blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
-                        10, -15, 319,
-                        0.3F, 0.4F, 7, 15, 14
-                )
-        ));
-        context.register(StonewallFeatureWorldGen.DIORITE_INTRUSION, new ConfiguredFeature<>(
-                StonewallNeoForge.CUSTOM_STONE_GENERATION_FEATURE.get(),
-                new SWCustomStoneGenerationConfig(
-                        Blocks.DIORITE.defaultBlockState(),
-                        blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
-                        20, -15, 319,
-                        0.3F, 0.4F, 6, 8, 10
-                )
-        ));
-        context.register(StonewallFeatureWorldGen.ANDESITE_DEPOSIT, new ConfiguredFeature<>(
-                StonewallNeoForge.CUSTOM_STONE_GENERATION_FEATURE.get(),
-                new SWCustomStoneGenerationConfig(
-                        Blocks.ANDESITE.defaultBlockState(),
-                        blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
-                        30, -15, 319,
-                        0.4F, 0.3F, 7, 14, 3
-                )
-        ));
-        context.register(StonewallFeatureWorldGen.TUFF_DEPOSIT, new ConfiguredFeature<>(
-                StonewallNeoForge.CUSTOM_STONE_GENERATION_FEATURE.get(),
-                new SWCustomStoneGenerationConfig(
-                        Blocks.TUFF.defaultBlockState(),
-                        blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
-                        40, -63, 25,
-                        0.5F, 0.32F, 6, 16, 1.6F
-                )
-        ));
-        context.register(StonewallFeatureWorldGen.BASALT_DEPOSIT, new ConfiguredFeature<>(
-                StonewallNeoForge.CUSTOM_STONE_GENERATION_FEATURE.get(),
-                new SWCustomStoneGenerationConfig(
-                        Blocks.SMOOTH_BASALT.defaultBlockState(),
-                        blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
-                        50, -15, 90,
-                        0.15F, 0.1F, 10, 14, 1.5F
-                )
-        ));
-        context.register(StonewallFeatureWorldGen.DRIPSTONE_DEPOSIT, new ConfiguredFeature<>(
-                StonewallNeoForge.CUSTOM_STONE_GENERATION_FEATURE.get(),
-                new SWCustomStoneGenerationConfig(
-                        Blocks.DRIPSTONE_BLOCK.defaultBlockState(),
-                        blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
-                        60, 16, 160,
-                        0.15F, 0.1F, 4, 10, 1.3F
-                )
-        ));
-        context.register(StonewallFeatureWorldGen.CALCITE_DEPOSIT, new ConfiguredFeature<>(
-                StonewallNeoForge.CUSTOM_STONE_GENERATION_FEATURE.get(),
-                new SWCustomStoneGenerationConfig(
-                        Blocks.SMOOTH_BASALT.defaultBlockState(),
-                        blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
-                        70, -30, 319,
-                        0.08F, 0.6F, 10, 15, 3
-                )
+           new SWCustomStoneGenerationConfig(
+                   blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
+                   List.of(
+                           new SWCustomStoneGenerationConfig.StoneTarget(
+                                   Blocks.DRIPSTONE_BLOCK.defaultBlockState(),
+                                   60, 16, 160,
+                                   0.10F, 0.10F, 4, 10, 1.3F
+                           ),
+                           new SWCustomStoneGenerationConfig.StoneTarget(
+                                   Blocks.CALCITE.defaultBlockState(),
+                                   70, 0, 320,
+                                   0.08F, 0.60F, 10, 15, 3
+                           ),
+                           new SWCustomStoneGenerationConfig.StoneTarget(
+                                   Blocks.ANDESITE.defaultBlockState(),
+                                   30, -15, 320,
+                                   0.40F, 0.30F, 7, 14, 3
+                           ),
+                           new SWCustomStoneGenerationConfig.StoneTarget(
+                                   Blocks.TUFF.defaultBlockState(),
+                                   40, -64, 64,
+                                   0.50F, 0.32F, 6, 16, 1.6F
+                           ),
+                           new SWCustomStoneGenerationConfig.StoneTarget(
+                                   Blocks.SMOOTH_BASALT.defaultBlockState(),
+                                   50, -20, 100,
+                                   0.12F, 0.15F, 10, 14, 1.5F
+                           ),
+                           new SWCustomStoneGenerationConfig.StoneTarget (
+                                   Blocks.GRANITE.defaultBlockState(),
+                                   10, -15, 320,
+                                   0.3F, 0.40F, 7, 15, 14
+                           ),
+                           new SWCustomStoneGenerationConfig.StoneTarget(
+                                   Blocks.DIORITE.defaultBlockState(),
+                                   20, -15, 320,
+                                   0.3F, 0.40F, 6, 8, 10
+                           )
+                   )
+           )
         ));
         context.register(StonewallFeatureWorldGen.CAVE_DIRT, new ConfiguredFeature<>(
                 StonewallNeoForge.CAVE_FLOOR_FEATURE.get(),
@@ -198,7 +178,7 @@ public final class StonewallFeatureProvider {
         context.register(StonewallFeatureWorldGen.MOSSY_STONES, new ConfiguredFeature<>(
                 StonewallNeoForge.MOSSY_STONES_FEATURE.get(),
                 new SWMossyStoneGenerationConfig(
-                        10, 0.7F
+                        5, 0.7F
                 )
         ));
         context.register(StonewallFeatureWorldGen.STONY_CLIFFS, new ConfiguredFeature<>(
@@ -249,7 +229,7 @@ public final class StonewallFeatureProvider {
                         List.of(
                                 CountPlacement.of(UniformInt.of(0, 3)),
                                 InSquarePlacement.spread(),
-                                HeightRangePlacement.uniform(VerticalAnchor.aboveBottom(35), VerticalAnchor.top()),
+                                HeightRangePlacement.uniform(VerticalAnchor.absolute(-10), VerticalAnchor.top()),
                                 BiomeFilter.biome()
                         )
                 )
@@ -282,57 +262,9 @@ public final class StonewallFeatureProvider {
                         )
                 )
         );
-        context.register(StonewallFeatureWorldGen.GRANITE_INTRUSION_PLACED,
+        context.register(StonewallFeatureWorldGen.STONE_VARIANTS_PLACED,
                 new PlacedFeature(
-                        configuredFeatures.getOrThrow(StonewallFeatureWorldGen.GRANITE_INTRUSION),
-                        List.of(
-                                BiomeFilter.biome()
-                        )
-                )
-        );
-        context.register(StonewallFeatureWorldGen.DIORITE_INTRUSION_PLACED,
-                new PlacedFeature(
-                        configuredFeatures.getOrThrow(StonewallFeatureWorldGen.DIORITE_INTRUSION),
-                        List.of(
-                                BiomeFilter.biome()
-                        )
-                )
-        );
-        context.register(StonewallFeatureWorldGen.ANDESITE_DEPOSIT_PLACED,
-                new PlacedFeature(
-                        configuredFeatures.getOrThrow(StonewallFeatureWorldGen.ANDESITE_DEPOSIT),
-                        List.of(
-                                BiomeFilter.biome()
-                        )
-                )
-        );
-        context.register(StonewallFeatureWorldGen.TUFF_DEPOSIT_PLACED,
-                new PlacedFeature(
-                        configuredFeatures.getOrThrow(StonewallFeatureWorldGen.TUFF_DEPOSIT),
-                        List.of(
-                                BiomeFilter.biome()
-                        )
-                )
-        );
-        context.register(StonewallFeatureWorldGen.BASALT_DEPOSIT_PLACED,
-                new PlacedFeature(
-                        configuredFeatures.getOrThrow(StonewallFeatureWorldGen.BASALT_DEPOSIT),
-                        List.of(
-                                BiomeFilter.biome()
-                        )
-                )
-        );
-        context.register(StonewallFeatureWorldGen.DRIPSTONE_DEPOSIT_PLACED,
-                new PlacedFeature(
-                        configuredFeatures.getOrThrow(StonewallFeatureWorldGen.DRIPSTONE_DEPOSIT),
-                        List.of(
-                                BiomeFilter.biome()
-                        )
-                )
-        );
-        context.register(StonewallFeatureWorldGen.CALCITE_DEPOSIT_PLACED,
-                new PlacedFeature(
-                        configuredFeatures.getOrThrow(StonewallFeatureWorldGen.CALCITE_DEPOSIT),
+                        configuredFeatures.getOrThrow(StonewallFeatureWorldGen.STONE_VARIANTS),
                         List.of(
                                 BiomeFilter.biome()
                         )

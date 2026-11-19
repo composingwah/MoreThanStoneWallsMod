@@ -5,15 +5,7 @@
     }
   ],
   "type": "neoforge:add_features",
-  "biomes": "#minecraft:is_overworld",
-  "features": [
-    "stonewall:granite_intrusion_placed",
-    "stonewall:diorite_intrusion_placed",
-    "stonewall:andesite_deposit_placed",
-    "stonewall:tuff_deposit_placed",
-    "stonewall:basalt_deposit_placed",
-    "stonewall:dripstone_deposit_placed",
-    "stonewall:calcite_deposit_placed"
-  ],
+  "biomes": "#stonewall:overworld_biomes",
+  "features": "stonewall:stone_variants_placed",
   "step": "local_modifications"
 }

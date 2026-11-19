@@ -2,10 +2,12 @@ package winterstern.stonewall.worldgen;
 
 import com.mojang.serialization.Codec;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.HolderSet;
+import net.minecraft.core.Holder;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.FluidTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.WorldGenLevel;
+import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
@@ -19,7 +21,8 @@ import winterstern.stonewall.config.SWConfigAccess;
 import winterstern.stonewall.init.registry.SWBiomeTags;
 import winterstern.stonewall.init.registry.SWBlockTags;
 
-import java.util.List;
+import java.util.HashSet;
+import java.util.Set;
 
 public class SWCaveFloorGenerationFeature extends Feature<SWCaveFloorGenerationConfig> {
     // A feature replacing stones on the cave floor
@@ -41,85 +44,92 @@ public class SWCaveFloorGenerationFeature extends Feature<SWCaveFloorGenerationC
         int minY = Math.clamp(config.minY(), level.getMinY(), level.getMaxY());
         int maxY = Math.clamp(config.maxY(), level.getMinY(), level.getMaxY());
         int topY = Math.min(origin.getY(), maxY);
-        float fuzziness = config.fuzziness();
-        HolderSet<Block> replaceable = config.replaceable();
+        float fuzziness = Math.clamp(config.fuzziness(), 0, 1);
         BlockState material = config.material();
+        boolean ruCompat = SWConfigAccess.ruCompat();
+
         if (topY < minY) return false;
+        int originY = origin.getY();
         if (topY > minY) {
-            int newY = random.nextInt(minY - level.getMinY(), topY - level.getMinY()) + level.getMinY();
-            origin = origin.atY(newY);
+            originY = random.nextInt(minY - level.getMinY(), topY - level.getMinY()) + level.getMinY();
         }
+        int originX = origin.getX();
+        int originZ = origin.getZ();
 
-        if (!level.hasChunkAt(origin)) return false;
+        BlockPos.MutableBlockPos cursor = new BlockPos.MutableBlockPos();
+        BlockPos.MutableBlockPos above = new BlockPos.MutableBlockPos();
 
-        int distanceToUpperBound = maxY - origin.getY();
-        int distanceToLowerBound = origin.getY() - minY;
+        cursor.set(originX, originY, originZ);
 
-        if (level.getBlockState(origin).is(replaceable)) {
-            if (!isNonsolid(origin.above(), level)) { // if both are true, origin stays the same
+        if (!level.hasChunkAt(cursor)) return false;
+
+        Set<Block> replaceable = new HashSet<>();
+        config.replaceable().forEach(holder -> replaceable.add(holder.value()));
+
+        int distanceToUpperBound = maxY - originY;
+        int distanceToLowerBound = originY - minY;
+
+        if (replaceable.contains(level.getBlockState(cursor).getBlock())) {
+            above.set(originX, originY + 1, originZ);
+            if (!isNonsolid(above, level)) { // if both are true, origin stays the same
                 for (int yAbove = 1; yAbove <= distanceToUpperBound; yAbove++) {
-                    BlockPos nextTestPos = origin.above(yAbove);
-                    if (level.getBlockState(nextTestPos).is(replaceable) && isNonsolid(nextTestPos.above(), level)) {
-                        origin = nextTestPos;
+                    cursor.set(originX, originY + yAbove, originZ);
+                    above.set(originX, originY + yAbove + 1, originZ);
+                    if (replaceable.contains(level.getBlockState(cursor).getBlock()) && isNonsolid(above.above(), level)) {
+                        originY += yAbove;
                         break;
                     }
                 }
             }
         } else {
             for (int yBelow = 1; yBelow <= distanceToLowerBound; yBelow++) {
-                BlockPos nextTestPos = origin.below(yBelow);
-                if (level.getBlockState(nextTestPos).is(replaceable) && isNonsolid(nextTestPos.above(), level)) {
-                    origin = nextTestPos;
+                cursor.set(originX, originY - yBelow, originZ);
+                above.set(originX, originY - yBelow + 1, originZ);
+                if (replaceable.contains(level.getBlockState(cursor).getBlock()) && isNonsolid(above.above(), level)) {
+                    originY -= yBelow;
                     break;
                 }
             }
         }
 
         boolean placed = false;
+        BlockPos.MutableBlockPos testPos = new BlockPos.MutableBlockPos();
+        BlockPos.MutableBlockPos placeAt = new BlockPos.MutableBlockPos();
 
         for (int dx = -radius; dx <= radius; dx++) {
             for (int dz = -radius; dz <= radius; dz++) {
-                double distanceRelative = (Math.sqrt(dx * dx + dz * dz)/radius);
+                double distanceRelative = (double) (dx * dx + dz * dz) / ( radius * radius);
                 if (distanceRelative > 1) continue;
-                if (distanceRelative * fuzziness > random.nextDouble()) continue;
+                if (fuzziness > 0 && distanceRelative * fuzziness > random.nextDouble()) continue;
                 int depth = Math.clamp(Math.round(radius/2.0 * (1 - distanceRelative)), 0, 3);
 
-                BlockPos testPos = origin.offset(dx, 0, dz);
+                int testX = originX + dx;
+                int testZ = originZ + dz;
+                testPos.set(testX, originY, testZ);
 
                 if (!level.hasChunkAt(testPos)) continue;
+                if (level.getBiome(testPos).is(SWBiomeTags.NO_CUSTOM_CAVE_FLOOR)) continue;
 
                 for (int yAbove = 0; yAbove <= radius; yAbove++) {
-                    BlockPos nextTestPos = testPos.above(yAbove);
-                    if (nextTestPos.getY() > maxY) break;
-                    if (level.getBiome(nextTestPos).is(SWBiomeTags.NO_CUSTOM_CAVE_FLOOR)) continue;
-                    if (!isNonsolid(nextTestPos, level) && isNonsolid(nextTestPos.above(), level)) {
-                        for (int dy = 0; dy <= depth; dy++) {
-                            BlockPos placeAt = nextTestPos.below(dy);
-                            if (!level.ensureCanWrite(placeAt)) continue;
-                            if (positonValidBelow(placeAt, level)) {
-                                if (!level.getBlockState(placeAt).is(replaceable)) continue;
-                                BlockState toPlace = changeMaterial(material, nextTestPos, level, dy);
-                                level.setBlock(placeAt, toPlace, 2);
-                                placed = true;
-                            } else break;
-                        }
+                    int testY = originY + yAbove;
+                    if (testY > maxY) break;
+                    cursor.set(testX, testY, testZ);
+                    if (level.getBiome(cursor).is(SWBiomeTags.NO_CUSTOM_CAVE_FLOOR)) break;
+                    above.set(testX, testY + 1, testZ);
+                    if (!isNonsolid(cursor, level) && isNonsolid(above, level)) {
+                        placed |= placeColumn(level, cursor, placeAt, depth, replaceable, material, ruCompat);
+                        break;
                     }
                 }
                 for (int yBelow = 1; yBelow <= radius; yBelow++) {
-                    BlockPos nextTestPos = testPos.below(yBelow);
-                    if (nextTestPos.getY() < minY) break;
-                    if (level.getBiome(nextTestPos).is(SWBiomeTags.NO_CUSTOM_CAVE_FLOOR)) continue;
-                    if (!isNonsolid(nextTestPos, level) && isNonsolid(nextTestPos.above(), level)) {
-                        for (int dy = 0; dy <= depth; dy++) {
-                            BlockPos placeAt = nextTestPos.below(dy);
-                            if (!level.ensureCanWrite(placeAt)) continue;
-                            if (positonValidBelow(placeAt, level)) {
-                                if (!level.getBlockState(placeAt).is(replaceable)) continue;
-                                BlockState toPlace = changeMaterial(material, nextTestPos, level, dy);
-                                level.setBlock(placeAt, toPlace, 2);
-                                placed = true;
-                            } else break;
-                        }
+                    int testY = originY - yBelow;
+                    if (testY < minY) break;
+                    cursor.set(testX, testY, testZ);
+                    if (level.getBiome(cursor).is(SWBiomeTags.NO_CUSTOM_CAVE_FLOOR)) break;
+                    above.set(testX, testY, testZ);
+                    if (!isNonsolid(cursor, level) && isNonsolid(above, level)) {
+                        placed |= placeColumn(level, cursor, placeAt, depth, replaceable, material, ruCompat);
+                        break;
                     }
                 }
             }
@@ -127,54 +137,78 @@ public class SWCaveFloorGenerationFeature extends Feature<SWCaveFloorGenerationC
         return placed;
     }
 
-    boolean positonValidBelow(BlockPos pos, WorldGenLevel level) {
-        BlockPos below1 = pos.offset(-1, -1, 0);
-        BlockPos below2 = pos.offset(1, -1, 0);
-        BlockPos below3 = pos.offset(0, -1, -1);
-        BlockPos below4 = pos.offset(0, -1, 1);
-        if (!(level.hasChunkAt(below1) && level.hasChunkAt(below2) && level.hasChunkAt(below3) && level.hasChunkAt(below4))) return false;
-        return !(isNonsolid(below1, level) || isNonsolid(below2, level) || isNonsolid(below3, level) || isNonsolid(below4, level));
+    private boolean placeColumn(WorldGenLevel level, BlockPos floorPos, BlockPos.MutableBlockPos placeAt,
+                                int depth, Set<Block> replaceable, BlockState material, boolean ruCompat) {
+        boolean placed = false;
+        for (int dy = 0; dy <= depth; dy++) {
+            placeAt.set(floorPos.getX(), floorPos.getY() - dy, floorPos.getZ());
+            if (!level.ensureCanWrite(placeAt)) continue;
+            if (!positonValidBelow(placeAt, level)) break;
+            if (!replaceable.contains(level.getBlockState(placeAt).getBlock())) continue;
+            BlockState toPlace = changeMaterial(material, floorPos, level, dy, ruCompat);
+            level.setBlock(placeAt, toPlace, 2);
+            placed = true;
+        }
+        return placed;
     }
 
-    boolean isNonsolid(BlockPos pos, WorldGenLevel level) {
-        if (!level.hasChunkAt(pos)) return false;
-        if (level.isEmptyBlock(pos) || level.isWaterAt(pos)) return true;
-        if (level.getBlockState(pos).is(SWBlockTags.NATURAL_UNDERGROUND_BLOCKS)) return false;
-        return !level.getBlockState(pos).isSolidRender();
+    private static final Set<Block> REPLACE_BENEATH_WATER = Set.of(
+      Blocks.DIRT, Blocks.COARSE_DIRT, Blocks.GRASS_BLOCK, Blocks.PODZOL, Blocks.MYCELIUM
+    );
+    private static final Set<Block> REPLACE_BENEATH_TOP_LAYER = Set.of(
+      Blocks.GRASS_BLOCK, Blocks.PODZOL, Blocks.MYCELIUM
+    );
+
+    private boolean positonValidBelow(BlockPos pos, WorldGenLevel level) {
+        BlockPos.MutableBlockPos mutable = new BlockPos.MutableBlockPos();
+        int x = pos.getX(), y = pos.getY() - 1, z = pos.getZ();
+        mutable.set(x-1, y, z);
+        if (isNonsolid(mutable, level)) return false;
+        mutable.set(x + 1, y, z);
+        if (isNonsolid(mutable, level)) return false;
+        mutable.set(x, y, z - 1);
+        if (isNonsolid(mutable, level)) return false;
+        mutable.set(x, y, z + 1);
+        return !isNonsolid(mutable, level);
     }
 
-    BlockState changeMaterial(BlockState material, BlockPos pos, WorldGenLevel level, int depth) {
+    private boolean isNonsolid(BlockPos pos, WorldGenLevel level) {
+       if (!level.hasChunkAt(pos)) return false;
+       BlockState state = level.getBlockState(pos);
+       if (state.isAir() || state.getFluidState().is(FluidTags.WATER)) return true;
+       if (state.is(SWBlockTags.NATURAL_UNDERGROUND_BLOCKS)) return false;
+       if (state.is(BlockTags.REPLACEABLE)) return true;
+       return !state.isSolidRender();
+    }
+
+    private BlockState changeMaterial(BlockState material, BlockPos pos, WorldGenLevel level, int depth, boolean ruCompat) {
         if (!level.hasChunkAt(pos)) return material;
         BlockState toPlace = material;
-        List<Block> replaceBeneathWater = List.of(
-                Blocks.DIRT, Blocks.COARSE_DIRT, Blocks.GRASS_BLOCK, Blocks.PODZOL, Blocks.MYCELIUM
-        );
-        List<Block> replaceBeneathTopLayer = List.of(
-                Blocks.GRASS_BLOCK, Blocks.PODZOL, Blocks.MYCELIUM
-        );
+
         if (level.getFluidState(pos.above()).is(FluidTags.WATER)) {
-            if (replaceBeneathWater.contains(toPlace.getBlock())) toPlace = Blocks.MUD.defaultBlockState();
+            if (REPLACE_BENEATH_WATER.contains(toPlace.getBlock())) toPlace = Blocks.MUD.defaultBlockState();
         }
-        if (depth > 0 && replaceBeneathTopLayer.contains(toPlace.getBlock())) toPlace = Blocks.DIRT.defaultBlockState();
+        if (depth > 0 && REPLACE_BENEATH_TOP_LAYER.contains(toPlace.getBlock())) toPlace = Blocks.DIRT.defaultBlockState();
         if (toPlace.is(Blocks.GRASS_BLOCK)) {
             int brightness = level.getMaxLocalRawBrightness(pos);
             if (4 <= brightness && brightness < 9) toPlace = Blocks.PODZOL.defaultBlockState();
             else if (4 > brightness) toPlace = Blocks.DIRT.defaultBlockState();
         }
-        if (SWConfigAccess.ruCompat()) { // If Regions Unexplored Compatability is enabled, replaces dirtlike blocks with appropriate equivalents in RU-Biomes
-            if (level.getBiome(pos).is(RUBiomeTags.SURFACE_PEAT)) {
+        if (ruCompat) { // If Regions Unexplored Compatability is enabled, replaces dirtlike blocks with appropriate equivalents in RU-Biomes
+            Holder<Biome> biome = level.getBiome(pos);
+            if (biome.is(RUBiomeTags.SURFACE_PEAT)) {
                 if (toPlace.is(Blocks.DIRT)) toPlace = RUBlocks.PEAT_DIRT.get().defaultBlockState();
                 else if (toPlace.is(Blocks.COARSE_DIRT)) toPlace = RUBlocks.PEAT_COARSE_DIRT.get().defaultBlockState();
                 else if (toPlace.is(Blocks.MUD)) toPlace = RUBlocks.PEAT_MUD.get().defaultBlockState();
                 else if (toPlace.is(Blocks.PODZOL)) toPlace = RUBlocks.PEAT_PODZOL.get().defaultBlockState();
                 else if (toPlace.is(Blocks.GRASS_BLOCK)) toPlace = RUBlocks.PEAT_GRASS_BLOCK.get().defaultBlockState();
-            } else if (level.getBiome(pos).is(RUBiomeTags.SURFACE_SILT)) {
+            } else if (biome.is(RUBiomeTags.SURFACE_SILT)) {
                 if (toPlace.is(Blocks.DIRT)) toPlace = RUBlocks.SILT_DIRT.get().defaultBlockState();
                 else if (toPlace.is(Blocks.COARSE_DIRT)) toPlace = RUBlocks.SILT_COARSE_DIRT.get().defaultBlockState();
                 else if (toPlace.is(Blocks.MUD)) toPlace = RUBlocks.SILT_MUD.get().defaultBlockState();
                 else if (toPlace.is(Blocks.PODZOL)) toPlace = RUBlocks.SILT_PODZOL.get().defaultBlockState();
                 else if (toPlace.is(Blocks.GRASS_BLOCK)) toPlace = RUBlocks.SILT_GRASS_BLOCK.get().defaultBlockState();
-            } else if (level.getBiome(pos).is(RUBiomes.ASHEN_WOODLAND)) {
+            } else if (biome.is(RUBiomes.ASHEN_WOODLAND)) {
                 if (toPlace.is(Blocks.DIRT)) toPlace = RUBlocks.ASHEN_DIRT.get().defaultBlockState();
                 else if (toPlace.is(Blocks.COARSE_DIRT)) toPlace = RUBlocks.ASHEN_DIRT.get().defaultBlockState();
                 else if (toPlace.is(Blocks.PODZOL)) toPlace = RUBlocks.ASHEN_DIRT.get().defaultBlockState();

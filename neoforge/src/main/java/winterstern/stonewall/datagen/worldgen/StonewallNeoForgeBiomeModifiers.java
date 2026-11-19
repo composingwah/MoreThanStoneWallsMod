@@ -110,16 +110,8 @@ public final class StonewallNeoForgeBiomeModifiers extends DatapackBuiltinEntrie
                 GenerationStep.Decoration.LOCAL_MODIFICATIONS
         ));
         context.register(STONE_CUSTOM_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
-                biomes.getOrThrow(BiomeTags.IS_OVERWORLD),
-                HolderSet.direct(
-                        placedFeatures.getOrThrow(StonewallFeatureWorldGen.GRANITE_INTRUSION_PLACED),
-                        placedFeatures.getOrThrow(StonewallFeatureWorldGen.DIORITE_INTRUSION_PLACED),
-                        placedFeatures.getOrThrow(StonewallFeatureWorldGen.ANDESITE_DEPOSIT_PLACED),
-                        placedFeatures.getOrThrow(StonewallFeatureWorldGen.TUFF_DEPOSIT_PLACED),
-                        placedFeatures.getOrThrow(StonewallFeatureWorldGen.BASALT_DEPOSIT_PLACED),
-                        placedFeatures.getOrThrow(StonewallFeatureWorldGen.DRIPSTONE_DEPOSIT_PLACED),
-                        placedFeatures.getOrThrow(StonewallFeatureWorldGen.CALCITE_DEPOSIT_PLACED)
-                ),
+                biomes.getOrThrow(SWBiomeTags.OVERWORLD_BIOMES),
+                HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.STONE_VARIANTS_PLACED)),
                 GenerationStep.Decoration.LOCAL_MODIFICATIONS
         ));
         context.register(CAVE_DIRT_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(

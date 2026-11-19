@@ -4,16 +4,17 @@ import com.mojang.serialization.Codec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.WorldGenLevel;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.LegacyRandomSource;
 import net.minecraft.world.level.levelgen.WorldgenRandom;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 import net.minecraft.world.level.levelgen.synth.PerlinNoise;
+import winterstern.stonewall.Constants;
 import winterstern.stonewall.config.SWConfigAccess;
 
-import java.util.List;
-import java.util.Map;
+import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 
 public class SWCustomStoneGenerationFeature extends Feature<SWCustomStoneGenerationConfig> {
@@ -31,65 +32,111 @@ public class SWCustomStoneGenerationFeature extends Feature<SWCustomStoneGenerat
         WorldGenLevel level = context.level();
         BlockPos origin = context.origin();
         ChunkPos chunk = level.getChunk(origin).getPos();
-        BlockState rock = config.rock();
-        int offset = config.offset() * 10000;
 
         if (!SWConfigAccess.customStoneGeneration()) return false; // does not place feature if feature disabled
-
-        boolean placed = false;
 
         // Seeded noise from world seed and chunk position for cross-chunk-consistency
         long seed = level.getSeed();
         PerlinNoise noise = NOISE_CACHE.computeIfAbsent(seed, s ->
                 PerlinNoise.create(new WorldgenRandom(new LegacyRandomSource(s)), List.of(-2, -1, 0)));
 
-        float rarity = Math.clamp(config.rarity(), 0, 1);
-        float density = Math.clamp(config.density(), 0, 1);
-        float rockSizeModifier = Math.max(config.rockSizeModifier(), 0.01F);
-        float stretchFactorXZ = Math.max(config.stretchFactorXZ(), 0.01F);
-        float stretchFactorY = Math.max(config.stretchFactorY(), 0.01F);
-        int minY = Math.clamp(config.minY() + level.getMinY() + 64, level.getMinY(), level.getMaxY() - 1);
-        int maxY = Math.clamp(config.maxY() + level.getMaxY() - 319, minY + 1, level.getMaxY());
         int minX = chunk.getMinBlockX();
-        int maxX = chunk.getMaxBlockX();
         int minZ = chunk.getMinBlockZ();
-        int maxZ = chunk.getMaxBlockZ();
-        float taperFactor;
-        float taperedDensity;
+        int levelMinY = level.getMinY();
+        int levelMaxY = level.getMaxY();
 
-        for (int dy = minY; dy <= maxY; dy++) { // For every block position in the region
-            if (dy - minY < 7) taperFactor = (dy - minY + 1F) / 8F;
-            else if (maxY - dy < 7) taperFactor = (maxY - dy + 1F) / 8F;
-            else taperFactor = 1;
-            taperedDensity = density * taperFactor;
-            for (int dx = minX; dx <= maxX; dx++) {
-                for (int dz = minZ; dz <= maxZ; dz++) {
+        record Prepared(SWCustomStoneGenerationConfig.StoneTarget target,
+                        int offset, int minY, int maxY, float rarity, float density,
+                        float sizeMod, float strechXZ, float strechY) {
+        }
 
-                    BlockPos pos = new BlockPos(dx, dy, dz);
+        List<Prepared> preparedList = new ArrayList<>();
+        int globalMinY = levelMaxY;
+        int globalMaxY = levelMinY;
+        int offsetMinY = levelMinY + 64;
+        int offsetMaxY = levelMaxY - 319;
+
+        for (SWCustomStoneGenerationConfig.StoneTarget target : config.targets()) {
+            int targetMinY = Math.clamp(target.minY() + offsetMinY, levelMinY, levelMaxY - 1);
+            int targetMaxY = Math.clamp(target.maxY() + offsetMaxY, targetMinY, levelMaxY);
+            if (targetMaxY - targetMinY < 14) {
+                Constants.LOG.warn("Stone target {} has a Y range thinner than the taper ({}..{}), it will barely generate",
+                        target.rock().getBlock().getDescriptionId(), targetMinY, targetMaxY);
+            }
+            preparedList.add(new Prepared(
+                    target, target.offset(), targetMinY, targetMaxY,
+                    Math.clamp(target.rarity(), 0, 1),
+                    Math.clamp(target.density(), 0, 1),
+                    Math.max(target.rockSizeModifier(), 0.01F),
+                    Math.max(target.stretchFactorXZ(), 0.01F),
+                    Math.max(target.stretchFactorY(), 0.01F)
+                    )
+
+            );
+            globalMinY = Math.min(globalMinY, targetMinY);
+            globalMaxY = Math.max(globalMaxY, targetMaxY);
+        }
+
+        if (preparedList.isEmpty() || globalMinY > globalMaxY) {
+            Constants.LOG.info("prepared List is Empty or globalMinY > globalMaxY!");
+            return false;
+        }
+
+        Set<Block> replaceable = new HashSet<>();
+        config.replaceable().forEach(holder -> replaceable.add(holder.value()));
+
+        if (replaceable.isEmpty()) {
+            Constants.LOG.info("replaceable is empty!");
+            return false;
+        }
+
+        boolean placed = false;
+        BlockPos.MutableBlockPos pos = new BlockPos.MutableBlockPos();
+
+        for (int dy = globalMinY; dy <= globalMaxY; dy++) {
+            for (int dx = 0; dx < 16; dx++) {
+                for (int dz = 0; dz < 16; dz++) {
+
+                    pos.set(minX + dx, dy, minZ + dz);
                     BlockState current = level.getBlockState(pos);
 
-                    // If the block at the current position should not be replaced continue to the next position
-                    if (!config.replaceable().contains(current.typeHolder())) continue;
+                    if (!replaceable.contains(current.getBlock())) continue;
 
-                    double noiseX = (pos.getCenter().x() + offset) / stretchFactorXZ;
-                    double noiseY = (pos.getCenter().y() + offset) / stretchFactorY;
-                    double noiseZ = (pos.getCenter().z() + offset) / stretchFactorXZ;
+                    for (Prepared p : preparedList) {
+                        // If outside range or not replaceable block, try next set in List
+                        if (dy < p.minY() || dy > p.maxY()) continue;
+                        if (p.maxY() <= p.minY()) continue;
 
-                    // Sampling not chunk-relative noiseValue at world coordinates
-                    double smallNoiseValue = noise.getValue(noiseX, noiseY, noiseZ);
-                    double largeNoiseValue = noise.getValue((noiseX + offset) / rockSizeModifier, (noiseY + offset) / rockSizeModifier, (noiseZ + offset) / rockSizeModifier);
+                        float taperFactor;
+                        if (dy - p.minY() < 7) taperFactor = (dy - p.minY() + 1F) / 8F;
+                        else if (p.maxY() - dy < 7) taperFactor = (p.maxY() - dy + 1F) / 8F;
+                        else taperFactor = 1F;
+                        float taperedDensity = p.density() * taperFactor;
 
-                    // Approximately linearizes the noiseValue, so that each number between 0 and 1 is equally likely
-                    double smallLinearNoise = Math.clamp(uniformNoiseValue(smallNoiseValue), 0, 1);
-                    double largeLinearNoise = Math.clamp(uniformNoiseValue(largeNoiseValue), 0, 1);
+                        double noiseX = (minX + dx + 0.5 + p.offset() * 1000) / p.strechXZ();
+                        double noiseY = (dy + 0.5 + p.offset() * 1000) / p.strechY();
+                        double noiseZ = (minZ + dz + 0.5 + p.offset() * 1000) / p.strechXZ();
 
-                    if (largeLinearNoise > rarity) continue; // If the linearNoise values are bigger than the threshold, continue
-                    if (smallLinearNoise > taperedDensity) continue;
-                    level.setBlock(pos, rock, 2);
-                    placed = true;
+                        double largeNoise = noise.getValue(
+                                (noiseX + p.offset() * 1000) / p.sizeMod(),
+                                (noiseY + p.offset() * 1000) / p.sizeMod(),
+                                (noiseZ + p.offset() * 1000) / p.sizeMod()
+                        );
+                        if (Math.clamp(uniformNoiseValue(largeNoise), 0, 1) > p.rarity()) continue;
+
+                        double smallNoise = noise.getValue(noiseX, noiseY, noiseZ);
+
+                        if (Math.clamp(uniformNoiseValue(smallNoise), 0, 1) > taperedDensity) continue;
+
+                        level.setBlock(pos, p.target().rock(), 2);
+
+                        placed = true;
+                        break;
+                    }
                 }
             }
         }
+
 
         return placed;
     }

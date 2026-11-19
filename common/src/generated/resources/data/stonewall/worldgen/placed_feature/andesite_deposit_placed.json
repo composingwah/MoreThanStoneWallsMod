@@ -1,8 +1,0 @@
-{
-  "feature": "stonewall:andesite_deposit",
-  "placement": [
-    {
-      "type": "minecraft:biome"
-    }
-  ]
-}
