@@ -44,7 +44,7 @@ public class CommonClass {
             SWConfigs.load();
 
             Constants.LOG.info("Fzzy Config found, generating config");
-        } else Constants.LOG.info("Fzzy Config not found, not using config may cause crashes in certain circumstances");
+        } else Constants.LOG.warn("Fzzy Config not found, defaulting to standard behavior, not using config may cause crashes in certain circumstances");
         SWSoundEvents.load();
         SWBlocks.load();
         if (bopLoaded() && SWConfigAccess.bopCompat()) {

@@ -27,6 +27,9 @@ import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.init.block.SWHorizontalPaneBlock;
 import winterstern.stonewall.init.block.SWDoorBlock;
 import winterstern.stonewall.init.block.SWSlabBlock;
+import winterstern.stonewall.init.block.gem.SWBuddingGemBlock;
+import winterstern.stonewall.init.block.gem.SWGemClusterBlock;
+import winterstern.stonewall.init.registry.SWBlocks;
 import winterstern.stonewall.init.registry.SWItems;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
 
@@ -107,6 +110,44 @@ public class StonewallLootTableProvider extends LootTableProvider {
                             }
                         } else if (block instanceof SWHorizontalPaneBlock && block.getDescriptionId().contains("glass")) {
                             this.add(block, onlyIfRegistered(block, createSilkTouchOnlyTable(block)));
+                        } else if (block instanceof SWGemClusterBlock) {
+                            if (block.defaultBlockState().is(SWBlocks.EMERALD_CLUSTER.block().get())) {
+                                this.add(block, onlyIfRegistered(block, createMultipleOreDrops(block, SWItems.CITRINE_SHARD.get(), 1.0F, 4.0F)));
+                            } else if (block.defaultBlockState().is(SWBlocks.LARGE_EMERALD_BUD.block().get())) {
+                                this.add(block, onlyIfRegistered(block, createMultipleOreDrops(block, SWItems.CITRINE_SHARD.get(), 0.0F, 3.0F)));
+                            } else if (block.defaultBlockState().is(SWBlocks.MEDIUM_EMERALD_BUD.block().get())) {
+                                this.add(block, onlyIfRegistered(block, createMultipleOreDrops(block, SWItems.CITRINE_SHARD.get(), 0.0F, 2.0F)));
+                            } else if (block.defaultBlockState().is(SWBlocks.SMALL_EMERALD_BUD.block().get())) {
+                                this.add(block, onlyIfRegistered(block, createMultipleOreDrops(block, SWItems.CITRINE_SHARD.get(), 0.0F, 1.0F)));
+                            } else if (block.getDescriptionId().contains("bud")) {
+                                this.add(block, onlyIfRegistered(block, createSilkTouchOnlyTable(block)));
+                            } else if (block.getDescriptionId().contains("citrine")) {
+                                this.add(block, onlyIfRegistered(block, createMultipleOreDrops(block, SWItems.CITRINE_SHARD.get(), 4.0F, 4.0F)));
+                            } else {
+                                this.add(block, onlyIfRegistered(block, createSilkTouchOnlyTable(block)));
+                            }
+                        } else if (block instanceof SWBuddingGemBlock && block.getDescriptionId().contains("citrine")) {
+                            this.add(block, onlyIfRegistered(
+                                            block,
+                                            LootTable.lootTable().withPool(
+                                                    LootPool.lootPool()
+                                                            .setRolls(ConstantValue.exactly(1))
+                                                            .add(LootItem.lootTableItem(SWBlocks.CITRINE_BLOCK.item().get()))
+                                                            .when(ExplosionCondition.survivesExplosion())
+                                            )
+                                    )
+                            );
+                        } else if (block instanceof SWBuddingGemBlock && block.getDescriptionId().contains("emerald")) {
+                            this.add(block, onlyIfRegistered(
+                                            block,
+                                            LootTable.lootTable().withPool(
+                                                    LootPool.lootPool()
+                                                            .setRolls(ConstantValue.exactly(1))
+                                                            .add(LootItem.lootTableItem(SWBlocks.RAW_EMERALD.item().get()))
+                                                            .when(ExplosionCondition.survivesExplosion())
+                                            )
+                                    )
+                            );
                         } else {
                             this.add(block, onlyIfRegistered(
                                             block,
@@ -114,7 +155,8 @@ public class StonewallLootTableProvider extends LootTableProvider {
                                                     LootPool.lootPool()
                                                             .setRolls(ConstantValue.exactly(1))
                                                             .add(LootItem.lootTableItem(block))
-                                                            .when(ExplosionCondition.survivesExplosion()))
+                                                            .when(ExplosionCondition.survivesExplosion())
+                                            )
                                     )
                             );
                              // most blocks drop themselves

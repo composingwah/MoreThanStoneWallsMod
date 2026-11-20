@@ -1305,6 +1305,58 @@
       "required": false
     },
     {
+      "id": "stonewall:glowstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_glowstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_glowstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_glowstone_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_glowstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:glowstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_glowstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:glowstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:glowstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_glowstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:glowstone_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:glowstone_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:glowstone_tile_fence_gate",
+      "required": false
+    },
+    {
       "id": "stonewall:brick_fence",
       "required": false
     },
@@ -1761,6 +1813,166 @@
       "required": false
     },
     {
+      "id": "stonewall:citrine_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:budding_citrine",
+      "required": false
+    },
+    {
+      "id": "stonewall:small_citrine_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:medium_citrine_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:large_citrine_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:citrine_cluster",
+      "required": false
+    },
+    {
+      "id": "stonewall:citrine_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_citrine_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:citrine_adorned_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:citrine_adorned_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:citrine_adorned_brick_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:citrine_adorned_brick_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_emerald",
+      "required": false
+    },
+    {
+      "id": "stonewall:budding_emerald",
+      "required": false
+    },
+    {
+      "id": "stonewall:small_emerald_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:medium_emerald_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:large_emerald_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:emerald_cluster",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_emerald_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_emerald",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_emerald",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_emerald_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_emerald_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_emerald_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_emerald_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_emerald_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_emerald_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_emerald_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:emerald_adorned_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:emerald_adorned_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:emerald_adorned_brick_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:emerald_adorned_brick_fence_gate",
+      "required": false
+    },
+    {
       "id": "stonewall:raw_iron_wall",
       "required": false
     },
@@ -1810,6 +2022,34 @@
     },
     {
       "id": "stonewall:blue_ice_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:snow_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_packed_snow",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_packed_snow_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_brick_wall",
       "required": false
     },
     {
@@ -3142,6 +3382,10 @@
     },
     {
       "id": "stonewall:malachite",
+      "required": false
+    },
+    {
+      "id": "stonewall:citrine_shard",
       "required": false
     },
     {

@@ -5,27 +5,7 @@
       "required": false
     },
     {
-      "id": "stonewall:malachite_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:malachite_door",
-      "required": false
-    },
-    {
-      "id": "stonewall:malachite_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:malachite_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:malachite_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:malachite_slab",
+      "id": "stonewall:chiseled_malachite_block",
       "required": false
     },
     {
@@ -33,11 +13,83 @@
       "required": false
     },
     {
+      "id": "stonewall:malachite_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_door",
+      "required": false
+    },
+    {
       "id": "stonewall:malachite_trapdoor",
       "required": false
     },
     {
-      "id": "stonewall:malachite_wall",
+      "id": "stonewall:malachite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:deepslate_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:travertine_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chert_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite",
       "required": false
     }
   ]

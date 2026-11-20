@@ -109,6 +109,14 @@
       "required": false
     },
     {
+      "id": "stonewall:polished_citrine_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_emerald_pressure_plate",
+      "required": false
+    },
+    {
       "id": "stonewall:cut_white_sandstone_pressure_plate",
       "required": false
     },

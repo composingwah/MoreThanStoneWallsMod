@@ -15,6 +15,8 @@ import net.regions_unexplored.registry.tag.RUBlockTags;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.block.*;
+import winterstern.stonewall.init.block.gem.SWBuddingGemBlock;
+import winterstern.stonewall.init.block.gem.SWGemClusterBlock;
 import winterstern.stonewall.init.registry.SWBlockTags;
 import winterstern.stonewall.init.registry.SWBlocks;
 import winterstern.stonewall.init.registry.compat.RegionsUnexplored.SWCompatRUBlocks;
@@ -52,6 +54,9 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 || block.getDescriptionId().contains("coal")
                 || block.getDescriptionId().contains("obsidian")
                 || block.getDescriptionId().contains("amethyst")
+                || block.getDescriptionId().contains("emerald")
+                || block.getDescriptionId().contains("diamond")
+                || block.getDescriptionId().contains("citrine")
                 || block.getDescriptionId().contains("iron")
                 || block.getDescriptionId().contains("copper")
                 || block.getDescriptionId().contains("gold")
@@ -86,6 +91,11 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
         // provides each block with reasonable tags
         getKnownBlocks().forEach(
                 block -> {
+                    if (block instanceof SWBuddingGemBlock) tag(Tags.Blocks.BUDDING_BLOCKS);
+                    if (block instanceof SWGemClusterBlock) {
+                        if (block.getDescriptionId().contains("cluster")) tag(Tags.Blocks.CLUSTERS);
+                        else tag(Tags.Blocks.BUDS);
+                    }
                     if (isStone(block)) {
                         tag(BlockTags.MINEABLE_WITH_PICKAXE).addOptional(block);
                         switch (block) {
@@ -121,7 +131,9 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                         if (block.getDescriptionId().contains("obsidian")) {
                             tag(BlockTags.NEEDS_DIAMOND_TOOL).addOptional(block);
                             tag(BlockTags.DRAGON_IMMUNE).addOptional(block);
-                        } else if (block.getDescriptionId().contains("diamond")) {
+                        } else if (block.getDescriptionId().contains("diamond")
+                                || block.getDescriptionId().contains("emerald")
+                                || block.getDescriptionId().contains("gold")) {
                             tag(BlockTags.NEEDS_IRON_TOOL).addOptional(block);
                         } else if (block.getDescriptionId().contains("malachite")
                                 || block.getDescriptionId().contains("lapis")
@@ -145,12 +157,10 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                                 tag(BlockTags.SOUL_FIRE_BASE_BLOCKS).addOptional(block);
                             }
 
-                        } else if (block.getDescriptionId().contains("amethyst") && !block.getDescriptionId().contains("adorned")) {
-                            tag(BlockTags.CRYSTAL_SOUND_BLOCKS).addOptional(block);
-                            if (!(block instanceof SWButtonBlock || block instanceof SWPressurePlateBlock)) {
-                                tag(BlockTags.VIBRATION_RESONATORS).addOptional(block);
-                            }
-                        } else if (block.getDescriptionId().contains("rose_quartz") && !block.getDescriptionId().contains("adorned")) {
+                        } else if ((block.getDescriptionId().contains("amethyst")
+                                || block.getDescriptionId().contains("citrine")
+                                || block.getDescriptionId().contains("rose_quartz"))
+                                && !block.getDescriptionId().contains("adorned")) {
                             tag(BlockTags.CRYSTAL_SOUND_BLOCKS).addOptional(block);
                             if (!(block instanceof SWButtonBlock || block instanceof SWPressurePlateBlock)) {
                                 tag(BlockTags.VIBRATION_RESONATORS).addOptional(block);

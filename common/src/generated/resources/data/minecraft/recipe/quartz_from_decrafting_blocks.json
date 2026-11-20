@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "minecraft:quartz"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:quartz_wall"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#stonewall:quartz_blocks"
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:quartz"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "minecraft:quartz"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:quartz_wall"
+      ]
+    }
+  ]
+}

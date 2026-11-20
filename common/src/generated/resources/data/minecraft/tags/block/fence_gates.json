@@ -201,6 +201,22 @@
       "required": false
     },
     {
+      "id": "stonewall:polished_citrine_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:citrine_adorned_brick_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_emerald_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:emerald_adorned_brick_fence_gate",
+      "required": false
+    },
+    {
       "id": "stonewall:white_sandstone_tile_fence_gate",
       "required": false
     },

@@ -25,7 +25,9 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
                 || string.endsWith("säule")
                 || string.endsWith("scheibe")
                 || string.endsWith("lampe")
-                || string.endsWith("kreide");
+                || string.endsWith("kreide")
+                || string.endsWith("knospe")
+                || string.endsWith("scherbe");
     }
 
     public static Boolean isNeutrum(String string) {
@@ -126,7 +128,19 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             translatedvariant = translatedtype;
         }
 
-        if (translatedvariant.contains("raw gold")) {
+        if (translatedvariant.contains("citrine")) {
+            if (translatedvariant.contains("budding citrine")) {
+                translatedmaterial = translatedvariant.replace("budding citrine", "Citrinknospenblock");
+            } else if (translatedvariant.contains("citrine bud")) {
+                translatedmaterial = translatedvariant.replace("citrine bud", "citrinknospe");
+            } else if (translatedvariant.contains("citrine cluster")) {
+                translatedmaterial = translatedvariant.replace("citrine cluster", "citrinhaufen");
+            } else if (translatedvariant.contains("citrine shard")) {
+                translatedmaterial = translatedvariant.replace("citrine shard", "citrinscherbe");
+            } else {
+                translatedmaterial = translatedvariant.replace("citrine", "citrin");
+            }
+        } else if (translatedvariant.contains("raw gold")) {
             translatedmaterial = translatedvariant.replace("raw gold", "rohgold");
         } else if (translatedvariant.contains("gold")) {
             translatedmaterial = translatedvariant.replace("gold", "gold");
@@ -138,8 +152,18 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             translatedmaterial = translatedvariant.replace("raw iron", "roheisen");
         } else if (translatedvariant.contains("iron")) {
             translatedmaterial = translatedvariant.replace("iron", "eisen");
+        } else if (translatedvariant.contains("raw emerald")) {
+            translatedmaterial = translatedvariant.replace("raw emerald", "rohsmaragd");
         } else if (translatedvariant.contains("emerald")) {
-            translatedmaterial = translatedvariant.replace("emerald", "smaragd");
+            if (translatedvariant.contains("budding emerald")) {
+                translatedmaterial = translatedvariant.replace("budding emerald", "smaragdknospenblock");
+            } else if (translatedvariant.contains("emerald bud")) {
+                translatedmaterial = translatedvariant.replace("emerald bud", "smaragdknospe");
+            } else if (translatedvariant.contains("emerald cluster")) {
+                translatedmaterial = translatedvariant.replace("emerald cluster", "smaragdhaufen");
+            } else {
+                translatedmaterial = translatedvariant.replace("emerald", "smaragd");
+            }
         } else if (translatedvariant.contains("diamond")) {
             translatedmaterial = translatedvariant.replace("diamond", "diamant");
         } else if (translatedvariant.contains("glowstone")) {
@@ -603,6 +627,30 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
                 translated = translatedqualifier.replace("pink", "rosa");
             } else {
                 translated = translatedqualifier.replace("pink", "rosa");
+            }
+        } else if (translatedqualifier.contains("small")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("small", "kleine");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("small", "kleines");
+            } else {
+                translated = translatedqualifier.replace("small", "kleiner");
+            }
+        } else if (translatedqualifier.contains("medium")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("medium", "mittlere");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("medium", "mittleres");
+            } else {
+                translated = translatedqualifier.replace("medium", "mittlerer");
+            }
+        } else if (translatedqualifier.contains("large")) {
+            if (isFeminine(translatedqualifier) || isPlural(translatedqualifier)) {
+                translated = translatedqualifier.replace("large", "große");
+            } else if (isNeutrum(translatedqualifier)){
+                translated = translatedqualifier.replace("large", "großes");
+            } else {
+                translated = translatedqualifier.replace("large", "großer");
             }
         } else {
             translated = translatedqualifier;

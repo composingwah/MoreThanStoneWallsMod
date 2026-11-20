@@ -141,7 +141,7 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                 } else {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, base, count);
                                 }
-                                // Generates stonecutter recipes also from other, less pricessed materials
+                                // Generates stonecutter recipes also from other, less processed materials
                                 if (family == SWBlockFamilies.STONE_TILES) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.STONE, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.COBBLESTONE, count);
@@ -449,6 +449,16 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                 } else if (family == SWBlockFamilies.POLISHED_AMETHYST_BRICKS) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, Blocks.AMETHYST_BLOCK, count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWBlocks.POLISHED_AMETHYST_BLOCK.item().get(), count);
+                                } else if (family == SWBlockFamilies.POLISHED_CITRINE) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWBlocks.CITRINE_BLOCK.item().get(), count);
+                                } else if (family == SWBlockFamilies.POLISHED_CITRINE_BRICKS) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWBlocks.CITRINE_BLOCK.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWBlocks.POLISHED_CITRINE_BLOCK.item().get(), count);
+                                } else if (family == SWBlockFamilies.POLISHED_EMERALD) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWBlocks.RAW_EMERALD.item().get(), count);
+                                } else if (family == SWBlockFamilies.POLISHED_EMERALD_BRICKS) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWBlocks.RAW_EMERALD.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWBlocks.POLISHED_EMERALD.item().get(), count);
                                 } else if (family == SWBlockFamilies.HARDENED_RESIN_BRICKS) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWBlocks.HARDENED_RESIN_BLOCK.item().get(), count);
                                 } else if (family == SWBlockFamilies.BONE_BRICKS) {
@@ -809,6 +819,17 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(resource), this.has(resource))
                 .save(this.outputIfRegistered(product, resource), getConversionRecipeName(product, resource));
     }
+    
+    protected void resourceDecrafting(ItemLike product, TagKey<Item> fullblocks, TagKey<Item> slabs, ItemLike base, int fullCount, int slabCount) {
+        this.shapeless(RecipeCategory.MISC, product, fullCount)
+                .requires(fullblocks)
+                .unlockedBy(getHasName(base), this.has(fullblocks))
+                .save(this.outputIfRegistered(product, base), getItemName(product) + "_from_decrafting_blocks");
+        this.shapeless(RecipeCategory.MISC, product, slabCount)
+                .requires(slabs)
+                .unlockedBy(getHasName(base), this.has(slabs))
+                .save(this.outputIfRegistered(product, base), getItemName(product) + "_from_decrafting_slabs");
+    }
 
     protected void stonecutterResultFromBase(RecipeCategory category, ItemLike result, ItemLike material, int count) {
         SingleItemRecipeBuilder.stonecutting(Ingredient.of(material), category, result, count)
@@ -1136,6 +1157,8 @@ public class StonewallRecipeProvider extends RecipeProvider {
         //Quartz Set
         fence(SWBlocks.QUARTZ_FENCE.item().get(), Blocks.QUARTZ_BLOCK, Tags.Items.GEMS_QUARTZ, 6);
         fenceGate(SWBlocks.QUARTZ_FENCE_GATE.item().get(), Blocks.QUARTZ_BLOCK, Tags.Items.GEMS_QUARTZ, 2);
+        
+        resourceDecrafting(Items.QUARTZ, SWItemTags.QUARTZ_BLOCKS, SWItemTags.QUARTZ_SLABS, SWBlocks.QUARTZ_WALL.item().get(), 4, 2);
 
         adornedBricks(SWBlocks.QUARTZ_ADORNED_BRICKS.item().get(), Tags.Items.GEMS_QUARTZ);
         fence(SWBlocks.QUARTZ_ADORNED_BRICK_FENCE.item().get(), SWBlocks.QUARTZ_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
@@ -1144,6 +1167,8 @@ public class StonewallRecipeProvider extends RecipeProvider {
         //Lapis Set
         fence(SWBlocks.LAPIS_FENCE.item().get(), Blocks.LAPIS_BLOCK, Tags.Items.GEMS_LAPIS, 6);
         fenceGate(SWBlocks.LAPIS_FENCE_GATE.item().get(), Blocks.LAPIS_BLOCK, Tags.Items.GEMS_LAPIS, 2);
+        
+        resourceDecrafting(Items.LAPIS_LAZULI, SWItemTags.LAPIS_BLOCKS, SWItemTags.LAPIS_SLABS, SWBlocks.CHISELED_LAPIS_BLOCK.item().get(), 8, 4);
 
         adornedBricks(SWBlocks.LAPIS_ADORNED_BRICKS.item().get(), Tags.Items.GEMS_LAPIS);
         fence(SWBlocks.LAPIS_ADORNED_BRICK_FENCE.item().get(), SWBlocks.LAPIS_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
@@ -1154,6 +1179,8 @@ public class StonewallRecipeProvider extends RecipeProvider {
         stonecutterResultFromBase(RecipeCategory.REDSTONE, SWBlocks.POLISHED_REDSTONE_BLOCK.item().get(), Blocks.REDSTONE_BLOCK);
         fence(SWBlocks.POLISHED_REDSTONE_FENCE.item().get(), SWBlocks.POLISHED_REDSTONE_BLOCK.item().get(), Tags.Items.DUSTS_REDSTONE, 6);
         fenceGate(SWBlocks.POLISHED_REDSTONE_FENCE_GATE.item().get(), SWBlocks.POLISHED_REDSTONE_BLOCK.item().get(), Tags.Items.DUSTS_REDSTONE, 2);
+        
+        resourceDecrafting(Items.REDSTONE, SWItemTags.REDSTONE_BLOCKS, SWItemTags.REDSTONE_SLABS, SWBlocks.POLISHED_REDSTONE_BLOCK.item().get(), 8, 4);
 
         adornedBricks(SWBlocks.REDSTONE_ADORNED_BRICKS.item().get(), Tags.Items.DUSTS_REDSTONE);
         fence(SWBlocks.REDSTONE_ADORNED_BRICK_FENCE.item().get(), SWBlocks.REDSTONE_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
@@ -1164,6 +1191,8 @@ public class StonewallRecipeProvider extends RecipeProvider {
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, SWBlocks.POLISHED_COAL_BLOCK.item().get(), Blocks.COAL_BLOCK);
         fence(SWBlocks.POLISHED_COAL_FENCE.item().get(), SWBlocks.POLISHED_COAL_BLOCK.item().get(), Items.COAL, 6);
         fenceGate(SWBlocks.POLISHED_COAL_FENCE_GATE.item().get(), SWBlocks.POLISHED_COAL_BLOCK.item().get(), Items.COAL, 2);
+        
+        resourceDecrafting(Items.COAL, SWItemTags.COAL_BLOCKS, SWItemTags.COAL_SLABS, SWBlocks.POLISHED_COAL_BLOCK.item().get(), 8, 4);
 
         adornedBricks(SWBlocks.COAL_ADORNED_BRICKS.item().get(), ItemTags.COALS);
         fence(SWBlocks.COAL_ADORNED_BRICK_FENCE.item().get(), SWBlocks.COAL_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
@@ -1175,9 +1204,46 @@ public class StonewallRecipeProvider extends RecipeProvider {
         fence(SWBlocks.POLISHED_AMETHYST_FENCE.item().get(), SWBlocks.POLISHED_AMETHYST_BLOCK.item().get(), Tags.Items.GEMS_AMETHYST, 6);
         fenceGate(SWBlocks.POLISHED_AMETHYST_FENCE_GATE.item().get(), SWBlocks.POLISHED_AMETHYST_BLOCK.item().get(), Tags.Items.GEMS_AMETHYST, 2);
 
+        resourceDecrafting(Items.AMETHYST_SHARD, SWItemTags.AMETHYST_BLOCKS, SWItemTags.AMETHYST_SLABS, SWBlocks.POLISHED_AMETHYST_BLOCK.item().get(), 4, 2);
+
         adornedBricks(SWBlocks.AMETHYST_ADORNED_BRICKS.item().get(), Tags.Items.GEMS_AMETHYST);
         fence(SWBlocks.AMETHYST_ADORNED_BRICK_FENCE.item().get(), SWBlocks.AMETHYST_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
         fenceGate(SWBlocks.AMETHYST_ADORNED_BRICK_FENCE_GATE.item().get(), SWBlocks.AMETHYST_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
+
+        //Citrine Set
+        shaped(RecipeCategory.BUILDING_BLOCKS, SWBlocks.CITRINE_BLOCK.item().get(), 1)
+                .define('c', Ingredient.of(SWItems.CITRINE_SHARD.get()))
+                .pattern("cc").pattern("cc")
+                .group("citrine").unlockedBy(getHasName(SWItems.CITRINE_SHARD.get()), this.has(SWItems.CITRINE_SHARD.get()))
+                .save(outputIfRegistered(SWBlocks.CITRINE_BLOCK.item().get(), SWItems.CITRINE_SHARD.get()));
+        smelting(SWItems.CITRINE_SHARD.get(), Items.AMETHYST_SHARD, RecipeCategory.MISC, CookingBookCategory.MISC, 0.05F, 200);
+        polished(RecipeCategory.BUILDING_BLOCKS, SWBlocks.POLISHED_CITRINE_BLOCK.item().get(), SWBlocks.CITRINE_BLOCK.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, SWBlocks.POLISHED_CITRINE_BLOCK.item().get(), SWBlocks.CITRINE_BLOCK.item().get());
+        fence(SWBlocks.POLISHED_CITRINE_FENCE.item().get(), SWBlocks.POLISHED_CITRINE_BLOCK.item().get(), SWItemTags.C_CITRINE, 6);
+        fenceGate(SWBlocks.POLISHED_CITRINE_FENCE_GATE.item().get(), SWBlocks.POLISHED_CITRINE_BLOCK.item().get(), SWItemTags.C_CITRINE, 2);
+        
+        resourceDecrafting(SWItems.CITRINE_SHARD.get(), SWItemTags.CITRINE_BLOCKS, SWItemTags.CITRINE_SLABS, SWBlocks.POLISHED_CITRINE_BLOCK.item().get(), 4, 2);
+
+        adornedBricks(SWBlocks.CITRINE_ADORNED_BRICKS.item().get(), SWItemTags.C_CITRINE);
+        fence(SWBlocks.CITRINE_ADORNED_BRICK_FENCE.item().get(), SWBlocks.CITRINE_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
+        fenceGate(SWBlocks.CITRINE_ADORNED_BRICK_FENCE_GATE.item().get(), SWBlocks.CITRINE_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
+
+        //Emerald Set
+        shaped(RecipeCategory.BUILDING_BLOCKS, SWBlocks.RAW_EMERALD.item().get(), 1)
+                .define('e', Tags.Items.GEMS_EMERALD)
+                .pattern("ee").pattern("ee")
+                .group("emerald").unlockedBy(getHasName(Items.EMERALD), this.has(Tags.Items.GEMS_EMERALD))
+                .save(outputIfRegistered(SWBlocks.RAW_EMERALD.item().get()));
+        polished(RecipeCategory.BUILDING_BLOCKS, SWBlocks.POLISHED_EMERALD.item().get(), SWBlocks.RAW_EMERALD.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, SWBlocks.POLISHED_EMERALD.item().get(), SWBlocks.RAW_EMERALD.item().get());
+        fence(SWBlocks.POLISHED_EMERALD_FENCE.item().get(), SWBlocks.POLISHED_EMERALD.item().get(), Tags.Items.GEMS_EMERALD, 6);
+        fenceGate(SWBlocks.POLISHED_EMERALD_FENCE_GATE.item().get(), SWBlocks.POLISHED_EMERALD.item().get(), Tags.Items.GEMS_EMERALD, 2);
+        
+        resourceDecrafting(Items.EMERALD, SWItemTags.EMERALD_BLOCKS, SWItemTags.EMERALD_SLABS, SWBlocks.POLISHED_EMERALD.item().get(), 4, 2);
+
+        adornedBricks(SWBlocks.EMERALD_ADORNED_BRICKS.item().get(), Tags.Items.GEMS_EMERALD);
+        fence(SWBlocks.EMERALD_ADORNED_BRICK_FENCE.item().get(), SWBlocks.EMERALD_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
+        fenceGate(SWBlocks.EMERALD_ADORNED_BRICK_FENCE_GATE.item().get(), SWBlocks.EMERALD_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
 
         //Glowstone Set
         polished(RecipeCategory.BUILDING_BLOCKS, SWBlocks.POLISHED_GLOWSTONE.item().get(), Blocks.GLOWSTONE);
@@ -1265,8 +1331,17 @@ public class StonewallRecipeProvider extends RecipeProvider {
 
         oneToOneConversionRecipe(Items.GREEN_DYE, SWItems.MALACHITE.get(), "malachite");
 
+        shapeless(RecipeCategory.BUILDING_BLOCKS, SWBlocks.MALACHITE_BLOCK.item().get())
+                .requires(SWItems.MALACHITE.get(), 9)
+                .group("malachite")
+                .unlockedBy(getHasName(SWItems.MALACHITE.get()), has(SWItems.MALACHITE.get()))
+                .save(outputIfRegistered(SWItems.MALACHITE.get(), SWBlocks.MALACHITE_BLOCK.item().get()));
+        oneToOneConversionRecipe(SWItems.MALACHITE.get(), SWBlocks.MALACHITE_BLOCK.item().get(), "malachite", 9);
+
         fence(SWBlocks.MALACHITE_FENCE.item().get(), SWBlocks.MALACHITE_BLOCK.item().get(), SWItemTags.C_MALACHITE, 6);
         fenceGate(SWBlocks.MALACHITE_FENCE_GATE.item().get(), SWBlocks.MALACHITE_BLOCK.item().get(), SWItemTags.C_MALACHITE, 2);
+        
+        resourceDecrafting(SWItems.MALACHITE.get(), SWItemTags.MALACHITE_BLOCKS, SWItemTags.MALACHITE_SLABS, SWBlocks.CHISELED_MALACHITE_BLOCK.item().get(), 8, 4);
 
         adornedBricks(SWBlocks.MALACHITE_ADORNED_BRICKS.item().get(), SWItemTags.C_MALACHITE);
         fence(SWBlocks.MALACHITE_ADORNED_BRICK_FENCE.item().get(), SWBlocks.MALACHITE_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
@@ -1475,6 +1550,8 @@ public class StonewallRecipeProvider extends RecipeProvider {
         stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.item().get(), BOPBlocks.ROSE_QUARTZ_BLOCK);
         fence(SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_FENCE.item().get(), SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.item().get(), BOPItems.ROSE_QUARTZ_CHUNK, 6);
         fenceGate(SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_FENCE_GATE.item().get(), SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.item().get(), BOPItems.ROSE_QUARTZ_CHUNK, 2);
+        
+        resourceDecrafting(BOPItems.ROSE_QUARTZ_CHUNK, SWItemTags.ROSE_QUARTZ_BLOCKS, SWItemTags.ROSE_QUARTZ_SLABS, SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.item().get(), 4, 2);
 
         adornedBricks(SWCompatBOPBlocks.ROSE_QUARTZ_ADORNED_BRICKS.item().get(), BOPItems.ROSE_QUARTZ_CHUNK);
         fence(SWCompatBOPBlocks.ROSE_QUARTZ_ADORNED_BRICK_FENCE.item().get(), SWCompatBOPBlocks.ROSE_QUARTZ_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);

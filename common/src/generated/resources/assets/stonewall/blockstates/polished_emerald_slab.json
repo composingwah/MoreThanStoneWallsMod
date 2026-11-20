@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "stonewall:block/polished_emerald_slab"
+    },
+    "type=double": {
+      "model": "stonewall:block/polished_emerald"
+    },
+    "type=top": {
+      "model": "stonewall:block/polished_emerald_slab_top"
+    }
+  }
+}

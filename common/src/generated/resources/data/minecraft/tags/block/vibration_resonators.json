@@ -57,6 +57,86 @@
       "required": false
     },
     {
+      "id": "stonewall:citrine_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:budding_citrine",
+      "required": false
+    },
+    {
+      "id": "stonewall:small_citrine_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:medium_citrine_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:large_citrine_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:citrine_cluster",
+      "required": false
+    },
+    {
+      "id": "stonewall:citrine_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:citrine_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:citrine_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_citrine_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_brick_wall",
+      "required": false
+    },
+    {
       "id": "stonewall:rose_quartz_stairs",
       "required": false
     },

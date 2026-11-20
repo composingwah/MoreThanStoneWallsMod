@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "stonewall:amethyst_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_brick_slab",
+      "required": false
+    }
+  ]
+}

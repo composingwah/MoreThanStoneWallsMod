@@ -21,6 +21,9 @@ public final class SWItems {
     public static final RegistryHandle<Item> MALACHITE = Services.REGISTRY.registerItem(
             "malachite",
             Item::new);
+    public static final RegistryHandle<Item> CITRINE_SHARD = Services.REGISTRY.registerItem(
+            "citrine_shard",
+            Item::new);
     public static final RegistryHandle<SWBiomeStaffItem> BASIC_BIOME_STAFF = Services.REGISTRY.registerItem(
             "basic_biome_staff",
             properties -> new SWBiomeStaffItem(properties

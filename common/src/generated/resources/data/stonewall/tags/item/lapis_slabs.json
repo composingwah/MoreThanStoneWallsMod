@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "stonewall:lapis_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:lapis_brick_slab",
+      "required": false
+    }
+  ]
+}

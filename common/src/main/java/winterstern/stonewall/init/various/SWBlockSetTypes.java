@@ -112,6 +112,13 @@ public record SWBlockSetTypes() {
                     SoundEvents.METAL_PRESSURE_PLATE_CLICK_OFF, SoundEvents.METAL_PRESSURE_PLATE_CLICK_ON, SoundEvents.STONE_BUTTON_CLICK_OFF, SoundEvents.STONE_BUTTON_CLICK_ON
             )
     );
+    public static final BlockSetType GLASS = SWBlockSetTypes.register(
+            new BlockSetType(
+                    "glass", true, false, false, BlockSetType.PressurePlateSensitivity.MOBS, SoundType.GLASS,
+                    SoundEvents.COPPER_DOOR_CLOSE, SoundEvents.COPPER_DOOR_OPEN, SoundEvents.COPPER_TRAPDOOR_CLOSE, SoundEvents.COPPER_TRAPDOOR_OPEN,
+                    SoundEvents.METAL_PRESSURE_PLATE_CLICK_OFF, SoundEvents.METAL_PRESSURE_PLATE_CLICK_ON, SoundEvents.STONE_BUTTON_CLICK_OFF, SoundEvents.STONE_BUTTON_CLICK_ON
+            )
+    );
     public static final BlockSetType BONE = SWBlockSetTypes.register(
             new BlockSetType(
                     "bone", true, true, true, BlockSetType.PressurePlateSensitivity.EVERYTHING, SoundType.BONE_BLOCK,

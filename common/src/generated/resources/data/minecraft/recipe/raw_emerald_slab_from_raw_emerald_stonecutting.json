@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:raw_emerald_slab"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:raw_emerald"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": "stonewall:raw_emerald",
+  "result": {
+    "count": 2,
+    "id": "stonewall:raw_emerald_slab"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:raw_emerald_slab"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:raw_emerald"
+      ]
+    }
+  ]
+}

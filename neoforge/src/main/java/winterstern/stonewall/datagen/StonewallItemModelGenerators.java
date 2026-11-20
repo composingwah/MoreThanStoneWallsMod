@@ -17,6 +17,7 @@ public class StonewallItemModelGenerators extends ItemModelGenerators {
     @Override
     public void run() { // Generate simple Item Models
         this.generateFlatItem(SWItems.MALACHITE.get(), ModelTemplates.FLAT_ITEM);
+        this.generateFlatItem(SWItems.CITRINE_SHARD.get(), ModelTemplates.FLAT_ITEM);
         this.generateFlatItem(SWItems.BASIC_BIOME_STAFF.get(), ModelTemplates.FLAT_HANDHELD_ROD_ITEM);
         this.generateFlatItem(SWItems.BASIC_BIOME_STAFF_BASE.get(), ModelTemplates.FLAT_HANDHELD_ROD_ITEM);
         this.generateFlatItem(SWItems.ADVANCED_BIOME_STAFF.get(), ModelTemplates.FLAT_HANDHELD_ROD_ITEM);

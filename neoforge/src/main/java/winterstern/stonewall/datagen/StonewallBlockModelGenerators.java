@@ -6,6 +6,7 @@ import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelOutput;
 import net.minecraft.client.data.models.MultiVariant;
 import net.minecraft.client.data.models.blockstates.BlockModelDefinitionGenerator;
+import net.minecraft.client.data.models.blockstates.MultiVariantGenerator;
 import net.minecraft.client.data.models.model.*;
 import net.minecraft.client.resources.model.sprite.Material;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -16,6 +17,7 @@ import net.minecraft.world.level.block.Blocks;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.init.SWBlockFamilies;
 import winterstern.stonewall.init.block.SWHorizontalPaneBlock;
+import winterstern.stonewall.init.block.gem.SWGemClusterBlock;
 import winterstern.stonewall.init.registry.SWBlocks;
 import winterstern.stonewall.init.registry.compat.BiomesOPlenty.SWCompatBOPBlockFamilies;
 import winterstern.stonewall.init.registry.compat.BiomesOPlenty.SWCompatBOPBlocks;
@@ -137,6 +139,25 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
     public void folderedPillarModel(Block pillar) {
         folderedPillarModel(pillar,  "_top");
     }
+
+    public void createGemCluster(SWGemClusterBlock clusterBlock) {
+        Material texture = texture(clusterBlock);
+        MultiVariant model = plainVariant(
+                ModelTemplates.CROSS.create(
+                        clusterBlock,
+                        TextureMapping.cross(texture),
+                        this.modelOutput));
+        this.blockStateOutput.accept(
+                MultiVariantGenerator
+                        .dispatch(clusterBlock, model)
+                        .with(ROTATIONS_COLUMN_WITH_FACING));
+        Identifier itemModel = ModelTemplates.FLAT_ITEM.create(
+                clusterBlock.asItem(),
+                TextureMapping.layer0(texture),
+                modelOutput);
+        registerSimpleItemModel(clusterBlock, itemModel);
+    }
+
 
     @Override
     public @NonNull BlockFamilyProvider familyWithExistingFullBlock(@NonNull Block fullBlock) {
@@ -431,6 +452,26 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
 
         this.folderedCubeModel(SWBlocks.POLISHED_AMETHYST_BLOCK.block().get());
         this.folderedCubeModel(SWBlocks.AMETHYST_ADORNED_BRICKS.block().get());
+
+        this.folderedCubeModel(SWBlocks.CITRINE_BLOCK.block().get());
+        this.folderedCubeModel(SWBlocks.BUDDING_CITRINE.block().get());
+        this.folderedCubeModel(SWBlocks.POLISHED_CITRINE_BLOCK.block().get());
+        this.folderedCubeModel(SWBlocks.CITRINE_ADORNED_BRICKS.block().get());
+
+        createGemCluster(SWBlocks.SMALL_CITRINE_BUD.block().get());
+        createGemCluster(SWBlocks.MEDIUM_CITRINE_BUD.block().get());
+        createGemCluster(SWBlocks.LARGE_CITRINE_BUD.block().get());
+        createGemCluster(SWBlocks.CITRINE_CLUSTER.block().get());
+
+        this.folderedCubeModel(SWBlocks.RAW_EMERALD.block().get());
+        this.folderedCubeModel(SWBlocks.BUDDING_EMERALD.block().get());
+        this.folderedCubeModel(SWBlocks.POLISHED_EMERALD.block().get());
+        this.folderedCubeModel(SWBlocks.EMERALD_ADORNED_BRICKS.block().get());
+
+        createGemCluster(SWBlocks.SMALL_EMERALD_BUD.block().get());
+        createGemCluster(SWBlocks.MEDIUM_EMERALD_BUD.block().get());
+        createGemCluster(SWBlocks.LARGE_EMERALD_BUD.block().get());
+        createGemCluster(SWBlocks.EMERALD_CLUSTER.block().get());
 
         this.folderedCubeModel(SWBlocks.HARDENED_RESIN_BLOCK.block().get());
 

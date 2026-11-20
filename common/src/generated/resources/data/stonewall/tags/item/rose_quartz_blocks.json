@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "id": "stonewall:rose_quartz_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:rose_quartz_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_rose_quartz_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_rose_quartz_brick_wall",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:rose_quartz_block",
+      "required": false
+    }
+  ]
+}

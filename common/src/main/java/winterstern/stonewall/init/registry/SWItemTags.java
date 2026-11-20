@@ -45,10 +45,36 @@ public class SWItemTags {
     public static final TagKey<Item> ORES_IN_GROUND_TRAVERTINE = createCommon("ores_in_ground/travertine");
     public static final TagKey<Item> ORES_IN_GROUND_CHERT = createCommon("ores_in_ground/chert");
 
+    public static final TagKey<Item> AMETHYST_BLOCKS = create("amethyst_blocks");
+    public static final TagKey<Item> AMETHYST_SLABS = create("amethyst_slabs");
+
     public static final TagKey<Item> MALACHITE_ORES = create("malachite_ores");
     public static final TagKey<Item> C_MALACHITE_ORES = createCommon("ores/malachite");
     public static final TagKey<Item> MALACHITE_BLOCKS = create("malachite_blocks");
+    public static final TagKey<Item> MALACHITE_SLABS = create("malachite_slabs");
     public static final TagKey<Item> C_MALACHITE = createCommon("gems/malachite");
+
+    public static final TagKey<Item> COAL_BLOCKS = create("coal_blocks");
+    public static final TagKey<Item> COAL_SLABS = create("coal_slabs");
+
+    public static final TagKey<Item> REDSTONE_BLOCKS = create("redstone_blocks");
+    public static final TagKey<Item> REDSTONE_SLABS = create("redstone_slabs");
+
+    public static final TagKey<Item> LAPIS_BLOCKS = create("lapis_blocks");
+    public static final TagKey<Item> LAPIS_SLABS = create("lapis_slabs");
+
+    public static final TagKey<Item> QUARTZ_BLOCKS = create("quartz_blocks");
+    public static final TagKey<Item> QUARTZ_SLABS = create("quartz_slabs");
+
+    public static final TagKey<Item> C_CITRINE = createCommon("gens/citrine");
+    public static final TagKey<Item> CITRINE_BLOCKS = create("citrine_blocks");
+    public static final TagKey<Item> CITRINE_SLABS = create("citrine_slabs");
+
+    public static final TagKey<Item> EMERALD_BLOCKS = create("emerald_blocks");
+    public static final TagKey<Item> EMERALD_SLABS = create("emerald_slabs");
+
+    public static final TagKey<Item> ROSE_QUARTZ_BLOCKS = create("rose_quartz_blocks");
+    public static final TagKey<Item> ROSE_QUARTZ_SLABS = create("rose_quartz_slabs");
 
     public static final TagKey<Item> WOOL_STAIRS = create("wool_stairs");
     public static final TagKey<Item> WOOL_SLABS = create("wool_slabs");

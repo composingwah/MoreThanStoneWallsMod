@@ -429,6 +429,22 @@
       "required": false
     },
     {
+      "id": "stonewall:glowstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_glowstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:glowstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:glowstone_tile_stairs",
+      "required": false
+    },
+    {
       "id": "stonewall:pride_brick_stairs",
       "required": false
     },
@@ -537,6 +553,38 @@
       "required": false
     },
     {
+      "id": "stonewall:citrine_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:citrine_adorned_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_emerald_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_emerald_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_emerald_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:emerald_adorned_brick_stairs",
+      "required": false
+    },
+    {
       "id": "stonewall:raw_iron_stairs",
       "required": false
     },
@@ -570,6 +618,22 @@
     },
     {
       "id": "stonewall:blue_ice_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:snow_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_packed_snow_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:packed_snow_brick_stairs",
       "required": false
     },
     {

@@ -1,0 +1,84 @@
+{
+  "values": [
+    {
+      "id": "stonewall:redstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_redstone_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_redstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:tuff_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:redstone_lamp_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:travertine_redstone_ore",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "stonewall:citrine_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_brick_slab",
+      "required": false
+    }
+  ]
+}

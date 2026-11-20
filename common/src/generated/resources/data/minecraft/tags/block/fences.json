@@ -197,6 +197,22 @@
       "required": false
     },
     {
+      "id": "stonewall:polished_citrine_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:citrine_adorned_brick_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_emerald_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:emerald_adorned_brick_fence",
+      "required": false
+    },
+    {
       "id": "stonewall:white_sandstone_tile_fence",
       "required": false
     },

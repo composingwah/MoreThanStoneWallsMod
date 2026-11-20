@@ -15,10 +15,10 @@ import net.minecraft.world.level.block.state.properties.WoodType;
 import net.minecraft.world.level.material.MapColor;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.block.*;
-import winterstern.stonewall.init.block.amethyst.*;
 import winterstern.stonewall.init.block.cryingObsidian.SWCryingObsidianSlabBlock;
 import winterstern.stonewall.init.block.cryingObsidian.SWCryingObsidianStairBlock;
 import winterstern.stonewall.init.block.cryingObsidian.SWCryingObsidianWallBlock;
+import winterstern.stonewall.init.block.gem.*;
 import winterstern.stonewall.init.block.magma.*;
 import winterstern.stonewall.init.block.redstone.*;
 import winterstern.stonewall.init.various.SWBlockSetTypes;
@@ -105,6 +105,80 @@ public final class SWBlocks {
     }
     static BlockWithItemRegistryHandle<SWPressurePlateBlock> pressurePlate(String name, Supplier<Block> base) {
         return pressurePlate(name, base, BlockSetType.STONE);
+    }
+
+    static BlockWithItemRegistryHandle<SWGemBlock> gemBlock(String name, BlockBehaviour.Properties properties) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new SWGemBlock(properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
+        );
+    }
+    static BlockWithItemRegistryHandle<SWGemBlock> gemBlock(String name, Supplier<Block> base) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new SWGemBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
+        );
+    }
+    static BlockWithItemRegistryHandle<SWGemBlock> gemBlock(String name, Supplier<Block> base, int lightLevel) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new SWGemBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .lightLevel((statex) -> lightLevel)
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
+        );
+    }
+    static BlockWithItemRegistryHandle<SWGemStairBlock> gemStairs(String name, Supplier<Block> base) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new SWGemStairBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
+        );
+    }
+    static BlockWithItemRegistryHandle<SWGemStairBlock> gemStairs(String name, BlockBehaviour.Properties properties) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new SWGemStairBlock(properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
+        );
+    }
+    static BlockWithItemRegistryHandle<SWGemSlabBlock> gemSlab(String name, Supplier<Block> base) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new SWGemSlabBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
+        );
+    }
+    static BlockWithItemRegistryHandle<SWGemSlabBlock> gemSlab(String name, BlockBehaviour.Properties properties) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new SWGemSlabBlock(properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
+        );
+    }
+    static BlockWithItemRegistryHandle<SWGemWallBlock> gemWall(String name, Supplier<Block> base) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new SWGemWallBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
+        );
+    }
+    static BlockWithItemRegistryHandle<SWGemWallBlock> gemWall(String name, BlockBehaviour.Properties properties) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new SWGemWallBlock(properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
+        );
+    }
+    static BlockWithItemRegistryHandle<SWGemFenceBlock> gemFence(String name, Supplier<Block> base) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new SWGemFenceBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
+        );
+    }
+    static BlockWithItemRegistryHandle<SWGemFenceGateBlock> gemFenceGate(String name, Supplier<Block> base) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new SWGemFenceGateBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
+        );
+    }
+    static BlockWithItemRegistryHandle<SWGemFenceGateBlock> gemFenceGate(String name, Supplier<Block> base, WoodType type) {
+        return Services.REGISTRY.registerBlockWithItem(name, _ ->
+                new SWGemFenceGateBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), type)
+        );
     }
 
     static BlockWithItemRegistryHandle<SWExperienceBlock> ores(String name, IntProvider intProvider, float strength) {
@@ -2083,47 +2157,47 @@ public final class SWBlocks {
 
     //Amethyst
 
-    public static final BlockWithItemRegistryHandle<SWAmethystStairBlock> AMETHYST_STAIRS =
-            Services.REGISTRY.registerBlockWithItem("amethyst_stairs", SWAmethystStairBlock::new);
-    public static final BlockWithItemRegistryHandle<SWAmethystSlabBlock> AMETHYST_SLAB =
-            Services.REGISTRY.registerBlockWithItem("amethyst_slab", SWAmethystSlabBlock::new);
-    public static final BlockWithItemRegistryHandle<SWAmethystWallBlock> AMETHYST_WALL =
-            Services.REGISTRY.registerBlockWithItem("amethyst_wall", SWAmethystWallBlock::new);
+    public static final BlockWithItemRegistryHandle<SWGemStairBlock> AMETHYST_STAIRS =
+            gemStairs("amethyst_stairs", () -> Blocks.AMETHYST_BLOCK);
+    public static final BlockWithItemRegistryHandle<SWGemSlabBlock> AMETHYST_SLAB =
+            gemSlab("amethyst_slab", () -> Blocks.AMETHYST_BLOCK);
+    public static final BlockWithItemRegistryHandle<SWGemWallBlock> AMETHYST_WALL =
+            gemWall("amethyst_wall", () -> Blocks.AMETHYST_BLOCK);
 
-    public static final BlockWithItemRegistryHandle<SWAmethystBlock> POLISHED_AMETHYST_BLOCK =
-            Services.REGISTRY.registerBlockWithItem("polished_amethyst_block", SWAmethystBlock::new);
-    public static final BlockWithItemRegistryHandle<SWAmethystBlock> CHISELED_AMETHYST_BLOCK =
-            Services.REGISTRY.registerBlockWithItem("chiseled_amethyst_block", SWAmethystBlock::new);
-    public static final BlockWithItemRegistryHandle<SWAmethystStairBlock> POLISHED_AMETHYST_STAIRS =
-            Services.REGISTRY.registerBlockWithItem("polished_amethyst_stairs", SWAmethystStairBlock::new);
-    public static final BlockWithItemRegistryHandle<SWAmethystSlabBlock> POLISHED_AMETHYST_SLAB =
-            Services.REGISTRY.registerBlockWithItem("polished_amethyst_slab", SWAmethystSlabBlock::new);
-    public static final BlockWithItemRegistryHandle<SWAmethystWallBlock> POLISHED_AMETHYST_WALL =
-            Services.REGISTRY.registerBlockWithItem("polished_amethyst_wall", SWAmethystWallBlock::new);
-    public static final BlockWithItemRegistryHandle<SWAmethystFenceBlock> POLISHED_AMETHYST_FENCE =
-            Services.REGISTRY.registerBlockWithItem("polished_amethyst_fence", SWAmethystFenceBlock::new);
-    public static final BlockWithItemRegistryHandle<SWAmethystFenceGateBlock> POLISHED_AMETHYST_FENCE_GATE =
-            Services.REGISTRY.registerBlockWithItem("polished_amethyst_fence_gate", SWAmethystFenceGateBlock::new);
+    public static final BlockWithItemRegistryHandle<SWGemBlock> POLISHED_AMETHYST_BLOCK =
+            gemBlock("polished_amethyst_block", () -> Blocks.AMETHYST_BLOCK);
+    public static final BlockWithItemRegistryHandle<SWGemBlock> CHISELED_AMETHYST_BLOCK =
+            gemBlock("chiseled_amethyst_block", () -> SWBlocks.POLISHED_AMETHYST_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemStairBlock> POLISHED_AMETHYST_STAIRS =
+            gemStairs("polished_amethyst_stairs", () -> SWBlocks.POLISHED_AMETHYST_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemSlabBlock> POLISHED_AMETHYST_SLAB =
+            gemSlab("polished_amethyst_slab", () -> SWBlocks.POLISHED_AMETHYST_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemWallBlock> POLISHED_AMETHYST_WALL =
+            gemWall("polished_amethyst_wall", () -> SWBlocks.POLISHED_AMETHYST_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemFenceBlock> POLISHED_AMETHYST_FENCE =
+            gemFence("polished_amethyst_fence", () -> SWBlocks.POLISHED_AMETHYST_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemFenceGateBlock> POLISHED_AMETHYST_FENCE_GATE =
+            gemFenceGate("polished_amethyst_fence_gate", () -> SWBlocks.POLISHED_AMETHYST_BLOCK.block().get());
     public static final BlockWithItemRegistryHandle<SWButtonBlock> POLISHED_AMETHYST_BUTTON =
             button("polished_amethyst_button", () -> SWBlocks.POLISHED_AMETHYST_BLOCK.block().get(), SWBlockSetTypes.AMETHYST);
     public static final BlockWithItemRegistryHandle<SWPressurePlateBlock> POLISHED_AMETHYST_PRESSURE_PLATE =
             pressurePlate("polished_amethyst_pressure_plate", () -> SWBlocks.POLISHED_AMETHYST_BLOCK.block().get(), SWBlockSetTypes.AMETHYST);
 
-    public static final BlockWithItemRegistryHandle<SWAmethystBlock> POLISHED_AMETHYST_BRICKS =
-            Services.REGISTRY.registerBlockWithItem("polished_amethyst_bricks", SWAmethystBlock::new);
-    public static final BlockWithItemRegistryHandle<SWAmethystStairBlock> POLISHED_AMETHYST_BRICK_STAIRS =
-            Services.REGISTRY.registerBlockWithItem("polished_amethyst_brick_stairs", SWAmethystStairBlock::new);
-    public static final BlockWithItemRegistryHandle<SWAmethystSlabBlock> POLISHED_AMETHYST_BRICK_SLAB =
-            Services.REGISTRY.registerBlockWithItem("polished_amethyst_brick_slab", SWAmethystSlabBlock::new);
-    public static final BlockWithItemRegistryHandle<SWAmethystWallBlock> POLISHED_AMETHYST_BRICK_WALL =
-            Services.REGISTRY.registerBlockWithItem("polished_amethyst_brick_wall", SWAmethystWallBlock::new);
+    public static final BlockWithItemRegistryHandle<SWGemBlock> POLISHED_AMETHYST_BRICKS =
+            gemBlock("polished_amethyst_bricks", () -> SWBlocks.POLISHED_AMETHYST_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemStairBlock> POLISHED_AMETHYST_BRICK_STAIRS =
+            gemStairs("polished_amethyst_brick_stairs", () -> SWBlocks.POLISHED_AMETHYST_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemSlabBlock> POLISHED_AMETHYST_BRICK_SLAB =
+            gemSlab("polished_amethyst_brick_slab", () -> SWBlocks.POLISHED_AMETHYST_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemWallBlock> POLISHED_AMETHYST_BRICK_WALL =
+            gemWall("polished_amethyst_brick_wall", () -> SWBlocks.POLISHED_AMETHYST_BRICKS.block().get());
 
     public static final BlockWithItemRegistryHandle<SWBlock> AMETHYST_ADORNED_BRICKS =
             block("amethyst_adorned_bricks",
                     properties -> new SWBlock(
                             properties
                                     .mapColor(MapColor.COLOR_PURPLE)
-                                    .instrument(NoteBlockInstrument.BASEDRUM)
+                                    .instrument(NoteBlockInstrument.HARP)
                                     .sound(SoundType.AMETHYST)
                                     .requiresCorrectToolForDrops()
                                     .strength(2.0F, 6.0F)));
@@ -2137,6 +2211,280 @@ public final class SWBlocks {
             fence("amethyst_adorned_brick_fence", () -> SWBlocks.AMETHYST_ADORNED_BRICKS.block().get());
     public static final BlockWithItemRegistryHandle<SWFenceGateBlock> AMETHYST_ADORNED_BRICK_FENCE_GATE =
             fenceGate("amethyst_adorned_brick_fence_gate", () -> SWBlocks.AMETHYST_ADORNED_BRICKS.block().get(), SWWoodTypes.AMETHYST);
+
+    //Citrine Blocks
+
+    public static final BlockWithItemRegistryHandle<SWGemBlock> CITRINE_BLOCK =
+            gemBlock("citrine_block", BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .instrument(NoteBlockInstrument.PLING)
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+            );
+    public static final BlockWithItemRegistryHandle<SWBuddingGemBlock> BUDDING_CITRINE =
+            Services.REGISTRY.registerBlockWithItem(
+                    "budding_citrine",
+                    properties -> new SWBuddingGemBlock(
+                            properties
+                                    .mapColor(MapColor.COLOR_YELLOW)
+                                    .instrument(NoteBlockInstrument.PLING)
+                                    .strength(3F)
+                                    .sound(SoundType.AMETHYST)
+                                    .requiresCorrectToolForDrops(),
+                            () -> SWBlocks.SMALL_CITRINE_BUD.block().get(),
+                            () -> SWBlocks.MEDIUM_CITRINE_BUD.block().get(),
+                            () -> SWBlocks.LARGE_CITRINE_BUD.block().get(),
+                            () -> SWBlocks.CITRINE_CLUSTER.block().get()
+
+                    )
+            );
+    public static final BlockWithItemRegistryHandle<SWGemClusterBlock> SMALL_CITRINE_BUD =
+            Services.REGISTRY.registerBlockWithItem(
+                    "small_citrine_bud",
+                    properties -> new SWGemClusterBlock(
+                            3.0F,
+                            8.0F,
+                            properties
+                                    .mapColor(MapColor.COLOR_YELLOW)
+                                    .sound(SoundType.SMALL_AMETHYST_BUD)
+                                    .strength(1.5F)
+                                    .lightLevel((statex) -> 2)
+                    )
+            );
+    public static final BlockWithItemRegistryHandle<SWGemClusterBlock> MEDIUM_CITRINE_BUD =
+            Services.REGISTRY.registerBlockWithItem(
+                    "medium_citrine_bud",
+                    properties -> new SWGemClusterBlock(
+                            4.0F,
+                            10.0F,
+                            properties
+                                    .mapColor(MapColor.COLOR_YELLOW)
+                                    .sound(SoundType.MEDIUM_AMETHYST_BUD)
+                                    .strength(1.5F)
+                                    .lightLevel((statex) -> 4)
+                    )
+            );
+    public static final BlockWithItemRegistryHandle<SWGemClusterBlock> LARGE_CITRINE_BUD =
+            Services.REGISTRY.registerBlockWithItem(
+                    "large_citrine_bud",
+                    properties -> new SWGemClusterBlock(
+                            5.0F,
+                            10.0F,
+                            properties
+                                    .mapColor(MapColor.COLOR_YELLOW)
+                                    .sound(SoundType.LARGE_AMETHYST_BUD)
+                                    .strength(1.5F)
+                                    .lightLevel((statex) -> 6)
+                    )
+            );
+    public static final BlockWithItemRegistryHandle<SWGemClusterBlock> CITRINE_CLUSTER =
+            Services.REGISTRY.registerBlockWithItem(
+                    "citrine_cluster",
+                    properties -> new SWGemClusterBlock(
+                            7.0F,
+                            10.0F,
+                            properties
+                                    .mapColor(MapColor.COLOR_YELLOW)
+                                    .sound(SoundType.AMETHYST_CLUSTER)
+                                    .strength(1.5F)
+                                    .lightLevel((statex) -> 8)
+                    )
+            );
+
+
+
+    public static final BlockWithItemRegistryHandle<SWGemStairBlock> CITRINE_STAIRS =
+            gemStairs("citrine_stairs", () -> SWBlocks.CITRINE_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemSlabBlock> CITRINE_SLAB =
+            gemSlab("citrine_slab", () -> SWBlocks.CITRINE_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemWallBlock> CITRINE_WALL =
+            gemWall("citrine_wall", () -> SWBlocks.CITRINE_BLOCK.block().get());
+
+    public static final BlockWithItemRegistryHandle<SWGemBlock> POLISHED_CITRINE_BLOCK =
+            gemBlock("polished_citrine_block", () -> SWBlocks.CITRINE_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemBlock> CHISELED_CITRINE_BLOCK =
+            gemBlock("chiseled_citrine_block", () -> SWBlocks.POLISHED_CITRINE_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemStairBlock> POLISHED_CITRINE_STAIRS =
+            gemStairs("polished_citrine_stairs", () -> SWBlocks.POLISHED_CITRINE_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemSlabBlock> POLISHED_CITRINE_SLAB =
+            gemSlab("polished_citrine_slab", () -> SWBlocks.POLISHED_CITRINE_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemWallBlock> POLISHED_CITRINE_WALL =
+            gemWall("polished_citrine_wall", () -> SWBlocks.POLISHED_CITRINE_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemFenceBlock> POLISHED_CITRINE_FENCE =
+            gemFence("polished_citrine_fence", () -> SWBlocks.POLISHED_CITRINE_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemFenceGateBlock> POLISHED_CITRINE_FENCE_GATE =
+            gemFenceGate("polished_citrine_fence_gate", () -> SWBlocks.POLISHED_CITRINE_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWButtonBlock> POLISHED_CITRINE_BUTTON =
+            button("polished_citrine_button", () -> SWBlocks.POLISHED_CITRINE_BLOCK.block().get(), SWBlockSetTypes.AMETHYST);
+    public static final BlockWithItemRegistryHandle<SWPressurePlateBlock> POLISHED_CITRINE_PRESSURE_PLATE =
+            pressurePlate("polished_citrine_pressure_plate", () -> SWBlocks.POLISHED_CITRINE_BLOCK.block().get(), SWBlockSetTypes.AMETHYST);
+
+    public static final BlockWithItemRegistryHandle<SWGemBlock> POLISHED_CITRINE_BRICKS =
+            gemBlock("polished_citrine_bricks", () -> SWBlocks.POLISHED_CITRINE_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemStairBlock> POLISHED_CITRINE_BRICK_STAIRS =
+            gemStairs("polished_citrine_brick_stairs", () -> SWBlocks.POLISHED_CITRINE_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemSlabBlock> POLISHED_CITRINE_BRICK_SLAB =
+            gemSlab("polished_citrine_brick_slab", () -> SWBlocks.POLISHED_CITRINE_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemWallBlock> POLISHED_CITRINE_BRICK_WALL =
+            gemWall("polished_citrine_brick_wall", () -> SWBlocks.POLISHED_CITRINE_BRICKS.block().get());
+
+    public static final BlockWithItemRegistryHandle<SWBlock> CITRINE_ADORNED_BRICKS =
+            block("citrine_adorned_bricks",
+                    properties -> new SWBlock(
+                            properties
+                                    .mapColor(MapColor.COLOR_YELLOW)
+                                    .instrument(NoteBlockInstrument.PLING)
+                                    .sound(SoundType.AMETHYST)
+                                    .requiresCorrectToolForDrops()
+                                    .strength(2.0F, 6.0F)));
+    public static final BlockWithItemRegistryHandle<SWStairBlock> CITRINE_ADORNED_BRICK_STAIRS =
+            stairs("citrine_adorned_brick_stairs", () -> SWBlocks.CITRINE_ADORNED_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWSlabBlock> CITRINE_ADORNED_BRICK_SLAB =
+            slab("citrine_adorned_brick_slab", () -> SWBlocks.CITRINE_ADORNED_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWWallBlock> CITRINE_ADORNED_BRICK_WALL =
+            wall("citrine_adorned_brick_wall", () -> SWBlocks.CITRINE_ADORNED_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWFenceBlock> CITRINE_ADORNED_BRICK_FENCE =
+            fence("citrine_adorned_brick_fence", () -> SWBlocks.CITRINE_ADORNED_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWFenceGateBlock> CITRINE_ADORNED_BRICK_FENCE_GATE =
+            fenceGate("citrine_adorned_brick_fence_gate", () -> SWBlocks.CITRINE_ADORNED_BRICKS.block().get(), SWWoodTypes.AMETHYST);
+
+    //Citrine Blocks
+
+    public static final BlockWithItemRegistryHandle<SWGemBlock> RAW_EMERALD =
+            gemBlock("raw_emerald", BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.EMERALD)
+                    .instrument(NoteBlockInstrument.BIT)
+                    .strength(5.0F, 6.0F)
+                    .sound(SoundType.GLASS)
+                    .requiresCorrectToolForDrops()
+            );
+    public static final BlockWithItemRegistryHandle<SWBuddingGemBlock> BUDDING_EMERALD =
+            Services.REGISTRY.registerBlockWithItem(
+                    "budding_emerald",
+                    properties -> new SWBuddingGemBlock(
+                            properties
+                                    .mapColor(MapColor.EMERALD)
+                                    .instrument(NoteBlockInstrument.BIT)
+                                    .strength(10.0F, 12.0F)
+                                    .sound(SoundType.GLASS)
+                                    .requiresCorrectToolForDrops(),
+                            () -> SWBlocks.SMALL_EMERALD_BUD.block().get(),
+                            () -> SWBlocks.MEDIUM_EMERALD_BUD.block().get(),
+                            () -> SWBlocks.LARGE_EMERALD_BUD.block().get(),
+                            () -> SWBlocks.EMERALD_CLUSTER.block().get()
+
+                    )
+            );
+    public static final BlockWithItemRegistryHandle<SWGemClusterBlock> SMALL_EMERALD_BUD =
+            Services.REGISTRY.registerBlockWithItem(
+                    "small_emerald_bud",
+                    properties -> new SWGemClusterBlock(
+                            3.0F,
+                            8.0F,
+                            properties
+                                    .mapColor(MapColor.EMERALD)
+                                    .sound(SoundType.GLASS)
+                                    .strength(3.0F, 6.0F)
+                                    .lightLevel((statex) -> 2)
+                    )
+            );
+    public static final BlockWithItemRegistryHandle<SWGemClusterBlock> MEDIUM_EMERALD_BUD =
+            Services.REGISTRY.registerBlockWithItem(
+                    "medium_emerald_bud",
+                    properties -> new SWGemClusterBlock(
+                            4.0F,
+                            10.0F,
+                            properties
+                                    .mapColor(MapColor.EMERALD)
+                                    .sound(SoundType.GLASS)
+                                    .strength(3.0F, 6.0F)
+                                    .lightLevel((statex) -> 4)
+                    )
+            );
+    public static final BlockWithItemRegistryHandle<SWGemClusterBlock> LARGE_EMERALD_BUD =
+            Services.REGISTRY.registerBlockWithItem(
+                    "large_emerald_bud",
+                    properties -> new SWGemClusterBlock(
+                            5.0F,
+                            10.0F,
+                            properties
+                                    .mapColor(MapColor.EMERALD)
+                                    .sound(SoundType.GLASS)
+                                    .strength(3.0F, 6.0F)
+                                    .lightLevel((statex) -> 6)
+                    )
+            );
+    public static final BlockWithItemRegistryHandle<SWGemClusterBlock> EMERALD_CLUSTER =
+            Services.REGISTRY.registerBlockWithItem(
+                    "emerald_cluster",
+                    properties -> new SWGemClusterBlock(
+                            7.0F,
+                            10.0F,
+                            properties
+                                    .mapColor(MapColor.EMERALD)
+                                    .sound(SoundType.GLASS)
+                                    .strength(3.0F, 6.0F)
+                                    .lightLevel((statex) -> 8)
+                    )
+            );
+
+
+
+    public static final BlockWithItemRegistryHandle<SWGemStairBlock> RAW_EMERALD_STAIRS =
+            gemStairs("raw_emerald_stairs", () -> SWBlocks.RAW_EMERALD.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemSlabBlock> RAW_EMERALD_SLAB =
+            gemSlab("raw_emerald_slab", () -> SWBlocks.RAW_EMERALD.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemWallBlock> RAW_EMERALD_WALL =
+            gemWall("raw_emerald_wall", () -> SWBlocks.RAW_EMERALD.block().get());
+
+    public static final BlockWithItemRegistryHandle<SWGemBlock> POLISHED_EMERALD =
+            gemBlock("polished_emerald", () -> SWBlocks.RAW_EMERALD.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemBlock> CHISELED_EMERALD =
+            gemBlock("chiseled_emerald", () -> SWBlocks.POLISHED_EMERALD.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemStairBlock> POLISHED_EMERALD_STAIRS =
+            gemStairs("polished_emerald_stairs", () -> SWBlocks.POLISHED_EMERALD.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemSlabBlock> POLISHED_EMERALD_SLAB =
+            gemSlab("polished_emerald_slab", () -> SWBlocks.POLISHED_EMERALD.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemWallBlock> POLISHED_EMERALD_WALL =
+            gemWall("polished_emerald_wall", () -> SWBlocks.POLISHED_EMERALD.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemFenceBlock> POLISHED_EMERALD_FENCE =
+            gemFence("polished_emerald_fence", () -> SWBlocks.POLISHED_EMERALD.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemFenceGateBlock> POLISHED_EMERALD_FENCE_GATE =
+            gemFenceGate("polished_emerald_fence_gate", () -> SWBlocks.POLISHED_EMERALD.block().get(), SWWoodTypes.GLASS);
+    public static final BlockWithItemRegistryHandle<SWButtonBlock> POLISHED_EMERALD_BUTTON =
+            button("polished_emerald_button", () -> SWBlocks.POLISHED_EMERALD.block().get(), SWBlockSetTypes.GLASS);
+    public static final BlockWithItemRegistryHandle<SWPressurePlateBlock> POLISHED_EMERALD_PRESSURE_PLATE =
+            pressurePlate("polished_emerald_pressure_plate", () -> SWBlocks.POLISHED_EMERALD.block().get(), SWBlockSetTypes.GLASS);
+
+    public static final BlockWithItemRegistryHandle<SWGemBlock> POLISHED_EMERALD_BRICKS =
+            gemBlock("polished_emerald_bricks", () -> SWBlocks.POLISHED_EMERALD.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemStairBlock> POLISHED_EMERALD_BRICK_STAIRS =
+            gemStairs("polished_emerald_brick_stairs", () -> SWBlocks.POLISHED_EMERALD_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemSlabBlock> POLISHED_EMERALD_BRICK_SLAB =
+            gemSlab("polished_emerald_brick_slab", () -> SWBlocks.POLISHED_EMERALD_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemWallBlock> POLISHED_EMERALD_BRICK_WALL =
+            gemWall("polished_emerald_brick_wall", () -> SWBlocks.POLISHED_EMERALD_BRICKS.block().get());
+
+    public static final BlockWithItemRegistryHandle<SWBlock> EMERALD_ADORNED_BRICKS =
+            block("emerald_adorned_bricks",
+                    properties -> new SWBlock(
+                            properties
+                                    .mapColor(MapColor.EMERALD)
+                                    .instrument(NoteBlockInstrument.BIT)
+                                    .sound(SoundType.GLASS)
+                                    .requiresCorrectToolForDrops()
+                                    .strength(3.0F, 6.0F)));
+    public static final BlockWithItemRegistryHandle<SWStairBlock> EMERALD_ADORNED_BRICK_STAIRS =
+            stairs("emerald_adorned_brick_stairs", () -> SWBlocks.EMERALD_ADORNED_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWSlabBlock> EMERALD_ADORNED_BRICK_SLAB =
+            slab("emerald_adorned_brick_slab", () -> SWBlocks.EMERALD_ADORNED_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWWallBlock> EMERALD_ADORNED_BRICK_WALL =
+            wall("emerald_adorned_brick_wall", () -> SWBlocks.EMERALD_ADORNED_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWFenceBlock> EMERALD_ADORNED_BRICK_FENCE =
+            fence("emerald_adorned_brick_fence", () -> SWBlocks.EMERALD_ADORNED_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWFenceGateBlock> EMERALD_ADORNED_BRICK_FENCE_GATE =
+            fenceGate("emerald_adorned_brick_fence_gate", () -> SWBlocks.EMERALD_ADORNED_BRICKS.block().get(), SWWoodTypes.GLASS);
 
     //Raw Iron
 

@@ -12,7 +12,7 @@ import net.minecraft.world.level.block.state.properties.WoodType;
 import net.minecraft.world.level.material.MapColor;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.block.*;
-import winterstern.stonewall.init.block.amethyst.*;
+import winterstern.stonewall.init.block.gem.*;
 import winterstern.stonewall.init.various.SWBlockSetTypes;
 import winterstern.stonewall.init.various.SWWoodTypes;
 import winterstern.stonewall.services.Services;
@@ -139,71 +139,71 @@ public final class SWCompatBOPBlocks {
     static BlockWithItemRegistryHandle<SWPressurePlateBlock> pressurePlate(String name, BlockBehaviour.Properties properties) {
         return pressurePlate(name, properties, BlockSetType.STONE);
     }
-    static BlockWithItemRegistryHandle<SWAmethystBlock> gemBlock(String name, Supplier<Block> base) {
+    static BlockWithItemRegistryHandle<SWGemBlock> gemBlock(String name, Supplier<Block> base) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
-                new SWAmethystBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
-                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+                new SWGemBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
                 );
     }
-    static BlockWithItemRegistryHandle<SWAmethystBlock> gemBlock(String name, Supplier<Block> base, int lightLevel) {
+    static BlockWithItemRegistryHandle<SWGemBlock> gemBlock(String name, Supplier<Block> base, int lightLevel) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
-                new SWAmethystBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                new SWGemBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
                         .lightLevel((statex) -> lightLevel)
-                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
         );
     }
-    static BlockWithItemRegistryHandle<SWAmethystBlock> gemBlock(String name, BlockBehaviour.Properties properties) {
+    static BlockWithItemRegistryHandle<SWGemBlock> gemBlock(String name, BlockBehaviour.Properties properties) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
-                new SWAmethystBlock(properties
-                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+                new SWGemBlock(properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
         );
     }
-    static BlockWithItemRegistryHandle<SWAmethystStairBlock> gemStairs(String name, Supplier<Block> base) {
+    static BlockWithItemRegistryHandle<SWGemStairBlock> gemStairs(String name, Supplier<Block> base) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
-                new SWAmethystStairBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
-                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+                new SWGemStairBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
         );
     }
-    static BlockWithItemRegistryHandle<SWAmethystStairBlock> gemStairs(String name, BlockBehaviour.Properties properties) {
+    static BlockWithItemRegistryHandle<SWGemStairBlock> gemStairs(String name, BlockBehaviour.Properties properties) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
-                new SWAmethystStairBlock(properties
-                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+                new SWGemStairBlock(properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
         );
     }
-    static BlockWithItemRegistryHandle<SWAmethystSlabBlock> gemSlab(String name, Supplier<Block> base) {
+    static BlockWithItemRegistryHandle<SWGemSlabBlock> gemSlab(String name, Supplier<Block> base) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
-                new SWAmethystSlabBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
-                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+                new SWGemSlabBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
         );
     }
-    static BlockWithItemRegistryHandle<SWAmethystSlabBlock> gemSlab(String name, BlockBehaviour.Properties properties) {
+    static BlockWithItemRegistryHandle<SWGemSlabBlock> gemSlab(String name, BlockBehaviour.Properties properties) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
-                new SWAmethystSlabBlock(properties
-                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+                new SWGemSlabBlock(properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
         );
     }
-    static BlockWithItemRegistryHandle<SWAmethystWallBlock> gemWall(String name, Supplier<Block> base) {
+    static BlockWithItemRegistryHandle<SWGemWallBlock> gemWall(String name, Supplier<Block> base) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
-                new SWAmethystWallBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
-                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+                new SWGemWallBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
         );
     }
-    static BlockWithItemRegistryHandle<SWAmethystWallBlock> gemWall(String name, BlockBehaviour.Properties properties) {
+    static BlockWithItemRegistryHandle<SWGemWallBlock> gemWall(String name, BlockBehaviour.Properties properties) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
-                new SWAmethystWallBlock(properties
-                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+                new SWGemWallBlock(properties
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
         );
     }
-    static BlockWithItemRegistryHandle<SWAmethystFenceBlock> gemFence(String name, Supplier<Block> base) {
+    static BlockWithItemRegistryHandle<SWGemFenceBlock> gemFence(String name, Supplier<Block> base) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
-                new SWAmethystFenceBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
-                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+                new SWGemFenceBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
         );
     }
-    static BlockWithItemRegistryHandle<SWAmethystFenceGateBlock> gemFenceGate(String name, Supplier<Block> base) {
+    static BlockWithItemRegistryHandle<SWGemFenceGateBlock> gemFenceGate(String name, Supplier<Block> base) {
         return Services.REGISTRY.registerBlockWithItem(name, _ ->
-                new SWAmethystFenceGateBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
-                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))), 1.5F)
+                new SWGemFenceGateBlock(BlockBehaviour.Properties.ofFullCopy(base.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name))))
         );
     }
 
@@ -481,7 +481,7 @@ public final class SWCompatBOPBlocks {
 
     //Rose Quartz Blocks
 
-    public static final BlockWithItemRegistryHandle<SWAmethystStairBlock> ROSE_QUARTZ_STAIRS =
+    public static final BlockWithItemRegistryHandle<SWGemStairBlock> ROSE_QUARTZ_STAIRS =
             gemStairs("rose_quartz_stairs", BlockBehaviour.Properties.of()
                     .mapColor(MapColor.CRIMSON_STEM)
                     .strength(1.5F)
@@ -489,7 +489,7 @@ public final class SWCompatBOPBlocks {
                     .requiresCorrectToolForDrops()
                     .lightLevel((state) -> 10)
             );
-    public static final BlockWithItemRegistryHandle<SWAmethystSlabBlock> ROSE_QUARTZ_SLAB =
+    public static final BlockWithItemRegistryHandle<SWGemSlabBlock> ROSE_QUARTZ_SLAB =
             gemSlab("rose_quartz_slab", BlockBehaviour.Properties.of()
                     .mapColor(MapColor.CRIMSON_STEM)
                     .strength(1.5F)
@@ -497,7 +497,7 @@ public final class SWCompatBOPBlocks {
                     .requiresCorrectToolForDrops()
                     .lightLevel((state) -> 10)
             );
-    public static final BlockWithItemRegistryHandle<SWAmethystWallBlock> ROSE_QUARTZ_WALL =
+    public static final BlockWithItemRegistryHandle<SWGemWallBlock> ROSE_QUARTZ_WALL =
             gemWall("rose_quartz_wall", BlockBehaviour.Properties.of()
                     .mapColor(MapColor.CRIMSON_STEM)
                     .strength(1.5F)
@@ -506,7 +506,7 @@ public final class SWCompatBOPBlocks {
                     .lightLevel((state) -> 10)
             );
 
-    public static final BlockWithItemRegistryHandle<SWAmethystBlock> POLISHED_ROSE_QUARTZ_BLOCK =
+    public static final BlockWithItemRegistryHandle<SWGemBlock> POLISHED_ROSE_QUARTZ_BLOCK =
             gemBlock("polished_rose_quartz_block", BlockBehaviour.Properties.of()
                     .mapColor(MapColor.CRIMSON_STEM)
                     .strength(1.5F)
@@ -514,7 +514,7 @@ public final class SWCompatBOPBlocks {
                     .requiresCorrectToolForDrops()
                     .lightLevel((state) -> 6)
             );
-    public static final BlockWithItemRegistryHandle<SWAmethystBlock> CHISELED_ROSE_QUARTZ_BLOCK =
+    public static final BlockWithItemRegistryHandle<SWGemBlock> CHISELED_ROSE_QUARTZ_BLOCK =
             gemBlock("chiseled_rose_quartz_block", BlockBehaviour.Properties.of()
                     .mapColor(MapColor.CRIMSON_STEM)
                     .strength(1.5F)
@@ -522,22 +522,22 @@ public final class SWCompatBOPBlocks {
                     .requiresCorrectToolForDrops()
                     .lightLevel((state) -> 11)
             );
-    public static final BlockWithItemRegistryHandle<SWAmethystStairBlock> POLISHED_ROSE_QUARTZ_STAIRS =
+    public static final BlockWithItemRegistryHandle<SWGemStairBlock> POLISHED_ROSE_QUARTZ_STAIRS =
             gemStairs("polished_rose_quartz_stairs", () -> SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get());
-    public static final BlockWithItemRegistryHandle<SWAmethystSlabBlock> POLISHED_ROSE_QUARTZ_SLAB =
+    public static final BlockWithItemRegistryHandle<SWGemSlabBlock> POLISHED_ROSE_QUARTZ_SLAB =
             gemSlab("polished_rose_quartz_slab", () -> SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get());
-    public static final BlockWithItemRegistryHandle<SWAmethystWallBlock> POLISHED_ROSE_QUARTZ_WALL =
+    public static final BlockWithItemRegistryHandle<SWGemWallBlock> POLISHED_ROSE_QUARTZ_WALL =
             gemWall("polished_rose_quartz_wall", () -> SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get());
-    public static final BlockWithItemRegistryHandle<SWAmethystFenceBlock> POLISHED_ROSE_QUARTZ_FENCE =
+    public static final BlockWithItemRegistryHandle<SWGemFenceBlock> POLISHED_ROSE_QUARTZ_FENCE =
             gemFence("polished_rose_quartz_fence", () -> SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get());
-    public static final BlockWithItemRegistryHandle<SWAmethystFenceGateBlock> POLISHED_ROSE_QUARTZ_FENCE_GATE =
+    public static final BlockWithItemRegistryHandle<SWGemFenceGateBlock> POLISHED_ROSE_QUARTZ_FENCE_GATE =
             gemFenceGate("polished_rose_quartz_fence_gate", () -> SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get());
     public static final BlockWithItemRegistryHandle<SWButtonBlock> POLISHED_ROSE_QUARTZ_BUTTON =
             button("polished_rose_quartz_button", () -> SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get(), SWBlockSetTypes.AMETHYST);
     public static final BlockWithItemRegistryHandle<SWPressurePlateBlock> POLISHED_ROSE_QUARTZ_PRESSURE_PLATE =
             pressurePlate("polished_rose_quartz_pressure_plate", () -> SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.block().get(), SWBlockSetTypes.AMETHYST);
 
-    public static final BlockWithItemRegistryHandle<SWAmethystBlock> POLISHED_ROSE_QUARTZ_BRICKS =
+    public static final BlockWithItemRegistryHandle<SWGemBlock> POLISHED_ROSE_QUARTZ_BRICKS =
             gemBlock("polished_rose_quartz_bricks", BlockBehaviour.Properties.of()
                     .mapColor(MapColor.CRIMSON_STEM)
                     .strength(1.5F)
@@ -545,11 +545,11 @@ public final class SWCompatBOPBlocks {
                     .requiresCorrectToolForDrops()
                     .lightLevel((state) -> 4)
             );
-    public static final BlockWithItemRegistryHandle<SWAmethystStairBlock> POLISHED_ROSE_QUARTZ_BRICK_STAIRS =
+    public static final BlockWithItemRegistryHandle<SWGemStairBlock> POLISHED_ROSE_QUARTZ_BRICK_STAIRS =
             gemStairs("polished_rose_quartz_brick_stairs", () -> SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_BRICKS.block().get());
-    public static final BlockWithItemRegistryHandle<SWAmethystSlabBlock> POLISHED_ROSE_QUARTZ_BRICK_SLAB =
+    public static final BlockWithItemRegistryHandle<SWGemSlabBlock> POLISHED_ROSE_QUARTZ_BRICK_SLAB =
             gemSlab("polished_rose_quartz_brick_slab", () -> SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_BRICKS.block().get());
-    public static final BlockWithItemRegistryHandle<SWAmethystWallBlock> POLISHED_ROSE_QUARTZ_BRICK_WALL =
+    public static final BlockWithItemRegistryHandle<SWGemWallBlock> POLISHED_ROSE_QUARTZ_BRICK_WALL =
             gemWall("polished_rose_quartz_brick_wall", () -> SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_BRICKS.block().get());
 
     public static final BlockWithItemRegistryHandle<SWBlock> ROSE_QUARTZ_ADORNED_BRICKS =
@@ -557,7 +557,7 @@ public final class SWCompatBOPBlocks {
                     properties -> new SWBlock(
                             properties
                                     .mapColor(MapColor.CRIMSON_STEM)
-                                    .instrument(NoteBlockInstrument.BASEDRUM)
+                                    .instrument(NoteBlockInstrument.HARP)
                                     .sound(SoundType.AMETHYST)
                                     .requiresCorrectToolForDrops()
                                     .lightLevel((statex) -> 2)

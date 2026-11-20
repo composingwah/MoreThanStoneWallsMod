@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "stonewall:block/emerald_cluster",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "stonewall:block/emerald_cluster",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "stonewall:block/emerald_cluster",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "stonewall:block/emerald_cluster",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "stonewall:block/emerald_cluster"
+    },
+    "facing=west": {
+      "model": "stonewall:block/emerald_cluster",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

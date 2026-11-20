@@ -109,6 +109,14 @@
       "required": false
     },
     {
+      "id": "stonewall:polished_citrine_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_emerald_button",
+      "required": false
+    },
+    {
       "id": "stonewall:cut_white_sandstone_button",
       "required": false
     },

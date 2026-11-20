@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "id": "stonewall:amethyst_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:amethyst_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_amethyst_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_amethyst_brick_wall",
+      "required": false
+    },
+    {
+      "id": "minecraft:amethyst_block",
+      "required": false
+    }
+  ]
+}

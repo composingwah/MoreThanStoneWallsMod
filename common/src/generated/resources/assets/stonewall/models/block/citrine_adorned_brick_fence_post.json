@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_post",
+  "textures": {
+    "texture": "stonewall:block/citrine_adorned_bricks"
+  }
+}

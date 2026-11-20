@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "stonewall:malachite_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:malachite_brick_slab",
+      "required": false
+    }
+  ]
+}

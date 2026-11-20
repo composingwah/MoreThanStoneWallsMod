@@ -597,6 +597,38 @@
       "required": false
     },
     {
+      "id": "stonewall:citrine_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_citrine_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:citrine_adorned_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:raw_emerald_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_emerald_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_emerald_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:emerald_adorned_brick_wall",
+      "required": false
+    },
+    {
       "id": "stonewall:raw_iron_wall",
       "required": false
     },
