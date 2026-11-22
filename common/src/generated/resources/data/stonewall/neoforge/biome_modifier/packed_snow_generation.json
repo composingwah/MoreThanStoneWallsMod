@@ -1,9 +1,4 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "stonewall:enable_packed_snow_generation"
-    }
-  ],
   "type": "neoforge:add_features",
   "biomes": "#stonewall:overworld_biomes",
   "features": "stonewall:packed_snow_placed",

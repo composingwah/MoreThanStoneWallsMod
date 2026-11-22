@@ -365,5 +365,8 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                 .addOptional(Blocks.SMOOTH_QUARTZ_SLAB.asItem());
         tag(SWItemTags.ROSE_QUARTZ_BLOCKS)
                 .addOptional(BOPBlocks.ROSE_QUARTZ_BLOCK.asItem());
+        tag(ItemTags.TRIM_MATERIALS)
+                .addOptional(SWItems.MALACHITE.get())
+                .addOptional(SWItems.CITRINE_SHARD.get());
     }
 }

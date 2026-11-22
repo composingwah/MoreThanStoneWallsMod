@@ -559,5 +559,7 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 .addOptional(Blocks.MYCELIUM)
                 .addOptional(Blocks.STONE)
                 .addOptional(NSBlocks.RED_MOSS_BLOCK.get());
+        tag(BlockTags.GEODE_INVALID_BLOCKS)
+                .addOptional(SWBlocks.PACKED_SNOW.block().get());
     }
 }

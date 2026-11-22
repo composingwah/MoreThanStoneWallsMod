@@ -84,7 +84,7 @@ public class StonewallConfig extends Config {
         public ValidatedBoolean customStoneGeneration = new ValidatedBoolean(true);
 
         @Name("Disable dirt blobs")
-        @Desc("If true, removes generation of vanilla blobs of dirt and gravel in the underground. On Fabric a complete restart is neccessary for changes to take effect!")
+        @Desc("If true, removes generation of vanilla blobs of dirt and gravel in the underground. On Fabric a complete restart is necessary for changes to take effect!")
         @RequiresAction(action = Action.RELOAD_DATA)
         public ValidatedBoolean disableVanillaDirtBlobs = new ValidatedBoolean(true);
 
@@ -107,6 +107,16 @@ public class StonewallConfig extends Config {
         @Desc("If Packed Snow should generate in locations such as Icebergs, Mountaintops")
         @RequiresAction(action = Action.RELOAD_DATA)
         public ValidatedBoolean packedSnowGeneration = new ValidatedBoolean(true);
+
+        @Name("Citrine Geodes")
+        @Desc("If Citrine Geodes should generate. On Fabric a complete restart is necessary for changes to take effect")
+        @RequiresAction(action = Action.RELOAD_DATA)
+        public ValidatedBoolean citrineGeodes = new ValidatedBoolean(true);
+
+        @Name("Emerald Geodes")
+        @Desc("If Emerald Geodes should generate. On Fabric a complete restart is necessary for changes to take effect")
+        @RequiresAction(action =  Action.RELOAD_DATA)
+        public ValidatedBoolean emeraldGeodes = new ValidatedBoolean(true);
     }
 
     @Name("Compatibility Settings")

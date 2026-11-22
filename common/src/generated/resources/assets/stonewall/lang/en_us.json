@@ -2799,5 +2799,7 @@
   "stonewall.biomeStaff.topToBottomEnabled": "Works in complete column",
   "stonewall.biomeStaff.wrongBiome": "The Biome Staff only works in the Overworld",
   "stonewall.biomeStaffCatalyst.useless": "Useless with current mod config",
-  "stonewall.biomestaff.hoverTextRadius": "Current radius:"
+  "stonewall.biomestaff.hoverTextRadius": "Current radius:",
+  "trim_material.stonewall.citrine": "Citrine Material",
+  "trim_material.stonewall.malachite": "Malachite Material"
 }

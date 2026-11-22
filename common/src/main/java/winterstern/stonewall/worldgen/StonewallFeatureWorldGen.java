@@ -29,6 +29,9 @@ public final class StonewallFeatureWorldGen {
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> PACKED_SNOW = configuredFeatureKey("packed_snow");
 
+    public static final ResourceKey<ConfiguredFeature<?, ?>> CITRINE_GEODE = configuredFeatureKey("citrine_geode");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> EMERALD_GEODE = configuredFeatureKey("emerald_geode");
+
 
     public static final ResourceKey<PlacedFeature> NO_OP_PF = placedFeatureKey("no_op_pf");
 
@@ -52,6 +55,9 @@ public final class StonewallFeatureWorldGen {
     public static final ResourceKey<PlacedFeature> STONY_CLIFFS_PLACED = placedFeatureKey("stony_cliffs_placed");
 
     public static final ResourceKey<PlacedFeature> PACKED_SNOW_PLACED = placedFeatureKey("packed_snow_placed");
+
+    public static final ResourceKey<PlacedFeature> CITRINE_GEODE_PLACED = placedFeatureKey("citrine_geode_placed");
+    public static final ResourceKey<PlacedFeature> EMERALD_GEODE_PLACED = placedFeatureKey("emerald_geode_placed");
 
     private StonewallFeatureWorldGen() {
     }

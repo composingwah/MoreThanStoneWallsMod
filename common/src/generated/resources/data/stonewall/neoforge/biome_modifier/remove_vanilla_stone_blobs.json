@@ -1,12 +1,4 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "stonewall:remove_stone_variants"
-    },
-    {
-      "type": "stonewall:remove_dirt_and_gravel"
-    }
-  ],
   "type": "neoforge:remove_features",
   "biomes": "#stonewall:overworld_biomes",
   "features": [

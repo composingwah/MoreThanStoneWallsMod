@@ -96,5 +96,8 @@ public class StonewallEnUSLanguageProvider extends LanguageProvider {
         add("stonewall.biomeStaff.sameBiome", "Saved biome and current biome are the same!");
         add("stonewall.biomeStaff.noBiomeCatalystFound", "No Biome Catalyst found!");
         add("stonewall.biomeStaffCatalyst.useless", "Useless with current mod config");
+
+        add("trim_material.stonewall.malachite", "Malachite Material");
+        add("trim_material.stonewall.citrine", "Citrine Material");
     }
 }

@@ -69,8 +69,6 @@ public class SWBetterCliffFacesFeature extends Feature<SWBetterCliffFacesConfig>
         Set<Block> replaceable = new HashSet<>();
         config.replaceable().forEach(holder -> replaceable.add(holder.value()));
 
-        int columns = 0, biomeSkipped = 0, notSteepSkipped = 0, replaceableBreaks = 0, placedBlocks = 0;
-
         for (int x = 1; x <= 16; x++) {
             for (int z = 1; z <= 16; z++) {
                 int dx = minX + x - 1;
@@ -78,11 +76,8 @@ public class SWBetterCliffFacesFeature extends Feature<SWBetterCliffFacesConfig>
                 int height =heights[x][z];
                 testPos.set(dx, height, dz);
 
-                columns++;
-
                 Holder<Biome> currentBiome = level.getBiome(testPos);
                 if (biomeBlacklist.contains(currentBiome) && !biomeWhitelist.contains(currentBiome)) {
-                    biomeSkipped++;
                     continue;
                 }
 
@@ -92,7 +87,6 @@ public class SWBetterCliffFacesFeature extends Feature<SWBetterCliffFacesConfig>
 
                 if (!isSteep) {
                     if (random.nextIntBetweenInclusive(1, 4) > steepNeighbors(x, z, heights, steepCache, level, random, minX, minZ, testPos)) {
-                        notSteepSkipped++;
                         continue;
                     }
                     skipTop = false;
@@ -104,11 +98,7 @@ public class SWBetterCliffFacesFeature extends Feature<SWBetterCliffFacesConfig>
                     placePos.set(dx, height - dy - 1, dz);
                     BlockState currentBlock = level.getBlockState(placePos);
                     if (currentBlock.is(Blocks.SNOW_BLOCK) || currentBlock.is(Blocks.POWDER_SNOW)) continue;
-                    if (!replaceable.contains(currentBlock.getBlock())) {
-                        if (replaceableBreaks < 5) Constants.LOG.info("broke on {} at {}", currentBlock.getBlock(), placePos);
-                        replaceableBreaks++;
-                        break;
-                    }
+                    if (!replaceable.contains(currentBlock.getBlock())) break;
 
                     below.set(dx, height - dy - 1, dz);
                     BlockState belowState = level.getBlockState(below);
@@ -116,33 +106,27 @@ public class SWBetterCliffFacesFeature extends Feature<SWBetterCliffFacesConfig>
                     if (nsCompat) {
                         if (belowState.is(NSBlocks.CHERT.getBase().get())) {
                             level.setBlock(placePos, NSBlocks.CHERT.getBase().get().defaultBlockState(), 2);
-                            placedBlocks++;
                             placed = true;
                             break;
                         }
                         if (belowState.is(NSBlocks.TRAVERTINE.getBase().get())) {
                             level.setBlock(placePos, NSBlocks.TRAVERTINE.getBase().get().defaultBlockState(), 2);
-                            placedBlocks++;
                             placed = true;
                             break;
                         }
                     }
                     if (belowState.is(Blocks.TERRACOTTA)) {
                         level.setBlock(placePos, Blocks.TERRACOTTA.defaultBlockState(), 2);
-                        placedBlocks++;
                         placed = true;
                         break;
                     }
 
                     if (dy == 0 && !skipTop) level.setBlock(placePos, topMaterial, 2);
                     else level.setBlock(placePos, lowerMaterial, 2);
-                    placedBlocks++;
                     placed = true;
                 }
             }
         }
-
-        Constants.LOG.info("columns: {}, biomeSkipped: {}, notSteepSkipped: {}, replaceableBreaks: {}, placedBlocks: {}", columns, biomeSkipped, notSteepSkipped, replaceableBreaks, placedBlocks);
 
         return placed;
     }

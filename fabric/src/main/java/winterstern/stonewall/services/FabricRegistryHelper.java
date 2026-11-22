@@ -15,6 +15,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.levelgen.feature.Feature;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.services.types.IRegistryHelper;
 import winterstern.stonewall.services.util.RegistryHandle;
@@ -140,6 +141,24 @@ public class FabricRegistryHelper implements IRegistryHelper {
 
             @Override
             public DataComponentType<Integer> get() {
+                return registered;
+            }
+        };
+    }
+
+    @Override
+    public <T extends Feature<?>> RegistryHandle<T> registerFeature(String name, Supplier<T> feature) {
+        Identifier id = Constants.id(name);
+        T registered = Registry.register(BuiltInRegistries.FEATURE, id, feature.get());
+
+        return new RegistryHandle<>() {
+            @Override
+            public Identifier id() {
+                return id;
+            }
+
+            @Override
+            public T get() {
                 return registered;
             }
         };

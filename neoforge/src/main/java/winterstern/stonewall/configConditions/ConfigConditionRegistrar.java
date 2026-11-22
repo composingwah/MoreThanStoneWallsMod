@@ -37,4 +37,10 @@ public class ConfigConditionRegistrar {
 
     public static final DeferredHolder<MapCodec<? extends ICondition>, MapCodec<EnablePackedSnowCondition>> PACKED_SNOW_GENERATION_ENABLE =
             CONDITION_CODECS.register("enable_packed_snow_generation", () -> EnablePackedSnowCondition.CODEC);
+
+    public static final DeferredHolder<MapCodec<? extends ICondition>, MapCodec<EnableCitrineGeodeCondition>> CITRINE_GEODE_GENERATION_ENABLE =
+            CONDITION_CODECS.register("enable_citrine_geode_generation", () -> EnableCitrineGeodeCondition.CODEC);
+
+    public static final DeferredHolder<MapCodec<? extends ICondition>, MapCodec<EnableEmeraldGeodeCondition>> EMERALD_GEODE_GENERATION_ENABLE =
+            CONDITION_CODECS.register("enable_emerald_geode_generation", () -> EnableEmeraldGeodeCondition.CODEC);
 }

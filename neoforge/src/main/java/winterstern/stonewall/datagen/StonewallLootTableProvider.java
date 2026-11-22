@@ -112,16 +112,8 @@ public class StonewallLootTableProvider extends LootTableProvider {
                             this.add(block, onlyIfRegistered(block, createSilkTouchOnlyTable(block)));
                         } else if (block instanceof SWGemClusterBlock) {
                             if (block.defaultBlockState().is(SWBlocks.EMERALD_CLUSTER.block().get())) {
-                                this.add(block, onlyIfRegistered(block, createMultipleOreDrops(block, SWItems.CITRINE_SHARD.get(), 1.0F, 4.0F)));
-                            } else if (block.defaultBlockState().is(SWBlocks.LARGE_EMERALD_BUD.block().get())) {
-                                this.add(block, onlyIfRegistered(block, createMultipleOreDrops(block, SWItems.CITRINE_SHARD.get(), 0.0F, 3.0F)));
-                            } else if (block.defaultBlockState().is(SWBlocks.MEDIUM_EMERALD_BUD.block().get())) {
-                                this.add(block, onlyIfRegistered(block, createMultipleOreDrops(block, SWItems.CITRINE_SHARD.get(), 0.0F, 2.0F)));
-                            } else if (block.defaultBlockState().is(SWBlocks.SMALL_EMERALD_BUD.block().get())) {
-                                this.add(block, onlyIfRegistered(block, createMultipleOreDrops(block, SWItems.CITRINE_SHARD.get(), 0.0F, 1.0F)));
-                            } else if (block.getDescriptionId().contains("bud")) {
-                                this.add(block, onlyIfRegistered(block, createSilkTouchOnlyTable(block)));
-                            } else if (block.getDescriptionId().contains("citrine")) {
+                                this.add(block, onlyIfRegistered(block, createMultipleOreDrops(block, SWItems.CITRINE_SHARD.get(), 1.0F, 2.0F)));
+                            } else if (block.defaultBlockState().is(SWBlocks.CITRINE_CLUSTER.block().get())) {
                                 this.add(block, onlyIfRegistered(block, createMultipleOreDrops(block, SWItems.CITRINE_SHARD.get(), 4.0F, 4.0F)));
                             } else {
                                 this.add(block, onlyIfRegistered(block, createSilkTouchOnlyTable(block)));

@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "stonewall:malachite",
+      "required": false
+    },
+    {
+      "id": "stonewall:citrine_shard",
+      "required": false
+    }
+  ]
+}

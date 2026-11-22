@@ -69,6 +69,7 @@ public class CommonClass {
         }
         SWItems.load();
         SWTabs.load();
+        SWFeatureTypes.load();
         StonewallFeatureWorldGen.load();
         SWDataComponents.load();
     }

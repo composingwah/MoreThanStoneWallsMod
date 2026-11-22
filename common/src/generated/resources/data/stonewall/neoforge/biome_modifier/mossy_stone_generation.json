@@ -1,9 +1,4 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "stonewall:enable_mossy_stone_generation"
-    }
-  ],
   "type": "neoforge:add_features",
   "biomes": "#stonewall:generates_mossy_stones",
   "features": "stonewall:mossy_stones_placed",

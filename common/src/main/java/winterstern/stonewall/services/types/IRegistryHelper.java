@@ -12,6 +12,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.levelgen.feature.Feature;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.services.util.BlockWithItemRegistryHandle;
 import winterstern.stonewall.services.util.RegistryHandle;
@@ -50,6 +51,8 @@ public interface IRegistryHelper {
     static ResourceKey<Item> itemKey(String name) {
         return ResourceKey.create(Registries.ITEM, Constants.id(name));
     }
+
+    <T extends Feature<?>> RegistryHandle<T> registerFeature(String name, Supplier<T> feature);
 
     @FunctionalInterface
     interface CreativeTabOutput {

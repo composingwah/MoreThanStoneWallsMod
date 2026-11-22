@@ -1,9 +1,4 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "stonewall:enable_cave_dirt_generation"
-    }
-  ],
   "type": "neoforge:add_features",
   "biomes": "#stonewall:generates_cave_dirt",
   "features": "stonewall:cave_dirt_placed",

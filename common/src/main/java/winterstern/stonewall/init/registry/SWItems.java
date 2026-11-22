@@ -1,5 +1,6 @@
 package winterstern.stonewall.init.registry;
 
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.Rarity;
@@ -20,10 +21,14 @@ public final class SWItems {
 
     public static final RegistryHandle<Item> MALACHITE = Services.REGISTRY.registerItem(
             "malachite",
-            Item::new);
+            properties -> new Item(
+                    properties.trimMaterial(SWArmorTrimMaterials.MALACHITE)
+            ));
     public static final RegistryHandle<Item> CITRINE_SHARD = Services.REGISTRY.registerItem(
             "citrine_shard",
-            Item::new);
+            properties -> new Item(
+                    properties.trimMaterial(SWArmorTrimMaterials.CITRINE)
+            ));
     public static final RegistryHandle<SWBiomeStaffItem> BASIC_BIOME_STAFF = Services.REGISTRY.registerItem(
             "basic_biome_staff",
             properties -> new SWBiomeStaffItem(properties

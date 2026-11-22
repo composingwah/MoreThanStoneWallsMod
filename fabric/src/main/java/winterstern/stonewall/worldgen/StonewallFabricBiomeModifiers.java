@@ -99,6 +99,20 @@ public final class StonewallFabricBiomeModifiers { // Modifies Biomes so that th
                     StonewallFeatureWorldGen.PACKED_SNOW_PLACED
             );
         }
+        if (SWConfigAccess.citrineGeodeGeneration()) {
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(SWBiomeTags.GENERATES_CITRINE_GEODES),
+                    GenerationStep.Decoration.LOCAL_MODIFICATIONS,
+                    StonewallFeatureWorldGen.CITRINE_GEODE_PLACED
+            );
+        }
+        if (SWConfigAccess.emeraldGeodeGeneration()) {
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(SWBiomeTags.GENERATES_EMERALD_GEODES),
+                    GenerationStep.Decoration.LOCAL_MODIFICATIONS,
+                    StonewallFeatureWorldGen.EMERALD_GEODE_PLACED
+            );
+        }
         if (SWConfigAccess.disableVanillaStoneBlobs()) {
             BiomeModifications.create(Identifier.fromNamespaceAndPath(Constants.MOD_ID, "remove_vanilla_stone_blobs"))
                     .add(ModificationPhase.REMOVALS,

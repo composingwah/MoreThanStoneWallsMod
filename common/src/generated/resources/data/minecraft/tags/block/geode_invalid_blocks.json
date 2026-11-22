@@ -3,6 +3,10 @@
     {
       "id": "stonewall:packed_snow",
       "required": false
+    },
+    {
+      "id": "stonewall:packed_snow",
+      "required": false
     }
   ]
 }

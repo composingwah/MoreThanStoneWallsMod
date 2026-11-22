@@ -1,9 +1,4 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "stonewall:enable_custom_ore_veins"
-    }
-  ],
   "type": "neoforge:add_features",
   "biomes": "#stonewall:generates_calcite_malachite_veins",
   "features": "stonewall:calcite_malachite_veins_placed",

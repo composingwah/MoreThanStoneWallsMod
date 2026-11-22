@@ -4,25 +4,32 @@ import net.minecraft.core.*;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.util.random.Weighted;
+import net.minecraft.util.random.WeightedList;
 import net.minecraft.util.valueproviders.ConstantInt;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.levelgen.Heightmap;
-import net.minecraft.world.level.levelgen.VerticalAnchor;
+import net.minecraft.world.level.levelgen.*;
 import net.minecraft.world.level.levelgen.blockpredicates.BlockPredicate;
 import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
 import net.minecraft.world.level.levelgen.feature.Feature;
+import net.minecraft.world.level.levelgen.feature.configurations.GeodeConfiguration;
 import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
 import net.minecraft.world.level.levelgen.feature.configurations.OreConfiguration;
+import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
+import net.minecraft.world.level.levelgen.feature.stateproviders.RuleBasedStateProvider;
+import net.minecraft.world.level.levelgen.feature.stateproviders.WeightedStateProvider;
 import net.minecraft.world.level.levelgen.placement.*;
 import net.minecraft.world.level.levelgen.structure.templatesystem.TagMatchTest;
+import net.minecraft.world.level.material.Fluids;
 import winterstern.stonewall.StonewallNeoForge;
 import winterstern.stonewall.init.registry.SWBiomeTags;
 import winterstern.stonewall.init.registry.SWBlockTags;
 import winterstern.stonewall.init.registry.SWBlocks;
+import winterstern.stonewall.init.registry.SWFeatureTypes;
 import winterstern.stonewall.worldgen.*;
 
 import java.util.List;
@@ -53,7 +60,7 @@ public final class StonewallFeatureProvider {
         HolderGetter<Biome> biomes = context.lookup(Registries.BIOME);
 
         context.register(StonewallFeatureWorldGen.CALCITE_MALACHITE_VEINS, new ConfiguredFeature<>(
-                StonewallNeoForge.NOISE_VEIN_FEATURE.get(),
+                SWFeatureTypes.SMALL_NOISE_VEIN_FEATURE.get(),
                 noiseVeinConfig(
                         SWBlocks.CALCITE_MALACHITE_ORE.defaultBlockState(),
                         SWBlocks.CALCITE_GOLD_ORE.defaultBlockState(),
@@ -65,7 +72,7 @@ public final class StonewallFeatureProvider {
                 )
         ));
         context.register(StonewallFeatureWorldGen.CALCITE_COAL_VEINS, new ConfiguredFeature<>(
-                StonewallNeoForge.NOISE_VEIN_FEATURE.get(),
+                SWFeatureTypes.SMALL_NOISE_VEIN_FEATURE.get(),
                 noiseVeinConfig(
                         Blocks.CALCITE.defaultBlockState(),
                         SWBlocks.CALCITE_COAL_ORE.defaultBlockState(),
@@ -77,7 +84,7 @@ public final class StonewallFeatureProvider {
                 )
         ));
         context.register(StonewallFeatureWorldGen.DRIPSTONE_VEINS, new ConfiguredFeature<>(
-                StonewallNeoForge.NOISE_VEIN_FEATURE.get(),
+                SWFeatureTypes.SMALL_NOISE_VEIN_FEATURE.get(),
                 noiseVeinConfig(
                         SWBlocks.DRIPSTONE_COPPER_ORE.defaultBlockState(),
                         SWBlocks.DRIPSTONE_IRON_ORE.defaultBlockState(),
@@ -89,7 +96,7 @@ public final class StonewallFeatureProvider {
                 )
         ));
         context.register(StonewallFeatureWorldGen.STONE_VARIANTS, new ConfiguredFeature<>(
-           StonewallNeoForge.CUSTOM_STONE_GENERATION_FEATURE.get(),
+                SWFeatureTypes.CUSTOM_STONE_GENERATION_FEATURE.get(),
            new SWCustomStoneGenerationConfig(
                    blocks.getOrThrow(BlockTags.BASE_STONE_OVERWORLD),
                    List.of(
@@ -132,7 +139,7 @@ public final class StonewallFeatureProvider {
            )
         ));
         context.register(StonewallFeatureWorldGen.CAVE_DIRT, new ConfiguredFeature<>(
-                StonewallNeoForge.CAVE_FLOOR_FEATURE.get(),
+                SWFeatureTypes.CAVE_FLOOR_FEATURE.get(),
                 new SWCaveFloorGenerationConfig(
                         Blocks.DIRT.defaultBlockState(),
                         blocks.getOrThrow(SWBlockTags.STONES_OVERWORLD),
@@ -143,7 +150,7 @@ public final class StonewallFeatureProvider {
                 )
         ));
         context.register(StonewallFeatureWorldGen.CAVE_GRAVEL, new ConfiguredFeature<>(
-                StonewallNeoForge.CAVE_FLOOR_FEATURE.get(),
+                SWFeatureTypes.CAVE_FLOOR_FEATURE.get(),
                 new SWCaveFloorGenerationConfig(
                         Blocks.GRAVEL.defaultBlockState(),
                         blocks.getOrThrow(SWBlockTags.STONES_OVERWORLD),
@@ -154,7 +161,7 @@ public final class StonewallFeatureProvider {
                 )
         ));
         context.register(StonewallFeatureWorldGen.CAVE_MUD, new ConfiguredFeature<>(
-                StonewallNeoForge.CAVE_FLOOR_FEATURE.get(),
+                SWFeatureTypes.CAVE_FLOOR_FEATURE.get(),
                 new SWCaveFloorGenerationConfig(
                         Blocks.MUD.defaultBlockState(),
                         blocks.getOrThrow(SWBlockTags.STONES_OVERWORLD),
@@ -165,7 +172,7 @@ public final class StonewallFeatureProvider {
                 )
         ));
         context.register(StonewallFeatureWorldGen.CAVE_COARSE_DIRT, new ConfiguredFeature<>(
-                StonewallNeoForge.CAVE_FLOOR_FEATURE.get(),
+                SWFeatureTypes.CAVE_FLOOR_FEATURE.get(),
                 new SWCaveFloorGenerationConfig(
                         Blocks.COARSE_DIRT.defaultBlockState(),
                         blocks.getOrThrow(SWBlockTags.STONES_OVERWORLD),
@@ -176,13 +183,13 @@ public final class StonewallFeatureProvider {
                 )
         ));
         context.register(StonewallFeatureWorldGen.MOSSY_STONES, new ConfiguredFeature<>(
-                StonewallNeoForge.MOSSY_STONES_FEATURE.get(),
+                SWFeatureTypes.MOSSY_STONE_FEATURE.get(),
                 new SWMossyStoneGenerationConfig(
                         5, 0.7F
                 )
         ));
         context.register(StonewallFeatureWorldGen.STONY_CLIFFS, new ConfiguredFeature<>(
-                StonewallNeoForge.STONY_CLIFFS_FEATURE.get(),
+                SWFeatureTypes.STONY_CLIFFS_FEATURE.get(),
                 new SWBetterCliffFacesConfig(
                         Blocks.STONE.defaultBlockState(),
                         Blocks.STONE.defaultBlockState(),
@@ -192,8 +199,129 @@ public final class StonewallFeatureProvider {
                 )
         ));
         context.register(StonewallFeatureWorldGen.PACKED_SNOW, new ConfiguredFeature<>(
-                StonewallNeoForge.PACKED_SNOW_FEATURE.get(),
+                SWFeatureTypes.PACKED_SNOW_FEATURE.get(),
                 new NoneFeatureConfiguration()
+        ));
+        context.register(StonewallFeatureWorldGen.CITRINE_GEODE, new ConfiguredFeature<>(
+                Feature.GEODE,
+                new GeodeConfiguration(
+                        new GeodeBlockSettings(
+                                BlockStateProvider.simple(Blocks.AIR),
+                                BlockStateProvider.simple(SWBlocks.CITRINE_BLOCK.defaultBlockState()),
+                                BlockStateProvider.simple(SWBlocks.BUDDING_CITRINE.defaultBlockState()),
+                                BlockStateProvider.simple(Blocks.SMOOTH_QUARTZ.defaultBlockState()),
+                                BlockStateProvider.simple(Blocks.SMOOTH_BASALT.defaultBlockState()),
+                                List.of(
+                                        SWBlocks.SMALL_CITRINE_BUD.defaultBlockState(),
+                                        SWBlocks.MEDIUM_CITRINE_BUD.defaultBlockState(),
+                                        SWBlocks.LARGE_CITRINE_BUD.defaultBlockState(),
+                                        SWBlocks.CITRINE_CLUSTER.defaultBlockState()
+                                ),
+                                BlockTags.FEATURES_CANNOT_REPLACE,
+                                BlockTags.GEODE_INVALID_BLOCKS
+                        ),
+                        new GeodeLayerSettings(
+                                1.5,
+                                2.0,
+                                3.0,
+                                4.0
+                        ),
+                        new GeodeCrackSettings(
+                                0.8,
+                                3.0,
+                                2
+                        ),
+                        0.038,
+                        0.09,
+                        false,
+                        UniformInt.of(4, 6),
+                        UniformInt.of(3, 4),
+                        UniformInt.of(1, 2),
+                        -16,
+                        16,
+                        0.06,
+                        1
+                )
+        ));
+        context.register(StonewallFeatureWorldGen.EMERALD_GEODE, new ConfiguredFeature<>(
+                Feature.GEODE,
+                new GeodeConfiguration(
+                        new GeodeBlockSettings(
+                                RuleBasedStateProvider.ifTrueThenProvide(
+                                        BlockPredicate.solid(),
+                                        Blocks.AIR
+                                ),
+                                RuleBasedStateProvider.ifTrueThenProvide(
+                                        BlockPredicate.solid(),
+                                        new WeightedStateProvider(WeightedList.<BlockState>builder()
+                                                .add(Blocks.CALCITE.defaultBlockState(), 10)
+                                                .add(SWBlocks.CALCITE_EMERALD_ORE.defaultBlockState(), 3)
+                                                .build()
+                                        )
+                                ),
+                                RuleBasedStateProvider.ifTrueThenProvide(
+                                        BlockPredicate.allOf(
+                                                BlockPredicate.solid(),
+                                                BlockPredicate.not(
+                                                        BlockPredicate.anyOf(
+                                                                BlockPredicate.matchesFluids(Direction.UP.getUnitVec3i(), Fluids.LAVA),
+                                                                BlockPredicate.matchesFluids(Direction.DOWN.getUnitVec3i(), Fluids.LAVA),
+                                                                BlockPredicate.matchesFluids(Direction.NORTH.getUnitVec3i(), Fluids.LAVA),
+                                                                BlockPredicate.matchesFluids(Direction.EAST.getUnitVec3i(), Fluids.LAVA),
+                                                                BlockPredicate.matchesFluids(Direction.SOUTH.getUnitVec3i(), Fluids.LAVA),
+                                                                BlockPredicate.matchesFluids(Direction.WEST.getUnitVec3i(), Fluids.LAVA)
+                                                        )
+                                                )
+                                        ),
+                                        new WeightedStateProvider(WeightedList.<BlockState>builder()
+                                                .add(SWBlocks.RAW_EMERALD.defaultBlockState(), 20)
+                                                .add(SWBlocks.BUDDING_EMERALD.defaultBlockState(), 3)
+                                                .build()
+                                        )
+                                ),
+                                RuleBasedStateProvider.ifTrueThenProvide(
+                                        BlockPredicate.solid(),
+                                        new WeightedStateProvider(WeightedList.<BlockState>builder()
+                                                .add(Blocks.CALCITE.defaultBlockState(), 30)
+                                                .add(SWBlocks.CALCITE_EMERALD_ORE.defaultBlockState(), 1)
+                                                .build()
+                                        )
+                                ),
+                                RuleBasedStateProvider.ifTrueThenProvide(
+                                        BlockPredicate.solid(),
+                                        BlockStateProvider.simple(Blocks.SMOOTH_BASALT.defaultBlockState())
+                                ),
+                                List.of(
+                                        SWBlocks.SMALL_EMERALD_BUD.defaultBlockState(),
+                                        SWBlocks.MEDIUM_EMERALD_BUD.defaultBlockState(),
+                                        SWBlocks.LARGE_EMERALD_BUD.defaultBlockState(),
+                                        SWBlocks.EMERALD_CLUSTER.defaultBlockState()
+                                ),
+                                BlockTags.FEATURES_CANNOT_REPLACE,
+                                BlockTags.GEODE_INVALID_BLOCKS
+                        ),
+                        new GeodeLayerSettings(
+                                1.5,
+                                2.0,
+                                2.5,
+                                3.2
+                        ),
+                        new GeodeCrackSettings(
+                                0.5,
+                                2.5,
+                                2
+                        ),
+                        0.06,
+                        0.01,
+                        false,
+                        UniformInt.of(4, 6),
+                        UniformInt.of(3, 4),
+                        UniformInt.of(1, 2),
+                        -16,
+                        16,
+                        0.03,
+                        1
+                )
         ));
     }
 
@@ -358,6 +486,28 @@ public final class StonewallFeatureProvider {
                         configuredFeatures.getOrThrow(StonewallFeatureWorldGen.PACKED_SNOW),
                         List.of(
                                 HeightmapPlacement.onHeightmap(Heightmap.Types.OCEAN_FLOOR_WG),
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(StonewallFeatureWorldGen.CITRINE_GEODE_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(StonewallFeatureWorldGen.CITRINE_GEODE),
+                        List.of(
+                                RarityFilter.onAverageOnceEvery(16),
+                                InSquarePlacement.spread(),
+                                HeightRangePlacement.uniform(VerticalAnchor.aboveBottom(6), VerticalAnchor.absolute(40)),
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(StonewallFeatureWorldGen.EMERALD_GEODE_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(StonewallFeatureWorldGen.EMERALD_GEODE),
+                        List.of(
+                                RarityFilter.onAverageOnceEvery(20),
+                                InSquarePlacement.spread(),
+                                HeightRangePlacement.uniform(VerticalAnchor.aboveBottom(6), VerticalAnchor.absolute(40)),
                                 BiomeFilter.biome()
                         )
                 )

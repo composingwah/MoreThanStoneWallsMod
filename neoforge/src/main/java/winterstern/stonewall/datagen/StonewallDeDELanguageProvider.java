@@ -726,5 +726,8 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
         add("stonewall.stonewallConfig.biomeStaffRestrictedToOverworld.desc", "Legt fest, ob der Biomstab nur mit Oberweltbiomen funktionieren soll");
         add("stonewall.stonewallConfig.biomeStaffRequiresCatalyst", "Katalysator benötigt");
         add("stonewall.stonewallConfig.biomeStaffRequiresCatalyst.desc", "Legt fest, ob der Biomkatalysator benötigt wird");
+
+        add("trim_material.stonewall.malachite", "Rüstungsbesatz Malachit");
+        add("trim_material.stonewall.citrine", "Rüstungsbesatz Citrin");
     }
 }

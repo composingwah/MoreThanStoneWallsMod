@@ -1,9 +1,4 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "stonewall:enable_custom_ore_veins"
-    }
-  ],
   "type": "neoforge:add_features",
   "biomes": "#stonewall:generates_dripstone_veins",
   "features": "stonewall:dripstone_veins_placed",

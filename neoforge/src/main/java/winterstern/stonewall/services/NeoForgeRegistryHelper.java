@@ -2,6 +2,7 @@ package winterstern.stonewall.services;
 
 import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponentType;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
@@ -12,6 +13,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.levelgen.feature.Feature;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -29,6 +31,7 @@ public class NeoForgeRegistryHelper implements IRegistryHelper {
     private static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, Constants.MOD_ID);
     public static final DeferredRegister<SoundEvent> SOUND_EVENTS = DeferredRegister.create(Registries.SOUND_EVENT , Constants.MOD_ID);
     public static final DeferredRegister<DataComponentType<?>> DATA_COMPONENTS = DeferredRegister.createDataComponents(Registries.DATA_COMPONENT_TYPE, Constants.MOD_ID);
+    public static final DeferredRegister<Feature<?>> FEATURES = DeferredRegister.create(BuiltInRegistries.FEATURE, Constants.MOD_ID);
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);
@@ -36,6 +39,7 @@ public class NeoForgeRegistryHelper implements IRegistryHelper {
         CREATIVE_MODE_TABS.register(eventBus);
         SOUND_EVENTS.register(eventBus);
         DATA_COMPONENTS.register(eventBus);
+        FEATURES.register(eventBus);
     }
 
     @Override
@@ -151,6 +155,23 @@ public class NeoForgeRegistryHelper implements IRegistryHelper {
             @Override
             public DataComponentType<Integer> get() {
                 return deferredDataComponentType.get();
+            }
+        };
+    }
+
+    @Override
+    public <T extends Feature<?>> RegistryHandle<T> registerFeature(String name, Supplier<T> feature) {
+        Identifier id = Constants.id(name);
+        DeferredHolder<Feature<?>, T> holder = FEATURES.register(name, feature);
+        return new RegistryHandle<>() {
+            @Override
+            public Identifier id() {
+                return id;
+            }
+
+            @Override
+            public T get() {
+                return holder.get();
             }
         };
     }

@@ -95,6 +95,18 @@ public class SWConfigAccess {
         return true;
     }
 
+    public static boolean citrineGeodeGeneration() {
+        if (worldgenChangesDisabled()) return false;
+        if (CommonClass.fzzyConfigLoaded()) return SWConfigs.stonewallConfig.worldgenSection.citrineGeodes.get();
+        return true;
+    }
+
+    public static boolean emeraldGeodeGeneration() {
+        if (worldgenChangesDisabled()) return false;
+        if (CommonClass.fzzyConfigLoaded()) return SWConfigs.stonewallConfig.worldgenSection.emeraldGeodes.get();
+        return true;
+    }
+
     public static boolean bopCompat() {
         if (!CommonClass.bopLoaded()) return false;
         if (CommonClass.fzzyConfigLoaded()) return SWConfigs.stonewallConfig.compatibilitySection.bopCompatibility.get();

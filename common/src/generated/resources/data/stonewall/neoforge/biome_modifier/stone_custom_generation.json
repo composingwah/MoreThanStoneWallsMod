@@ -1,9 +1,4 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "stonewall:enable_custom_stone_generation"
-    }
-  ],
   "type": "neoforge:add_features",
   "biomes": "#stonewall:overworld_biomes",
   "features": "stonewall:stone_variants_placed",

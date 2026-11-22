@@ -3,6 +3,7 @@ package winterstern.stonewall;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
 import winterstern.stonewall.worldgen.*;
 
 public class StonewallFabric implements ModInitializer {
@@ -17,26 +18,6 @@ public class StonewallFabric implements ModInitializer {
         // Use Fabric to bootstrap the Common mod.
         Constants.LOG.info("Hello Fabric world!");
         CommonClass.init();
-        Registry.register(BuiltInRegistries.FEATURE,
-                Constants.id("small_noise_vein_feature"),
-                new SWSmallNoiseVeinFeature(SWSmallNoiseVeinConfig.CODEC)
-        );
-        Registry.register(BuiltInRegistries.FEATURE,
-                Constants.id("custom_stone_generation_feature"),
-                new SWCustomStoneGenerationFeature(SWCustomStoneGenerationConfig.CODEC)
-        );
-        Registry.register(BuiltInRegistries.FEATURE,
-                Constants.id("cave_floor_feature"),
-                new SWCaveFloorGenerationFeature(SWCaveFloorGenerationConfig.CODEC)
-        );
-        Registry.register(BuiltInRegistries.FEATURE,
-                Constants.id("mossy_stones_feature"),
-                new SWMossyStoneGenerationFeature(SWMossyStoneGenerationConfig.CODEC)
-        );
-        Registry.register(BuiltInRegistries.FEATURE,
-                Constants.id("stony_cliffs_feature"),
-                new SWBetterCliffFacesFeature(SWBetterCliffFacesConfig.CODEC)
-        );
         StonewallFabricBiomeModifiers.load();
     }
 }

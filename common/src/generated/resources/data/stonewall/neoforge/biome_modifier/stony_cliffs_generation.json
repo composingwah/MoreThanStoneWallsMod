@@ -1,9 +1,4 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "stonewall:enable_stony_cliffs_generation"
-    }
-  ],
   "type": "neoforge:add_features",
   "biomes": "#stonewall:overworld_biomes",
   "features": "stonewall:stony_cliffs_placed",
