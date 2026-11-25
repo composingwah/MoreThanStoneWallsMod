@@ -126,13 +126,11 @@ public class SWBlockFamilies { // Basically only used for Datagen
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily GILDED_BLACKSTONE_BRICKS = familyBuilder(SWBlocks.GILDED_BLACKSTONE_BRICKS.block().get())
             .bricks(SWBlocks.GILDED_BLACKSTONE_TILES.block().get())
-            .cracked(SWBlocks.CRACKED_GILDED_BLACKSTONE_BRICKS.block().get())
             .slab(SWBlocks.GILDED_BLACKSTONE_BRICK_SLAB.block().get())
             .stairs(SWBlocks.GILDED_BLACKSTONE_BRICK_STAIRS.block().get())
             .wall(SWBlocks.GILDED_BLACKSTONE_BRICK_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily GILDED_BLACKSTONE_TILES = familyBuilder(SWBlocks.GILDED_BLACKSTONE_TILES.block().get())
-            .cracked(SWBlocks.CRACKED_GILDED_BLACKSTONE_TILES.block().get())
             .slab(SWBlocks.GILDED_BLACKSTONE_TILE_SLAB.block().get())
             .stairs(SWBlocks.GILDED_BLACKSTONE_TILE_STAIRS.block().get())
             .wall(SWBlocks.GILDED_BLACKSTONE_TILE_WALL.block().get())

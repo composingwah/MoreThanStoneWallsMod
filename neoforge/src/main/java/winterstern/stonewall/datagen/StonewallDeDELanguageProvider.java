@@ -110,11 +110,11 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             translatedvariant = translatedtype.replace(" adorned bricks", "verzierte ziegel");
         } else if (translatedtype.contains(" adorned brick")) {
             translatedvariant = translatedtype.replace(" adorned brick", "verzierte ziegel");
-        } else if (translatedtype.contains(" bricks")) {
+        } else if (translatedtype.contains(" bricks") && !translatedtype.contains(" brickstufe")) {
             translatedvariant = translatedtype.replace(" bricks", "ziegel");
         } else if (translatedtype.contains(" brick")) {
             translatedvariant = translatedtype.replace(" brick", "ziegel");
-        } else if (translatedtype.contains("bricks")) {
+        } else if (translatedtype.contains("bricks") && !translatedtype.contains(" brickstufe")) {
             translatedvariant = translatedtype.replace("bricks", "ziegelsteine");
         } else if (translatedtype.contains("brick")) {
             translatedvariant = translatedtype.replace("brick", "ziegelstein");
@@ -318,7 +318,7 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             if (translatedvariant.endsWith("lamp")) {
                 translatedmaterial = translatedvariant.replace("lamp", "lampe");
             } else if (translatedvariant.contains("redstone lamp")) {
-                translatedmaterial = translatedvariant.replace("redstone lamp", "redstone-lampen");
+                translatedmaterial = translatedvariant.replace("redstone lamp", "redstone -lampen");
             } else {
                 translatedmaterial = translatedvariant.replace("lamp", "lampen");
             }
@@ -678,6 +678,7 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
 
     private void add (Component component, String value) {
         if (component.getContents() instanceof TranslatableContents translatableContents) {
+
             add(translatableContents.getKey(), value);
         }
     }

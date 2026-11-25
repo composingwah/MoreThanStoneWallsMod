@@ -285,10 +285,6 @@
       "required": false
     },
     {
-      "id": "stonewall:cracked_gilded_blackstone_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:gilded_blackstone_brick_stairs",
       "required": false
     },
@@ -302,10 +298,6 @@
     },
     {
       "id": "stonewall:gilded_blackstone_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_gilded_blackstone_tiles",
       "required": false
     },
     {

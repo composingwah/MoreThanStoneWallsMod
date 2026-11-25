@@ -558,8 +558,6 @@ public final class SWBlocks {
 
     public static final BlockWithItemRegistryHandle<SWBlock> GILDED_BLACKSTONE_BRICKS =
             block("gilded_blackstone_bricks", () -> SWBlocks.POLISHED_GILDED_BLACKSTONE.block().get());
-    public static final BlockWithItemRegistryHandle<SWBlock> CRACKED_GILDED_BLACKSTONE_BRICKS =
-            block("cracked_gilded_blackstone_bricks", () -> SWBlocks.GILDED_BLACKSTONE_BRICKS.block().get());
     public static final BlockWithItemRegistryHandle<SWStairBlock> GILDED_BLACKSTONE_BRICK_STAIRS =
             stairs("gilded_blackstone_brick_stairs", () -> SWBlocks.GILDED_BLACKSTONE_BRICKS.block().get());
     public static final BlockWithItemRegistryHandle<SWSlabBlock> GILDED_BLACKSTONE_BRICK_SLAB =
@@ -569,8 +567,6 @@ public final class SWBlocks {
 
     public static final BlockWithItemRegistryHandle<SWBlock> GILDED_BLACKSTONE_TILES =
             block("gilded_blackstone_tiles", () -> SWBlocks.GILDED_BLACKSTONE_BRICKS.block().get());
-    public static final BlockWithItemRegistryHandle<SWBlock> CRACKED_GILDED_BLACKSTONE_TILES =
-            block("cracked_gilded_blackstone_tiles", () -> SWBlocks.GILDED_BLACKSTONE_TILES.block().get());
     public static final BlockWithItemRegistryHandle<SWStairBlock> GILDED_BLACKSTONE_TILE_STAIRS =
             stairs("gilded_blackstone_tile_stairs", () -> SWBlocks.GILDED_BLACKSTONE_TILES.block().get());
     public static final BlockWithItemRegistryHandle<SWSlabBlock> GILDED_BLACKSTONE_TILE_SLAB =

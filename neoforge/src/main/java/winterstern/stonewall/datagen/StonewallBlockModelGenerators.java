@@ -186,6 +186,16 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
             mapping.put(TextureSlot.SIDE, texture(Blocks.SNOW, ""));
             mapping.put(TextureSlot.TOP, texture(Blocks.SNOW, ""));
             mapping.put(TextureSlot.BOTTOM, texture(Blocks.SNOW, ""));
+        } else if (fullBlock == Blocks.CUT_SANDSTONE) {
+            mapping = TexturedModel.COLUMN.get(Blocks.CUT_SANDSTONE).getMapping();
+            mapping.put(TextureSlot.SIDE, texture(Blocks.CUT_SANDSTONE, ""));
+            mapping.put(TextureSlot.TOP, texture(Blocks.SANDSTONE, "_top"));
+            mapping.put(TextureSlot.BOTTOM, texture(Blocks.SANDSTONE, "_top"));
+        } else if (fullBlock == Blocks.CUT_RED_SANDSTONE) {
+            mapping = TexturedModel.COLUMN.get(Blocks.CUT_RED_SANDSTONE).getMapping();
+            mapping.put(TextureSlot.SIDE, texture(Blocks.CUT_RED_SANDSTONE, ""));
+            mapping.put(TextureSlot.TOP, texture(Blocks.RED_SANDSTONE, "_top"));
+            mapping.put(TextureSlot.BOTTOM, texture(Blocks.RED_SANDSTONE, "_top"));
         } else if (fullBlock == SWBlocks.SOUL_SANDSTONE.block().get()) {
             mapping = TexturedModel.CUBE_TOP_BOTTOM.get(SWBlocks.SOUL_SANDSTONE.block().get()).getMapping();
             mapping.put(TextureSlot.SIDE, texture(SWBlocks.SOUL_SANDSTONE.block().get(), ""));

@@ -60,7 +60,9 @@ dependencies {
     implementation "maven.modrinth:drops-backport:$drops_backport_version-neoforge"
     implementation "maven.modrinth:unified-api:$unified_api_version-neoforge"
 
-    implementation "maven.modrinth:WBvnqHfV:fXzcxJN1"
+    implementation "maven.modrinth:WBvnqHfV:fXzcxJN1" // Natures Spirit
+
+    implementation "maven.modrinth:1u6JkXh5:gjsLvJfW" // WorldEdit for testing
 
     //runtimeOnly "maven.modrinth:HsdNFinx:l4EKYaUc"
     //implementation "maven.modrinth:MdlnLS7Q:sJkHLj3l"
