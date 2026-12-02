@@ -107,6 +107,12 @@ public class SWConfigAccess {
         return true;
     }
 
+    public static boolean prismarineGeodeGeneration() {
+        if (worldgenChangesDisabled()) return false;
+        if (CommonClass.fzzyConfigLoaded()) return SWConfigs.stonewallConfig.worldgenSection.prismarineGeodes.get();
+        return true;
+    }
+
     public static boolean bopCompat() {
         if (!CommonClass.bopLoaded()) return false;
         if (CommonClass.fzzyConfigLoaded()) return SWConfigs.stonewallConfig.compatibilitySection.bopCompatibility.get();

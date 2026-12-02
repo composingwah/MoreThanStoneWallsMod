@@ -45,6 +45,10 @@
       "required": false
     },
     {
+      "id": "minecraft:clay",
+      "required": false
+    },
+    {
       "id": "biomesoplenty:mossy_black_sand",
       "required": false
     },

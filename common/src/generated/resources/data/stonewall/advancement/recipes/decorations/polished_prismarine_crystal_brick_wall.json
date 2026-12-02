@@ -1,0 +1,47 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:polished_prismarine_crystal_brick_wall"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_polished_prismarine_crystal_bricks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "stonewall:polished_prismarine_crystal_bricks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "stonewall:polished_prismarine_crystal_brick_wall"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_polished_prismarine_crystal_bricks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "stonewall:polished_prismarine_crystal_brick_wall"
+    ]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:polished_prismarine_crystal_brick_wall"
+      ]
+    }
+  ]
+}

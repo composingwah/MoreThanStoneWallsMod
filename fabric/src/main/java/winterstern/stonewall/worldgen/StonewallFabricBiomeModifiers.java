@@ -7,6 +7,7 @@ import net.fabricmc.fabric.api.biome.v1.ModificationPhase;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.tags.BiomeTags;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.config.SWConfigAccess;
@@ -111,6 +112,18 @@ public final class StonewallFabricBiomeModifiers { // Modifies Biomes so that th
                     BiomeSelectors.tag(SWBiomeTags.GENERATES_EMERALD_GEODES),
                     GenerationStep.Decoration.LOCAL_MODIFICATIONS,
                     StonewallFeatureWorldGen.EMERALD_GEODE_PLACED
+            );
+        }
+        if (SWConfigAccess.prismarineGeodeGeneration()) {
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(SWBiomeTags.GENERATES_PRISMARINE_GEODES),
+                    GenerationStep.Decoration.LOCAL_MODIFICATIONS,
+                    StonewallFeatureWorldGen.PRISMARINE_GEODE_PLACED
+            );
+            BiomeModifications.addFeature(
+                    BiomeSelectors.tag(BiomeTags.IS_DEEP_OCEAN),
+                    GenerationStep.Decoration.LOCAL_MODIFICATIONS,
+                    StonewallFeatureWorldGen.EXPOSED_PRISMARINE_GEODE_PLACED
             );
         }
         if (SWConfigAccess.disableVanillaStoneBlobs()) {

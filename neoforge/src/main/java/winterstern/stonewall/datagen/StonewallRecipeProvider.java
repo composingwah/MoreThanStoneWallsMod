@@ -459,6 +459,11 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                 } else if (family == SWBlockFamilies.POLISHED_EMERALD_BRICKS) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWBlocks.RAW_EMERALD.item().get(), count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWBlocks.POLISHED_EMERALD.item().get(), count);
+                                } else if (family == SWBlockFamilies.POLISHED_PRISMARINE_CRYSTAL) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWBlocks.PRISMARINE_CRYSTAL_BLOCK.item().get(), count);
+                                } else if (family == SWBlockFamilies.POLISHED_PRISMARINE_CRYSTAL_BRICKS) {
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWBlocks.PRISMARINE_CRYSTAL_BLOCK.item().get(), count);
+                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWBlocks.POLISHED_PRISMARINE_CRYSTAL_BLOCK.item().get(), count);
                                 } else if (family == SWBlockFamilies.HARDENED_RESIN_BRICKS) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWBlocks.HARDENED_RESIN_BLOCK.item().get(), count);
                                 } else if (family == SWBlockFamilies.BONE_BRICKS) {
@@ -1244,6 +1249,23 @@ public class StonewallRecipeProvider extends RecipeProvider {
         adornedBricks(SWBlocks.EMERALD_ADORNED_BRICKS.item().get(), Tags.Items.GEMS_EMERALD);
         fence(SWBlocks.EMERALD_ADORNED_BRICK_FENCE.item().get(), SWBlocks.EMERALD_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
         fenceGate(SWBlocks.EMERALD_ADORNED_BRICK_FENCE_GATE.item().get(), SWBlocks.EMERALD_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
+
+        //Prismarine Crystal Set
+        shaped(RecipeCategory.BUILDING_BLOCKS, SWBlocks.PRISMARINE_CRYSTAL_BLOCK.item().get(), 1)
+                .define('c', Ingredient.of(Items.PRISMARINE_CRYSTALS))
+                .pattern("cc").pattern("cc")
+                .group("prismarine crystal").unlockedBy(getHasName(Items.PRISMARINE_CRYSTALS), this.has(Items.PRISMARINE_CRYSTALS))
+                .save(outputIfRegistered(SWBlocks.PRISMARINE_CRYSTAL_BLOCK.item().get()));
+        polished(RecipeCategory.BUILDING_BLOCKS, SWBlocks.POLISHED_PRISMARINE_CRYSTAL_BLOCK.item().get(), SWBlocks.PRISMARINE_CRYSTAL_BLOCK.item().get());
+        stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, SWBlocks.POLISHED_PRISMARINE_CRYSTAL_BLOCK.item().get(), SWBlocks.PRISMARINE_CRYSTAL_BLOCK.item().get());
+        fence(SWBlocks.POLISHED_PRISMARINE_CRYSTAL_FENCE.item().get(), SWBlocks.POLISHED_PRISMARINE_CRYSTAL_BLOCK.item().get(), Items.PRISMARINE_CRYSTALS, 6);
+        fenceGate(SWBlocks.POLISHED_PRISMARINE_CRYSTAL_FENCE_GATE.item().get(), SWBlocks.POLISHED_PRISMARINE_CRYSTAL_BLOCK.item().get(), Items.PRISMARINE_CRYSTALS, 2);
+
+        resourceDecrafting(Items.PRISMARINE_CRYSTALS, SWItemTags.PRISMARINE_CRYSTAL_BLOCKS, SWItemTags.PRISMARINE_CRYSTAL_SLABS, SWBlocks.POLISHED_PRISMARINE_CRYSTAL_BLOCK.item().get(), 4, 2);
+
+        adornedBricks(SWBlocks.PRISMARINE_ADORNED_BRICKS.item().get(), Items.PRISMARINE_CRYSTALS);
+        fence(SWBlocks.PRISMARINE_ADORNED_BRICK_FENCE.item().get(), SWBlocks.PRISMARINE_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 6);
+        fenceGate(SWBlocks.PRISMARINE_ADORNED_BRICK_FENCE_GATE.item().get(), SWBlocks.PRISMARINE_ADORNED_BRICKS.item().get(), Tags.Items.BRICKS_NORMAL, 2);
 
         //Glowstone Set
         polished(RecipeCategory.BUILDING_BLOCKS, SWBlocks.POLISHED_GLOWSTONE.item().get(), Blocks.GLOWSTONE);

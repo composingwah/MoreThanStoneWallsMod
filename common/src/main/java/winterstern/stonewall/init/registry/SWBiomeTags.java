@@ -6,9 +6,15 @@ import net.minecraft.tags.TagKey;
 import net.minecraft.world.level.biome.Biome;
 import winterstern.stonewall.Constants;
 
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
 public class SWBiomeTags {
     private SWBiomeTags() {
     }
+
+    private static final List<TagKey<Biome>> BIOME_TAGS = new ArrayList<>();
 
     public static final TagKey<Biome> OVERWORLD_BIOMES = create("overworld_biomes");
 
@@ -35,12 +41,22 @@ public class SWBiomeTags {
 
     public static final TagKey<Biome> GENERATES_CITRINE_GEODES = create("generates_citrine_geodes");
     public static final TagKey<Biome> GENERATES_EMERALD_GEODES = create("generates_emerald_geodes");
+    public static final TagKey<Biome> GENERATES_PRISMARINE_GEODES = create("generates_prismarine_geodes");
+    public static final TagKey<Biome> GENERATES_EXPOSED_PRISMARINE_GEODES = create("generates_exposed_prismarine_geodes");
 
     public static TagKey<Biome> create(String name) {
-        return TagKey.create(Registries.BIOME, Constants.id(name));
+        TagKey<Biome> key = TagKey.create(Registries.BIOME, Constants.id(name));
+        BIOME_TAGS.add(key);
+        return key;
     }
 
     public static TagKey<Biome> createCommon(String name) {
-        return TagKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("c", name));
+        TagKey<Biome> key = TagKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("c", name));
+        BIOME_TAGS.add(key);
+        return key;
+    }
+
+    public static Iterable<TagKey<Biome>> allBiomeTags() {
+        return Collections.unmodifiableList(BIOME_TAGS);
     }
 }

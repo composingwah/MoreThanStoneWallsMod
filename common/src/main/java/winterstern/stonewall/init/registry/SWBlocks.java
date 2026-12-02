@@ -2288,8 +2288,6 @@ public final class SWBlocks {
                     )
             );
 
-
-
     public static final BlockWithItemRegistryHandle<SWGemStairBlock> CITRINE_STAIRS =
             gemStairs("citrine_stairs", () -> SWBlocks.CITRINE_BLOCK.block().get());
     public static final BlockWithItemRegistryHandle<SWGemSlabBlock> CITRINE_SLAB =
@@ -2345,7 +2343,7 @@ public final class SWBlocks {
     public static final BlockWithItemRegistryHandle<SWFenceGateBlock> CITRINE_ADORNED_BRICK_FENCE_GATE =
             fenceGate("citrine_adorned_brick_fence_gate", () -> SWBlocks.CITRINE_ADORNED_BRICKS.block().get(), SWWoodTypes.AMETHYST);
 
-    //Citrine Blocks
+    //Emerald Blocks
 
     public static final BlockWithItemRegistryHandle<SWGemBlock> RAW_EMERALD =
             gemBlock("raw_emerald", BlockBehaviour.Properties.of()
@@ -2425,8 +2423,6 @@ public final class SWBlocks {
                     )
             );
 
-
-
     public static final BlockWithItemRegistryHandle<SWGemStairBlock> RAW_EMERALD_STAIRS =
             gemStairs("raw_emerald_stairs", () -> SWBlocks.RAW_EMERALD.block().get());
     public static final BlockWithItemRegistryHandle<SWGemSlabBlock> RAW_EMERALD_SLAB =
@@ -2481,6 +2477,169 @@ public final class SWBlocks {
             fence("emerald_adorned_brick_fence", () -> SWBlocks.EMERALD_ADORNED_BRICKS.block().get());
     public static final BlockWithItemRegistryHandle<SWFenceGateBlock> EMERALD_ADORNED_BRICK_FENCE_GATE =
             fenceGate("emerald_adorned_brick_fence_gate", () -> SWBlocks.EMERALD_ADORNED_BRICKS.block().get(), SWWoodTypes.GLASS);
+
+
+
+    //Prismarine Crystal Blocks
+
+    public static final BlockWithItemRegistryHandle<SWGemBlock> PRISMARINE_CRYSTAL_BLOCK =
+            gemBlock("prismarine_crystal_block", BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.DIAMOND)
+                    .instrument(NoteBlockInstrument.PLING)
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+                    .lightLevel((statex) -> 6)
+            );
+    public static final BlockWithItemRegistryHandle<SWBuddingGemBlock> BUDDING_PRISMARINE_CRYSTAL =
+            Services.REGISTRY.registerBlockWithItem(
+                    "budding_prismarine_crystal",
+                    properties -> new SWBuddingGemBlock(
+                            properties
+                                    .mapColor(MapColor.DIAMOND)
+                                    .instrument(NoteBlockInstrument.PLING)
+                                    .strength(3F)
+                                    .sound(SoundType.AMETHYST)
+                                    .requiresCorrectToolForDrops()
+                                    .lightLevel((statex) -> 6),
+                            () -> SWBlocks.SMALL_PRISMARINE_CRYSTAL_BUD.block().get(),
+                            () -> SWBlocks.MEDIUM_PRISMARINE_CRYSTAL_BUD.block().get(),
+                            () -> SWBlocks.LARGE_PRISMARINE_CRYSTAL_BUD.block().get(),
+                            () -> SWBlocks.PRISMARINE_CRYSTAL_CLUSTER.block().get()
+
+                    )
+            );
+    public static final BlockWithItemRegistryHandle<SWGemClusterBlock> SMALL_PRISMARINE_CRYSTAL_BUD =
+            Services.REGISTRY.registerBlockWithItem(
+                    "small_prismarine_crystal_bud",
+                    properties -> new SWGemClusterBlock(
+                            3.0F,
+                            8.0F,
+                            properties
+                                    .mapColor(MapColor.DIAMOND)
+                                    .sound(SoundType.SMALL_AMETHYST_BUD)
+                                    .strength(1.5F)
+                                    .lightLevel((statex) -> statex.getValue(SWGemClusterBlock.WATERLOGGED) ? 3 : 2)
+                    )
+            );
+    public static final BlockWithItemRegistryHandle<SWGemClusterBlock> MEDIUM_PRISMARINE_CRYSTAL_BUD =
+            Services.REGISTRY.registerBlockWithItem(
+                    "medium_prismarine_crystal_bud",
+                    properties -> new SWGemClusterBlock(
+                            4.0F,
+                            10.0F,
+                            properties
+                                    .mapColor(MapColor.DIAMOND)
+                                    .sound(SoundType.MEDIUM_AMETHYST_BUD)
+                                    .strength(1.5F)
+                                    .lightLevel((statex) -> statex.getValue(SWGemClusterBlock.WATERLOGGED) ? 6 : 4)
+                    )
+            );
+    public static final BlockWithItemRegistryHandle<SWGemClusterBlock> LARGE_PRISMARINE_CRYSTAL_BUD =
+            Services.REGISTRY.registerBlockWithItem(
+                    "large_prismarine_crystal_bud",
+                    properties -> new SWGemClusterBlock(
+                            5.0F,
+                            10.0F,
+                            properties
+                                    .mapColor(MapColor.DIAMOND)
+                                    .sound(SoundType.LARGE_AMETHYST_BUD)
+                                    .strength(1.5F)
+                                    .lightLevel((statex) -> statex.getValue(SWGemClusterBlock.WATERLOGGED) ? 9 : 6)
+                    )
+            );
+    public static final BlockWithItemRegistryHandle<SWGemClusterBlock> PRISMARINE_CRYSTAL_CLUSTER =
+            Services.REGISTRY.registerBlockWithItem(
+                    "prismarine_crystal_cluster",
+                    properties -> new SWGemClusterBlock(
+                            7.0F,
+                            10.0F,
+                            properties
+                                    .mapColor(MapColor.DIAMOND)
+                                    .sound(SoundType.AMETHYST_CLUSTER)
+                                    .strength(1.5F)
+                                    .lightLevel((statex) -> statex.getValue(SWGemClusterBlock.WATERLOGGED) ? 12 : 8)
+                    )
+            );
+
+
+
+    public static final BlockWithItemRegistryHandle<SWGemStairBlock> PRISMARINE_CRYSTAL_STAIRS =
+            gemStairs("prismarine_crystal_stairs", () -> SWBlocks.PRISMARINE_CRYSTAL_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemSlabBlock> PRISMARINE_CRYSTAL_SLAB =
+            gemSlab("prismarine_crystal_slab", () -> SWBlocks.PRISMARINE_CRYSTAL_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemWallBlock> PRISMARINE_CRYSTAL_WALL =
+            gemWall("prismarine_crystal_wall", () -> SWBlocks.PRISMARINE_CRYSTAL_BLOCK.block().get());
+
+    public static final BlockWithItemRegistryHandle<SWGemBlock> POLISHED_PRISMARINE_CRYSTAL_BLOCK =
+            gemBlock("polished_prismarine_crystal_block", BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.DIAMOND)
+                    .instrument(NoteBlockInstrument.PLING)
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+                    .lightLevel((statex) -> 9)
+            );
+    public static final BlockWithItemRegistryHandle<SWGemBlock> CHISELED_PRISMARINE_CRYSTAL_BLOCK =
+            gemBlock("chiseled_prismarine_crystal_block", BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.DIAMOND)
+                    .instrument(NoteBlockInstrument.PLING)
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+                    .lightLevel((statex) -> 12)
+            );
+    public static final BlockWithItemRegistryHandle<SWGemStairBlock> POLISHED_PRISMARINE_CRYSTAL_STAIRS =
+            gemStairs("polished_prismarine_crystal_stairs", () -> SWBlocks.POLISHED_PRISMARINE_CRYSTAL_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemSlabBlock> POLISHED_PRISMARINE_CRYSTAL_SLAB =
+            gemSlab("polished_prismarine_crystal_slab", () -> SWBlocks.POLISHED_PRISMARINE_CRYSTAL_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemWallBlock> POLISHED_PRISMARINE_CRYSTAL_WALL =
+            gemWall("polished_prismarine_crystal_wall", () -> SWBlocks.POLISHED_PRISMARINE_CRYSTAL_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemFenceBlock> POLISHED_PRISMARINE_CRYSTAL_FENCE =
+            gemFence("polished_prismarine_crystal_fence", () -> SWBlocks.POLISHED_PRISMARINE_CRYSTAL_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemFenceGateBlock> POLISHED_PRISMARINE_CRYSTAL_FENCE_GATE =
+            gemFenceGate("polished_prismarine_crystal_fence_gate", () -> SWBlocks.POLISHED_PRISMARINE_CRYSTAL_BLOCK.block().get());
+    public static final BlockWithItemRegistryHandle<SWButtonBlock> POLISHED_PRISMARINE_CRYSTAL_BUTTON =
+            button("polished_prismarine_crystal_button", () -> SWBlocks.POLISHED_PRISMARINE_CRYSTAL_BLOCK.block().get(), SWBlockSetTypes.AMETHYST);
+    public static final BlockWithItemRegistryHandle<SWPressurePlateBlock> POLISHED_PRISMARINE_CRYSTAL_PRESSURE_PLATE =
+            pressurePlate("polished_prismarine_crystal_pressure_plate", () -> SWBlocks.POLISHED_PRISMARINE_CRYSTAL_BLOCK.block().get(), SWBlockSetTypes.AMETHYST);
+
+    public static final BlockWithItemRegistryHandle<SWGemBlock> POLISHED_PRISMARINE_CRYSTAL_BRICKS =
+            gemBlock("polished_prismarine_crystal_bricks", BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.DIAMOND)
+                    .instrument(NoteBlockInstrument.PLING)
+                    .strength(1.5F)
+                    .sound(SoundType.AMETHYST)
+                    .requiresCorrectToolForDrops()
+                    .lightLevel((statex) -> 3)
+            );
+    public static final BlockWithItemRegistryHandle<SWGemStairBlock> POLISHED_PRISMARINE_CRYSTAL_BRICK_STAIRS =
+            gemStairs("polished_prismarine_crystal_brick_stairs", () -> SWBlocks.POLISHED_PRISMARINE_CRYSTAL_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemSlabBlock> POLISHED_PRISMARINE_CRYSTAL_BRICK_SLAB =
+            gemSlab("polished_prismarine_crystal_brick_slab", () -> SWBlocks.POLISHED_PRISMARINE_CRYSTAL_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWGemWallBlock> POLISHED_PRISMARINE_CRYSTAL_BRICK_WALL =
+            gemWall("polished_prismarine_crystal_brick_wall", () -> SWBlocks.POLISHED_PRISMARINE_CRYSTAL_BRICKS.block().get());
+
+    public static final BlockWithItemRegistryHandle<SWBlock> PRISMARINE_ADORNED_BRICKS =
+            block("prismarine_adorned_bricks",
+                    properties -> new SWBlock(
+                            properties
+                                    .mapColor(MapColor.DIAMOND)
+                                    .instrument(NoteBlockInstrument.PLING)
+                                    .sound(SoundType.AMETHYST)
+                                    .requiresCorrectToolForDrops()
+                                    .strength(2.0F, 6.0F)
+                                    .lightLevel((statex) -> 2)));
+    public static final BlockWithItemRegistryHandle<SWStairBlock> PRISMARINE_ADORNED_BRICK_STAIRS =
+            stairs("prismarine_adorned_brick_stairs", () -> SWBlocks.PRISMARINE_ADORNED_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWSlabBlock> PRISMARINE_ADORNED_BRICK_SLAB =
+            slab("prismarine_adorned_brick_slab", () -> SWBlocks.PRISMARINE_ADORNED_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWWallBlock> PRISMARINE_ADORNED_BRICK_WALL =
+            wall("prismarine_adorned_brick_wall", () -> SWBlocks.PRISMARINE_ADORNED_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWFenceBlock> PRISMARINE_ADORNED_BRICK_FENCE =
+            fence("prismarine_adorned_brick_fence", () -> SWBlocks.PRISMARINE_ADORNED_BRICKS.block().get());
+    public static final BlockWithItemRegistryHandle<SWFenceGateBlock> PRISMARINE_ADORNED_BRICK_FENCE_GATE =
+            fenceGate("prismarine_adorned_brick_fence_gate", () -> SWBlocks.PRISMARINE_ADORNED_BRICKS.block().get(), SWWoodTypes.AMETHYST);
 
     //Raw Iron
 

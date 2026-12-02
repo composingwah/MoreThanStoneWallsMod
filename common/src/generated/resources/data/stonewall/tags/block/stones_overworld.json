@@ -55,6 +55,14 @@
     {
       "id": "natures_spirit:travertine",
       "required": false
+    },
+    {
+      "id": "#natures_spirit:kaolin",
+      "required": false
+    },
+    {
+      "id": "#natures_spirit:chalk",
+      "required": false
     }
   ]
 }

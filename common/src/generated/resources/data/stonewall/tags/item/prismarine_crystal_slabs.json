@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "stonewall:prismarine_crystal_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_crystal_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_crystal_brick_slab",
+      "required": false
+    }
+  ]
+}

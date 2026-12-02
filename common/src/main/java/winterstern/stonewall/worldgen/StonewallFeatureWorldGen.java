@@ -31,6 +31,8 @@ public final class StonewallFeatureWorldGen {
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> CITRINE_GEODE = configuredFeatureKey("citrine_geode");
     public static final ResourceKey<ConfiguredFeature<?, ?>> EMERALD_GEODE = configuredFeatureKey("emerald_geode");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> PRISMARINE_GEODE = configuredFeatureKey("prismarine_geode");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> EXPOSED_PRISMARINE_GEODE = configuredFeatureKey("exposed_prismarine_geode");
 
 
     public static final ResourceKey<PlacedFeature> NO_OP_PF = placedFeatureKey("no_op_pf");
@@ -58,6 +60,8 @@ public final class StonewallFeatureWorldGen {
 
     public static final ResourceKey<PlacedFeature> CITRINE_GEODE_PLACED = placedFeatureKey("citrine_geode_placed");
     public static final ResourceKey<PlacedFeature> EMERALD_GEODE_PLACED = placedFeatureKey("emerald_geode_placed");
+    public static final ResourceKey<PlacedFeature> PRISMARINE_GEODE_PLACED = placedFeatureKey("prismarine_geode_placed");
+    public static final ResourceKey<PlacedFeature> EXPOSED_PRISMARINE_GEODE_PLACED = placedFeatureKey("exposed_prismarine_geode_placed");
 
     private StonewallFeatureWorldGen() {
     }

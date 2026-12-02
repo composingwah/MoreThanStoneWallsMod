@@ -4,77 +4,75 @@
     "blocks": {
       "alternate_inner_layer_provider": {
         "type": "minecraft:rule_based_state_provider",
+        "fallback": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "minecraft:calcite"
+          }
+        },
         "rules": [
           {
             "if_true": {
-              "type": "minecraft:all_of",
-              "predicates": [
-                {
-                  "type": "minecraft:solid"
-                },
-                {
-                  "type": "minecraft:not",
-                  "predicate": {
-                    "type": "minecraft:any_of",
-                    "predicates": [
-                      {
-                        "type": "minecraft:matching_fluids",
-                        "fluids": "minecraft:lava",
-                        "offset": [
-                          0,
-                          1,
-                          0
-                        ]
-                      },
-                      {
-                        "type": "minecraft:matching_fluids",
-                        "fluids": "minecraft:lava",
-                        "offset": [
-                          0,
-                          -1,
-                          0
-                        ]
-                      },
-                      {
-                        "type": "minecraft:matching_fluids",
-                        "fluids": "minecraft:lava",
-                        "offset": [
-                          0,
-                          0,
-                          -1
-                        ]
-                      },
-                      {
-                        "type": "minecraft:matching_fluids",
-                        "fluids": "minecraft:lava",
-                        "offset": [
-                          1,
-                          0,
-                          0
-                        ]
-                      },
-                      {
-                        "type": "minecraft:matching_fluids",
-                        "fluids": "minecraft:lava",
-                        "offset": [
-                          0,
-                          0,
-                          1
-                        ]
-                      },
-                      {
-                        "type": "minecraft:matching_fluids",
-                        "fluids": "minecraft:lava",
-                        "offset": [
-                          -1,
-                          0,
-                          0
-                        ]
-                      }
+              "type": "minecraft:not",
+              "predicate": {
+                "type": "minecraft:any_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:matching_fluids",
+                    "fluids": "minecraft:lava",
+                    "offset": [
+                      0,
+                      1,
+                      0
+                    ]
+                  },
+                  {
+                    "type": "minecraft:matching_fluids",
+                    "fluids": "minecraft:lava",
+                    "offset": [
+                      0,
+                      -1,
+                      0
+                    ]
+                  },
+                  {
+                    "type": "minecraft:matching_fluids",
+                    "fluids": "minecraft:lava",
+                    "offset": [
+                      0,
+                      0,
+                      -1
+                    ]
+                  },
+                  {
+                    "type": "minecraft:matching_fluids",
+                    "fluids": "minecraft:lava",
+                    "offset": [
+                      1,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "type": "minecraft:matching_fluids",
+                    "fluids": "minecraft:lava",
+                    "offset": [
+                      0,
+                      0,
+                      1
+                    ]
+                  },
+                  {
+                    "type": "minecraft:matching_fluids",
+                    "fluids": "minecraft:lava",
+                    "offset": [
+                      -1,
+                      0,
+                      0
                     ]
                   }
-                }
-              ]
+                ]
+              }
             },
             "then": {
               "type": "minecraft:weighted_state_provider",
@@ -84,6 +82,12 @@
                     "Name": "stonewall:raw_emerald"
                   },
                   "weight": 20
+                },
+                {
+                  "data": {
+                    "Name": "stonewall:calcite_emerald_ore"
+                  },
+                  "weight": 10
                 },
                 {
                   "data": {
@@ -98,45 +102,25 @@
       },
       "cannot_replace": "#minecraft:features_cannot_replace",
       "filling_provider": {
-        "type": "minecraft:rule_based_state_provider",
-        "rules": [
-          {
-            "if_true": {
-              "type": "minecraft:solid"
-            },
-            "then": {
-              "type": "minecraft:simple_state_provider",
-              "state": {
-                "Name": "minecraft:air"
-              }
-            }
-          }
-        ]
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "minecraft:cave_air"
+        }
       },
       "inner_layer_provider": {
-        "type": "minecraft:rule_based_state_provider",
-        "rules": [
+        "type": "minecraft:weighted_state_provider",
+        "entries": [
           {
-            "if_true": {
-              "type": "minecraft:solid"
+            "data": {
+              "Name": "minecraft:calcite"
             },
-            "then": {
-              "type": "minecraft:weighted_state_provider",
-              "entries": [
-                {
-                  "data": {
-                    "Name": "minecraft:calcite"
-                  },
-                  "weight": 10
-                },
-                {
-                  "data": {
-                    "Name": "stonewall:calcite_emerald_ore"
-                  },
-                  "weight": 3
-                }
-              ]
-            }
+            "weight": 10
+          },
+          {
+            "data": {
+              "Name": "stonewall:calcite_emerald_ore"
+            },
+            "weight": 3
           }
         ]
       },
@@ -240,13 +224,13 @@
       "max_inclusive": 6,
       "min_inclusive": 4
     },
-    "placements_require_layer0_alternate": false,
+    "placements_require_layer0_alternate": true,
     "point_offset": {
       "type": "minecraft:uniform",
       "max_inclusive": 2,
       "min_inclusive": 1
     },
-    "use_alternate_layer0_chance": 0.01,
+    "use_alternate_layer0_chance": 0.1,
     "use_potential_placements_chance": 0.06
   }
 }

@@ -585,6 +585,22 @@
       "required": false
     },
     {
+      "id": "stonewall:prismarine_crystal_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_crystal_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_crystal_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:prismarine_adorned_brick_stairs",
+      "required": false
+    },
+    {
       "id": "stonewall:raw_iron_stairs",
       "required": false
     },

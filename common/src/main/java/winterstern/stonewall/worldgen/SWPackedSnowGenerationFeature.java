@@ -122,6 +122,8 @@ public class SWPackedSnowGenerationFeature extends Feature<NoneFeatureConfigurat
 
                 if (generatesPackedSnow) { // Puts Packed Snow on Mountaintops
 
+                    if (surfaceY < seaLevel) continue;
+
                     pos.set(dx, surfaceY, dz);
                     BlockState current = level.getBlockState(pos);
                     if (!current.is(SWBlockTags.PACKED_SNOW_REPLACEABLE)) continue;
@@ -146,6 +148,8 @@ public class SWPackedSnowGenerationFeature extends Feature<NoneFeatureConfigurat
                 }
 
                 if (sparsePackedSnow || generatesPackedSnow) { // Puts Packed Snow in designated Biomes
+
+                    if (surfaceY < seaLevel) continue;
 
                     pos.set(dx, surfaceY, dz);
                     BlockState current = level.getBlockState(pos);

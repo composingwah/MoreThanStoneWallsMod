@@ -10,7 +10,7 @@
   "group": "adorned_bricks",
   "key": {
     "b": "#c:bricks/normal",
-    "m": "#c:gens/citrine"
+    "m": "#c:gems/citrine"
   },
   "pattern": [
     "bm",

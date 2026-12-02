@@ -117,6 +117,11 @@ public class StonewallConfig extends Config {
         @Desc("If Emerald Geodes should generate. On Fabric a complete restart is necessary for changes to take effect")
         @RequiresAction(action =  Action.RELOAD_DATA)
         public ValidatedBoolean emeraldGeodes = new ValidatedBoolean(true);
+
+        @Name("Prismarine Crystal Geodes")
+        @Desc("If Prismarine Crystal Geodes should generate. On Fabric a complete restart is necessary for changes to take effect")
+        @RequiresAction(action =  Action.RELOAD_DATA)
+        public ValidatedBoolean prismarineGeodes = new ValidatedBoolean(true);
     }
 
     @Name("Compatibility Settings")

@@ -6,9 +6,15 @@ import net.minecraft.tags.TagKey;
 import net.minecraft.world.level.block.Block;
 import winterstern.stonewall.Constants;
 
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
 public class SWBlockTags {
     private SWBlockTags() {
     }
+
+    private static final List<TagKey<Block>> BLOCK_TAGS = new ArrayList<>();
 
     public static final TagKey<Block> COBBLESTONES_GRANITE = createCommon("cobblestones/granite");
     public static final TagKey<Block> COBBLESTONES_DIORITE = createCommon("cobblestones/diorite");
@@ -24,9 +30,9 @@ public class SWBlockTags {
     public static final TagKey<Block> MOSSY_STONES = create("mossy_stones");
     public static final TagKey<Block> MOSSY = create("mossy");
 
-    public static final TagKey<Block> SANDSTONE_WALLS = createCommon("sanstone/walls");
-    public static final TagKey<Block> UNCOLORED_SANDSTONE_WALLS = createCommon("sanstone/uncolored_walls");
-    public static final TagKey<Block> RED_SANDSTONE_WALLS = createCommon("sanstone/red_walls");
+    public static final TagKey<Block> SANDSTONE_WALLS = createCommon("sandstone/walls");
+    public static final TagKey<Block> UNCOLORED_SANDSTONE_WALLS = createCommon("sandstone/uncolored_walls");
+    public static final TagKey<Block> RED_SANDSTONE_WALLS = createCommon("sandstone/red_walls");
 
     public static final TagKey<Block> SOULSANDSTONE_BLOCKS = createCommon("sandstone/soul_blocks");
     public static final TagKey<Block> SOULSANDSTONE_STAIRS = createCommon("sandstone/soul_stairs");
@@ -71,12 +77,22 @@ public class SWBlockTags {
 
     public static final TagKey<Block> PACKED_SNOW_REPLACEABLE = create("packed_snow_replaceable");
 
+    public static final TagKey<Block> EXPOSED_PRISMARINE_GEODE_CANNOT_REPLACE = create("exposed_prismarine_geode_cannot_replace");
+
     public static final TagKey<Block> LAMPS = create("lamps");
 
     public static TagKey<Block> create(String name) {
-        return TagKey.create(Registries.BLOCK, Constants.id(name));
+        TagKey<Block> key = TagKey.create(Registries.BLOCK, Constants.id(name));
+        BLOCK_TAGS.add(key);
+        return key;
     }
     public static TagKey<Block> createCommon(String name) {
-        return TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath("c", name));
+        TagKey<Block> key = TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath("c", name));
+        BLOCK_TAGS.add(key);
+        return key;
+    }
+
+    public static Iterable<TagKey<Block>> allBlockTags() {
+        return Collections.unmodifiableList(BLOCK_TAGS);
     }
 }

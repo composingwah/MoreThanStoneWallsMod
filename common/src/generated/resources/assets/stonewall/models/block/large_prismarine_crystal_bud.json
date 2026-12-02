@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "stonewall:block/large_prismarine_crystal_bud"
+  }
+}

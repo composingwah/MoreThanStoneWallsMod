@@ -1965,6 +1965,86 @@
       "required": false
     },
     {
+      "id": "stonewall:prismarine_crystal_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:budding_prismarine_crystal",
+      "required": false
+    },
+    {
+      "id": "stonewall:small_prismarine_crystal_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:medium_prismarine_crystal_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:large_prismarine_crystal_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:prismarine_crystal_cluster",
+      "required": false
+    },
+    {
+      "id": "stonewall:prismarine_crystal_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_crystal_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_prismarine_crystal_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_crystal_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_crystal_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_crystal_fence_gate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_crystal_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_crystal_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_crystal_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_prismarine_crystal_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:prismarine_adorned_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:prismarine_adorned_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:prismarine_adorned_brick_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:prismarine_adorned_brick_fence_gate",
+      "required": false
+    },
+    {
       "id": "stonewall:raw_iron_wall",
       "required": false
     },

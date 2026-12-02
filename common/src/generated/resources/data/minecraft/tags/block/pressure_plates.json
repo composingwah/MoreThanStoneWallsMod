@@ -117,6 +117,10 @@
       "required": false
     },
     {
+      "id": "stonewall:polished_prismarine_crystal_pressure_plate",
+      "required": false
+    },
+    {
       "id": "stonewall:cut_white_sandstone_pressure_plate",
       "required": false
     },

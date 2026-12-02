@@ -214,6 +214,16 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
             } else {
                 translatedmaterial = translatedvariant.replace("dark prismarinen", "dunkler prismarin");
             }
+        } else if (translatedvariant.contains("prismarine crystal")) {
+            if (translatedvariant.contains("budding prismarine crystal")) {
+                translatedmaterial = translatedvariant.replace("budding prismarine crystal", "prismarinkristallknospenblock");
+            } else if (translatedvariant.contains("prismarine crystal bud")) {
+                translatedmaterial = translatedvariant.replace("prismarine crystal bud", "prismarinkristallknospe");
+            } else if (translatedvariant.contains("prismarine crystal cluster")) {
+                translatedmaterial = translatedvariant.replace("prismarine crystal cluster", "prismarinkristallhaufen");
+            } else {
+                translatedmaterial = translatedvariant.replace("prismarine crystal", "prismarinkristall");
+            }
         } else if (translatedvariant.contains("prismarine")) {
             translatedmaterial = translatedvariant.replace("prismarine", "prismarin");
         } else if (translatedvariant.contains("soul sandstone")) {

@@ -151,7 +151,8 @@ public class StonewallBiomeTagProvider extends BiomeTagsProvider {
                 .addOptional(BOPBiomes.HOT_SPRINGS)
                 .addOptional(BOPBiomes.CRAG)
                 .addOptional(BOPBiomes.WASTELAND)
-                .addOptional(RUBiomes.CHALK_CLIFFS);
+                .addOptional(RUBiomes.CHALK_CLIFFS)
+                .addOptional(NSBiomes.WHITE_CLIFFS);
         tag(SWBiomeTags.STONY_CLIFFS_WHITELIST)
                 .addOptional(RUBiomes.DRY_BUSHLAND)
                 .addOptional(RUBiomes.OLD_GROWTH_FOREST)
@@ -226,6 +227,20 @@ public class StonewallBiomeTagProvider extends BiomeTagsProvider {
                 .addOptionalTag(Tags.Biomes.IS_MOUNTAIN_PEAK)
                 .addOptionalTag(Tags.Biomes.IS_MOUNTAIN_SLOPE)
                 .addOptional(RUBiomes.PRISMACHASM);
+        tag(SWBiomeTags.GENERATES_PRISMARINE_GEODES)
+                .addOptionalTag(BiomeTags.IS_OCEAN)
+                .addOptionalTag(BiomeTags.IS_BEACH)
+                .addOptional(Biomes.MUSHROOM_FIELDS)
+                .addOptional(Biomes.MANGROVE_SWAMP)
+                .addOptionalTag(Tags.Biomes.IS_OCEAN)
+                .addOptionalTag(Tags.Biomes.IS_BEACH)
+                .addOptional(RUBiomes.PRISMACHASM);
+        tag(SWBiomeTags.GENERATES_EXPOSED_PRISMARINE_GEODES)
+                .addOptionalTag(BiomeTags.IS_DEEP_OCEAN)
+                .addOptionalTag(Tags.Biomes.IS_DEEP_OCEAN)
+                .addOptional(Biomes.OCEAN)
+                .addOptional(Biomes.COLD_OCEAN)
+                .addOptional(RUBiomes.HYACINTH_DEEPS);
 
     }
 }

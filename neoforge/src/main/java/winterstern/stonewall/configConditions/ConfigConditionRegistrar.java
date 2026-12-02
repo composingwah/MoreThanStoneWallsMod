@@ -43,4 +43,7 @@ public class ConfigConditionRegistrar {
 
     public static final DeferredHolder<MapCodec<? extends ICondition>, MapCodec<EnableEmeraldGeodeCondition>> EMERALD_GEODE_GENERATION_ENABLE =
             CONDITION_CODECS.register("enable_emerald_geode_generation", () -> EnableEmeraldGeodeCondition.CODEC);
+
+    public static final DeferredHolder<MapCodec<? extends ICondition>, MapCodec<EnablePrismarineGeodeCondition>> PRISMARINE_GEODE_GENERATION_ENABLE =
+            CONDITION_CODECS.register("enable_prismarine_geode_generation", () -> EnablePrismarineGeodeCondition.CODEC);
 }

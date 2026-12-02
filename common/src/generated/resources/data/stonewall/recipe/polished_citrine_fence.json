@@ -14,7 +14,7 @@
   "group": "fences",
   "key": {
     "m": "stonewall:polished_citrine_block",
-    "s": "#c:gens/citrine"
+    "s": "#c:gems/citrine"
   },
   "pattern": [
     "msm",

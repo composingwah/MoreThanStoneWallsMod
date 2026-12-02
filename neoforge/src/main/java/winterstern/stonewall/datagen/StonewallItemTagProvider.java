@@ -12,8 +12,6 @@ import net.neoforged.neoforge.common.data.ItemTagsProvider;
 import net.regions_unexplored.registry.RUBlocks;
 import org.jspecify.annotations.NonNull;
 import winterstern.stonewall.Constants;
-import winterstern.stonewall.init.block.SWButtonBlock;
-import winterstern.stonewall.init.registry.SWBlocks;
 import winterstern.stonewall.init.registry.SWItemTags;
 import winterstern.stonewall.init.registry.SWItems;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
@@ -133,6 +131,7 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                                 else if (itemName.contains("quartz")) tag(SWItemTags.QUARTZ_SLABS).addOptional(item);
                                 else if (itemName.contains("citrine")) tag(SWItemTags.CITRINE_SLABS).addOptional(item);
                                 else if (itemName.contains("emerald")) tag(SWItemTags.EMERALD_SLABS).addOptional(item);
+                                else if (itemName.contains("prismarine_crystal")) tag(SWItemTags.PRISMARINE_CRYSTAL_SLABS).addOptional(item);
                             } else {
                                 if (itemName.contains("amethyst")) tag(SWItemTags.AMETHYST_BLOCKS).addOptional(item);
                                 else if (itemName.contains("malachite") && !itemName.startsWith("malachite_block")) tag(SWItemTags.MALACHITE_BLOCKS).addOptional(item);
@@ -143,6 +142,7 @@ public class StonewallItemTagProvider extends ItemTagsProvider {
                                 else if (itemName.contains("quartz")) tag(SWItemTags.QUARTZ_BLOCKS).addOptional(item);
                                 else if (itemName.contains("citrine")) tag(SWItemTags.CITRINE_BLOCKS).addOptional(item);
                                 else if (itemName.contains("emerald")) tag(SWItemTags.EMERALD_BLOCKS).addOptional(item);
+                                else if (itemName.contains("prismarine_crystal")) tag(SWItemTags.PRISMARINE_CRYSTAL_BLOCKS).addOptional(item);
                             }
 
                         }

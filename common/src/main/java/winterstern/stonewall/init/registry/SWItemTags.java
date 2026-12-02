@@ -6,9 +6,15 @@ import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 import winterstern.stonewall.Constants;
 
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
 public class SWItemTags {
     private SWItemTags() {
     }
+
+    private static final List<TagKey<Item>> ITEM_TAGS = new ArrayList<>();
 
 
     public static final TagKey<Item> COBBLESTONES_GRANITE = createCommon("cobblestones/granite");
@@ -22,9 +28,9 @@ public class SWItemTags {
     public static final TagKey<Item> COBBLESTONES_TRAVERTINE = createCommon("cobblestones/travertine");
     public static final TagKey<Item> COBBLESTONES_CHERT = createCommon("cobblestones/chert");
 
-    public static final TagKey<Item> SANDSTONE_WALLS = createCommon("sanstone/walls");
-    public static final TagKey<Item> UNCOLORED_SANDSTONE_WALLS = createCommon("sanstone/uncolored_walls");
-    public static final TagKey<Item> RED_SANDSTONE_WALLS = createCommon("sanstone/red_walls");
+    public static final TagKey<Item> SANDSTONE_WALLS = createCommon("sandstone/walls");
+    public static final TagKey<Item> UNCOLORED_SANDSTONE_WALLS = createCommon("sandstone/uncolored_walls");
+    public static final TagKey<Item> RED_SANDSTONE_WALLS = createCommon("sandstone/red_walls");
 
     public static final TagKey<Item> MOSSY = create("mossy");
 
@@ -66,12 +72,15 @@ public class SWItemTags {
     public static final TagKey<Item> QUARTZ_BLOCKS = create("quartz_blocks");
     public static final TagKey<Item> QUARTZ_SLABS = create("quartz_slabs");
 
-    public static final TagKey<Item> C_CITRINE = createCommon("gens/citrine");
+    public static final TagKey<Item> C_CITRINE = createCommon("gems/citrine");
     public static final TagKey<Item> CITRINE_BLOCKS = create("citrine_blocks");
     public static final TagKey<Item> CITRINE_SLABS = create("citrine_slabs");
 
     public static final TagKey<Item> EMERALD_BLOCKS = create("emerald_blocks");
     public static final TagKey<Item> EMERALD_SLABS = create("emerald_slabs");
+
+    public static final TagKey<Item> PRISMARINE_CRYSTAL_BLOCKS = create("prismarine_crystal_blocks");
+    public static final TagKey<Item> PRISMARINE_CRYSTAL_SLABS = create("prismarine_crystal_slabs");
 
     public static final TagKey<Item> ROSE_QUARTZ_BLOCKS = create("rose_quartz_blocks");
     public static final TagKey<Item> ROSE_QUARTZ_SLABS = create("rose_quartz_slabs");
@@ -84,10 +93,18 @@ public class SWItemTags {
     public static final TagKey<Item> LAMP_SLABS = create("lamp_slabs");
 
     public static TagKey<Item> create(String name) {
-        return TagKey.create(Registries.ITEM, Constants.id(name));
+        TagKey<Item> key = TagKey.create(Registries.ITEM, Constants.id(name));
+        ITEM_TAGS.add(key);
+        return key;
     }
     public static TagKey<Item> createCommon(String name) {
-        return TagKey.create(Registries.ITEM,  Identifier.fromNamespaceAndPath("c", name));
+        TagKey<Item> key = TagKey.create(Registries.ITEM,  Identifier.fromNamespaceAndPath("c", name));
+        ITEM_TAGS.add(key);
+        return key;
+    }
+
+    public static Iterable<TagKey<Item>> allItemTags() {
+        return Collections.unmodifiableList(ITEM_TAGS);
     }
 
 }

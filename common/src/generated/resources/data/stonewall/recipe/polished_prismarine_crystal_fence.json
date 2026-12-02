@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:polished_prismarine_crystal_fence"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "stonewall:polished_prismarine_crystal_block"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "fences",
+  "key": {
+    "m": "stonewall:polished_prismarine_crystal_block",
+    "s": "minecraft:prismarine_crystals"
+  },
+  "pattern": [
+    "msm",
+    "msm"
+  ],
+  "result": {
+    "count": 6,
+    "id": "stonewall:polished_prismarine_crystal_fence"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:polished_prismarine_crystal_fence"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "stonewall:polished_prismarine_crystal_block"
+      ]
+    }
+  ]
+}

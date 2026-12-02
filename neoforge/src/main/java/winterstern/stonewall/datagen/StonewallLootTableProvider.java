@@ -112,34 +112,51 @@ public class StonewallLootTableProvider extends LootTableProvider {
                             this.add(block, onlyIfRegistered(block, createSilkTouchOnlyTable(block)));
                         } else if (block instanceof SWGemClusterBlock) {
                             if (block.defaultBlockState().is(SWBlocks.EMERALD_CLUSTER.block().get())) {
-                                this.add(block, onlyIfRegistered(block, createMultipleOreDrops(block, SWItems.CITRINE_SHARD.get(), 1.0F, 2.0F)));
+                                this.add(block, onlyIfRegistered(block, createMultipleOreDrops(block, Items.EMERALD, 1.0F, 2.0F)));
                             } else if (block.defaultBlockState().is(SWBlocks.CITRINE_CLUSTER.block().get())) {
                                 this.add(block, onlyIfRegistered(block, createMultipleOreDrops(block, SWItems.CITRINE_SHARD.get(), 4.0F, 4.0F)));
+                            } else if (block.defaultBlockState().is(SWBlocks.PRISMARINE_CRYSTAL_CLUSTER.block().get())) {
+                                this.add(block, onlyIfRegistered(block, createMultipleOreDrops(block, Items.PRISMARINE_CRYSTALS, 4.0F, 4.0F)));
                             } else {
                                 this.add(block, onlyIfRegistered(block, createSilkTouchOnlyTable(block)));
                             }
-                        } else if (block instanceof SWBuddingGemBlock && block.getDescriptionId().contains("citrine")) {
-                            this.add(block, onlyIfRegistered(
-                                            block,
-                                            LootTable.lootTable().withPool(
-                                                    LootPool.lootPool()
-                                                            .setRolls(ConstantValue.exactly(1))
-                                                            .add(LootItem.lootTableItem(SWBlocks.CITRINE_BLOCK.item().get()))
-                                                            .when(ExplosionCondition.survivesExplosion())
-                                            )
-                                    )
-                            );
-                        } else if (block instanceof SWBuddingGemBlock && block.getDescriptionId().contains("emerald")) {
-                            this.add(block, onlyIfRegistered(
-                                            block,
-                                            LootTable.lootTable().withPool(
-                                                    LootPool.lootPool()
-                                                            .setRolls(ConstantValue.exactly(1))
-                                                            .add(LootItem.lootTableItem(SWBlocks.RAW_EMERALD.item().get()))
-                                                            .when(ExplosionCondition.survivesExplosion())
-                                            )
-                                    )
-                            );
+                        } else if (block instanceof SWBuddingGemBlock) {
+                            if (block.getDescriptionId().contains("citrine")) {
+                                this.add(block, onlyIfRegistered(
+                                                block,
+                                                LootTable.lootTable().withPool(
+                                                        LootPool.lootPool()
+                                                                .setRolls(ConstantValue.exactly(1))
+                                                                .add(LootItem.lootTableItem(SWBlocks.CITRINE_BLOCK.item().get()))
+                                                                .when(ExplosionCondition.survivesExplosion())
+                                                )
+                                        )
+                                );
+                            } else if (block.getDescriptionId().contains("emerald")) {
+                                this.add(block, onlyIfRegistered(
+                                                block,
+                                                LootTable.lootTable().withPool(
+                                                        LootPool.lootPool()
+                                                                .setRolls(ConstantValue.exactly(1))
+                                                                .add(LootItem.lootTableItem(SWBlocks.RAW_EMERALD.item().get()))
+                                                                .when(ExplosionCondition.survivesExplosion())
+                                                )
+                                        )
+                                );
+                            } else if (block.getDescriptionId().contains("prismarine")) {
+                                this.add(block, onlyIfRegistered(
+                                                block,
+                                                LootTable.lootTable().withPool(
+                                                        LootPool.lootPool()
+                                                                .setRolls(ConstantValue.exactly(1))
+                                                                .add(LootItem.lootTableItem(SWBlocks.PRISMARINE_CRYSTAL_BLOCK.item().get()))
+                                                                .when(ExplosionCondition.survivesExplosion())
+                                                )
+                                        )
+                                );
+                            } else {
+                                this.add(block, onlyIfRegistered(block, noDrop()));
+                            }
                         } else {
                             this.add(block, onlyIfRegistered(
                                             block,

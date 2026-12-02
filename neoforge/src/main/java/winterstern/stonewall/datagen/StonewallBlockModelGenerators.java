@@ -483,6 +483,16 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
         createGemCluster(SWBlocks.LARGE_EMERALD_BUD.block().get());
         createGemCluster(SWBlocks.EMERALD_CLUSTER.block().get());
 
+        this.folderedCubeModel(SWBlocks.PRISMARINE_CRYSTAL_BLOCK.block().get());
+        this.folderedCubeModel(SWBlocks.BUDDING_PRISMARINE_CRYSTAL.block().get());
+        this.folderedCubeModel(SWBlocks.POLISHED_PRISMARINE_CRYSTAL_BLOCK.block().get());
+        this.folderedCubeModel(SWBlocks.PRISMARINE_ADORNED_BRICKS.block().get());
+
+        createGemCluster(SWBlocks.SMALL_PRISMARINE_CRYSTAL_BUD.block().get());
+        createGemCluster(SWBlocks.MEDIUM_PRISMARINE_CRYSTAL_BUD.block().get());
+        createGemCluster(SWBlocks.LARGE_PRISMARINE_CRYSTAL_BUD.block().get());
+        createGemCluster(SWBlocks.PRISMARINE_CRYSTAL_CLUSTER.block().get());
+
         this.folderedCubeModel(SWBlocks.HARDENED_RESIN_BLOCK.block().get());
 
         this.folderedCubeModel(SWBlocks.TUFF_COAL_ORE.block().get());

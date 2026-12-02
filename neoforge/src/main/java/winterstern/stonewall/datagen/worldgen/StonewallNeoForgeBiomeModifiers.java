@@ -55,6 +55,8 @@ public final class StonewallNeoForgeBiomeModifiers {
 
     private static final ResourceKey<BiomeModifier> CITRINE_GEODE_GENERATION = biomeModifierKey("citrine_geode_generation");
     private static final ResourceKey<BiomeModifier> EMERALD_GEODE_GENERATION = biomeModifierKey("emerald_geode_generation");
+    private static final ResourceKey<BiomeModifier> PRISMARINE_GEODE_GENERATION = biomeModifierKey("prismarine_geode_generation");
+    private static final ResourceKey<BiomeModifier> EXPOSED_PRISMARINE_GEODE_GENERATION = biomeModifierKey("exposed_prismarine_geode_generation");
 
     private static final ResourceKey<BiomeModifier> REMOVE_VANILLA_STONE_BLOBS = biomeModifierKey("remove_vanilla_stone_blobs");
     private static final ResourceKey<BiomeModifier> REMOVE_VANILLA_DIRT_BLOBS = biomeModifierKey("remove_vanilla_dirt_blobs");
@@ -76,6 +78,8 @@ public final class StonewallNeoForgeBiomeModifiers {
                     conditions.accept(PACKED_SNOW_GENERATION, new EnablePackedSnowCondition());
                     conditions.accept(CITRINE_GEODE_GENERATION, new EnableCitrineGeodeCondition());
                     conditions.accept(EMERALD_GEODE_GENERATION, new EnableEmeraldGeodeCondition());
+                    conditions.accept(PRISMARINE_GEODE_GENERATION, new EnablePrismarineGeodeCondition());
+                    conditions.accept(EXPOSED_PRISMARINE_GEODE_GENERATION, new EnablePrismarineGeodeCondition());
     }
 
     public static void bootstrapBiomeModifiers(BootstrapContext<BiomeModifier> context) {
@@ -160,6 +164,16 @@ public final class StonewallNeoForgeBiomeModifiers {
         context.register(EMERALD_GEODE_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
                 biomes.getOrThrow(SWBiomeTags.GENERATES_EMERALD_GEODES),
                 HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.EMERALD_GEODE_PLACED)),
+                GenerationStep.Decoration.LOCAL_MODIFICATIONS
+        ));
+        context.register(PRISMARINE_GEODE_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
+                biomes.getOrThrow(SWBiomeTags.GENERATES_PRISMARINE_GEODES),
+                HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.PRISMARINE_GEODE_PLACED)),
+                GenerationStep.Decoration.LOCAL_MODIFICATIONS
+        ));
+        context.register(EXPOSED_PRISMARINE_GEODE_GENERATION, new BiomeModifiers.AddFeaturesBiomeModifier(
+                biomes.getOrThrow(BiomeTags.IS_DEEP_OCEAN),
+                HolderSet.direct(placedFeatures.getOrThrow(StonewallFeatureWorldGen.EXPOSED_PRISMARINE_GEODE_PLACED)),
                 GenerationStep.Decoration.LOCAL_MODIFICATIONS
         ));
         context.register(REMOVE_VANILLA_STONE_BLOBS, BiomeModifiers.RemoveFeaturesBiomeModifier.allSteps(

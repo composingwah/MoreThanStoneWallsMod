@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "stonewall:block/large_prismarine_crystal_bud"
+  }
+}

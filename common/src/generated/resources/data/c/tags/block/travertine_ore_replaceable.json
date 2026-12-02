@@ -3,6 +3,10 @@
     {
       "id": "natures_spirit:travertine",
       "required": false
+    },
+    {
+      "id": "stonewall:mossy_travertine",
+      "required": false
     }
   ]
 }

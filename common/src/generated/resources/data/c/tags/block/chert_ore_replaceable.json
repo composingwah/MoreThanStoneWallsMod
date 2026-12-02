@@ -11,6 +11,10 @@
     {
       "id": "natures_spirit:yellow_kaolin",
       "required": false
+    },
+    {
+      "id": "stonewall:mossy_chert",
+      "required": false
     }
   ]
 }

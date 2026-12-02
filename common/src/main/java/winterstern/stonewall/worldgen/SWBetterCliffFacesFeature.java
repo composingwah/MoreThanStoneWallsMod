@@ -114,6 +114,11 @@ public class SWBetterCliffFacesFeature extends Feature<SWBetterCliffFacesConfig>
                             placed = true;
                             break;
                         }
+                        if (belowState.is(NSBlocks.WHITE_CHALK.get())) {
+                            level.setBlock(placePos, NSBlocks.WHITE_CHALK.get().defaultBlockState(), 2);
+                            placed = true;
+                            break;
+                        }
                     }
                     if (belowState.is(Blocks.TERRACOTTA)) {
                         level.setBlock(placePos, Blocks.TERRACOTTA.defaultBlockState(), 2);

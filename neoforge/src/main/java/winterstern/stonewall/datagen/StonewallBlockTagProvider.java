@@ -2,6 +2,7 @@ package winterstern.stonewall.datagen;
 
 import biomesoplenty.api.block.BOPBlocks;
 import net.hibiscus.naturespirit.registration.NSBlocks;
+import net.hibiscus.naturespirit.registration.NSTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
@@ -19,6 +20,7 @@ import winterstern.stonewall.init.block.gem.SWBuddingGemBlock;
 import winterstern.stonewall.init.block.gem.SWGemClusterBlock;
 import winterstern.stonewall.init.registry.SWBlockTags;
 import winterstern.stonewall.init.registry.SWBlocks;
+import winterstern.stonewall.init.registry.compat.NaturesSpirit.SWCompatNSBlocks;
 import winterstern.stonewall.init.registry.compat.RegionsUnexplored.SWCompatRUBlocks;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
 
@@ -348,19 +350,33 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
         );
 
         // Adds blocks to tags manually
-        tag(BlockTags.FOXES_SPAWNABLE_ON).addOptional(SWBlocks.PACKED_SNOW.block().get());
-        tag(BlockTags.GOATS_SPAWNABLE_ON).addOptional(SWBlocks.PACKED_SNOW.block().get());
-        tag(BlockTags.RABBITS_SPAWNABLE_ON).addOptional(SWBlocks.PACKED_SNOW.block().get());
-        tag(BlockTags.WOLVES_SPAWNABLE_ON).addOptional(SWBlocks.PACKED_SNOW.block().get());
-        tag(BlockTags.OVERWORLD_CARVER_REPLACEABLES).addOptional(SWBlocks.PACKED_SNOW.block().get());
-        tag(BlockTags.GEODE_INVALID_BLOCKS).addOptional(SWBlocks.PACKED_SNOW.block().get());
-        tag(BlockTags.AZALEA_ROOT_REPLACEABLE).addOptional(SWBlocks.PACKED_SNOW.block().get());
-        tag(BlockTags.ICE_SPIKE_REPLACEABLE).addOptional(SWBlocks.PACKED_SNOW.block().get());
-        tag(BlockTags.AZALEA_GROWS_ON).addOptional(SWBlocks.PACKED_SNOW.block().get());
-        tag(SWBlockTags.SANDSTONE_WALLS).addOptional(Blocks.SANDSTONE_WALL).addOptional(Blocks.RED_SANDSTONE_WALL);
-        tag(SWBlockTags.UNCOLORED_SANDSTONE_WALLS).addOptional(Blocks.SANDSTONE_WALL);
-        tag(SWBlockTags.RED_SANDSTONE_WALLS).addOptional(Blocks.RED_SANDSTONE_WALL);
-        tag(BlockTags.DRAGON_IMMUNE).addOptional(Blocks.END_STONE_BRICKS)
+        tag(BlockTags.FOXES_SPAWNABLE_ON)
+                .addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(BlockTags.GOATS_SPAWNABLE_ON)
+                .addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(BlockTags.RABBITS_SPAWNABLE_ON)
+                .addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(BlockTags.WOLVES_SPAWNABLE_ON)
+                .addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(BlockTags.OVERWORLD_CARVER_REPLACEABLES)
+                .addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(BlockTags.GEODE_INVALID_BLOCKS)
+                .addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(BlockTags.AZALEA_ROOT_REPLACEABLE)
+                .addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(BlockTags.ICE_SPIKE_REPLACEABLE)
+                .addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(BlockTags.AZALEA_GROWS_ON)
+                .addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(SWBlockTags.SANDSTONE_WALLS)
+                .addOptional(Blocks.SANDSTONE_WALL)
+                .addOptional(Blocks.RED_SANDSTONE_WALL);
+        tag(SWBlockTags.UNCOLORED_SANDSTONE_WALLS)
+                .addOptional(Blocks.SANDSTONE_WALL);
+        tag(SWBlockTags.RED_SANDSTONE_WALLS)
+                .addOptional(Blocks.RED_SANDSTONE_WALL);
+        tag(BlockTags.DRAGON_IMMUNE)
+                .addOptional(Blocks.END_STONE_BRICKS)
                 .addOptional(Blocks.END_STONE_BRICK_SLAB)
                 .addOptional(Blocks.END_STONE_BRICK_STAIRS)
                 .addOptional(Blocks.END_STONE_BRICK_WALL)
@@ -378,15 +394,30 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 .addOptional(RUBlocks.MOSSY_STONE.get())
                 .addOptional(NSBlocks.TRAVERTINE.getMossyCobbled().get())
                 .addOptional(NSBlocks.TRAVERTINE.getMossyBricks().get());
-        tag(BlockTags.STONE_ORE_REPLACEABLES).addOptional(SWBlocks.MOSSY_STONE.block().get());
-        tag(BlockTags.DEEPSLATE_ORE_REPLACEABLES).addOptional(SWBlocks.MOSSY_DEEPSLATE.block().get());
-        tag(SWBlockTags.TUFF_ORE_REPLACEABLE).addOptional(Blocks.TUFF).addOptional(SWBlocks.MOSSY_TUFF.block().get());
-        tag(SWBlockTags.GRANITE_ORE_REPLACEABLE).addOptional(Blocks.GRANITE).addOptional(SWBlocks.MOSSY_GRANITE.block().get());
-        tag(SWBlockTags.DIORITE_ORE_REPLACEABLE).addOptional(Blocks.DIORITE).addOptional(SWBlocks.MOSSY_DIORITE.block().get());
-        tag(SWBlockTags.ANDESITE_ORE_REPLACEABLE).addOptional(Blocks.ANDESITE).addOptional(SWBlocks.MOSSY_ANDESITE.block().get());
-        tag(SWBlockTags.DRIPSTONE_ORE_REPLACEABLE).addOptional(Blocks.DRIPSTONE_BLOCK).addOptional(SWBlocks.MOSSY_DRIPSTONE_BLOCK.block().get());
-        tag(SWBlockTags.CALCITE_ORE_REPLACEABLE).addOptional(Blocks.CALCITE).addOptional(SWBlocks.MOSSY_CALCITE.block().get());
-        tag(SWBlockTags.BASALT_ORE_REPLACEABLE).addOptional(Blocks.SMOOTH_BASALT);
+        tag(BlockTags.STONE_ORE_REPLACEABLES)
+                .addOptional(SWBlocks.MOSSY_STONE.block().get());
+        tag(BlockTags.DEEPSLATE_ORE_REPLACEABLES)
+                .addOptional(SWBlocks.MOSSY_DEEPSLATE.block().get());
+        tag(SWBlockTags.TUFF_ORE_REPLACEABLE)
+                .addOptional(Blocks.TUFF)
+                .addOptional(SWBlocks.MOSSY_TUFF.block().get());
+        tag(SWBlockTags.GRANITE_ORE_REPLACEABLE)
+                .addOptional(Blocks.GRANITE)
+                .addOptional(SWBlocks.MOSSY_GRANITE.block().get());
+        tag(SWBlockTags.DIORITE_ORE_REPLACEABLE)
+                .addOptional(Blocks.DIORITE)
+                .addOptional(SWBlocks.MOSSY_DIORITE.block().get());
+        tag(SWBlockTags.ANDESITE_ORE_REPLACEABLE)
+                .addOptional(Blocks.ANDESITE)
+                .addOptional(SWBlocks.MOSSY_ANDESITE.block().get());
+        tag(SWBlockTags.DRIPSTONE_ORE_REPLACEABLE)
+                .addOptional(Blocks.DRIPSTONE_BLOCK)
+                .addOptional(SWBlocks.MOSSY_DRIPSTONE_BLOCK.block().get());
+        tag(SWBlockTags.CALCITE_ORE_REPLACEABLE)
+                .addOptional(Blocks.CALCITE)
+                .addOptional(SWBlocks.MOSSY_CALCITE.block().get());
+        tag(SWBlockTags.BASALT_ORE_REPLACEABLE
+        ).addOptional(Blocks.SMOOTH_BASALT);
         tag(SWBlockTags.CHALK_ORE_REPLACEABLE)
                 .addOptional(RUBlocks.CHALK.get())
                 .addOptional(SWCompatRUBlocks.MOSSY_CHALK.block().get());
@@ -394,11 +425,13 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 .addOptional(RUBlocks.ARGILLITE.get())
                 .addOptional(SWCompatRUBlocks.MOSSY_ARGILLITE.block().get());
         tag(SWBlockTags.TRAVERTINE_ORE_REPLACEABLE)
-                .addOptional(NSBlocks.TRAVERTINE.getBase().get());
+                .addOptional(NSBlocks.TRAVERTINE.getBase().get())
+                .addOptional(SWCompatNSBlocks.MOSSY_TRAVERTINE.block().get());
         tag(SWBlockTags.CHERT_ORE_REPLACEABLE)
                 .addOptional(NSBlocks.CHERT.getBase().get())
                 .addOptional(NSBlocks.KAOLIN.get())
-                .addOptional(NSBlocks.YELLOW_KAOLIN.get());
+                .addOptional(NSBlocks.YELLOW_KAOLIN.get())
+                .addOptional(SWCompatNSBlocks.MOSSY_CHERT.block().get());
         tag(SWBlockTags.NS_MIRROR_CHERT_ORE_REPLACEABLE)
                 .addOptionalTag(SWBlockTags.CHERT_ORE_REPLACEABLE);
         tag(SWBlockTags.ORES_IN_GROUND_CHERT)
@@ -421,11 +454,15 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 .addOptional(SWBlocks.MOSSY_DRIPSTONE_BLOCK.block().get())
                 .addOptional(SWCompatRUBlocks.MOSSY_CHALK.block().get())
                 .addOptional(SWCompatRUBlocks.MOSSY_ARGILLITE.block().get());
-        tag(BlockTags.DRIPSTONE_REPLACEABLE).addOptional(Blocks.CALCITE).addOptional(Blocks.DRIPSTONE_BLOCK)
+        tag(BlockTags.DRIPSTONE_REPLACEABLE)
+                .addOptional(Blocks.CALCITE)
+                .addOptional(Blocks.DRIPSTONE_BLOCK)
                 .addOptionalTag(SWBlockTags.ORES_IN_GROUND_DRIPSTONE)
                 .addOptionalTag(SWBlockTags.ORES_IN_GROUND_CALCITE)
                 .addOptionalTag(SWBlockTags.MOSSY_STONES);
-        tag(BlockTags.LUSH_GROUND_REPLACEABLE).addOptional(Blocks.CALCITE).addOptional(Blocks.DRIPSTONE_BLOCK)
+        tag(BlockTags.LUSH_GROUND_REPLACEABLE)
+                .addOptional(Blocks.CALCITE)
+                .addOptional(Blocks.DRIPSTONE_BLOCK)
                 .addOptionalTag(SWBlockTags.ORES_IN_GROUND_DRIPSTONE)
                 .addOptionalTag(SWBlockTags.ORES_IN_GROUND_CALCITE)
                 .addOptionalTag(SWBlockTags.MOSSY_STONES);
@@ -445,7 +482,9 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 .addOptional(RUBlocks.ARGILLITE.get())
                 .addOptional(RUBlocks.CHALK.get())
                 .addOptional(NSBlocks.CHERT.getBase().get())
-                .addOptional(NSBlocks.TRAVERTINE.getBase().get());
+                .addOptional(NSBlocks.TRAVERTINE.getBase().get())
+                .addOptionalTag(NSTags.Blocks.KAOLIN)
+                .addOptionalTag(NSTags.Blocks.CHALK);
         tag(SWBlockTags.NATURAL_UNDERGROUND_BLOCKS)
                 .addOptionalTag(SWBlockTags.STONES_OVERWORLD)
                 .addOptionalTag(BlockTags.BASE_STONE_OVERWORLD)
@@ -488,6 +527,7 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 .addOptional(Blocks.PODZOL)
                 .addOptional(Blocks.GRASS_BLOCK)
                 .addOptional(Blocks.MYCELIUM)
+                .addOptional(Blocks.CLAY)
                 .addOptional(Blocks.SNOW_BLOCK)
                 .addOptional(Blocks.PACKED_ICE)
                 .addOptional(Blocks.BLUE_ICE)
@@ -520,7 +560,9 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 .addOptional(BOPBlocks.BRIMSTONE)
                 .addOptional(BOPBlocks.MOSSY_BLACK_SAND)
                 .addOptional(NSBlocks.CHERT.getBase().get())
-                .addOptional(NSBlocks.TRAVERTINE.getBase().get());
+                .addOptional(NSBlocks.TRAVERTINE.getBase().get())
+                .addOptionalTag(NSTags.Blocks.KAOLIN)
+                .addOptionalTag(NSTags.Blocks.CHALK);
         tag(SWBlockTags.STONY_CLIFFS_REPLACEABLE)
                 .addOptionalTag(RUBlockTags.SILT_ALL)
                 .addOptionalTag(RUBlockTags.PEAT_ALL)
@@ -533,6 +575,7 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 .addOptional(Blocks.MUD)
                 .addOptional(Blocks.PODZOL)
                 .addOptional(Blocks.MYCELIUM)
+                .addOptional(Blocks.CLAY)
                 .addOptional(BOPBlocks.MOSSY_BLACK_SAND)
                 .addOptional(BOPBlocks.BLACK_SAND)
                 .addOptional(BOPBlocks.ORANGE_SAND)
@@ -561,5 +604,46 @@ public class StonewallBlockTagProvider extends BlockTagsProvider {
                 .addOptional(NSBlocks.RED_MOSS_BLOCK.get());
         tag(BlockTags.GEODE_INVALID_BLOCKS)
                 .addOptional(SWBlocks.PACKED_SNOW.block().get());
+        tag(SWBlockTags.EXPOSED_PRISMARINE_GEODE_CANNOT_REPLACE)
+                .addOptional(Blocks.WATER)
+                .addOptional(Blocks.BUBBLE_COLUMN)
+                .addOptional(Blocks.SEA_PICKLE)
+                .addOptional(Blocks.SEAGRASS)
+                .addOptional(Blocks.TALL_SEAGRASS)
+                .addOptional(Blocks.KELP)
+                .addOptional(Blocks.KELP_PLANT)
+                .addOptionalTag(BlockTags.CORAL_BLOCKS)
+                .addOptionalTag(BlockTags.CORALS)
+                .addOptionalTag(BlockTags.WALL_CORALS)
+                .addOptionalTag(BlockTags.CORAL_PLANTS)
+                .addOptionalTag(BlockTags.FEATURES_CANNOT_REPLACE)
+                .addOptionalTag(BlockTags.AIR)
+                .addOptionalTag(BlockTags.GEODE_INVALID_BLOCKS);
+        tag(BlockTags.MOSS_REPLACEABLE)
+                .addOptionalTag(SWBlockTags.MOSSY_STONES);
+        tag(BlockTags.BATS_SPAWNABLE_ON)
+                .addOptional(Blocks.AMETHYST_BLOCK)
+                .addOptional(SWBlocks.CITRINE_BLOCK.block().get())
+                .addOptional(SWBlocks.RAW_EMERALD.block().get())
+                .addOptional(SWBlocks.PRISMARINE_CRYSTAL_BLOCK.block().get())
+                .addOptionalTag(SWBlockTags.MOSSY_STONES)
+                .addOptionalTag(Tags.Blocks.ORES)
+                .addOptionalTag(Tags.Blocks.BUDDING_BLOCKS)
+                .addOptionalTag(Tags.Blocks.BUDS)
+                .addOptionalTag(Tags.Blocks.CLUSTERS);
+        tag(BlockTags.SUPPORTS_AZALEA)
+                .addOptionalTag(SWBlockTags.MOSSY_STONES);
+        tag(BlockTags.SUPPORTS_BIG_DRIPLEAF)
+                .addOptionalTag(SWBlockTags.MOSSY_STONES);
+        tag(BlockTags.SUPPORTS_DRY_VEGETATION)
+                .addOptionalTag(SWBlockTags.MOSSY_STONES);
+        tag(BlockTags.SUPPORTS_SMALL_DRIPLEAF)
+                .addOptionalTag(SWBlockTags.MOSSY_STONES);
+        tag(BlockTags.SUPPORTS_STEM_FRUIT)
+                .addOptionalTag(SWBlockTags.MOSSY_STONES);
+        tag(RUBlockTags.CATTAIL_CAN_SURVIVE_ON)
+                .addOptionalTag(SWBlockTags.MOSSY_STONES);
+        tag(RUBlockTags.SUPPORTS_GRASS_SPROUTS)
+                .addOptionalTag(SWBlockTags.MOSSY_STONES);
     }
 }

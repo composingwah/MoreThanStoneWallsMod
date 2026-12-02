@@ -4,7 +4,6 @@ import net.minecraft.core.*;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.tags.BlockTags;
-import net.minecraft.util.random.Weighted;
 import net.minecraft.util.random.WeightedList;
 import net.minecraft.util.valueproviders.ConstantInt;
 import net.minecraft.util.valueproviders.UniformInt;
@@ -25,7 +24,6 @@ import net.minecraft.world.level.levelgen.feature.stateproviders.WeightedStatePr
 import net.minecraft.world.level.levelgen.placement.*;
 import net.minecraft.world.level.levelgen.structure.templatesystem.TagMatchTest;
 import net.minecraft.world.level.material.Fluids;
-import winterstern.stonewall.StonewallNeoForge;
 import winterstern.stonewall.init.registry.SWBiomeTags;
 import winterstern.stonewall.init.registry.SWBlockTags;
 import winterstern.stonewall.init.registry.SWBlocks;
@@ -206,7 +204,7 @@ public final class StonewallFeatureProvider {
                 Feature.GEODE,
                 new GeodeConfiguration(
                         new GeodeBlockSettings(
-                                BlockStateProvider.simple(Blocks.AIR),
+                                BlockStateProvider.simple(Blocks.CAVE_AIR),
                                 BlockStateProvider.simple(SWBlocks.CITRINE_BLOCK.defaultBlockState()),
                                 BlockStateProvider.simple(SWBlocks.BUDDING_CITRINE.defaultBlockState()),
                                 BlockStateProvider.simple(Blocks.SMOOTH_QUARTZ.defaultBlockState()),
@@ -247,21 +245,17 @@ public final class StonewallFeatureProvider {
                 Feature.GEODE,
                 new GeodeConfiguration(
                         new GeodeBlockSettings(
-                                RuleBasedStateProvider.ifTrueThenProvide(
-                                        BlockPredicate.solid(),
-                                        Blocks.AIR
+                                BlockStateProvider.simple(Blocks.CAVE_AIR),
+                                new WeightedStateProvider(WeightedList.<BlockState>builder()
+                                        .add(Blocks.CALCITE.defaultBlockState(), 10)
+                                        .add(SWBlocks.CALCITE_EMERALD_ORE.defaultBlockState(), 3)
+                                        .build()
                                 ),
-                                RuleBasedStateProvider.ifTrueThenProvide(
-                                        BlockPredicate.solid(),
-                                        new WeightedStateProvider(WeightedList.<BlockState>builder()
-                                                .add(Blocks.CALCITE.defaultBlockState(), 10)
-                                                .add(SWBlocks.CALCITE_EMERALD_ORE.defaultBlockState(), 3)
-                                                .build()
+                                RuleBasedStateProvider
+                                        .builder(
+                                                BlockStateProvider.simple(Blocks.CALCITE)
                                         )
-                                ),
-                                RuleBasedStateProvider.ifTrueThenProvide(
-                                        BlockPredicate.allOf(
-                                                BlockPredicate.solid(),
+                                        .ifTrueThenProvide(
                                                 BlockPredicate.not(
                                                         BlockPredicate.anyOf(
                                                                 BlockPredicate.matchesFluids(Direction.UP.getUnitVec3i(), Fluids.LAVA),
@@ -271,14 +265,15 @@ public final class StonewallFeatureProvider {
                                                                 BlockPredicate.matchesFluids(Direction.SOUTH.getUnitVec3i(), Fluids.LAVA),
                                                                 BlockPredicate.matchesFluids(Direction.WEST.getUnitVec3i(), Fluids.LAVA)
                                                         )
+                                                ),
+                                                new WeightedStateProvider(WeightedList.<BlockState>builder()
+                                                        .add(SWBlocks.RAW_EMERALD.defaultBlockState(), 20)
+                                                        .add(SWBlocks.CALCITE_EMERALD_ORE.defaultBlockState(), 10)
+                                                        .add(SWBlocks.BUDDING_EMERALD.defaultBlockState(), 3)
+                                                        .build()
                                                 )
-                                        ),
-                                        new WeightedStateProvider(WeightedList.<BlockState>builder()
-                                                .add(SWBlocks.RAW_EMERALD.defaultBlockState(), 20)
-                                                .add(SWBlocks.BUDDING_EMERALD.defaultBlockState(), 3)
-                                                .build()
                                         )
-                                ),
+                                        .build(),
                                 RuleBasedStateProvider.ifTrueThenProvide(
                                         BlockPredicate.solid(),
                                         new WeightedStateProvider(WeightedList.<BlockState>builder()
@@ -312,8 +307,95 @@ public final class StonewallFeatureProvider {
                                 2
                         ),
                         0.06,
-                        0.01,
-                        false,
+                        0.1,
+                        true,
+                        UniformInt.of(4, 6),
+                        UniformInt.of(3, 4),
+                        UniformInt.of(1, 2),
+                        -16,
+                        16,
+                        0.03,
+                        1
+                )
+        ));
+
+        context.register(StonewallFeatureWorldGen.PRISMARINE_GEODE, new ConfiguredFeature<>(
+                Feature.GEODE,
+                new GeodeConfiguration(
+                        new GeodeBlockSettings(
+                                BlockStateProvider.simple(Blocks.CAVE_AIR),
+                                BlockStateProvider.simple(SWBlocks.PRISMARINE_CRYSTAL_BLOCK.defaultBlockState()),
+                                BlockStateProvider.simple(SWBlocks.BUDDING_PRISMARINE_CRYSTAL.defaultBlockState()),
+                                BlockStateProvider.simple(Blocks.CALCITE.defaultBlockState()),
+                                BlockStateProvider.simple(Blocks.SMOOTH_BASALT.defaultBlockState()),
+                                List.of(
+                                        SWBlocks.SMALL_PRISMARINE_CRYSTAL_BUD.defaultBlockState(),
+                                        SWBlocks.MEDIUM_PRISMARINE_CRYSTAL_BUD.defaultBlockState(),
+                                        SWBlocks.LARGE_PRISMARINE_CRYSTAL_BUD.defaultBlockState(),
+                                        SWBlocks.PRISMARINE_CRYSTAL_CLUSTER.defaultBlockState()
+                                ),
+                                BlockTags.FEATURES_CANNOT_REPLACE,
+                                BlockTags.GEODE_INVALID_BLOCKS
+                        ),
+                        new GeodeLayerSettings(
+                                1.4,
+                                2.0,
+                                2.8,
+                                3.9
+                        ),
+                        new GeodeCrackSettings(
+                                0.2,
+                                3.0,
+                                2
+                        ),
+                        0.9,
+                        0.04,
+                        true,
+                        UniformInt.of(3, 6),
+                        UniformInt.of(3, 4),
+                        UniformInt.of(1, 2),
+                        -16,
+                        16,
+                        0.04,
+                        1
+                )
+        ));
+        context.register(StonewallFeatureWorldGen.EXPOSED_PRISMARINE_GEODE, new ConfiguredFeature<>(
+                Feature.GEODE,
+                new GeodeConfiguration(
+                        new GeodeBlockSettings(
+                                BlockStateProvider.simple(Blocks.WATER),
+                                new WeightedStateProvider(WeightedList.<BlockState>builder()
+                                        .add(Blocks.PRISMARINE.defaultBlockState())
+                                        .add(SWBlocks.PRISMARINE_CRYSTAL_BLOCK.defaultBlockState())
+                                        .build()
+                                ),
+                                BlockStateProvider.simple(SWBlocks.BUDDING_PRISMARINE_CRYSTAL.defaultBlockState()),
+                                BlockStateProvider.simple(Blocks.CALCITE),
+                                BlockStateProvider.simple(Blocks.SMOOTH_BASALT),
+                                List.of(
+                                        SWBlocks.SMALL_PRISMARINE_CRYSTAL_BUD.defaultBlockState(),
+                                        SWBlocks.MEDIUM_PRISMARINE_CRYSTAL_BUD.defaultBlockState(),
+                                        SWBlocks.LARGE_PRISMARINE_CRYSTAL_BUD.defaultBlockState(),
+                                        SWBlocks.PRISMARINE_CRYSTAL_CLUSTER.defaultBlockState()
+                                ),
+                                SWBlockTags.EXPOSED_PRISMARINE_GEODE_CANNOT_REPLACE,
+                                BlockTags.GEODE_INVALID_BLOCKS
+                        ),
+                        new GeodeLayerSettings(
+                                1.8,
+                                2.3,
+                                3.1,
+                                3.9
+                        ),
+                        new GeodeCrackSettings(
+                                0.0,
+                                3.0,
+                                2
+                        ),
+                        0.9,
+                        0.08,
+                        true,
                         UniformInt.of(4, 6),
                         UniformInt.of(3, 4),
                         UniformInt.of(1, 2),
@@ -508,6 +590,43 @@ public final class StonewallFeatureProvider {
                                 RarityFilter.onAverageOnceEvery(20),
                                 InSquarePlacement.spread(),
                                 HeightRangePlacement.uniform(VerticalAnchor.aboveBottom(6), VerticalAnchor.absolute(40)),
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(StonewallFeatureWorldGen.PRISMARINE_GEODE_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(StonewallFeatureWorldGen.PRISMARINE_GEODE),
+                        List.of(
+                                RarityFilter.onAverageOnceEvery(20),
+                                InSquarePlacement.spread(),
+                                HeightRangePlacement.uniform(VerticalAnchor.aboveBottom(6), VerticalAnchor.absolute(10)),
+                                BlockPredicateFilter.forPredicate(
+                                        BlockPredicate.solid(new Vec3i(0, 15, 0))
+                                ),
+                                BiomeFilter.biome()
+                        )
+                )
+        );
+        context.register(StonewallFeatureWorldGen.EXPOSED_PRISMARINE_GEODE_PLACED,
+                new PlacedFeature(
+                        configuredFeatures.getOrThrow(StonewallFeatureWorldGen.EXPOSED_PRISMARINE_GEODE),
+                        List.of(
+                                RarityFilter.onAverageOnceEvery(16),
+                                InSquarePlacement.spread(),
+                                HeightmapPlacement.onHeightmap(Heightmap.Types.OCEAN_FLOOR_WG),
+                                EnvironmentScanPlacement.scanningFor(
+                                        Direction.DOWN,
+                                        BlockPredicate.not(
+                                                BlockPredicate.matchesTag(BlockTags.GEODE_INVALID_BLOCKS)
+                                        ), 16
+                                        ),
+                                RandomOffsetPlacement.vertical(UniformInt.of(-8, 8)),
+                                BlockPredicateFilter.forPredicate(
+                                        BlockPredicate.not(
+                                                BlockPredicate.matchesTag(new Vec3i(0, 15, 0), BlockTags.AIR)
+                                        )
+                                ),
                                 BiomeFilter.biome()
                         )
                 )

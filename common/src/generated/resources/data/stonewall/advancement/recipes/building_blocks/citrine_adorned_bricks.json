@@ -7,11 +7,11 @@
   ],
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "hasTagKey[minecraft:item / c:gens/citrine]": {
+    "hasTagKey[minecraft:item / c:gems/citrine]": {
       "conditions": {
         "items": [
           {
-            "items": "#c:gens/citrine"
+            "items": "#c:gems/citrine"
           }
         ]
       },
@@ -27,7 +27,7 @@
   "requirements": [
     [
       "has_the_recipe",
-      "hasTagKey[minecraft:item / c:gens/citrine]"
+      "hasTagKey[minecraft:item / c:gems/citrine]"
     ]
   ],
   "rewards": {

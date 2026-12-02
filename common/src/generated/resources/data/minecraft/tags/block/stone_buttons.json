@@ -109,6 +109,10 @@
       "required": false
     },
     {
+      "id": "stonewall:polished_prismarine_crystal_button",
+      "required": false
+    },
+    {
       "id": "stonewall:cut_white_sandstone_button",
       "required": false
     },
