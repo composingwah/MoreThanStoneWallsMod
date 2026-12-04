@@ -40,9 +40,7 @@ dependencies {
 
     compileOnly "maven.modrinth:WBvnqHfV:fXzcxJN1"
 
-    //compileOnly "maven.modrinth:MdlnLS7Q:sJkHLj3l"
-
-    //compileOnly "maven.modrinth:sbJh4AZw:IVezDjyi"
+    //compileOnly "maven.modrinth:supplementaries:$minecraft_version-$supplementaries_version-neoforge"
 }
 
 configurations {

@@ -1161,148 +1161,52 @@ public class SWBlockFamilies { // Basically only used for Datagen
             .stairs(SWBlocks.RAW_GOLD_STAIRS.block().get())
             .wall(SWBlocks.RAW_GOLD_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
-    public static final BlockFamily WHITE_WOOL = familyBuilder(Blocks.WHITE_WOOL)
-            .slab(SWBlocks.WHITE_WOOL_SLAB.block().get())
-            .stairs(SWBlocks.WHITE_WOOL_STAIRS.block().get())
-            .getFamily();
-    public static final BlockFamily LIGHT_GRAY_WOOL = familyBuilder(Blocks.LIGHT_GRAY_WOOL)
-            .slab(SWBlocks.LIGHT_GRAY_WOOL_SLAB.block().get())
-            .stairs(SWBlocks.LIGHT_GRAY_WOOL_STAIRS.block().get())
-            .getFamily();
-    public static final BlockFamily GRAY_WOOL = familyBuilder(Blocks.GRAY_WOOL)
-            .slab(SWBlocks.GRAY_WOOL_SLAB.block().get())
-            .stairs(SWBlocks.GRAY_WOOL_STAIRS.block().get())
-            .getFamily();
-    public static final BlockFamily BLACK_WOOL = familyBuilder(Blocks.BLACK_WOOL)
-            .slab(SWBlocks.BLACK_WOOL_SLAB.block().get())
-            .stairs(SWBlocks.BLACK_WOOL_STAIRS.block().get())
-            .getFamily();
-    public static final BlockFamily BROWN_WOOL = familyBuilder(Blocks.BROWN_WOOL)
-            .slab(SWBlocks.BROWN_WOOL_SLAB.block().get())
-            .stairs(SWBlocks.BROWN_WOOL_STAIRS.block().get())
-            .getFamily();
-    public static final BlockFamily RED_WOOL = familyBuilder(Blocks.RED_WOOL)
-            .slab(SWBlocks.RED_WOOL_SLAB.block().get())
-            .stairs(SWBlocks.RED_WOOL_STAIRS.block().get())
-            .getFamily();
-    public static final BlockFamily ORANGE_WOOL = familyBuilder(Blocks.ORANGE_WOOL)
-            .slab(SWBlocks.ORANGE_WOOL_SLAB.block().get())
-            .stairs(SWBlocks.ORANGE_WOOL_STAIRS.block().get())
-            .getFamily();
-    public static final BlockFamily YELLOW_WOOL = familyBuilder(Blocks.YELLOW_WOOL)
-            .slab(SWBlocks.YELLOW_WOOL_SLAB.block().get())
-            .stairs(SWBlocks.YELLOW_WOOL_STAIRS.block().get())
-            .getFamily();
-    public static final BlockFamily LIME_WOOL = familyBuilder(Blocks.LIME_WOOL)
-            .slab(SWBlocks.LIME_WOOL_SLAB.block().get())
-            .stairs(SWBlocks.LIME_WOOL_STAIRS.block().get())
-            .getFamily();
-    public static final BlockFamily GREEN_WOOL = familyBuilder(Blocks.GREEN_WOOL)
-            .slab(SWBlocks.GREEN_WOOL_SLAB.block().get())
-            .stairs(SWBlocks.GREEN_WOOL_STAIRS.block().get())
-            .getFamily();
-    public static final BlockFamily CYAN_WOOL = familyBuilder(Blocks.CYAN_WOOL)
-            .slab(SWBlocks.CYAN_WOOL_SLAB.block().get())
-            .stairs(SWBlocks.CYAN_WOOL_STAIRS.block().get())
-            .getFamily();
-    public static final BlockFamily LIGHT_BLUE_WOOL = familyBuilder(Blocks.LIGHT_BLUE_WOOL)
-            .slab(SWBlocks.LIGHT_BLUE_WOOL_SLAB.block().get())
-            .stairs(SWBlocks.LIGHT_BLUE_WOOL_STAIRS.block().get())
-            .getFamily();
-    public static final BlockFamily BLUE_WOOL = familyBuilder(Blocks.BLUE_WOOL)
-            .slab(SWBlocks.BLUE_WOOL_SLAB.block().get())
-            .stairs(SWBlocks.BLUE_WOOL_STAIRS.block().get())
-            .getFamily();
-    public static final BlockFamily PURPLE_WOOL = familyBuilder(Blocks.PURPLE_WOOL)
-            .slab(SWBlocks.PURPLE_WOOL_SLAB.block().get())
-            .stairs(SWBlocks.PURPLE_WOOL_STAIRS.block().get())
-            .getFamily();
-    public static final BlockFamily MAGENTA_WOOL = familyBuilder(Blocks.MAGENTA_WOOL)
-            .slab(SWBlocks.MAGENTA_WOOL_SLAB.block().get())
-            .stairs(SWBlocks.MAGENTA_WOOL_STAIRS.block().get())
-            .getFamily();
-    public static final BlockFamily PINK_WOOL = familyBuilder(Blocks.PINK_WOOL)
-            .slab(SWBlocks.PINK_WOOL_SLAB.block().get())
-            .stairs(SWBlocks.PINK_WOOL_STAIRS.block().get())
-            .getFamily();
     public static final BlockFamily WHITE_CONCRETE = familyBuilder(Blocks.WHITE_CONCRETE)
-            .slab(SWBlocks.WHITE_CONCRETE_SLAB.block().get())
-            .stairs(SWBlocks.WHITE_CONCRETE_STAIRS.block().get())
             .wall(SWBlocks.WHITE_CONCRETE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily LIGHT_GRAY_CONCRETE = familyBuilder(Blocks.LIGHT_GRAY_CONCRETE)
-            .slab(SWBlocks.LIGHT_GRAY_CONCRETE_SLAB.block().get())
-            .stairs(SWBlocks.LIGHT_GRAY_CONCRETE_STAIRS.block().get())
             .wall(SWBlocks.LIGHT_GRAY_CONCRETE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily GRAY_CONCRETE = familyBuilder(Blocks.GRAY_CONCRETE)
-            .slab(SWBlocks.GRAY_CONCRETE_SLAB.block().get())
-            .stairs(SWBlocks.GRAY_CONCRETE_STAIRS.block().get())
             .wall(SWBlocks.GRAY_CONCRETE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily BLACK_CONCRETE = familyBuilder(Blocks.BLACK_CONCRETE)
-            .slab(SWBlocks.BLACK_CONCRETE_SLAB.block().get())
-            .stairs(SWBlocks.BLACK_CONCRETE_STAIRS.block().get())
             .wall(SWBlocks.BLACK_CONCRETE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily BROWN_CONCRETE = familyBuilder(Blocks.BROWN_CONCRETE)
-            .slab(SWBlocks.BROWN_CONCRETE_SLAB.block().get())
-            .stairs(SWBlocks.BROWN_CONCRETE_STAIRS.block().get())
             .wall(SWBlocks.BROWN_CONCRETE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily RED_CONCRETE = familyBuilder(Blocks.RED_CONCRETE)
-            .slab(SWBlocks.RED_CONCRETE_SLAB.block().get())
-            .stairs(SWBlocks.RED_CONCRETE_STAIRS.block().get())
             .wall(SWBlocks.RED_CONCRETE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily ORANGE_CONCRETE = familyBuilder(Blocks.ORANGE_CONCRETE)
-            .slab(SWBlocks.ORANGE_CONCRETE_SLAB.block().get())
-            .stairs(SWBlocks.ORANGE_CONCRETE_STAIRS.block().get())
             .wall(SWBlocks.ORANGE_CONCRETE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily YELLOW_CONCRETE = familyBuilder(Blocks.YELLOW_CONCRETE)
-            .slab(SWBlocks.YELLOW_CONCRETE_SLAB.block().get())
-            .stairs(SWBlocks.YELLOW_CONCRETE_STAIRS.block().get())
             .wall(SWBlocks.YELLOW_CONCRETE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily LIME_CONCRETE = familyBuilder(Blocks.LIME_CONCRETE)
-            .slab(SWBlocks.LIME_CONCRETE_SLAB.block().get())
-            .stairs(SWBlocks.LIME_CONCRETE_STAIRS.block().get())
             .wall(SWBlocks.LIME_CONCRETE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily GREEN_CONCRETE = familyBuilder(Blocks.GREEN_CONCRETE)
-            .slab(SWBlocks.GREEN_CONCRETE_SLAB.block().get())
-            .stairs(SWBlocks.GREEN_CONCRETE_STAIRS.block().get())
             .wall(SWBlocks.GREEN_CONCRETE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily CYAN_CONCRETE = familyBuilder(Blocks.CYAN_CONCRETE)
-            .slab(SWBlocks.CYAN_CONCRETE_SLAB.block().get())
-            .stairs(SWBlocks.CYAN_CONCRETE_STAIRS.block().get())
             .wall(SWBlocks.CYAN_CONCRETE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily LIGHT_BLUE_CONCRETE = familyBuilder(Blocks.LIGHT_BLUE_CONCRETE)
-            .slab(SWBlocks.LIGHT_BLUE_CONCRETE_SLAB.block().get())
-            .stairs(SWBlocks.LIGHT_BLUE_CONCRETE_STAIRS.block().get())
             .wall(SWBlocks.LIGHT_BLUE_CONCRETE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily BLUE_CONCRETE = familyBuilder(Blocks.BLUE_CONCRETE)
-            .slab(SWBlocks.BLUE_CONCRETE_SLAB.block().get())
-            .stairs(SWBlocks.BLUE_CONCRETE_STAIRS.block().get())
             .wall(SWBlocks.BLUE_CONCRETE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily PURPLE_CONCRETE = familyBuilder(Blocks.PURPLE_CONCRETE)
-            .slab(SWBlocks.PURPLE_CONCRETE_SLAB.block().get())
-            .stairs(SWBlocks.PURPLE_CONCRETE_STAIRS.block().get())
             .wall(SWBlocks.PURPLE_CONCRETE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily MAGENTA_CONCRETE = familyBuilder(Blocks.MAGENTA_CONCRETE)
-            .slab(SWBlocks.MAGENTA_CONCRETE_SLAB.block().get())
-            .stairs(SWBlocks.MAGENTA_CONCRETE_STAIRS.block().get())
             .wall(SWBlocks.MAGENTA_CONCRETE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily PINK_CONCRETE = familyBuilder(Blocks.PINK_CONCRETE)
-            .slab(SWBlocks.PINK_CONCRETE_SLAB.block().get())
-            .stairs(SWBlocks.PINK_CONCRETE_STAIRS.block().get())
             .wall(SWBlocks.PINK_CONCRETE_WALL.block().get())
             .generateStonecutterRecipe().getFamily();
     public static final BlockFamily TERRACOTTA = familyBuilder(Blocks.TERRACOTTA)

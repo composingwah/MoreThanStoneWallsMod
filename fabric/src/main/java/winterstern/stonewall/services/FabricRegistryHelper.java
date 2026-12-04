@@ -1,5 +1,6 @@
 package winterstern.stonewall.services;
 
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 import net.minecraft.core.Holder;
 import net.minecraft.core.Registry;
@@ -8,7 +9,6 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.sounds.SoundEvent;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
@@ -20,6 +20,7 @@ import winterstern.stonewall.Constants;
 import winterstern.stonewall.services.types.IRegistryHelper;
 import winterstern.stonewall.services.util.RegistryHandle;
 
+import java.util.List;
 import java.util.function.*;
 
 public class FabricRegistryHelper implements IRegistryHelper {
@@ -68,6 +69,18 @@ public class FabricRegistryHelper implements IRegistryHelper {
     }
 
     @Override
+    public void addBlockAlias(Identifier oldId, Identifier newId) {
+        if (BuiltInRegistries.BLOCK.containsKey(oldId)) return;
+        BuiltInRegistries.BLOCK.addAlias(oldId, newId);
+    }
+
+    @Override
+    public void addItemAlias(Identifier oldId, Identifier newId) {
+        if (BuiltInRegistries.ITEM.containsKey(oldId)) return;
+        BuiltInRegistries.ITEM.addAlias(oldId, newId);
+    }
+
+    @Override
     public RegistryHandle<CreativeModeTab> registerCreativeTab(String name, Supplier<ItemStack> icon, Consumer<CreativeTabOutput> entries) {
         Identifier id = Constants.id(name);
         CreativeModeTab registered = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, id, FabricCreativeModeTab.builder()
@@ -89,21 +102,18 @@ public class FabricRegistryHelper implements IRegistryHelper {
     }
 
     @Override
-    public RegistryHandle<SoundEvent> registerSoundEvent(String registryName) {
-        Identifier id = Constants.id(registryName);
-        Identifier location = Identifier.fromNamespaceAndPath(Constants.MOD_ID, registryName);
-        SoundEvent registered = Registry.register(BuiltInRegistries.SOUND_EVENT, id, SoundEvent.createVariableRangeEvent(location));
-        return new RegistryHandle<>() {
-            @Override
-            public Identifier id() {
-                return id;
-            }
-
-            @Override
-            public SoundEvent get() {
-                return registered;
-            }
-        };
+    public void addToCreativeTab(ResourceKey<CreativeModeTab> tab, TabInsertion mode, Supplier<ItemStack> anchor, List<Supplier<ItemStack>> entries) {
+        CreativeModeTabEvents.modifyOutputEvent(tab).register(
+                output -> {
+                    List<ItemStack> toAdd = entries.stream().map(Supplier::get).toList();
+                    switch (mode) {
+                        case APPEND -> toAdd.forEach(output::accept);
+                        case PREPEND -> toAdd.forEach(output::prepend);
+                        case BEFORE -> output.insertBefore(anchor.get().getItem(), toAdd);
+                        case AFTER -> output.insertAfter(anchor.get().getItem(), toAdd.reversed());
+                    }
+                }
+        );
     }
 
     @Override

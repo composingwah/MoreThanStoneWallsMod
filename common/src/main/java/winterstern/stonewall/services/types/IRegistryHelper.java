@@ -3,8 +3,8 @@ package winterstern.stonewall.services.types;
 import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.sounds.SoundEvent;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
@@ -17,6 +17,7 @@ import winterstern.stonewall.Constants;
 import winterstern.stonewall.services.util.BlockWithItemRegistryHandle;
 import winterstern.stonewall.services.util.RegistryHandle;
 
+import java.util.List;
 import java.util.function.*;
 
 
@@ -37,9 +38,27 @@ public interface IRegistryHelper {
 
     <T extends Item> RegistryHandle<T> registerItem(String name, Function<Item.Properties, T> item);
 
+    void addBlockAlias(Identifier oldId, Identifier newId);
+
+    void addItemAlias(Identifier oldId, Identifier newId);
+
     RegistryHandle<CreativeModeTab> registerCreativeTab(String name, Supplier<ItemStack> icon, Consumer<CreativeTabOutput> entries);
 
-    RegistryHandle<SoundEvent> registerSoundEvent(String name);
+    enum TabInsertion {
+        APPEND,
+        PREPEND,
+        BEFORE,
+        AFTER
+    }
+
+    void addToCreativeTab(ResourceKey<CreativeModeTab> tab, TabInsertion mode, Supplier<ItemStack> anchor, List<Supplier<ItemStack>> entries);
+
+    default void addHandlesToCreativeTab(ResourceKey<CreativeModeTab> tab, TabInsertion mode,
+                                  Supplier<ItemStack> anchor,
+                                  List<? extends RegistryHandle<? extends ItemLike>> entries) {
+        addToCreativeTab(tab, mode, anchor,
+                entries.stream().map(h -> (Supplier<ItemStack>) () -> new ItemStack(h.get())).toList());
+    }
 
     <T extends Holder<?>> RegistryHandle<DataComponentType<T>> registerDataComponentType(String name, UnaryOperator<DataComponentType.Builder<T>> builder);
 

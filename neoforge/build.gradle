@@ -62,15 +62,11 @@ dependencies {
 
     implementation "maven.modrinth:WBvnqHfV:fXzcxJN1" // Natures Spirit
 
+    //implementation "maven.modrinth:supplementaries:$minecraft_version-$supplementaries_version-neoforge"
+    //runtimeOnly "maven.modrinth:moonlight:$minecraft_version-$moonlight_version-neoforge"
+
     implementation "maven.modrinth:1u6JkXh5:gjsLvJfW" // WorldEdit for testing
 
-    //runtimeOnly "maven.modrinth:HsdNFinx:l4EKYaUc"
-    //implementation "maven.modrinth:MdlnLS7Q:sJkHLj3l"
-
-    //runtimeOnly "maven.modrinth:692GClaE:aFWelvHM"
-    //runtimeOnly "maven.modrinth:8BmcQJ2H:xfVfPcoC"
-    //runtimeOnly "maven.modrinth:vvuO3ImH:dRnRThvD"
-    //implementation "maven.modrinth:sbJh4AZw:IVezDjyi"
 }
 
 // Implement mcgradleconventions loader attribute

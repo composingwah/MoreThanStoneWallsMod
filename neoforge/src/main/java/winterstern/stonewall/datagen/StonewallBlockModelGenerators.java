@@ -15,6 +15,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import org.jspecify.annotations.NonNull;
+import winterstern.stonewall.config.SWConfigAccess;
 import winterstern.stonewall.init.SWBlockFamilies;
 import winterstern.stonewall.init.block.SWHorizontalPaneBlock;
 import winterstern.stonewall.init.block.gem.SWGemClusterBlock;
@@ -23,6 +24,7 @@ import winterstern.stonewall.init.registry.compat.BiomesOPlenty.SWCompatBOPBlock
 import winterstern.stonewall.init.registry.compat.BiomesOPlenty.SWCompatBOPBlocks;
 import winterstern.stonewall.init.registry.compat.DropsBackport.SWCompatDBBlockFamilies;
 import winterstern.stonewall.init.registry.compat.DropsBackport.SWCompatDBBlocks;
+import winterstern.stonewall.init.registry.compat.DropsBackport.SWReplacedBlockFamilies;
 import winterstern.stonewall.init.registry.compat.NaturesSpirit.SWCompatNSBlockFamilies;
 import winterstern.stonewall.init.registry.compat.NaturesSpirit.SWCompatNSBlocks;
 import winterstern.stonewall.init.registry.compat.RegionsUnexplored.SWCompatRUBlockFamilies;
@@ -697,69 +699,94 @@ public class StonewallBlockModelGenerators extends BlockModelGenerators {
                             System.out.println(family);
                         }
                 );
-        SWCompatBOPBlockFamilies.getAllFamilies()
-                .filter(BlockFamily::shouldGenerateModel)
-                .forEach(family -> {
-                            var provider = familyWithExistingFullBlock(family.getBaseBlock());
-                            family.getVariants().forEach(
-                                    (variant, block) -> {
-                                        if (OWN_TEXTURE_VARIANTS.contains(variant) && !folder(block).isBlank()) {
-                                            provider.skipGeneratingModelsFor.add(block);
-                                            folderedCubeModel(block);
+        if (SWConfigAccess.dbpCompat()) {
+            SWCompatDBBlockFamilies.getAllFamilies()
+                    .filter(BlockFamily::shouldGenerateModel)
+                    .forEach(family -> {
+                                var provider = familyWithExistingFullBlock(family.getBaseBlock());
+                                family.getVariants().forEach(
+                                        (variant, block) -> {
+                                            if (OWN_TEXTURE_VARIANTS.contains(variant) && !folder(block).isBlank()) {
+                                                provider.skipGeneratingModelsFor.add(block);
+                                                folderedCubeModel(block);
+                                            }
                                         }
-                                    }
-                            );
-                            provider.generateFor(family);
-                            System.out.println(family);
-                        }
-                );
-        SWCompatDBBlockFamilies.getAllFamilies()
-                .filter(BlockFamily::shouldGenerateModel)
-                .forEach(family -> {
-                            var provider = familyWithExistingFullBlock(family.getBaseBlock());
-                            family.getVariants().forEach(
-                                    (variant, block) -> {
-                                        if (OWN_TEXTURE_VARIANTS.contains(variant) && !folder(block).isBlank()) {
-                                            provider.skipGeneratingModelsFor.add(block);
-                                            folderedCubeModel(block);
+                                );
+                                provider.generateFor(family);
+                                System.out.println(family);
+                            }
+                    );
+        } else {
+            SWReplacedBlockFamilies.getAllFamilies()
+                    .filter(BlockFamily::shouldGenerateModel)
+                    .forEach(family -> {
+                                var provider = familyWithExistingFullBlock(family.getBaseBlock());
+                                family.getVariants().forEach(
+                                        (variant, block) -> {
+                                            if (OWN_TEXTURE_VARIANTS.contains(variant) && !folder(block).isBlank()) {
+                                                provider.skipGeneratingModelsFor.add(block);
+                                                folderedCubeModel(block);
+                                            }
                                         }
-                                    }
-                            );
-                            provider.generateFor(family);
-                            System.out.println(family);
-                        }
-                );
-        SWCompatNSBlockFamilies.getAllFamilies()
-                .filter(BlockFamily::shouldGenerateModel)
-                .forEach(family -> {
-                            var provider = familyWithExistingFullBlock(family.getBaseBlock());
-                            family.getVariants().forEach(
-                                    (variant, block) -> {
-                                        if (OWN_TEXTURE_VARIANTS.contains(variant) && !folder(block).isBlank()) {
-                                            provider.skipGeneratingModelsFor.add(block);
-                                            folderedCubeModel(block);
+                                );
+                                provider.generateFor(family);
+                                System.out.println(family);
+                            }
+                    );
+        }
+        if (SWConfigAccess.bopCompat()) {
+            SWCompatBOPBlockFamilies.getAllFamilies()
+                    .filter(BlockFamily::shouldGenerateModel)
+                    .forEach(family -> {
+                                var provider = familyWithExistingFullBlock(family.getBaseBlock());
+                                family.getVariants().forEach(
+                                        (variant, block) -> {
+                                            if (OWN_TEXTURE_VARIANTS.contains(variant) && !folder(block).isBlank()) {
+                                                provider.skipGeneratingModelsFor.add(block);
+                                                folderedCubeModel(block);
+                                            }
                                         }
-                                    }
-                            );
-                            provider.generateFor(family);
-                            System.out.println(family);
-                        }
-                );
-        SWCompatRUBlockFamilies.getAllFamilies()
-                .filter(BlockFamily::shouldGenerateModel)
-                .forEach(family -> {
-                            var provider = familyWithExistingFullBlock(family.getBaseBlock());
-                            family.getVariants().forEach(
-                                    (variant, block) -> {
-                                        if (OWN_TEXTURE_VARIANTS.contains(variant) && !folder(block).isBlank()) {
-                                            provider.skipGeneratingModelsFor.add(block);
-                                            folderedCubeModel(block);
+                                );
+                                provider.generateFor(family);
+                                System.out.println(family);
+                            }
+                    );
+        }
+        if (SWConfigAccess.naturesSpiritCompat()) {
+            SWCompatNSBlockFamilies.getAllFamilies()
+                    .filter(BlockFamily::shouldGenerateModel)
+                    .forEach(family -> {
+                                var provider = familyWithExistingFullBlock(family.getBaseBlock());
+                                family.getVariants().forEach(
+                                        (variant, block) -> {
+                                            if (OWN_TEXTURE_VARIANTS.contains(variant) && !folder(block).isBlank()) {
+                                                provider.skipGeneratingModelsFor.add(block);
+                                                folderedCubeModel(block);
+                                            }
                                         }
-                                    }
-                            );
-                            provider.generateFor(family);
-                            System.out.println(family);
-                        }
-                );
+                                );
+                                provider.generateFor(family);
+                                System.out.println(family);
+                            }
+                    );
+        }
+        if (SWConfigAccess.ruCompat()) {
+            SWCompatRUBlockFamilies.getAllFamilies()
+                    .filter(BlockFamily::shouldGenerateModel)
+                    .forEach(family -> {
+                                var provider = familyWithExistingFullBlock(family.getBaseBlock());
+                                family.getVariants().forEach(
+                                        (variant, block) -> {
+                                            if (OWN_TEXTURE_VARIANTS.contains(variant) && !folder(block).isBlank()) {
+                                                provider.skipGeneratingModelsFor.add(block);
+                                                folderedCubeModel(block);
+                                            }
+                                        }
+                                );
+                                provider.generateFor(family);
+                                System.out.println(family);
+                            }
+                    );
+        }
     }
 }

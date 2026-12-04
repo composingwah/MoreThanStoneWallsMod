@@ -1,9 +1,10 @@
 package winterstern.stonewall;
 
 import net.fabricmc.api.ModInitializer;
-import net.minecraft.core.Registry;
-import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
+import net.fabricmc.fabric.api.resource.v1.ResourceLoader;
+import net.fabricmc.fabric.api.resource.v1.pack.PackActivationType;
+import net.fabricmc.loader.api.FabricLoader;
+import net.minecraft.resources.Identifier;
 import winterstern.stonewall.worldgen.*;
 
 public class StonewallFabric implements ModInitializer {
@@ -19,5 +20,15 @@ public class StonewallFabric implements ModInitializer {
         Constants.LOG.info("Hello Fabric world!");
         CommonClass.init();
         StonewallFabricBiomeModifiers.load();
+
+        if (CommonClass.bopLoaded()) {
+            FabricLoader.getInstance().getModContainer(Constants.MOD_ID).ifPresent(container ->
+                            ResourceLoader.registerBuiltinPack(
+                                    Identifier.fromNamespaceAndPath(Constants.MOD_ID, "bop_fixes"),
+                                    container,
+                                    PackActivationType.ALWAYS_ENABLED
+                            )
+                    );
+        }
     }
 }

@@ -26,6 +26,9 @@ dependencies {
     implementation "maven.modrinth:unified-api:$unified_api_version-fabric"
 
     implementation "maven.modrinth:WBvnqHfV:WTzZA3gg"
+
+    //implementation "maven.modrinth:supplementaries:$minecraft_version-$supplementaries_version-fabric"
+    //runtimeOnly "maven.modrinth:moonlight:$minecraft_version-$moonlight_version-fabric"
 }
 
 loom {

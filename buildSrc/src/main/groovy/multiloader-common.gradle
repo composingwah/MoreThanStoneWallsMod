@@ -82,12 +82,8 @@ processResources {
             'drops_backport_version'       : drops_backport_version,
             'unified_api_version'          : unified_api_version,
             'natures_spirit_version'       : natures_spirit_version,
-            'valhesia_core_version'        : valhesia_core_version,
-            'forbidden_arcanus_version'    : forbidden_arcanus_version,
-            'modonomicon_version'          : modonomicon_version,
-            'geckolib_version'             : geckolib_version,
-            'curios_version'               : curios_version,
-            'occultism_version'            : occultism_version
+            'supplementaries_version'      : supplementaries_version,
+            'moonlight_version'            : moonlight_version
     ]
 
     var jsonExpandProps = expandProps.collectEntries {

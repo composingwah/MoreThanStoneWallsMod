@@ -12,10 +12,8 @@ import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.registry.SWBiomeTags;
 import winterstern.stonewall.init.registry.SWBlockTags;
 import winterstern.stonewall.init.registry.SWItemTags;
-import winterstern.stonewall.init.registry.SWTabs;
+import winterstern.stonewall.init.registry.SWCreativeTabs;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
-
-import java.util.Arrays;
 
 public class StonewallEnUSLanguageProvider extends LanguageProvider {
     public StonewallEnUSLanguageProvider(PackOutput output) {
@@ -142,7 +140,7 @@ public class StonewallEnUSLanguageProvider extends LanguageProvider {
             add(itemTag, formatString(itemTag.location().getPath()));
         }
 
-        add(SWTabs.STONEWALL_TAB.get().getDisplayName(), "Stonewall");
+        add(SWCreativeTabs.STONEWALL_TAB.get().getDisplayName(), "Stonewall");
 
         add("stonewall.biomeStaff.biomeStaffDisabled", "The Biome Staff features are currently disabled");
         add("stonewall.biomeStaff.hoverTextStart", "Saved biome: ");

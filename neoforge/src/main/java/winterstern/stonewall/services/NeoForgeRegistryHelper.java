@@ -6,7 +6,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
-import net.minecraft.sounds.SoundEvent;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
@@ -15,6 +15,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -23,13 +24,18 @@ import winterstern.stonewall.Constants;
 import winterstern.stonewall.services.types.IRegistryHelper;
 import winterstern.stonewall.services.util.RegistryHandle;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.function.*;
 
 public class NeoForgeRegistryHelper implements IRegistryHelper {
+
+    record TabEntry(ResourceKey<CreativeModeTab> tab, TabInsertion mode, Supplier<ItemStack> anchor, List<Supplier<ItemStack>> entries) {}
+
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(Constants.MOD_ID);
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(Constants.MOD_ID);
     private static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, Constants.MOD_ID);
-    public static final DeferredRegister<SoundEvent> SOUND_EVENTS = DeferredRegister.create(Registries.SOUND_EVENT , Constants.MOD_ID);
+    private static final List<TabEntry> PENDING = new ArrayList<>();
     public static final DeferredRegister<DataComponentType<?>> DATA_COMPONENTS = DeferredRegister.createDataComponents(Registries.DATA_COMPONENT_TYPE, Constants.MOD_ID);
     public static final DeferredRegister<Feature<?>> FEATURES = DeferredRegister.create(BuiltInRegistries.FEATURE, Constants.MOD_ID);
 
@@ -37,7 +43,7 @@ public class NeoForgeRegistryHelper implements IRegistryHelper {
         BLOCKS.register(eventBus);
         ITEMS.register(eventBus);
         CREATIVE_MODE_TABS.register(eventBus);
-        SOUND_EVENTS.register(eventBus);
+        eventBus.addListener(NeoForgeRegistryHelper::onBuildTabContents);
         DATA_COMPONENTS.register(eventBus);
         FEATURES.register(eventBus);
     }
@@ -83,6 +89,16 @@ public class NeoForgeRegistryHelper implements IRegistryHelper {
     }
 
     @Override
+    public void addBlockAlias(Identifier oldId, Identifier newId) {
+        BLOCKS.addAlias(oldId, newId);
+    }
+
+    @Override
+    public void addItemAlias(Identifier oldId, Identifier newId) {
+        ITEMS.addAlias(oldId, newId);
+    }
+
+    @Override
     public RegistryHandle<CreativeModeTab> registerCreativeTab(String name, Supplier<ItemStack> icon, Consumer<CreativeTabOutput> entries) {
         Identifier id = Constants.id(name);
         DeferredHolder<CreativeModeTab, CreativeModeTab> deferredTab = CREATIVE_MODE_TABS.register(name,
@@ -104,22 +120,33 @@ public class NeoForgeRegistryHelper implements IRegistryHelper {
         };
     }
 
-    public RegistryHandle<SoundEvent> registerSoundEvent(String registryName) {
-     Identifier id = Constants.id(registryName);
-     Identifier location = Identifier.fromNamespaceAndPath(Constants.MOD_ID, registryName);
-     DeferredHolder<SoundEvent, SoundEvent> deferredSound = SOUND_EVENTS.register(registryName,
-             () -> SoundEvent.createVariableRangeEvent(location));
-     return new RegistryHandle<>() {
-         @Override
-         public Identifier id() {
-             return id;
-         }
+    @Override
+    public void addToCreativeTab(ResourceKey<CreativeModeTab> tab, TabInsertion mode, Supplier<ItemStack> anchor, List<Supplier<ItemStack>> entries) {
+        PENDING.add(new TabEntry(tab, mode, anchor, entries));
+    }
 
-         @Override
-         public SoundEvent get() {
-             return deferredSound.get();
-         }
-     };
+    private static void onBuildTabContents(BuildCreativeModeTabContentsEvent event) {
+        var vis = CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS;
+        for (TabEntry e : PENDING) {
+            if (!event.getTabKey().equals(e.tab())) continue;
+            for (Supplier<ItemStack> entry : e.entries()) {
+                ItemStack stack = entry.get();
+                ItemStack anchor = e.anchor().get();
+                if (event.getParentEntries().contains(stack)) continue;
+                switch (e.mode()) {
+                    case APPEND -> event.accept(stack, vis);
+                    case PREPEND -> event.insertFirst(stack, vis);
+                    case AFTER -> {
+                        if (event.getParentEntries().contains(anchor)) event.insertAfter(anchor, stack, vis);
+                        else event.accept(stack, vis);
+                    }
+                    case BEFORE -> {
+                        if (event.getParentEntries().contains(anchor)) event.insertBefore(anchor, stack, vis);
+                        else event.accept(stack, vis);
+                    }
+                }
+            }
+        }
     }
 
     @Override

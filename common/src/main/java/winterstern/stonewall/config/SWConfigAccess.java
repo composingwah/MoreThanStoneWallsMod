@@ -24,6 +24,11 @@ public class SWConfigAccess {
         return 1;
     }
 
+    public static boolean modifyCreativeModeTabs() {
+        if (CommonClass.fzzyConfigLoaded()) return SWConfigs.stonewallConfig.modifyExistingTabs.get();
+        return true;
+    }
+
     public static boolean worldgenChangesDisabled() {
         if (CommonClass.fzzyConfigLoaded()) return !SWConfigs.stonewallConfig.worldGenFeaturesEnabled.get();
         return false;

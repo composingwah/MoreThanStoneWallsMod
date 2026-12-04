@@ -67,15 +67,9 @@ versionRange = "[${natures_spirit_version},)"
 ordering = "AFTER"
 side = "BOTH"
 [[dependencies.${mod_id}]]
-modId = "forbidden_arcanus"
+modId = "supplementaries"
 type = "OPTIONAL"
-versionRange = "[${forbidden_arcanus_version},)"
-ordering = "AFTER"
-side = "BOTH"
-[[dependencies.${mod_id}]]
-modId = "occultism"
-type = "OPTIONAL"
-versionRange = "[${occultism_version},)"
+versionRange = "[${supplementaries_version},)"
 ordering = "AFTER"
 side = "BOTH"
 

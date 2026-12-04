@@ -45,6 +45,10 @@ public class StonewallConfig extends Config {
         public ValidatedBoolean biomeStaffRequiresCatalyst = new ValidatedBoolean(true);
     }
 
+    @Name("Modify existing Creative Mode Tabs")
+    @Desc("If true, should add Stonewall blocks and items to existing creative mode tabs in addition to its own tab")
+    public ValidatedBoolean modifyExistingTabs = new ValidatedBoolean(true);
+
     @Name("Worldgen changes enabled")
     @Desc("If stonewall should change the worldgen in any way, only affects newly generated Chunks. On Fabric a complete restart is neccessary for changes to take effect!")
     @RequiresAction(action = Action.RELOAD_DATA)

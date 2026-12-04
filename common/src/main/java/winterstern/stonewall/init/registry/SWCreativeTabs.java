@@ -9,8 +9,8 @@ import winterstern.stonewall.services.util.RegistryHandle;
 
 import java.util.Objects;
 
-public final class SWTabs {
-    private SWTabs() {
+public final class SWCreativeTabs {
+    private SWCreativeTabs() {
         throw new UnsupportedOperationException("This class is a registry class");
     }
 

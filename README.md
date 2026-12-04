@@ -16,7 +16,7 @@ On fabric, mod-menu is required for fzzy-config
 
 ### Compatability
 
-This mod has explicit compatability with Biomes O'Plenty and Regions Unexplored, 
+This mod has explicit compatability with Biomes O'Plenty, Regions Unexplored and Nature's Spirit, 
 adding additional block variants to their rocks and gems while they are detected.
 
 Other mods and datapacks which affect worldgen should be mostly compatible with Stonewall, 
@@ -24,6 +24,6 @@ but there might be some unintended behavior when additional ore-variants are ena
 
 ### AI Policy
 
-* All textures were made without the help of generative AI.
-* The code was mainly handwritten, but since this is my first time writing a minecraft mod, I used deepwiki to help me understand the capabilities of fabric and neoforge.
+* All assets were created without the help of generative AI.
+* All published code is handwritten, however, GenAI is used in bugfixes
 

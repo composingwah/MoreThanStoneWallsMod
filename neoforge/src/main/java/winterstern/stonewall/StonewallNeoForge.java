@@ -1,8 +1,14 @@
 package winterstern.stonewall;
 
 
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.Identifier;
+import net.minecraft.server.packs.PackType;
+import net.minecraft.server.packs.repository.Pack;
+import net.minecraft.server.packs.repository.PackSource;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.neoforge.event.AddPackFindersEvent;
 import winterstern.stonewall.configConditions.ConfigConditionRegistrar;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
 import winterstern.stonewall.worldgen.*;
@@ -23,5 +29,18 @@ public class StonewallNeoForge {
         eventBus.addListener(StonewallDatagen::onGatherServerData);
         NeoForgeRegistryHelper.register(eventBus);
         ConfigConditionRegistrar.CONDITION_CODECS.register(eventBus);
+
+        eventBus.addListener((AddPackFindersEvent event) -> {
+            if (event.getPackType() == PackType.SERVER_DATA && CommonClass.bopLoaded()) {
+                event.addPackFinders(
+                        Identifier.fromNamespaceAndPath(Constants.MOD_ID, "resourcepacks/bop_fixes"),
+                        PackType.SERVER_DATA,
+                        Component.literal("Stonewall BOP fixes"),
+                        PackSource.DEFAULT,
+                        true,
+                        Pack.Position.TOP
+                );
+            }
+        });
     }
 }

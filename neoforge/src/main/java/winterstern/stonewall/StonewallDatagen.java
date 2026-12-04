@@ -23,7 +23,6 @@ public final class StonewallDatagen {
         event.createProvider(StonewallRecipeProvider.Runner::new);
         event.createProvider(StonewallModelProvider::new);
         event.createProvider(StonewallLootTableProvider::new);
-        event.createProvider(StonewallSoundDefinitionsProvider::new);
         event.createDatapackRegistryObjects(
                 new RegistrySetBuilder()
                         .add(Registries.CONFIGURED_FEATURE, StonewallFeatureProvider::bootstrapConfiguredFeatures)

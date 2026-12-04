@@ -8,7 +8,7 @@ import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.LanguageProvider;
 import winterstern.stonewall.Constants;
 import winterstern.stonewall.init.registry.SWItems;
-import winterstern.stonewall.init.registry.SWTabs;
+import winterstern.stonewall.init.registry.SWCreativeTabs;
 import winterstern.stonewall.services.NeoForgeRegistryHelper;
 
 public class StonewallDeDELanguageProvider extends LanguageProvider {
@@ -718,7 +718,7 @@ public class StonewallDeDELanguageProvider extends LanguageProvider {
                 }
         );
 
-        add(SWTabs.STONEWALL_TAB.get().getDisplayName(), "Stonewall");
+        add(SWCreativeTabs.STONEWALL_TAB.get().getDisplayName(), "Stonewall");
 
 
         add("stonewall.biomeStaff.biomeStaffDisabled", "Der Biomwandler ist aktuell funktionslos");

@@ -201,4 +201,36 @@ public class SWCompatDBBlocks {
             fence("cinnabar_tile_fence", () -> SWCompatDBBlocks.CINNABAR_TILES.block().get());
     public static final BlockWithItemRegistryHandle<SWFenceGateBlock> CINNABAR_TILE_FENCE_GATE =
             fenceGate("cinnabar_tile_fence_gate", () -> SWCompatDBBlocks.CINNABAR_TILES.block().get(), () -> SWCompatDBWoodTypes.CINNABAR);
+
+
+    static void addAlias(String name) {
+        Services.REGISTRY.addBlockAlias(Identifier.fromNamespaceAndPath(Constants.MOD_ID, name), Identifier.withDefaultNamespace(name));
+        Services.REGISTRY.addItemAlias(Identifier.fromNamespaceAndPath(Constants.MOD_ID, name), Identifier.withDefaultNamespace(name));
+    }
+
+    static void aliasForEachColor(String blocktype) {
+        addAlias("white_" + blocktype);
+        addAlias("light_gray_" + blocktype);
+        addAlias("gray_" + blocktype);
+        addAlias("black_" + blocktype);
+        addAlias("brown_" + blocktype);
+        addAlias("red_" + blocktype);
+        addAlias("orange_" + blocktype);
+        addAlias("yellow_" + blocktype);
+        addAlias("lime_" + blocktype);
+        addAlias("green_" + blocktype);
+        addAlias("cyan_" + blocktype);
+        addAlias("light_blue_" + blocktype);
+        addAlias("blue_" + blocktype);
+        addAlias("purple_" + blocktype);
+        addAlias("magenta_" + blocktype);
+        addAlias("pink_" + blocktype);
+    }
+
+    public static void aliasForEachType() {
+        aliasForEachColor("wool_stairs");
+        aliasForEachColor("wool_slab");
+        aliasForEachColor("concrete_stairs");
+        aliasForEachColor("concrete_slab");
+    }
 }

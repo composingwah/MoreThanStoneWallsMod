@@ -29,6 +29,7 @@ import net.regions_unexplored.registry.RUBlocks;
 import org.jspecify.annotations.NonNull;
 import org.jspecify.annotations.Nullable;
 import winterstern.stonewall.Constants;
+import winterstern.stonewall.config.SWConfigAccess;
 import winterstern.stonewall.init.SWBlockFamilies;
 import winterstern.stonewall.init.registry.SWBlocks;
 import winterstern.stonewall.init.registry.SWItemTags;
@@ -37,6 +38,8 @@ import winterstern.stonewall.init.registry.compat.BiomesOPlenty.SWCompatBOPBlock
 import winterstern.stonewall.init.registry.compat.BiomesOPlenty.SWCompatBOPBlocks;
 import winterstern.stonewall.init.registry.compat.DropsBackport.SWCompatDBBlockFamilies;
 import winterstern.stonewall.init.registry.compat.DropsBackport.SWCompatDBBlocks;
+import winterstern.stonewall.init.registry.compat.DropsBackport.SWReplacedBlockFamilies;
+import winterstern.stonewall.init.registry.compat.DropsBackport.SWReplacedBlocks;
 import winterstern.stonewall.init.registry.compat.NaturesSpirit.SWCompatNSBlockFamilies;
 import winterstern.stonewall.init.registry.compat.NaturesSpirit.SWCompatNSBlocks;
 import winterstern.stonewall.init.registry.compat.RegionsUnexplored.SWCompatRUBlockFamilies;
@@ -485,154 +488,163 @@ public class StonewallRecipeProvider extends RecipeProvider {
                                 } else if (family == SWBlockFamilies.PACKED_SNOW_BRICKS) {
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWBlocks.PACKED_SNOW.item().get(), count);
                                     this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWBlocks.CUT_PACKED_SNOW.item().get(), count);
-
-                                    //BOP Compat
-
-                                } else if (family == SWCompatBOPBlockFamilies.CUT_WHITE_SANDSTONE) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.WHITE_SANDSTONE, count);
-                                } else if (family == SWCompatBOPBlockFamilies.WHITE_SANDSTONE_BRICKS) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.WHITE_SANDSTONE, count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_WHITE_SANDSTONE, count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_WHITE_SANDSTONE, count);
-                                } else if (family == SWCompatBOPBlockFamilies.WHITE_SANDSTONE_TILES) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.WHITE_SANDSTONE, count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_WHITE_SANDSTONE, count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_WHITE_SANDSTONE, count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatBOPBlocks.WHITE_SANDSTONE_BRICKS.item().get(), count);
-                                } else if (family == SWCompatBOPBlockFamilies.CUT_ORANGE_SANDSTONE) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.ORANGE_SANDSTONE, count);
-                                } else if (family == SWCompatBOPBlockFamilies.ORANGE_SANDSTONE_BRICKS) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.ORANGE_SANDSTONE, count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_ORANGE_SANDSTONE, count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_ORANGE_SANDSTONE, count);
-                                } else if (family == SWCompatBOPBlockFamilies.ORANGE_SANDSTONE_TILES) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.ORANGE_SANDSTONE, count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_ORANGE_SANDSTONE, count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_ORANGE_SANDSTONE, count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatBOPBlocks.ORANGE_SANDSTONE_BRICKS.item().get(), count);
-                                } else if (family == SWCompatBOPBlockFamilies.CUT_BLACK_SANDSTONE) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.BLACK_SANDSTONE, count);
-                                } else if (family == SWCompatBOPBlockFamilies.BLACK_SANDSTONE_BRICKS) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.BLACK_SANDSTONE, count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_BLACK_SANDSTONE, count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_BLACK_SANDSTONE, count);
-                                } else if (family == SWCompatBOPBlockFamilies.BLACK_SANDSTONE_TILES) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.BLACK_SANDSTONE, count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_BLACK_SANDSTONE, count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_BLACK_SANDSTONE, count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatBOPBlocks.BLACK_SANDSTONE_BRICKS.item().get(), count);
-                                } else if (family == SWCompatBOPBlockFamilies.BRIMSTONE) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatBOPBlocks.SMOOTH_BRIMSTONE.item().get(), count);
-                                } else if (family == SWCompatBOPBlockFamilies.BRIMSTONE_TILES) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatBOPBlocks.SMOOTH_BRIMSTONE.item().get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.BRIMSTONE, count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.BRIMSTONE_BRICKS, count);
-                                } else if (family == SWCompatBOPBlockFamilies.POLISHED_ROSE_QUARTZ) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.ROSE_QUARTZ_BLOCK, count);
-                                } else if (family == SWCompatBOPBlockFamilies.POLISHED_ROSE_QUARTZ_BRICKS) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.ROSE_QUARTZ_BLOCK, count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.item().get(), count);
-                                } else if (family == SWCompatRUBlockFamilies.POLISHED_CHALK) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.CHALK.get());
-                                } else if (family == SWCompatRUBlockFamilies.CHALK_BRICKS) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.CHALK.get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.POLISHED_CHALK.get());
-                                } else if (family == SWCompatRUBlockFamilies.CHALK_TILES) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.CHALK.get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.POLISHED_CHALK.get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.CHALK_BRICKS.get());
-                                } else if (family == SWCompatRUBlockFamilies.COBBLED_CHALK) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.CHALK.get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.POLISHED_CHALK.get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.CHALK_BRICKS.get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.CHALK_TILES.item().get());
-                                } else if (family == SWCompatRUBlockFamilies.MOSSY_POLISHED_CHALK) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_CHALK.item().get(), count);
-                                } else if (family == SWCompatRUBlockFamilies.MOSSY_CHALK_BRICKS) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_CHALK.item().get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_POLISHED_CHALK.item().get(), count);
-                                } else if (family == SWCompatRUBlockFamilies.MOSSY_CHALK_TILES) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_CHALK.item().get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_POLISHED_CHALK.item().get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_CHALK_BRICKS.item().get(), count);
-                                } else if (family == SWCompatRUBlockFamilies.MOSSY_COBBLED_CHALK) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_CHALK.item().get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_POLISHED_CHALK.item().get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_CHALK_BRICKS.item().get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_CHALK_TILES.item().get(), count);
-                                } else if (family == SWCompatRUBlockFamilies.POLISHED_ARGILLITE) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.ARGILLITE.get());
-                                } else if (family == SWCompatRUBlockFamilies.ARGILLITE_BRICKS) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.ARGILLITE.get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.POLISHED_ARGILLITE.item().get());
-                                } else if (family == SWCompatRUBlockFamilies.ARGILLITE_TILES) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.ARGILLITE.get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.POLISHED_ARGILLITE.item().get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.ARGILLITE_BRICKS.item().get());
-                                } else if (family == SWCompatRUBlockFamilies.COBBLED_ARGILLITE) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.ARGILLITE.get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.POLISHED_ARGILLITE.item().get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.ARGILLITE_BRICKS.item().get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.ARGILLITE_TILES.item().get());
-                                } else if (family == SWCompatRUBlockFamilies.MOSSY_POLISHED_ARGILLITE) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_ARGILLITE.item().get(), count);
-                                } else if (family == SWCompatRUBlockFamilies.MOSSY_ARGILLITE_BRICKS) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_ARGILLITE.item().get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_POLISHED_ARGILLITE.item().get(), count);
-                                } else if (family == SWCompatRUBlockFamilies.MOSSY_ARGILLITE_TILES) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_ARGILLITE.item().get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_POLISHED_ARGILLITE.item().get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_ARGILLITE_BRICKS.item().get(), count);
-                                } else if (family == SWCompatRUBlockFamilies.MOSSY_COBBLED_ARGILLITE) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_ARGILLITE.item().get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_POLISHED_ARGILLITE.item().get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_ARGILLITE_BRICKS.item().get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_ARGILLITE_TILES.item().get(), count);
-                                } else if (family == SWCompatRUBlockFamilies.POLISHED_COBALT_OBSIDIAN) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.COBALT_OBSIDIAN.get(), count);
-                                } else if (family == SWCompatRUBlockFamilies.COBALT_OBSIDIAN_BRICKS) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.COBALT_OBSIDIAN.get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.POLISHED_COBALT_OBSIDIAN.item().get(), count);
-                                } else if (family == SWCompatRUBlockFamilies.COBALT_OBSIDIAN_TILES) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.COBALT_OBSIDIAN.get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.POLISHED_COBALT_OBSIDIAN.item().get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.COBALT_OBSIDIAN_BRICKS.item().get(), count);
-                                } else if (family == SWCompatDBBlockFamilies.SULFUR_TILES) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.SULFUR.getBase().asItem(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.POLISHED_SULFUR.getBase().asItem(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.SULFUR_BRICKS.getBase().asItem(), count);
-                                } else if (family == SWCompatDBBlockFamilies.CINNABAR_TILES) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.CINNABAR.getBase().asItem(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.POLISHED_CINNABAR.getBase().asItem(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.CINNABAR_BRICKS.getBase().asItem(), count);
-                                } else if (family == SWCompatNSBlockFamilies.MOSSY_POLISHED_TRAVERTINE) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_TRAVERTINE.item().get(), count);
-                                } else if (family == SWCompatNSBlockFamilies.MOSSY_TRAVERTINE_TILES) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_TRAVERTINE.item().get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_POLISHED_TRAVERTINE.item().get(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, NSBlocks.TRAVERTINE.getMossyBricks().asItem(), count);
-                                } else if (family == SWCompatNSBlockFamilies.COBBLED_CHERT) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, NSBlocks.CHERT.getBase().asItem(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, NSBlocks.CHERT.getChiseled().asItem(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, NSBlocks.CHERT.getPolished().asItem(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, NSBlocks.CHERT.getBricks().asItem(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, NSBlocks.CHERT.getCrackedBricks().asItem(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, NSBlocks.CHERT.getTiles().asItem(), count);
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, NSBlocks.CHERT.getCrackedTiles().asItem(), count);
-                                } else if (family == SWCompatNSBlockFamilies.MOSSY_COBBLED_CHERT) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_CHERT.item().get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_POLISHED_CHERT.item().get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_CHERT_BRICKS.item().get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_CHERT_TILES.item().get());
-                                } else if (family == SWCompatNSBlockFamilies.MOSSY_POLISHED_CHERT) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_CHERT.item().get());
-                                } else if (family == SWCompatNSBlockFamilies.MOSSY_CHERT_BRICKS) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_CHERT.item().get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_POLISHED_CHERT.item().get());
-                                } else if (family == SWCompatNSBlockFamilies.MOSSY_CHERT_TILES) {
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_CHERT.item().get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_POLISHED_CHERT.item().get());
-                                    this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_CHERT_BRICKS.item().get());
+                                }
+                                if (SWConfigAccess.bopCompat()) { //BOP Compat
+                                    if (family == SWCompatBOPBlockFamilies.CUT_WHITE_SANDSTONE) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.WHITE_SANDSTONE, count);
+                                    } else if (family == SWCompatBOPBlockFamilies.WHITE_SANDSTONE_BRICKS) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.WHITE_SANDSTONE, count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_WHITE_SANDSTONE, count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_WHITE_SANDSTONE, count);
+                                    } else if (family == SWCompatBOPBlockFamilies.WHITE_SANDSTONE_TILES) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.WHITE_SANDSTONE, count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_WHITE_SANDSTONE, count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_WHITE_SANDSTONE, count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatBOPBlocks.WHITE_SANDSTONE_BRICKS.item().get(), count);
+                                    } else if (family == SWCompatBOPBlockFamilies.CUT_ORANGE_SANDSTONE) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.ORANGE_SANDSTONE, count);
+                                    } else if (family == SWCompatBOPBlockFamilies.ORANGE_SANDSTONE_BRICKS) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.ORANGE_SANDSTONE, count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_ORANGE_SANDSTONE, count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_ORANGE_SANDSTONE, count);
+                                    } else if (family == SWCompatBOPBlockFamilies.ORANGE_SANDSTONE_TILES) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.ORANGE_SANDSTONE, count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_ORANGE_SANDSTONE, count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_ORANGE_SANDSTONE, count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatBOPBlocks.ORANGE_SANDSTONE_BRICKS.item().get(), count);
+                                    } else if (family == SWCompatBOPBlockFamilies.CUT_BLACK_SANDSTONE) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.BLACK_SANDSTONE, count);
+                                    } else if (family == SWCompatBOPBlockFamilies.BLACK_SANDSTONE_BRICKS) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.BLACK_SANDSTONE, count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_BLACK_SANDSTONE, count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_BLACK_SANDSTONE, count);
+                                    } else if (family == SWCompatBOPBlockFamilies.BLACK_SANDSTONE_TILES) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.BLACK_SANDSTONE, count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.CUT_BLACK_SANDSTONE, count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.SMOOTH_BLACK_SANDSTONE, count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatBOPBlocks.BLACK_SANDSTONE_BRICKS.item().get(), count);
+                                    } else if (family == SWCompatBOPBlockFamilies.BRIMSTONE) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatBOPBlocks.SMOOTH_BRIMSTONE.item().get(), count);
+                                    } else if (family == SWCompatBOPBlockFamilies.BRIMSTONE_TILES) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatBOPBlocks.SMOOTH_BRIMSTONE.item().get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.BRIMSTONE, count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.BRIMSTONE_BRICKS, count);
+                                    } else if (family == SWCompatBOPBlockFamilies.POLISHED_ROSE_QUARTZ) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.ROSE_QUARTZ_BLOCK, count);
+                                    } else if (family == SWCompatBOPBlockFamilies.POLISHED_ROSE_QUARTZ_BRICKS) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, BOPBlocks.ROSE_QUARTZ_BLOCK, count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatBOPBlocks.POLISHED_ROSE_QUARTZ_BLOCK.item().get(), count);
+                                    }
+                                }
+                                if (SWConfigAccess.ruCompat()) {
+                                    if (family == SWCompatRUBlockFamilies.POLISHED_CHALK) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.CHALK.get());
+                                    } else if (family == SWCompatRUBlockFamilies.CHALK_BRICKS) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.CHALK.get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.POLISHED_CHALK.get());
+                                    } else if (family == SWCompatRUBlockFamilies.CHALK_TILES) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.CHALK.get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.POLISHED_CHALK.get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.CHALK_BRICKS.get());
+                                    } else if (family == SWCompatRUBlockFamilies.COBBLED_CHALK) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.CHALK.get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.POLISHED_CHALK.get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.CHALK_BRICKS.get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.CHALK_TILES.item().get());
+                                    } else if (family == SWCompatRUBlockFamilies.MOSSY_POLISHED_CHALK) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_CHALK.item().get(), count);
+                                    } else if (family == SWCompatRUBlockFamilies.MOSSY_CHALK_BRICKS) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_CHALK.item().get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_POLISHED_CHALK.item().get(), count);
+                                    } else if (family == SWCompatRUBlockFamilies.MOSSY_CHALK_TILES) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_CHALK.item().get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_POLISHED_CHALK.item().get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_CHALK_BRICKS.item().get(), count);
+                                    } else if (family == SWCompatRUBlockFamilies.MOSSY_COBBLED_CHALK) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_CHALK.item().get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_POLISHED_CHALK.item().get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_CHALK_BRICKS.item().get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_CHALK_TILES.item().get(), count);
+                                    } else if (family == SWCompatRUBlockFamilies.POLISHED_ARGILLITE) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.ARGILLITE.get());
+                                    } else if (family == SWCompatRUBlockFamilies.ARGILLITE_BRICKS) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.ARGILLITE.get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.POLISHED_ARGILLITE.item().get());
+                                    } else if (family == SWCompatRUBlockFamilies.ARGILLITE_TILES) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.ARGILLITE.get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.POLISHED_ARGILLITE.item().get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.ARGILLITE_BRICKS.item().get());
+                                    } else if (family == SWCompatRUBlockFamilies.COBBLED_ARGILLITE) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.ARGILLITE.get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.POLISHED_ARGILLITE.item().get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.ARGILLITE_BRICKS.item().get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.ARGILLITE_TILES.item().get());
+                                    } else if (family == SWCompatRUBlockFamilies.MOSSY_POLISHED_ARGILLITE) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_ARGILLITE.item().get(), count);
+                                    } else if (family == SWCompatRUBlockFamilies.MOSSY_ARGILLITE_BRICKS) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_ARGILLITE.item().get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_POLISHED_ARGILLITE.item().get(), count);
+                                    } else if (family == SWCompatRUBlockFamilies.MOSSY_ARGILLITE_TILES) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_ARGILLITE.item().get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_POLISHED_ARGILLITE.item().get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_ARGILLITE_BRICKS.item().get(), count);
+                                    } else if (family == SWCompatRUBlockFamilies.MOSSY_COBBLED_ARGILLITE) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_ARGILLITE.item().get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_POLISHED_ARGILLITE.item().get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_ARGILLITE_BRICKS.item().get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.MOSSY_ARGILLITE_TILES.item().get(), count);
+                                    } else if (family == SWCompatRUBlockFamilies.POLISHED_COBALT_OBSIDIAN) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.COBALT_OBSIDIAN.get(), count);
+                                    } else if (family == SWCompatRUBlockFamilies.COBALT_OBSIDIAN_BRICKS) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.COBALT_OBSIDIAN.get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.POLISHED_COBALT_OBSIDIAN.item().get(), count);
+                                    } else if (family == SWCompatRUBlockFamilies.COBALT_OBSIDIAN_TILES) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, RUBlocks.COBALT_OBSIDIAN.get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.POLISHED_COBALT_OBSIDIAN.item().get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatRUBlocks.COBALT_OBSIDIAN_BRICKS.item().get(), count);
+                                    }
+                                }
+                                if (SWConfigAccess.dbpCompat()) {
+                                    if (family == SWCompatDBBlockFamilies.SULFUR_TILES) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.SULFUR.getBase().asItem(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.POLISHED_SULFUR.getBase().asItem(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.SULFUR_BRICKS.getBase().asItem(), count);
+                                    } else if (family == SWCompatDBBlockFamilies.CINNABAR_TILES) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.CINNABAR.getBase().asItem(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.POLISHED_CINNABAR.getBase().asItem(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, DBBlocks.CINNABAR_BRICKS.getBase().asItem(), count);
+                                    }
+                                }
+                                if (SWConfigAccess.naturesSpiritCompat()) {
+                                    if (family == SWCompatNSBlockFamilies.MOSSY_POLISHED_TRAVERTINE) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_TRAVERTINE.item().get(), count);
+                                    } else if (family == SWCompatNSBlockFamilies.MOSSY_TRAVERTINE_TILES) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_TRAVERTINE.item().get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_POLISHED_TRAVERTINE.item().get(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, NSBlocks.TRAVERTINE.getMossyBricks().asItem(), count);
+                                    } else if (family == SWCompatNSBlockFamilies.COBBLED_CHERT) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, NSBlocks.CHERT.getBase().asItem(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, NSBlocks.CHERT.getChiseled().asItem(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, NSBlocks.CHERT.getPolished().asItem(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, NSBlocks.CHERT.getBricks().asItem(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, NSBlocks.CHERT.getCrackedBricks().asItem(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, NSBlocks.CHERT.getTiles().asItem(), count);
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, NSBlocks.CHERT.getCrackedTiles().asItem(), count);
+                                    } else if (family == SWCompatNSBlockFamilies.MOSSY_COBBLED_CHERT) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_CHERT.item().get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_POLISHED_CHERT.item().get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_CHERT_BRICKS.item().get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_CHERT_TILES.item().get());
+                                    } else if (family == SWCompatNSBlockFamilies.MOSSY_POLISHED_CHERT) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_CHERT.item().get());
+                                    } else if (family == SWCompatNSBlockFamilies.MOSSY_CHERT_BRICKS) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_CHERT.item().get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_POLISHED_CHERT.item().get());
+                                    } else if (family == SWCompatNSBlockFamilies.MOSSY_CHERT_TILES) {
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_CHERT.item().get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_POLISHED_CHERT.item().get());
+                                        this.stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, result, SWCompatNSBlocks.MOSSY_CHERT_BRICKS.item().get());
+                                    }
                                 }
                             }
                         }
@@ -1371,39 +1383,39 @@ public class StonewallRecipeProvider extends RecipeProvider {
 
         //Wool Stairs & Slabs
 
-        coloredWool(SWBlocks.WHITE_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.WHITE_DYE);
-        coloredWool(SWBlocks.LIGHT_GRAY_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.LIGHT_GRAY_DYE);
-        coloredWool(SWBlocks.GRAY_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.GRAY_DYE);
-        coloredWool(SWBlocks.BLACK_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.BLACK_DYE);
-        coloredWool(SWBlocks.BROWN_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.BROWN_DYE);
-        coloredWool(SWBlocks.RED_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.RED_DYE);
-        coloredWool(SWBlocks.ORANGE_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.ORANGE_DYE);
-        coloredWool(SWBlocks.YELLOW_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.YELLOW_DYE);
-        coloredWool(SWBlocks.LIME_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.LIME_DYE);
-        coloredWool(SWBlocks.GREEN_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.GREEN_DYE);
-        coloredWool(SWBlocks.CYAN_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.CYAN_DYE);
-        coloredWool(SWBlocks.LIGHT_BLUE_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.LIGHT_BLUE_DYE);
-        coloredWool(SWBlocks.BLUE_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.BLUE_DYE);
-        coloredWool(SWBlocks.PURPLE_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.PURPLE_DYE);
-        coloredWool(SWBlocks.MAGENTA_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.MAGENTA_DYE);
-        coloredWool(SWBlocks.PINK_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.PINK_DYE);
+        coloredWool(SWReplacedBlocks.WHITE_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.WHITE_DYE);
+        coloredWool(SWReplacedBlocks.LIGHT_GRAY_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.LIGHT_GRAY_DYE);
+        coloredWool(SWReplacedBlocks.GRAY_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.GRAY_DYE);
+        coloredWool(SWReplacedBlocks.BLACK_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.BLACK_DYE);
+        coloredWool(SWReplacedBlocks.BROWN_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.BROWN_DYE);
+        coloredWool(SWReplacedBlocks.RED_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.RED_DYE);
+        coloredWool(SWReplacedBlocks.ORANGE_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.ORANGE_DYE);
+        coloredWool(SWReplacedBlocks.YELLOW_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.YELLOW_DYE);
+        coloredWool(SWReplacedBlocks.LIME_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.LIME_DYE);
+        coloredWool(SWReplacedBlocks.GREEN_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.GREEN_DYE);
+        coloredWool(SWReplacedBlocks.CYAN_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.CYAN_DYE);
+        coloredWool(SWReplacedBlocks.LIGHT_BLUE_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.LIGHT_BLUE_DYE);
+        coloredWool(SWReplacedBlocks.BLUE_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.BLUE_DYE);
+        coloredWool(SWReplacedBlocks.PURPLE_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.PURPLE_DYE);
+        coloredWool(SWReplacedBlocks.MAGENTA_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.MAGENTA_DYE);
+        coloredWool(SWReplacedBlocks.PINK_WOOL_STAIRS.item().get(), SWItemTags.WOOL_STAIRS, Items.PINK_DYE);
 
-        coloredWool(SWBlocks.WHITE_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.WHITE_DYE);
-        coloredWool(SWBlocks.LIGHT_GRAY_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.LIGHT_GRAY_DYE);
-        coloredWool(SWBlocks.GRAY_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.GRAY_DYE);
-        coloredWool(SWBlocks.BLACK_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.BLACK_DYE);
-        coloredWool(SWBlocks.BROWN_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.BROWN_DYE);
-        coloredWool(SWBlocks.RED_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.RED_DYE);
-        coloredWool(SWBlocks.ORANGE_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.ORANGE_DYE);
-        coloredWool(SWBlocks.YELLOW_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.YELLOW_DYE);
-        coloredWool(SWBlocks.LIME_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.LIME_DYE);
-        coloredWool(SWBlocks.GREEN_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.GREEN_DYE);
-        coloredWool(SWBlocks.CYAN_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.CYAN_DYE);
-        coloredWool(SWBlocks.LIGHT_BLUE_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.LIGHT_BLUE_DYE);
-        coloredWool(SWBlocks.BLUE_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.BLUE_DYE);
-        coloredWool(SWBlocks.PURPLE_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.PURPLE_DYE);
-        coloredWool(SWBlocks.MAGENTA_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.MAGENTA_DYE);
-        coloredWool(SWBlocks.PINK_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.PINK_DYE);
+        coloredWool(SWReplacedBlocks.WHITE_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.WHITE_DYE);
+        coloredWool(SWReplacedBlocks.LIGHT_GRAY_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.LIGHT_GRAY_DYE);
+        coloredWool(SWReplacedBlocks.GRAY_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.GRAY_DYE);
+        coloredWool(SWReplacedBlocks.BLACK_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.BLACK_DYE);
+        coloredWool(SWReplacedBlocks.BROWN_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.BROWN_DYE);
+        coloredWool(SWReplacedBlocks.RED_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.RED_DYE);
+        coloredWool(SWReplacedBlocks.ORANGE_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.ORANGE_DYE);
+        coloredWool(SWReplacedBlocks.YELLOW_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.YELLOW_DYE);
+        coloredWool(SWReplacedBlocks.LIME_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.LIME_DYE);
+        coloredWool(SWReplacedBlocks.GREEN_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.GREEN_DYE);
+        coloredWool(SWReplacedBlocks.CYAN_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.CYAN_DYE);
+        coloredWool(SWReplacedBlocks.LIGHT_BLUE_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.LIGHT_BLUE_DYE);
+        coloredWool(SWReplacedBlocks.BLUE_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.BLUE_DYE);
+        coloredWool(SWReplacedBlocks.PURPLE_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.PURPLE_DYE);
+        coloredWool(SWReplacedBlocks.MAGENTA_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.MAGENTA_DYE);
+        coloredWool(SWReplacedBlocks.PINK_WOOL_SLAB.item().get(), SWItemTags.WOOL_SLABS, Items.PINK_DYE);
 
         //Horizontal Panes
 
@@ -1741,22 +1753,35 @@ public class StonewallRecipeProvider extends RecipeProvider {
                 .filter(
                         BlockFamily::shouldGenerateCraftingRecipe
                 ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));
-        SWCompatBOPBlockFamilies.getAllFamilies()
-                .filter(
-                        BlockFamily::shouldGenerateCraftingRecipe
-                ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));
-        SWCompatDBBlockFamilies.getAllFamilies()
-                .filter(
-                        BlockFamily::shouldGenerateCraftingRecipe
-                ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));
-        SWCompatNSBlockFamilies.getAllFamilies()
-                .filter(
-                        BlockFamily::shouldGenerateCraftingRecipe
-                ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));
-        SWCompatRUBlockFamilies.getAllFamilies()
-                .filter(
-                        BlockFamily::shouldGenerateCraftingRecipe
-                ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));
+        if (SWConfigAccess.dbpCompat()) {
+            SWCompatDBBlockFamilies.getAllFamilies()
+                    .filter(
+                            BlockFamily::shouldGenerateCraftingRecipe
+                    ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));
+        } else {
+            SWReplacedBlockFamilies.getAllFamilies()
+                    .filter(
+                            BlockFamily::shouldGenerateCraftingRecipe
+                    ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));
+        }
+        if (SWConfigAccess.bopCompat()) {
+            SWCompatBOPBlockFamilies.getAllFamilies()
+                    .filter(
+                            BlockFamily::shouldGenerateCraftingRecipe
+                    ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));
+        }
+        if (SWConfigAccess.naturesSpiritCompat()) {
+            SWCompatNSBlockFamilies.getAllFamilies()
+                    .filter(
+                            BlockFamily::shouldGenerateCraftingRecipe
+                    ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));
+        }
+        if (SWConfigAccess.ruCompat()) {
+            SWCompatRUBlockFamilies.getAllFamilies()
+                    .filter(
+                            BlockFamily::shouldGenerateCraftingRecipe
+                    ).forEach((p_359455_) -> this.generateRecipes(p_359455_, enabledFeatures));
+        }
     }
 
     public static class Runner extends RecipeProvider.Runner {
