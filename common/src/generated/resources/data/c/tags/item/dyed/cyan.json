@@ -1,22 +1,6 @@
 {
   "values": [
     {
-      "id": "stonewall:cyan_wool_stairs",
-      "required": false
-    },
-    {
-      "id": "stonewall:cyan_wool_slab",
-      "required": false
-    },
-    {
-      "id": "stonewall:cyan_concrete_stairs",
-      "required": false
-    },
-    {
-      "id": "stonewall:cyan_concrete_slab",
-      "required": false
-    },
-    {
       "id": "stonewall:cyan_concrete_wall",
       "required": false
     },
@@ -46,6 +30,22 @@
     },
     {
       "id": "stonewall:cyan_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_concrete_slab",
       "required": false
     }
   ]

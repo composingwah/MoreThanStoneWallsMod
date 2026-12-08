@@ -1,6 +1,234 @@
 {
   "values": [
     {
+      "id": "stonewall:mossy_stone",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_smooth_stone",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_stone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_deepslate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_deepslate",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_deepslate_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_tuff",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_tuff",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_tuff_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_granite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_granite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_granite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_diorite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_diorite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_diorite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_andesite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_andesite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_andesite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_block",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_dripstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_dripstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_dripstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_calcite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_calcite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_calcite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_chalk",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_chalk",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk_pillar",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chalk_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_argillite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_argillite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_argillite_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_travertine",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_travertine",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_travertine_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chert",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_chert",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_polished_chert",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chert_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_chert_tiles",
+      "required": false
+    },
+    {
       "id": "minecraft:mossy_cobblestone",
       "required": false
     },

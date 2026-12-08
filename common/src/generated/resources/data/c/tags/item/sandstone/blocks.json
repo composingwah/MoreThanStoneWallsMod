@@ -1,0 +1,160 @@
+{
+  "values": [
+    {
+      "id": "stonewall:cut_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_red_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_red_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_red_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_soul_sandstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_soul_sandstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_soul_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_soul_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_white_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_white_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_white_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_orange_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_orange_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_orange_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_black_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_black_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_black_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_pink_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_pink_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_pink_sandstone_tiles",
+      "required": false
+    }
+  ]
+}

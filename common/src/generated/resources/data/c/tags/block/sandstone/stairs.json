@@ -1,3 +1,96 @@
 {
-  "values": []
+  "values": [
+    {
+      "id": "stonewall:cut_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_red_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_soul_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_white_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_sandstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_sandstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_orange_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_sandstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_sandstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_black_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_sandstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_sandstone_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_pink_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_sandstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_sandstone_tile_stairs",
+      "required": false
+    }
+  ]
 }

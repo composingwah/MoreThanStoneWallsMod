@@ -8,18 +8,18 @@
         "${mod_author}"
     ],
     "license": "${license}",
-    "icon": "${mod_id}.png",
+    "icon": "stonewall.png",
     "environment": "*",
     "entrypoints": {
         "main": [
-          "winterstern.stonewall.StonewallFabric"
+          "stonewall.StonewallFabric"
         ]
     },
     "mixins": [
-        "${mod_id}.mixins.json",
-        "${mod_id}.fabric.mixins.json"
+        "stonewall.mixins.json",
+        "stonewall.fabric.mixins.json"
     ],
-    "accessWidener": "${mod_id}.accesswidener",
+    "accessWidener": "stonewall.accesswidener",
     "depends": {
         "fabricloader": ">=${fabric_loader_version}",
         "fabric-api": "*",

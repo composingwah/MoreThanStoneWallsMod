@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "stonewall:granite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_malachite_ore",
+      "required": false
+    }
+  ]
+}

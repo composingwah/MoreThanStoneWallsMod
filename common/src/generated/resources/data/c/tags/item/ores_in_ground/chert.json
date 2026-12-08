@@ -1,6 +1,10 @@
 {
   "values": [
     {
+      "id": "stonewall:chert_malachite_ore",
+      "required": false
+    },
+    {
       "id": "natures_spirit:chert_coal_ore",
       "required": false
     },

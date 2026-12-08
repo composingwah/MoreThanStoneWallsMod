@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "stonewall:soul_sandstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:chiseled_soul_sandstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_soul_sandstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_soul_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_soul_sandstone_tiles",
+      "required": false
+    }
+  ]
+}

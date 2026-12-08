@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "stonewall:dripstone_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_malachite_ore",
+      "required": false
+    }
+  ]
+}

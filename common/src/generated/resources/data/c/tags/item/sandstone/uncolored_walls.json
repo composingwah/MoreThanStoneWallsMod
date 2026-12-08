@@ -1,6 +1,22 @@
 {
   "values": [
     {
+      "id": "stonewall:smooth_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_sandstone_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_tile_wall",
+      "required": false
+    },
+    {
       "id": "minecraft:sandstone_wall",
       "required": false
     }

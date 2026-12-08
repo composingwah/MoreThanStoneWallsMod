@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "stonewall:cobbled_andesite",
+      "required": false
+    },
+    {
+      "id": "stonewall:mossy_cobbled_andesite",
+      "required": false
+    }
+  ]
+}

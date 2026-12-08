@@ -1,22 +1,6 @@
 {
   "values": [
     {
-      "id": "stonewall:magenta_wool_stairs",
-      "required": false
-    },
-    {
-      "id": "stonewall:magenta_wool_slab",
-      "required": false
-    },
-    {
-      "id": "stonewall:magenta_concrete_stairs",
-      "required": false
-    },
-    {
-      "id": "stonewall:magenta_concrete_slab",
-      "required": false
-    },
-    {
       "id": "stonewall:magenta_concrete_wall",
       "required": false
     },
@@ -46,6 +30,22 @@
     },
     {
       "id": "stonewall:magenta_lamp_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_wool_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_wool_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_concrete_stairs",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_concrete_slab",
       "required": false
     }
   ]

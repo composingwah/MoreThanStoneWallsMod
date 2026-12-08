@@ -1,3 +1,72 @@
 {
-  "values": []
+  "values": [
+    {
+      "id": "stonewall:sandstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:smooth_soul_sandstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:cut_soul_sandstone_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:soul_sandstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_sandstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:white_sandstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_sandstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_sandstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_sandstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_sandstone_tile_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_sandstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_sandstone_tile_slab",
+      "required": false
+    }
+  ]
 }

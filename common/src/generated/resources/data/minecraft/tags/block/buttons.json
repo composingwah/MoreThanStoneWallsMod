@@ -121,6 +121,14 @@
       "required": false
     },
     {
+      "id": "stonewall:polished_sulfur_button",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_cinnabar_button",
+      "required": false
+    },
+    {
       "id": "stonewall:cut_white_sandstone_button",
       "required": false
     },
@@ -146,14 +154,6 @@
     },
     {
       "id": "stonewall:polished_argillite_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_sulfur_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_cinnabar_button",
       "required": false
     },
     {

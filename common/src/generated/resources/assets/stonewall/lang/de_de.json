@@ -2843,7 +2843,7 @@
   "item.stonewall.yellow_terracotta_wall": "Gelbe Keramikmauer",
   "item.stonewall.yellow_wool_slab": "Gelbe Wollstufe",
   "item.stonewall.yellow_wool_stairs": "Gelbe Wolltreppe",
-  "itemGroup.stonewallstonewall_tab": "Stonewall",
+  "itemGroup.stonewallstonewall_tab": "Not just stone walls!",
   "stonewall.biomeStaff.biomeStaffDisabled": "Der Biomwandler ist aktuell funktionslos",
   "stonewall.biomeStaff.hoverTextStart": "Gespeichertes Biom: ",
   "stonewall.biomeStaff.noBiomeCatalystFound": "Kein Biomkatalysator vorhanden!",

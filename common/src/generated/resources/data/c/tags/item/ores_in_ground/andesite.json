@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "stonewall:andesite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_malachite_ore",
+      "required": false
+    }
+  ]
+}

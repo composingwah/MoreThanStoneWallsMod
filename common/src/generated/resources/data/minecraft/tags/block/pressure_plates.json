@@ -121,6 +121,14 @@
       "required": false
     },
     {
+      "id": "stonewall:polished_sulfur_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:polished_cinnabar_pressure_plate",
+      "required": false
+    },
+    {
       "id": "stonewall:cut_white_sandstone_pressure_plate",
       "required": false
     },
@@ -146,14 +154,6 @@
     },
     {
       "id": "stonewall:polished_argillite_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_sulfur_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_cinnabar_pressure_plate",
       "required": false
     },
     {

@@ -9,10 +9,6 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_tuff_button",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_granite_button",
       "required": false
     },
@@ -42,10 +38,6 @@
     },
     {
       "id": "stonewall:polished_netherrack_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:fired_mud_button",
       "required": false
     },
     {
@@ -93,10 +85,6 @@
       "required": false
     },
     {
-      "id": "stonewall:bone_mosaic_button",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_amethyst_button",
       "required": false
     },
@@ -138,14 +126,6 @@
     },
     {
       "id": "stonewall:polished_argillite_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_sulfur_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_cinnabar_button",
       "required": false
     },
     {

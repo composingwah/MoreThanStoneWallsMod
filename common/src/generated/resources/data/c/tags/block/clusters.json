@@ -1,3 +1,16 @@
 {
-  "values": []
+  "values": [
+    {
+      "id": "stonewall:citrine_cluster",
+      "required": false
+    },
+    {
+      "id": "stonewall:emerald_cluster",
+      "required": false
+    },
+    {
+      "id": "stonewall:prismarine_crystal_cluster",
+      "required": false
+    }
+  ]
 }

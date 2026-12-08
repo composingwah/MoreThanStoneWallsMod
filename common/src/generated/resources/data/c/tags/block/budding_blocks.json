@@ -1,3 +1,16 @@
 {
-  "values": []
+  "values": [
+    {
+      "id": "stonewall:budding_citrine",
+      "required": false
+    },
+    {
+      "id": "stonewall:budding_emerald",
+      "required": false
+    },
+    {
+      "id": "stonewall:budding_prismarine_crystal",
+      "required": false
+    }
+  ]
 }

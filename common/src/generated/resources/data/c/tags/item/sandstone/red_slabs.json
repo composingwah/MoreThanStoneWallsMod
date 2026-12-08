@@ -1,3 +1,12 @@
 {
-  "values": []
+  "values": [
+    {
+      "id": "stonewall:red_sandstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_sandstone_tile_slab",
+      "required": false
+    }
+  ]
 }

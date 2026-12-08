@@ -9,10 +9,6 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_tuff_pressure_plate",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_granite_pressure_plate",
       "required": false
     },
@@ -42,10 +38,6 @@
     },
     {
       "id": "stonewall:polished_netherrack_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:fired_mud_pressure_plate",
       "required": false
     },
     {
@@ -93,10 +85,6 @@
       "required": false
     },
     {
-      "id": "stonewall:bone_mosaic_pressure_plate",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_amethyst_pressure_plate",
       "required": false
     },
@@ -138,14 +126,6 @@
     },
     {
       "id": "stonewall:polished_argillite_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_sulfur_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_cinnabar_pressure_plate",
       "required": false
     },
     {

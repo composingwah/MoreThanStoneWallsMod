@@ -97,10 +97,6 @@
       "required": false
     },
     {
-      "id": "#c:sandstone/blocks",
-      "required": false
-    },
-    {
       "id": "#c:netherracks",
       "required": false
     },
@@ -293,11 +289,27 @@
       "required": false
     },
     {
+      "id": "biomesoplenty:white_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:orange_sandstone",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:black_sandstone",
+      "required": false
+    },
+    {
       "id": "natures_spirit:chert",
       "required": false
     },
     {
       "id": "natures_spirit:travertine",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:pink_sandstone",
       "required": false
     },
     {

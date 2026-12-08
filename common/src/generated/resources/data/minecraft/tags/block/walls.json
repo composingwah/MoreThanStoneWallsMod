@@ -829,6 +829,14 @@
       "required": false
     },
     {
+      "id": "stonewall:sulfur_tile_wall",
+      "required": false
+    },
+    {
+      "id": "stonewall:cinnabar_tile_wall",
+      "required": false
+    },
+    {
       "id": "stonewall:smooth_white_sandstone_wall",
       "required": false
     },
@@ -998,14 +1006,6 @@
     },
     {
       "id": "stonewall:cobalt_obsidian_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:sulfur_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:cinnabar_tile_wall",
       "required": false
     },
     {

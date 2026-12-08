@@ -221,6 +221,14 @@
       "required": false
     },
     {
+      "id": "stonewall:sulfur_tile_fence",
+      "required": false
+    },
+    {
+      "id": "stonewall:cinnabar_tile_fence",
+      "required": false
+    },
+    {
       "id": "stonewall:white_sandstone_tile_fence",
       "required": false
     },
@@ -262,14 +270,6 @@
     },
     {
       "id": "stonewall:cobalt_obsidian_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:sulfur_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:cinnabar_tile_fence",
       "required": false
     },
     {

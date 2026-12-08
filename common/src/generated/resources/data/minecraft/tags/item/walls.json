@@ -9,35 +9,7 @@
       "required": false
     },
     {
-      "id": "stonewall:smooth_stone_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:smooth_stone_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:stone_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_stone_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:stone_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:stone_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:stone_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_stone",
       "required": false
     },
     {
@@ -45,15 +17,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_smooth_stone",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_smooth_stone_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_stone_tiles",
       "required": false
     },
     {
@@ -61,35 +25,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_stone_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_stone_tile_fence_gate",
-      "required": false
-    },
-    {
       "id": "stonewall:deepslate_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_deepslate_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_deepslate_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:deepslate_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:deepslate_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_deepslate",
       "required": false
     },
     {
@@ -97,15 +33,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_cobbled_deepslate",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_cobbled_deepslate_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_polished_deepslate",
       "required": false
     },
     {
@@ -113,15 +41,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_deepslate_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_deepslate_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_deepslate_tiles",
       "required": false
     },
     {
@@ -129,31 +49,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_deepslate_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_deepslate_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:blackstone_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_blackstone_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:blackstone_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:blackstone_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:blackstone_tile_fence_gate",
       "required": false
     },
     {
@@ -161,19 +57,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_gilded_blackstone",
-      "required": false
-    },
-    {
-      "id": "stonewall:chiseled_polished_gilded_blackstone",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_gilded_blackstone_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:gilded_blackstone_bricks",
       "required": false
     },
     {
@@ -181,23 +65,7 @@
       "required": false
     },
     {
-      "id": "stonewall:gilded_blackstone_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:gilded_blackstone_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:gilded_blackstone_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:gilded_blackstone_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:cobbled_tuff",
       "required": false
     },
     {
@@ -205,35 +73,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_tuff_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_tuff_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:tuff_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_tuff_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:tuff_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:tuff_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:tuff_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_tuff",
       "required": false
     },
     {
@@ -241,15 +81,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_cobbled_tuff",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_cobbled_tuff_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_polished_tuff",
       "required": false
     },
     {
@@ -257,31 +89,11 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_tuff_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_tuff_brick_wall",
       "required": false
     },
     {
-      "id": "stonewall:mossy_tuff_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_tuff_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_tuff_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_tuff_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:cobbled_granite",
       "required": false
     },
     {
@@ -293,31 +105,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_granite_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_granite_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:granite_bricks",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_granite_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:granite_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:granite_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_granite_tiles",
       "required": false
     },
     {
@@ -325,23 +113,7 @@
       "required": false
     },
     {
-      "id": "stonewall:granite_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:granite_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_granite",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_granite_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_cobbled_granite",
       "required": false
     },
     {
@@ -349,15 +121,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_polished_granite",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_polished_granite_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_granite_bricks",
       "required": false
     },
     {
@@ -365,23 +129,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_granite_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_granite_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_granite_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_granite_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:cobbled_diorite",
       "required": false
     },
     {
@@ -393,31 +141,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_diorite_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_diorite_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:diorite_bricks",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_diorite_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:diorite_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:diorite_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_diorite_tiles",
       "required": false
     },
     {
@@ -425,23 +149,7 @@
       "required": false
     },
     {
-      "id": "stonewall:diorite_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:diorite_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_diorite",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_diorite_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_cobbled_diorite",
       "required": false
     },
     {
@@ -449,15 +157,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_polished_diorite",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_polished_diorite_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_diorite_bricks",
       "required": false
     },
     {
@@ -465,23 +165,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_diorite_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_diorite_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_diorite_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_diorite_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:cobbled_andesite",
       "required": false
     },
     {
@@ -493,31 +177,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_andesite_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_andesite_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:andesite_bricks",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_andesite_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:andesite_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:andesite_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_andesite_tiles",
       "required": false
     },
     {
@@ -525,23 +185,7 @@
       "required": false
     },
     {
-      "id": "stonewall:andesite_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:andesite_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_andesite",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_andesite_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_cobbled_andesite",
       "required": false
     },
     {
@@ -549,15 +193,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_polished_andesite",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_polished_andesite_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_andesite_bricks",
       "required": false
     },
     {
@@ -565,19 +201,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_andesite_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_andesite_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_andesite_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_andesite_tile_fence_gate",
       "required": false
     },
     {
@@ -585,15 +209,7 @@
       "required": false
     },
     {
-      "id": "stonewall:cobbled_dripstone",
-      "required": false
-    },
-    {
       "id": "stonewall:cobbled_dripstone_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_dripstone",
       "required": false
     },
     {
@@ -601,31 +217,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_dripstone_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_dripstone_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:dripstone_bricks",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_dripstone_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:dripstone_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:dripstone_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_dripstone_tiles",
       "required": false
     },
     {
@@ -633,23 +225,7 @@
       "required": false
     },
     {
-      "id": "stonewall:dripstone_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:dripstone_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_dripstone_block",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_dripstone_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_cobbled_dripstone",
       "required": false
     },
     {
@@ -657,15 +233,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_polished_dripstone",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_polished_dripstone_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_dripstone_bricks",
       "required": false
     },
     {
@@ -673,19 +241,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_dripstone_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_dripstone_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_dripstone_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_dripstone_tile_fence_gate",
       "required": false
     },
     {
@@ -693,15 +249,7 @@
       "required": false
     },
     {
-      "id": "stonewall:cobbled_calcite",
-      "required": false
-    },
-    {
       "id": "stonewall:cobbled_calcite_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_calcite",
       "required": false
     },
     {
@@ -709,31 +257,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_calcite_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_calcite_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:calcite_bricks",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_calcite_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:calcite_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:calcite_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_calcite_tiles",
       "required": false
     },
     {
@@ -741,23 +265,7 @@
       "required": false
     },
     {
-      "id": "stonewall:calcite_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:calcite_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_calcite",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_calcite_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_cobbled_calcite",
       "required": false
     },
     {
@@ -765,15 +273,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_polished_calcite",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_polished_calcite_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_calcite_bricks",
       "required": false
     },
     {
@@ -781,19 +281,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_calcite_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_calcite_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_calcite_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_calcite_tile_fence_gate",
       "required": false
     },
     {
@@ -809,31 +297,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_basalt_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_basalt_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:basalt_bricks",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_basalt_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:basalt_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:basalt_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_basalt_tiles",
       "required": false
     },
     {
@@ -841,19 +305,7 @@
       "required": false
     },
     {
-      "id": "stonewall:basalt_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:basalt_tile_fence_gate",
-      "required": false
-    },
-    {
       "id": "stonewall:end_stone_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:smooth_end_stone",
       "required": false
     },
     {
@@ -861,31 +313,7 @@
       "required": false
     },
     {
-      "id": "stonewall:smooth_end_stone_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:smooth_end_stone_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:end_stone_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_end_stone_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:end_stone_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:end_stone_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:end_stone_tile_fence_gate",
       "required": false
     },
     {
@@ -893,23 +321,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_netherrack",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_netherrack_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_netherrack_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_netherrack_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:netherrack_bricks",
       "required": false
     },
     {
@@ -917,19 +329,7 @@
       "required": false
     },
     {
-      "id": "stonewall:netherrack_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:netherrack_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:netherrack_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:netherrack_tile_fence_gate",
       "required": false
     },
     {
@@ -937,15 +337,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_magma_block",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_magma_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:magma_bricks",
       "required": false
     },
     {
@@ -953,19 +345,7 @@
       "required": false
     },
     {
-      "id": "stonewall:magma_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:magma_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:magma_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:magma_tile_fence_gate",
       "required": false
     },
     {
@@ -973,39 +353,11 @@
       "required": false
     },
     {
-      "id": "stonewall:fired_mud_block",
-      "required": false
-    },
-    {
       "id": "stonewall:fired_mud_wall",
       "required": false
     },
     {
-      "id": "stonewall:fired_mud_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:fired_mud_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:mud_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_mud_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:mud_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mud_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:mud_tile_gence_gate",
       "required": false
     },
     {
@@ -1017,43 +369,11 @@
       "required": false
     },
     {
-      "id": "stonewall:cut_sandstone_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:cut_sandstone_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:sandstone_bricks",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_sandstone_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:sandstone_brick_wall",
       "required": false
     },
     {
-      "id": "stonewall:sandstone_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_sandstone_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:sandstone_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:sandstone_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:sandstone_tile_fence_gate",
       "required": false
     },
     {
@@ -1065,31 +385,7 @@
       "required": false
     },
     {
-      "id": "stonewall:cut_red_sandstone_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:cut_red_sandstone_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:red_sandstone_bricks",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_red_sandstone_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:red_sandstone_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:red_sandstone_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_red_sandstone_tiles",
       "required": false
     },
     {
@@ -1097,27 +393,7 @@
       "required": false
     },
     {
-      "id": "stonewall:red_sandstone_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:red_sandstone_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:soul_sandstone",
-      "required": false
-    },
-    {
-      "id": "stonewall:chiseled_soul_sandstone",
-      "required": false
-    },
-    {
       "id": "stonewall:soul_sandstone_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:smooth_soul_sandstone",
       "required": false
     },
     {
@@ -1125,27 +401,7 @@
       "required": false
     },
     {
-      "id": "stonewall:cut_soul_sandstone",
-      "required": false
-    },
-    {
       "id": "stonewall:cut_soul_sandstone_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:cut_soul_sandstone_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:cut_soul_sandstone_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:soul_sandstone_bricks",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_soul_sandstone_bricks",
       "required": false
     },
     {
@@ -1153,27 +409,7 @@
       "required": false
     },
     {
-      "id": "stonewall:soul_sandstone_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_soul_sandstone_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:soul_sandstone_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:soul_sandstone_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:soul_sandstone_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_prismarine",
       "required": false
     },
     {
@@ -1181,35 +417,11 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_prismarine_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_prismarine_pressure_plate",
-      "required": false
-    },
-    {
       "id": "stonewall:prismarine_brick_wall",
       "required": false
     },
     {
-      "id": "stonewall:prismarine_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_prismarine_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:prismarine_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:prismarine_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:prismarine_tile_fence_gate",
       "required": false
     },
     {
@@ -1221,23 +433,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_obsidian",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_obsidian_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_obsidian_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_obsidian_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:obsidian_bricks",
       "required": false
     },
     {
@@ -1245,19 +441,7 @@
       "required": false
     },
     {
-      "id": "stonewall:obsidian_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:obsidian_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:obsidian_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:obsidian_tile_fence_gate",
       "required": false
     },
     {
@@ -1265,15 +449,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_crying_obsidian",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_crying_obsidian_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:crying_obsidian_bricks",
       "required": false
     },
     {
@@ -1281,19 +457,7 @@
       "required": false
     },
     {
-      "id": "stonewall:crying_obsidian_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:crying_obsidian_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:crying_obsidian_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:crying_obsidian_tile_fence_gate",
       "required": false
     },
     {
@@ -1301,27 +465,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_glowstone",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_glowstone_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_glowstone_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_glowstone_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:glowstone_bricks",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_glowstone_bricks",
       "required": false
     },
     {
@@ -1329,35 +473,7 @@
       "required": false
     },
     {
-      "id": "stonewall:glowstone_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_glowstone_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:glowstone_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:glowstone_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:glowstone_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:brick_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:brick_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:pride_bricks",
       "required": false
     },
     {
@@ -1365,19 +481,7 @@
       "required": false
     },
     {
-      "id": "stonewall:pride_brick_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:pride_brick_fence_gate",
-      "required": false
-    },
-    {
       "id": "stonewall:resin_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:hardened_resin_block",
       "required": false
     },
     {
@@ -1385,59 +489,11 @@
       "required": false
     },
     {
-      "id": "stonewall:hardened_resin_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:hardened_resin_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:hardened_resin_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:hardened_resin_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:hardened_resin_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:hardened_resin_brick_wall",
       "required": false
     },
     {
-      "id": "stonewall:resin_brick_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:resin_brick_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:nether_brick_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:red_nether_brick_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:red_nether_brick_fence_gate",
-      "required": false
-    },
-    {
       "id": "stonewall:purpur_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:purpur_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:purpur_gence_gate",
       "required": false
     },
     {
@@ -1449,27 +505,7 @@
       "required": false
     },
     {
-      "id": "stonewall:quartz_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:quartz_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:quartz_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:quartz_pressure_plate",
-      "required": false
-    },
-    {
       "id": "stonewall:quartz_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:quartz_adorned_bricks",
       "required": false
     },
     {
@@ -1477,39 +513,7 @@
       "required": false
     },
     {
-      "id": "stonewall:quartz_adorned_brick_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:quartz_adorned_brick_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:chiseled_lapis_block",
-      "required": false
-    },
-    {
       "id": "stonewall:lapis_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:lapis_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:lapis_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:lapis_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:lapis_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:lapis_bricks",
       "required": false
     },
     {
@@ -1517,19 +521,7 @@
       "required": false
     },
     {
-      "id": "stonewall:lapis_adorned_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:lapis_adorned_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:lapis_adorned_brick_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:lapis_adorned_brick_fence_gate",
       "required": false
     },
     {
@@ -1537,43 +529,7 @@
       "required": false
     },
     {
-      "id": "stonewall:redstone_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:redstone_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_redstone_block",
-      "required": false
-    },
-    {
-      "id": "stonewall:chiseled_redstone_block",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_redstone_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_redstone_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_redstone_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_redstone_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_redstone_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_redstone_bricks",
       "required": false
     },
     {
@@ -1581,19 +537,7 @@
       "required": false
     },
     {
-      "id": "stonewall:redstone_adorned_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:redstone_adorned_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:redstone_adorned_brick_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:redstone_adorned_brick_fence_gate",
       "required": false
     },
     {
@@ -1601,35 +545,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_coal_block",
-      "required": false
-    },
-    {
-      "id": "stonewall:chiseled_coal_block",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_coal_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_coal_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_coal_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_coal_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_coal_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_coal_bricks",
       "required": false
     },
     {
@@ -1637,27 +553,7 @@
       "required": false
     },
     {
-      "id": "stonewall:coal_adorned_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:coal_adorned_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:coal_adorned_brick_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:coal_adorned_brick_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:malachite_block",
-      "required": false
-    },
-    {
-      "id": "stonewall:chiseled_malachite_block",
       "required": false
     },
     {
@@ -1665,39 +561,7 @@
       "required": false
     },
     {
-      "id": "stonewall:malachite_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:malachite_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:malachite_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:malachite_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:malachite_door",
-      "required": false
-    },
-    {
-      "id": "stonewall:malachite_trapdoor",
-      "required": false
-    },
-    {
-      "id": "stonewall:malachite_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:malachite_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:malachite_adorned_bricks",
       "required": false
     },
     {
@@ -1705,19 +569,7 @@
       "required": false
     },
     {
-      "id": "stonewall:malachite_adorned_brick_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:malachite_adorned_brick_fence_gate",
-      "required": false
-    },
-    {
       "id": "stonewall:bone_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:bone_bricks",
       "required": false
     },
     {
@@ -1725,27 +577,7 @@
       "required": false
     },
     {
-      "id": "stonewall:bone_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:bone_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:bone_mosaic",
-      "required": false
-    },
-    {
       "id": "stonewall:bone_mosaic_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:bone_mosaic_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:bone_mosaic_button",
       "required": false
     },
     {
@@ -1753,35 +585,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_amethyst_block",
-      "required": false
-    },
-    {
-      "id": "stonewall:chiseled_amethyst_block",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_amethyst_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_amethyst_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_amethyst_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_amethyst_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_amethyst_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_amethyst_bricks",
       "required": false
     },
     {
@@ -1789,43 +593,7 @@
       "required": false
     },
     {
-      "id": "stonewall:amethyst_adorned_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:amethyst_adorned_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:amethyst_adorned_brick_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:amethyst_adorned_brick_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:citrine_block",
-      "required": false
-    },
-    {
-      "id": "stonewall:budding_citrine",
-      "required": false
-    },
-    {
-      "id": "stonewall:small_citrine_bud",
-      "required": false
-    },
-    {
-      "id": "stonewall:medium_citrine_bud",
-      "required": false
-    },
-    {
-      "id": "stonewall:large_citrine_bud",
-      "required": false
-    },
-    {
-      "id": "stonewall:citrine_cluster",
       "required": false
     },
     {
@@ -1833,35 +601,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_citrine_block",
-      "required": false
-    },
-    {
-      "id": "stonewall:chiseled_citrine_block",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_citrine_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_citrine_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_citrine_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_citrine_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_citrine_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_citrine_bricks",
       "required": false
     },
     {
@@ -1869,43 +609,7 @@
       "required": false
     },
     {
-      "id": "stonewall:citrine_adorned_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:citrine_adorned_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:citrine_adorned_brick_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:citrine_adorned_brick_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:raw_emerald",
-      "required": false
-    },
-    {
-      "id": "stonewall:budding_emerald",
-      "required": false
-    },
-    {
-      "id": "stonewall:small_emerald_bud",
-      "required": false
-    },
-    {
-      "id": "stonewall:medium_emerald_bud",
-      "required": false
-    },
-    {
-      "id": "stonewall:large_emerald_bud",
-      "required": false
-    },
-    {
-      "id": "stonewall:emerald_cluster",
       "required": false
     },
     {
@@ -1913,35 +617,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_emerald",
-      "required": false
-    },
-    {
-      "id": "stonewall:chiseled_emerald",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_emerald_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_emerald_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_emerald_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_emerald_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_emerald_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_emerald_bricks",
       "required": false
     },
     {
@@ -1949,43 +625,7 @@
       "required": false
     },
     {
-      "id": "stonewall:emerald_adorned_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:emerald_adorned_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:emerald_adorned_brick_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:emerald_adorned_brick_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:prismarine_crystal_block",
-      "required": false
-    },
-    {
-      "id": "stonewall:budding_prismarine_crystal",
-      "required": false
-    },
-    {
-      "id": "stonewall:small_prismarine_crystal_bud",
-      "required": false
-    },
-    {
-      "id": "stonewall:medium_prismarine_crystal_bud",
-      "required": false
-    },
-    {
-      "id": "stonewall:large_prismarine_crystal_bud",
-      "required": false
-    },
-    {
-      "id": "stonewall:prismarine_crystal_cluster",
       "required": false
     },
     {
@@ -1993,35 +633,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_prismarine_crystal_block",
-      "required": false
-    },
-    {
-      "id": "stonewall:chiseled_prismarine_crystal_block",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_prismarine_crystal_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_prismarine_crystal_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_prismarine_crystal_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_prismarine_crystal_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_prismarine_crystal_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_prismarine_crystal_bricks",
       "required": false
     },
     {
@@ -2029,19 +641,7 @@
       "required": false
     },
     {
-      "id": "stonewall:prismarine_adorned_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:prismarine_adorned_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:prismarine_adorned_brick_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:prismarine_adorned_brick_fence_gate",
       "required": false
     },
     {
@@ -2061,15 +661,7 @@
       "required": false
     },
     {
-      "id": "stonewall:cut_packed_ice",
-      "required": false
-    },
-    {
       "id": "stonewall:cut_packed_ice_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:packed_ice_bricks",
       "required": false
     },
     {
@@ -2081,15 +673,7 @@
       "required": false
     },
     {
-      "id": "stonewall:cut_blue_ice",
-      "required": false
-    },
-    {
       "id": "stonewall:cut_blue_ice_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:blue_ice_bricks",
       "required": false
     },
     {
@@ -2101,15 +685,7 @@
       "required": false
     },
     {
-      "id": "stonewall:packed_snow",
-      "required": false
-    },
-    {
       "id": "stonewall:packed_snow_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:cut_packed_snow",
       "required": false
     },
     {
@@ -2117,271 +693,7 @@
       "required": false
     },
     {
-      "id": "stonewall:packed_snow_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:packed_snow_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:tuff_coal_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:granite_coal_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:diorite_coal_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:andesite_coal_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:dripstone_coal_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:calcite_coal_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:basalt_coal_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:tuff_iron_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:granite_iron_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:diorite_iron_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:andesite_iron_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:dripstone_iron_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:calcite_iron_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:basalt_iron_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:tuff_copper_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:granite_copper_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:diorite_copper_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:andesite_copper_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:dripstone_copper_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:calcite_copper_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:basalt_copper_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:tuff_gold_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:granite_gold_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:diorite_gold_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:andesite_gold_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:dripstone_gold_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:calcite_gold_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:basalt_gold_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:tuff_redstone_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:granite_redstone_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:diorite_redstone_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:andesite_redstone_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:dripstone_redstone_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:calcite_redstone_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:basalt_redstone_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:tuff_emerald_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:granite_emerald_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:diorite_emerald_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:andesite_emerald_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:dripstone_emerald_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:calcite_emerald_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:basalt_emerald_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:tuff_lapis_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:granite_lapis_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:diorite_lapis_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:andesite_lapis_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:dripstone_lapis_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:calcite_lapis_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:basalt_lapis_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:tuff_diamond_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:granite_diamond_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:diorite_diamond_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:andesite_diamond_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:dripstone_diamond_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:calcite_diamond_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:basalt_diamond_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:malachite_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:deepslate_malachite_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:tuff_malachite_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:granite_malachite_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:diorite_malachite_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:andesite_malachite_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:dripstone_malachite_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:calcite_malachite_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:basalt_malachite_ore",
       "required": false
     },
     {
@@ -2517,135 +829,11 @@
       "required": false
     },
     {
-      "id": "stonewall:horizontal_glass_pane",
+      "id": "stonewall:sulfur_tile_wall",
       "required": false
     },
     {
-      "id": "stonewall:white_horizontal_glass_pane",
-      "required": false
-    },
-    {
-      "id": "stonewall:light_gray_horizontal_glass_pane",
-      "required": false
-    },
-    {
-      "id": "stonewall:gray_horizontal_glass_pane",
-      "required": false
-    },
-    {
-      "id": "stonewall:black_horizontal_glass_pane",
-      "required": false
-    },
-    {
-      "id": "stonewall:brown_horizontal_glass_pane",
-      "required": false
-    },
-    {
-      "id": "stonewall:red_horizontal_glass_pane",
-      "required": false
-    },
-    {
-      "id": "stonewall:orange_horizontal_glass_pane",
-      "required": false
-    },
-    {
-      "id": "stonewall:yellow_horizontal_glass_pane",
-      "required": false
-    },
-    {
-      "id": "stonewall:lime_horizontal_glass_pane",
-      "required": false
-    },
-    {
-      "id": "stonewall:green_horizontal_glass_pane",
-      "required": false
-    },
-    {
-      "id": "stonewall:cyan_horizontal_glass_pane",
-      "required": false
-    },
-    {
-      "id": "stonewall:light_blue_horizontal_glass_pane",
-      "required": false
-    },
-    {
-      "id": "stonewall:blue_horizontal_glass_pane",
-      "required": false
-    },
-    {
-      "id": "stonewall:purple_horizontal_glass_pane",
-      "required": false
-    },
-    {
-      "id": "stonewall:magenta_horizontal_glass_pane",
-      "required": false
-    },
-    {
-      "id": "stonewall:pink_horizontal_glass_pane",
-      "required": false
-    },
-    {
-      "id": "stonewall:white_lamp",
-      "required": false
-    },
-    {
-      "id": "stonewall:light_gray_lamp",
-      "required": false
-    },
-    {
-      "id": "stonewall:gray_lamp",
-      "required": false
-    },
-    {
-      "id": "stonewall:black_lamp",
-      "required": false
-    },
-    {
-      "id": "stonewall:brown_lamp",
-      "required": false
-    },
-    {
-      "id": "stonewall:red_lamp",
-      "required": false
-    },
-    {
-      "id": "stonewall:orange_lamp",
-      "required": false
-    },
-    {
-      "id": "stonewall:yellow_lamp",
-      "required": false
-    },
-    {
-      "id": "stonewall:lime_lamp",
-      "required": false
-    },
-    {
-      "id": "stonewall:green_lamp",
-      "required": false
-    },
-    {
-      "id": "stonewall:cyan_lamp",
-      "required": false
-    },
-    {
-      "id": "stonewall:light_blue_lamp",
-      "required": false
-    },
-    {
-      "id": "stonewall:blue_lamp",
-      "required": false
-    },
-    {
-      "id": "stonewall:purple_lamp",
-      "required": false
-    },
-    {
-      "id": "stonewall:magenta_lamp",
-      "required": false
-    },
-    {
-      "id": "stonewall:pink_lamp",
+      "id": "stonewall:cinnabar_tile_wall",
       "required": false
     },
     {
@@ -2657,43 +845,11 @@
       "required": false
     },
     {
-      "id": "stonewall:cut_white_sandstone_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:cut_white_sandstone_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:white_sandstone_bricks",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_white_sandstone_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:white_sandstone_brick_wall",
       "required": false
     },
     {
-      "id": "stonewall:white_sandstone_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_white_sandstone_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:white_sandstone_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:white_sandstone_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:white_sandstone_tile_fence_gate",
       "required": false
     },
     {
@@ -2705,43 +861,11 @@
       "required": false
     },
     {
-      "id": "stonewall:cut_orange_sandstone_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:cut_orange_sandstone_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:orange_sandstone_bricks",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_orange_sandstone_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:orange_sandstone_brick_wall",
       "required": false
     },
     {
-      "id": "stonewall:orange_sandstone_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_orange_sandstone_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:orange_sandstone_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:orange_sandstone_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:orange_sandstone_tile_fence_gate",
       "required": false
     },
     {
@@ -2753,31 +877,7 @@
       "required": false
     },
     {
-      "id": "stonewall:cut_black_sandstone_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:cut_black_sandstone_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:black_sandstone_bricks",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_black_sandstone_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:black_sandstone_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:black_sandstone_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_black_sandstone_tiles",
       "required": false
     },
     {
@@ -2785,19 +885,7 @@
       "required": false
     },
     {
-      "id": "stonewall:black_sandstone_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:black_sandstone_tile_fence_gate",
-      "required": false
-    },
-    {
       "id": "stonewall:brimstone_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:smooth_brimstone",
       "required": false
     },
     {
@@ -2805,27 +893,7 @@
       "required": false
     },
     {
-      "id": "stonewall:smooth_brimstone_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:smooth_brimstone_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:brimstone_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:brimstone_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:brimstone_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:brimstone_tile_fence_gate",
       "required": false
     },
     {
@@ -2833,35 +901,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_rose_quartz_block",
-      "required": false
-    },
-    {
-      "id": "stonewall:chiseled_rose_quartz_block",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_rose_quartz_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_rose_quartz_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_rose_quartz_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_rose_quartz_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_rose_quartz_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_rose_quartz_bricks",
       "required": false
     },
     {
@@ -2869,27 +909,11 @@
       "required": false
     },
     {
-      "id": "stonewall:rose_quartz_adorned_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:rose_quartz_adorned_brick_wall",
       "required": false
     },
     {
-      "id": "stonewall:rose_quartz_adorned_brick_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:rose_quartz_adorned_brick_fence_gate",
-      "required": false
-    },
-    {
       "id": "stonewall:chalk_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:cobbled_chalk",
       "required": false
     },
     {
@@ -2901,19 +925,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_chalk_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_chalk_pressure_plate",
-      "required": false
-    },
-    {
       "id": "stonewall:chalk_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:chalk_tiles",
       "required": false
     },
     {
@@ -2921,23 +933,7 @@
       "required": false
     },
     {
-      "id": "stonewall:chalk_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:chalk_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_chalk",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_chalk_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_cobbled_chalk",
       "required": false
     },
     {
@@ -2945,15 +941,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_polished_chalk",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_polished_chalk_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_chalk_bricks",
       "required": false
     },
     {
@@ -2961,23 +949,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_chalk_pillar",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_chalk_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_chalk_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_chalk_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_chalk_tile_fence_gate",
       "required": false
     },
     {
@@ -2985,15 +957,7 @@
       "required": false
     },
     {
-      "id": "stonewall:cobbled_argillite",
-      "required": false
-    },
-    {
       "id": "stonewall:cobbled_argillite_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_argillite",
       "required": false
     },
     {
@@ -3001,23 +965,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_argillite_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_argillite_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:argillite_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:argillite_brick_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:argillite_tiles",
       "required": false
     },
     {
@@ -3025,23 +973,7 @@
       "required": false
     },
     {
-      "id": "stonewall:argillite_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:argillite_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_argillite",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_argillite_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_cobbled_argillite",
       "required": false
     },
     {
@@ -3049,15 +981,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_polished_argillite",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_polished_argillite_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_argillite_bricks",
       "required": false
     },
     {
@@ -3065,19 +989,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_argillite_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_argillite_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_argillite_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_argillite_tile_fence_gate",
       "required": false
     },
     {
@@ -3085,15 +997,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_cobalt_obsidian",
-      "required": false
-    },
-    {
       "id": "stonewall:polished_cobalt_obsidian_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:cobalt_obsidian_bricks",
       "required": false
     },
     {
@@ -3101,139 +1005,7 @@
       "required": false
     },
     {
-      "id": "stonewall:cobalt_obsidian_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:cobalt_obsidian_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:cobalt_obsidian_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:cobalt_obsidian_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:chalk_coal_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:argillite_coal_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:chalk_iron_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:argillite_iron_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:chalk_copper_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:argillite_copper_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:chalk_gold_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:argillite_gold_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:chalk_redstone_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:argillite_redstone_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:chalk_emerald_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:argillite_emerald_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:chalk_lapis_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:argillite_lapis_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:chalk_diamond_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:argillite_diamond_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:chalk_malachite_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:argillite_malachite_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_sulfur_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_sulfur_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:sulfur_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:sulfur_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:sulfur_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:sulfur_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_cinnabar_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_cinnabar_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:cinnabar_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cinnabar_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:cinnabar_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:cinnabar_tile_fence_gate",
       "required": false
     },
     {
@@ -3241,31 +1013,7 @@
       "required": false
     },
     {
-      "id": "stonewall:polished_travertine_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_travertine_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:travertine_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:travertine_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_travertine",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_travertine_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_polished_travertine",
       "required": false
     },
     {
@@ -3273,19 +1021,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_travertine_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_travertine_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_travertine_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_travertine_tile_fence_gate",
       "required": false
     },
     {
@@ -3293,31 +1029,7 @@
       "required": false
     },
     {
-      "id": "stonewall:cobbled_chert",
-      "required": false
-    },
-    {
       "id": "stonewall:cobbled_chert_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_chert_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:polished_chert_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:chert_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:chert_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_chert",
       "required": false
     },
     {
@@ -3325,15 +1037,7 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_cobbled_chert",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_cobbled_chert_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_polished_chert",
       "required": false
     },
     {
@@ -3341,27 +1045,11 @@
       "required": false
     },
     {
-      "id": "stonewall:mossy_chert_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_chert_brick_wall",
       "required": false
     },
     {
-      "id": "stonewall:mossy_chert_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:mossy_chert_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_chert_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:mossy_chert_tile_fence_gate",
       "required": false
     },
     {
@@ -3373,131 +1061,11 @@
       "required": false
     },
     {
-      "id": "stonewall:cut_pink_sandstone_button",
-      "required": false
-    },
-    {
-      "id": "stonewall:cut_pink_sandstone_pressure_plate",
-      "required": false
-    },
-    {
-      "id": "stonewall:pink_sandstone_bricks",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_pink_sandstone_bricks",
-      "required": false
-    },
-    {
       "id": "stonewall:pink_sandstone_brick_wall",
       "required": false
     },
     {
-      "id": "stonewall:pink_sandstone_tiles",
-      "required": false
-    },
-    {
-      "id": "stonewall:cracked_pink_sandstone_tiles",
-      "required": false
-    },
-    {
       "id": "stonewall:pink_sandstone_tile_wall",
-      "required": false
-    },
-    {
-      "id": "stonewall:pink_sandstone_tile_fence",
-      "required": false
-    },
-    {
-      "id": "stonewall:pink_sandstone_tile_fence_gate",
-      "required": false
-    },
-    {
-      "id": "stonewall:travertine_coal_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:travertine_iron_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:travertine_copper_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:travertine_gold_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:travertine_redstone_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:travertine_emerald_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:travertine_lapis_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:travertine_diamond_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:travertine_malachite_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:chert_malachite_ore",
-      "required": false
-    },
-    {
-      "id": "stonewall:malachite",
-      "required": false
-    },
-    {
-      "id": "stonewall:citrine_shard",
-      "required": false
-    },
-    {
-      "id": "stonewall:basic_biome_staff",
-      "required": false
-    },
-    {
-      "id": "stonewall:advanced_biome_staff",
-      "required": false
-    },
-    {
-      "id": "stonewall:greater_biome_staff",
-      "required": false
-    },
-    {
-      "id": "stonewall:legendary_biome_staff",
-      "required": false
-    },
-    {
-      "id": "stonewall:basic_biome_staff_base",
-      "required": false
-    },
-    {
-      "id": "stonewall:advanced_biome_staff_base",
-      "required": false
-    },
-    {
-      "id": "stonewall:greater_biome_staff_base",
-      "required": false
-    },
-    {
-      "id": "stonewall:biome_crystal",
-      "required": false
-    },
-    {
-      "id": "stonewall:powdered_biome_catalyst",
-      "required": false
-    },
-    {
-      "id": "stonewall:biome_catalyst",
       "required": false
     }
   ]

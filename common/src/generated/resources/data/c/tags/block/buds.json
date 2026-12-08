@@ -1,3 +1,40 @@
 {
-  "values": []
+  "values": [
+    {
+      "id": "stonewall:small_citrine_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:medium_citrine_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:large_citrine_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:small_emerald_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:medium_emerald_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:large_emerald_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:small_prismarine_crystal_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:medium_prismarine_crystal_bud",
+      "required": false
+    },
+    {
+      "id": "stonewall:large_prismarine_crystal_bud",
+      "required": false
+    }
+  ]
 }

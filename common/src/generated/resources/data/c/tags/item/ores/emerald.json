@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "id": "stonewall:tuff_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:granite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:diorite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:andesite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:dripstone_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:calcite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:basalt_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:chalk_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:argillite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "stonewall:travertine_emerald_ore",
+      "required": false
+    }
+  ]
+}

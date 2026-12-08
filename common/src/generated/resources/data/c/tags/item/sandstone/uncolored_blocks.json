@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "stonewall:cut_sandstone_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_sandstone_bricks",
+      "required": false
+    },
+    {
+      "id": "stonewall:sandstone_tiles",
+      "required": false
+    },
+    {
+      "id": "stonewall:cracked_sandstone_tiles",
+      "required": false
+    }
+  ]
+}

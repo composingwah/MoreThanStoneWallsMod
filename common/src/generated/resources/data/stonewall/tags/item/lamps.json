@@ -1,6 +1,70 @@
 {
   "values": [
     {
+      "id": "stonewall:white_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_gray_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:gray_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:black_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:brown_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:red_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:orange_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:yellow_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:lime_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:green_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:cyan_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:light_blue_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:blue_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:purple_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:magenta_lamp",
+      "required": false
+    },
+    {
+      "id": "stonewall:pink_lamp",
+      "required": false
+    },
+    {
       "id": "minecraft:redstone_lamp",
       "required": false
     }
