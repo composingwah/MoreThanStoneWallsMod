@@ -6,31 +6,7 @@
       "terms": [
         {
           "condition": "neoforge:loot_table_id",
-          "loot_table_id": "minecraft:blocks/granite"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_tuff"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_chert"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "minecraft:blocks/diorite"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_stone"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "natures_spirit:blocks/chert"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "minecraft:blocks/calcite"
+          "loot_table_id": "stonewall:blocks/mossy_dripstone_block"
         },
         {
           "condition": "neoforge:loot_table_id",
@@ -38,23 +14,7 @@
         },
         {
           "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_andesite"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_dripstone_block"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_granite"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_deepslate"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "regions_unexplored:blocks/argillite"
+          "loot_table_id": "natures_spirit:blocks/chert"
         },
         {
           "condition": "neoforge:loot_table_id",
@@ -62,11 +22,19 @@
         },
         {
           "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_chalk"
+          "loot_table_id": "minecraft:blocks/granite"
         },
         {
           "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_calcite"
+          "loot_table_id": "stonewall:blocks/mossy_granite"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:blocks/diorite"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "stonewall:blocks/mossy_andesite"
         },
         {
           "condition": "neoforge:loot_table_id",
@@ -74,11 +42,43 @@
         },
         {
           "condition": "neoforge:loot_table_id",
-          "loot_table_id": "minecraft:blocks/tuff"
+          "loot_table_id": "stonewall:blocks/mossy_tuff"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "regions_unexplored:blocks/argillite"
         },
         {
           "condition": "neoforge:loot_table_id",
           "loot_table_id": "minecraft:blocks/dripstone_block"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "stonewall:blocks/mossy_calcite"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "stonewall:blocks/mossy_chalk"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "stonewall:blocks/mossy_chert"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:blocks/calcite"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:blocks/tuff"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "stonewall:blocks/mossy_stone"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "stonewall:blocks/mossy_deepslate"
         },
         {
           "condition": "neoforge:loot_table_id",

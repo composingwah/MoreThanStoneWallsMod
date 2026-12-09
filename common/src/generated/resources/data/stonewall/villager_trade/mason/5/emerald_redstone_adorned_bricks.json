@@ -1,0 +1,12 @@
+{
+  "gives": {
+    "count": 10,
+    "id": "stonewall:redstone_adorned_bricks"
+  },
+  "max_uses": 16.0,
+  "reputation_discount": 0.05,
+  "wants": {
+    "id": "minecraft:emerald"
+  },
+  "xp": 8.0
+}

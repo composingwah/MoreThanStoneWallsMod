@@ -9,6 +9,7 @@ import stonewall.datagen.worldgen.SWBiomeTagProvider;
 import stonewall.datagen.worldgen.SWFeatureProvider;
 import stonewall.datagen.worldgen.SWNeoForgeBiomeModifiers;
 import stonewall.registry.SWArmorTrimMaterials;
+import stonewall.registry.SWVillagerTrades;
 
 public final class StonewallDatagen {
     private StonewallDatagen() {
@@ -30,7 +31,9 @@ public final class StonewallDatagen {
                         .add(Registries.PLACED_FEATURE, SWFeatureProvider::bootstrapPlacedFeatures)
                         .add(NeoForgeRegistries.Keys.BIOME_MODIFIERS, SWNeoForgeBiomeModifiers::bootstrapBiomeModifiers)
                         .add(Registries.TRIM_MATERIAL, SWArmorTrimMaterials::bootstrap)
+                        .add(Registries.VILLAGER_TRADE, SWVillagerTrades::bootstrap)
         );
+        event.createProvider(SWVillagerTradeTagsProvider::new);
     }
 
     @SuppressWarnings("unused")

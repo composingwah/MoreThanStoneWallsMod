@@ -23,8 +23,8 @@ import java.util.List;
 import java.util.Map;
 import java.util.function.Supplier;
 
-public final class CobbledDrops {
-    private CobbledDrops() {
+public final class SWCobbledVariantDrops {
+    private SWCobbledVariantDrops() {
     }
 
     public static final Map<Block, Item> MAPPINGS = new HashMap<>();

@@ -1,0 +1,112 @@
+package stonewall.registry;
+
+import net.minecraft.core.registries.Registries;
+import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.item.ItemStackTemplate;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.trading.TradeCost;
+import net.minecraft.world.item.trading.VillagerTrade;
+import stonewall.Constants;
+
+import java.util.List;
+import java.util.Optional;
+
+public class SWVillagerTrades {
+
+    private static ResourceKey<VillagerTrade> resourceKey(String path) {
+        return ResourceKey.create(Registries.VILLAGER_TRADE, Identifier.fromNamespaceAndPath(Constants.MOD_ID, path));
+    }
+    private static ResourceKey<VillagerTrade> wanderingTrader(String name) {
+        return resourceKey("wandering_trader/" + name);
+    }
+    private static ResourceKey<VillagerTrade> cleric(String name, int level) {
+        return resourceKey("cleric/" + level + "/" + name);
+    }
+    private static ResourceKey<VillagerTrade> mason(String name, int level) {
+        return resourceKey("mason/" + level + "/" + name);
+    }
+
+    public static final ResourceKey<VillagerTrade> WANDERING_TRADER_EMERALD_AMETHYST_CLUSTER = wanderingTrader("emerald_amethyst_cluster");
+    public static final ResourceKey<VillagerTrade> WANDERING_TRADER_EMERALD_CITRINE_CLUSTER = wanderingTrader("emerald_citrine_cluster");
+    public static final ResourceKey<VillagerTrade> WANDERING_TRADER_EMERALD_EMERALD_CLUSTER = wanderingTrader("emerald_emerald_cluster");
+    public static final ResourceKey<VillagerTrade> WANDERING_TRADER_EMERALD_PRISMARINE_CRYSTAL_CLUSTER = wanderingTrader("emerald_prismarine_crystal_cluster");
+    public static final ResourceKey<VillagerTrade> WANDERING_TRADER_EMERALD_BASIC_BIOME_STAFF = wanderingTrader("emerald_basic_biome_staff");
+
+    public static final ResourceKey<VillagerTrade> CLERIC_2_MALACHITE_EMERALD = cleric("malachite_malachite", 2);
+    public static final ResourceKey<VillagerTrade> CLERIC_4_EMERALD_AMETHYST = cleric("emerald_amethyst", 4);
+    public static final ResourceKey<VillagerTrade> CLERIC_4_EMERALD_CITRINE = cleric("emerald_citrine", 4);
+    public static final ResourceKey<VillagerTrade> CLERIC_5_EMERALD_BIOME_CATALYST = cleric("emerald_biome_catalyst", 5);
+
+    public static final ResourceKey<VillagerTrade> MASON_1_EMERALD_CLUSTER_EMERALD = mason("emerald_cluster_emerald", 1);
+    public static final ResourceKey<VillagerTrade> MASON_3_EMERALD_POLISHED_CALCITE = mason("emerald_polished_calcite", 3);
+    public static final ResourceKey<VillagerTrade> MASON_3_EMERALD_POLISHED_BASALT = mason("emerald_polished_basalt", 3);
+    public static final ResourceKey<VillagerTrade> MASON_3_EMERALD_HARDENED_MUD = mason("emerald_hardened_mud", 3);
+    public static final ResourceKey<VillagerTrade> MASON_3_EMERALD_POLISHED_TUFF = mason("emerald_polished_tuff", 3);
+    public static final ResourceKey<VillagerTrade> MASON_5_EMERALD_LAPIS_ADORNED_BRICKS = mason("emerald_lapis_adorned_bricks", 5);
+    public static final ResourceKey<VillagerTrade> MASON_5_EMERALD_MALACHITE_ADORNED_BRICKS = mason("emerald_malachite_adorned_bricks", 5);
+    public static final ResourceKey<VillagerTrade> MASON_5_EMERALD_REDSTONE_ADORNED_BRICKS = mason("emerald_redstone_adorned_bricks", 5);
+    public static final ResourceKey<VillagerTrade> MASON_5_EMERALD_COAL_ADORNED_BRICKS = mason("emerald_coal_adorned_bricks", 5);
+
+
+    public static void bootstrap(BootstrapContext<VillagerTrade> context) {
+
+        context.register(WANDERING_TRADER_EMERALD_AMETHYST_CLUSTER, new VillagerTrade(
+                new TradeCost(Items.EMERALD, 3), new ItemStackTemplate(Items.AMETHYST_CLUSTER), 5, 1, 0.05F, Optional.empty(), List.of()
+        ));
+        context.register(WANDERING_TRADER_EMERALD_CITRINE_CLUSTER, new VillagerTrade(
+                new TradeCost(Items.EMERALD, 4), new ItemStackTemplate(SWBlocks.CITRINE_CLUSTER.item().get()), 5, 1, 0.05F, Optional.empty(), List.of()
+        ));
+        context.register(WANDERING_TRADER_EMERALD_EMERALD_CLUSTER, new VillagerTrade(
+                new TradeCost(Items.EMERALD, 7), new ItemStackTemplate(SWBlocks.EMERALD_CLUSTER.item().get()), 3, 1, 0.05F, Optional.empty(), List.of()
+        ));
+        context.register(WANDERING_TRADER_EMERALD_PRISMARINE_CRYSTAL_CLUSTER, new VillagerTrade(
+                new TradeCost(Items.EMERALD, 3), new ItemStackTemplate(SWBlocks.PRISMARINE_CRYSTAL_CLUSTER.item().get()), 5, 1, 0.05F, Optional.empty(), List.of()
+        ));
+        context.register(WANDERING_TRADER_EMERALD_BASIC_BIOME_STAFF, new VillagerTrade(
+                new TradeCost(Items.EMERALD, 5), new ItemStackTemplate(SWItems.BASIC_BIOME_STAFF.get()), 1, 1, 0.05F, Optional.empty(), List.of()
+        ));
+
+        context.register(CLERIC_2_MALACHITE_EMERALD, new VillagerTrade(
+                new TradeCost(SWItems.MALACHITE.get(), 10), new ItemStackTemplate(Items.EMERALD), 10, 2, 0.05F, Optional.empty(), List.of()
+        ));
+        context.register(CLERIC_4_EMERALD_AMETHYST, new VillagerTrade(
+                new TradeCost(Items.EMERALD, 1), new ItemStackTemplate(Items.AMETHYST_SHARD, 8), 10, 3, 0.05F, Optional.empty(), List.of()
+        ));
+        context.register(CLERIC_4_EMERALD_CITRINE, new VillagerTrade(
+                new TradeCost(Items.EMERALD, 1), new ItemStackTemplate(SWItems.CITRINE_SHARD.get(), 8), 10, 3, 0.05F, Optional.empty(), List.of()
+        ));
+        context.register(CLERIC_5_EMERALD_BIOME_CATALYST, new VillagerTrade(
+                new TradeCost(Items.EMERALD, 5), new ItemStackTemplate(SWItems.BIOME_CATALYST.get()), 10, 8, 0.2F, Optional.empty(), List.of()
+        ));
+
+        context.register(MASON_1_EMERALD_CLUSTER_EMERALD, new VillagerTrade(
+                new TradeCost(SWBlocks.EMERALD_CLUSTER.item().get(), 1), new ItemStackTemplate(Items.EMERALD, 6), 16, 5, 0.1F, Optional.empty(), List.of()
+        ));
+        context.register(MASON_3_EMERALD_HARDENED_MUD, new VillagerTrade(
+                new TradeCost(Items.EMERALD, 1), new ItemStackTemplate(SWBlocks.FIRED_MUD_BLOCK.item().get(), 16), 16, 10, 0.05F, Optional.empty(), List.of()
+        ));
+        context.register(MASON_3_EMERALD_POLISHED_BASALT, new VillagerTrade(
+                new TradeCost(Items.EMERALD, 1), new ItemStackTemplate(Items.POLISHED_BASALT, 4), 16, 10, 0.05F, Optional.empty(), List.of()
+        ));
+        context.register(MASON_3_EMERALD_POLISHED_CALCITE, new VillagerTrade(
+                new TradeCost(Items.EMERALD, 1), new ItemStackTemplate(SWBlocks.POLISHED_CALCITE.item().get(), 4), 16, 10, 0.05F, Optional.empty(), List.of()
+        ));
+        context.register(MASON_3_EMERALD_POLISHED_TUFF, new VillagerTrade(
+                new TradeCost(Items.EMERALD, 1), new ItemStackTemplate(Items.POLISHED_TUFF, 4), 16, 10, 0.05F, Optional.empty(), List.of()
+        ));
+        context.register(MASON_5_EMERALD_COAL_ADORNED_BRICKS, new VillagerTrade(
+                new TradeCost(Items.EMERALD, 1), new ItemStackTemplate(SWBlocks.COAL_ADORNED_BRICKS.item().get(), 16), 16, 5, 0.05F, Optional.empty(), List.of()
+        ));
+        context.register(MASON_5_EMERALD_LAPIS_ADORNED_BRICKS, new VillagerTrade(
+                new TradeCost(Items.EMERALD, 1), new ItemStackTemplate(SWBlocks.LAPIS_ADORNED_BRICKS.item().get(), 8), 12, 10, 0.05F, Optional.empty(), List.of()
+        ));
+        context.register(MASON_5_EMERALD_MALACHITE_ADORNED_BRICKS, new VillagerTrade(
+                new TradeCost(Items.EMERALD, 1), new ItemStackTemplate(SWBlocks.MALACHITE_ADORNED_BRICKS.item().get(), 12), 16, 7, 0.05F, Optional.empty(), List.of()
+        ));
+        context.register(MASON_5_EMERALD_REDSTONE_ADORNED_BRICKS, new VillagerTrade(
+                new TradeCost(Items.EMERALD, 1), new ItemStackTemplate(SWBlocks.REDSTONE_ADORNED_BRICKS.item().get(), 10), 16, 8, 0.05F, Optional.empty(), List.of()
+        ));
+    }
+}

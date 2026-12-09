@@ -18,12 +18,12 @@ public class SWArmorTrimMaterials {
     );
 
     public static void bootstrap(BootstrapContext<TrimMaterial> context) {
-        context.register(SWArmorTrimMaterials.MALACHITE, new TrimMaterial(
+        context.register(MALACHITE, new TrimMaterial(
                 MaterialAssetGroup.create("malachite"),
                 Component.translatable("trim_material.stonewall.malachite")
                         .withColor(0x196F3D)
         ));
-        context.register(SWArmorTrimMaterials.CITRINE, new TrimMaterial(
+        context.register(CITRINE, new TrimMaterial(
                 MaterialAssetGroup.create("citrine"),
                 Component.translatable("trim_material.stonewall.citrine")
                         .withColor(0xF6DE72)

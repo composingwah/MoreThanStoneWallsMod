@@ -8,8 +8,8 @@ import net.neoforged.neoforge.common.data.GlobalLootModifierProvider;
 import net.neoforged.neoforge.common.loot.IGlobalLootModifier;
 import net.neoforged.neoforge.common.loot.LootTableIdCondition;
 import stonewall.Constants;
-import stonewall.data.CobbledDrops;
-import stonewall.lootModifiers.CobbledVariantsModifier;
+import stonewall.data.SWCobbledVariantDrops;
+import stonewall.lootModifiers.SWCobbledVariantsModifier;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -20,13 +20,13 @@ public class SWLootModifierProvider extends GlobalLootModifierProvider {
 
     @Override
     protected void start() {
-        CobbledDrops.init();
+        SWCobbledVariantDrops.init();
 
-        var terms = CobbledDrops.MAPPINGS.keySet().stream()
+        var terms = SWCobbledVariantDrops.MAPPINGS.keySet().stream()
                 .map(block -> LootTableIdCondition.builder(block.getLootTable().orElseThrow().identifier()))
                 .toArray(LootTableIdCondition.Builder[]::new);
 
-        add("cobbled_variants", new CobbledVariantsModifier(
+        add("cobbled_variants", new SWCobbledVariantsModifier(
                 new LootItemCondition[] {
                         AnyOfCondition.anyOf(terms).build()
                 },
