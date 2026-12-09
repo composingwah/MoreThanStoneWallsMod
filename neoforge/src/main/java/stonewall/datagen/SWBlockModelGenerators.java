@@ -334,7 +334,7 @@ public class SWBlockModelGenerators extends BlockModelGenerators {
 
     @SuppressWarnings("deprecation")
     public static final ModelTemplate HORIZONTAL_GLASS_PANE = new ModelTemplate(
-            Optional.of(ModelLocationUtils.decorateBlockModelLocation("stone_walls:horizontal_glass_pane_template")),
+            Optional.of(ModelLocationUtils.decorateBlockModelLocation("stonewall:horizontal_glass_pane_template")),
             Optional.of(""),
             TextureSlot.EDGE,
             TextureSlot.PANE

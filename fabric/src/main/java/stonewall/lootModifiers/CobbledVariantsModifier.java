@@ -7,7 +7,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
-import stonewall.data.CobbledDrops;
+import stonewall.data.SWCobbledVariantDrops;
 
 import java.util.List;
 
@@ -22,7 +22,7 @@ public class CobbledVariantsModifier {
             BlockState state = context.getParameter(LootContextParams.BLOCK_STATE);
             ItemInstance tool = context.getOptionalParameter(LootContextParams.TOOL);
 
-            List<ItemStack> newDrops = CobbledDrops.apply(drops, state, tool,
+            List<ItemStack> newDrops = SWCobbledVariantDrops.apply(drops, state, tool,
                     () -> context.getLevel().registryAccess()
                             .lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.SILK_TOUCH));
             if (newDrops == null) return;

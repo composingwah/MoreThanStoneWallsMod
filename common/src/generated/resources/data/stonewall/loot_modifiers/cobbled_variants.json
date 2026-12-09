@@ -6,23 +6,27 @@
       "terms": [
         {
           "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:blocks/andesite"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
           "loot_table_id": "minecraft:blocks/granite"
         },
         {
           "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_tuff"
+          "loot_table_id": "stonewall:blocks/mossy_calcite"
         },
         {
           "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_chert"
+          "loot_table_id": "regions_unexplored:blocks/argillite"
         },
         {
           "condition": "neoforge:loot_table_id",
-          "loot_table_id": "minecraft:blocks/diorite"
+          "loot_table_id": "stonewall:blocks/mossy_granite"
         },
         {
           "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_stone"
+          "loot_table_id": "stonewall:blocks/mossy_chalk"
         },
         {
           "condition": "neoforge:loot_table_id",
@@ -34,43 +38,7 @@
         },
         {
           "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_travertine"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_andesite"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_dripstone_block"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_granite"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
           "loot_table_id": "stonewall:blocks/mossy_deepslate"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "regions_unexplored:blocks/argillite"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "regions_unexplored:blocks/chalk"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_chalk"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_calcite"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "stonewall:blocks/mossy_diorite"
         },
         {
           "condition": "neoforge:loot_table_id",
@@ -78,15 +46,47 @@
         },
         {
           "condition": "neoforge:loot_table_id",
+          "loot_table_id": "stonewall:blocks/mossy_diorite"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "regions_unexplored:blocks/chalk"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "stonewall:blocks/mossy_stone"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
           "loot_table_id": "minecraft:blocks/dripstone_block"
         },
         {
           "condition": "neoforge:loot_table_id",
-          "loot_table_id": "minecraft:blocks/andesite"
+          "loot_table_id": "stonewall:blocks/mossy_travertine"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "stonewall:blocks/mossy_dripstone_block"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:blocks/diorite"
         },
         {
           "condition": "neoforge:loot_table_id",
           "loot_table_id": "stonewall:blocks/mossy_argillite"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "stonewall:blocks/mossy_tuff"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "stonewall:blocks/mossy_chert"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "stonewall:blocks/mossy_andesite"
         }
       ]
     }

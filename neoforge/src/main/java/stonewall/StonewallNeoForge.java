@@ -11,8 +11,8 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.event.AddPackFindersEvent;
 import stonewall.configConditions.ConfigConditionRegistrar;
-import stonewall.data.CobbledDrops;
-import stonewall.lootModifiers.CobbledVariantsModifier;
+import stonewall.data.SWCobbledVariantDrops;
+import stonewall.lootModifiers.SWCobbledVariantsModifier;
 import stonewall.services.NeoForgeRegistryHelper;
 
 @Mod(Constants.MOD_ID)
@@ -30,7 +30,7 @@ public class StonewallNeoForge {
         eventBus.addListener(StonewallDatagen::onGatherClientData);
         eventBus.addListener(StonewallDatagen::onGatherServerData);
         NeoForgeRegistryHelper.register(eventBus);
-        NeoForgeRegistryHelper.LOOT_MODIFIERS.register("cobbled_variants", () -> CobbledVariantsModifier.CODEC);
+        NeoForgeRegistryHelper.LOOT_MODIFIERS.register("cobbled_variants", () -> SWCobbledVariantsModifier.CODEC);
         ConfigConditionRegistrar.CONDITION_CODECS.register(eventBus);
 
         eventBus.addListener((AddPackFindersEvent event) -> {
@@ -45,6 +45,6 @@ public class StonewallNeoForge {
                 );
             }
         });
-        eventBus.addListener((FMLCommonSetupEvent event) -> event.enqueueWork(CobbledDrops::init));
+        eventBus.addListener((FMLCommonSetupEvent event) -> event.enqueueWork(SWCobbledVariantDrops::init));
     }
 }

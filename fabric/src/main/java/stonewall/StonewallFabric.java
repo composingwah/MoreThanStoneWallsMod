@@ -6,7 +6,7 @@ import net.fabricmc.fabric.api.resource.v1.ResourceLoader;
 import net.fabricmc.fabric.api.resource.v1.pack.PackActivationType;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.resources.Identifier;
-import stonewall.data.CobbledDrops;
+import stonewall.data.SWCobbledVariantDrops;
 import stonewall.lootModifiers.CobbledVariantsModifier;
 import stonewall.worldgen.SWFabricBiomeModifiers;
 
@@ -25,7 +25,7 @@ public class StonewallFabric implements ModInitializer {
         CommonClass.init();
         SWFabricBiomeModifiers.load();
 
-        ServerLifecycleEvents.SERVER_STARTING.register(server -> CobbledDrops.init());
+        ServerLifecycleEvents.SERVER_STARTING.register(server -> SWCobbledVariantDrops.init());
         CobbledVariantsModifier.apply();
 
         if (CommonClass.bopLoaded()) {
