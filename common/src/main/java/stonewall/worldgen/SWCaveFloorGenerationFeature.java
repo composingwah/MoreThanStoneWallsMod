@@ -11,6 +11,7 @@ import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 import net.regions_unexplored.registry.RUBlocks;
@@ -111,12 +112,15 @@ public class SWCaveFloorGenerationFeature extends Feature<SWCaveFloorGenerationC
                 if (!level.hasChunkAt(testPos)) continue;
                 if (level.getBiome(testPos).is(SWBiomeTags.NO_CUSTOM_CAVE_FLOOR)) continue;
 
+                int height = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, testX, testZ);
+
                 for (int yAbove = 0; yAbove <= radius; yAbove++) {
                     int testY = originY + yAbove;
                     if (testY > maxY) break;
                     cursor.set(testX, testY, testZ);
                     if (level.getBiome(cursor).is(SWBiomeTags.NO_CUSTOM_CAVE_FLOOR)) break;
                     above.set(testX, testY + 1, testZ);
+                    if (above.getY() >= height) break;
                     if (!isNonsolid(cursor, level) && isNonsolid(above, level)) {
                         placed |= placeColumn(level, cursor, placeAt, depth, replaceable, material, ruCompat);
                         break;
