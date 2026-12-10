@@ -8,6 +8,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import stonewall.Constants;
+import stonewall.services.Services;
 
 @Mixin(TitleScreen.class)
 public class MixinTitleScreen {
@@ -16,7 +17,7 @@ public class MixinTitleScreen {
 
     @Inject(at = @At("HEAD"), method = "init()V")
     private void init(CallbackInfo info) {
-        if (_26_1_2_Stonewall$showTitleMessage) {
+        if (_26_1_2_Stonewall$showTitleMessage && Services.PLATFORM.isDevelopmentEnvironment()) {
             Constants.LOG.info("This line is printed by a stone_walls mixin from Fabric!");
             Constants.LOG.info("MC Version: {}", SharedConstants.getCurrentVersion().name());
             _26_1_2_Stonewall$showTitleMessage = false;

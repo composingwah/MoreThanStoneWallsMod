@@ -35,8 +35,6 @@ public class CommonClass {
 
     public static void init() {
 
-        Constants.LOG.info("Currently on {} in a {} environment!", Services.PLATFORM.getPlatformName(), Services.PLATFORM.getEnvironmentName());
-
         if (Services.PLATFORM.isModLoaded(Constants.MOD_ID)) {
 
             Constants.LOG.info("Hello to stone_walls");
@@ -45,7 +43,7 @@ public class CommonClass {
             SWConfigs.load();
 
             Constants.LOG.info("Fzzy Config found, generating config");
-        } else Constants.LOG.warn("Fzzy Config not found, defaulting to standard behavior, not using config may cause crashes in certain circumstances");
+        } else Constants.LOG.warn("Fzzy Config not found, defaulting to standard behavior, not using config may cause unwanted behavior in certain circumstances");
 
         SWBlocks.load();
 
@@ -86,8 +84,6 @@ public class CommonClass {
         SWDataComponents.load();
         if (SWConfigAccess.modifyCreativeModeTabs()) {
             SWCreativeTabContents.modifyTabs();
-
-            Constants.LOG.info("Added Blocks to Creative Mode Tabs");
         }
     }
 }
