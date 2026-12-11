@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:light_blue_terracotta_slab"
+      "value": "masons_dream:light_blue_terracotta_slab"
     },
     {
       "type": "neoforge:registered",
@@ -44,7 +44,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:light_blue_terracotta_slab"
+        "masons_dream:light_blue_terracotta_slab"
       ]
     },
     {

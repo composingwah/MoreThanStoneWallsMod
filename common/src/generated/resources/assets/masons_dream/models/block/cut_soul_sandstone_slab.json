@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "masons_dream:block/soul_sandstone_top",
+    "side": "masons_dream:block/cut_soul_sandstone",
+    "top": "masons_dream:block/soul_sandstone_top"
+  }
+}

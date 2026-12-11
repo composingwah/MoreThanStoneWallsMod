@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "stonewall:block/polished_dripstone",
-    "side": "stonewall:block/polished_dripstone",
-    "top": "stonewall:block/polished_dripstone"
-  }
-}

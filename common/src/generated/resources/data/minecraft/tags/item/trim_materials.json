@@ -1,11 +1,11 @@
 {
   "values": [
     {
-      "id": "stonewall:malachite",
+      "id": "masons_dream:malachite",
       "required": false
     },
     {
-      "id": "stonewall:citrine_shard",
+      "id": "masons_dream:citrine_shard",
       "required": false
     }
   ]

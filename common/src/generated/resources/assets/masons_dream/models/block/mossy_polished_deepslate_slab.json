@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "masons_dream:block/mossy_polished_deepslate",
+    "side": "masons_dream:block/mossy_polished_deepslate",
+    "top": "masons_dream:block/mossy_polished_deepslate"
+  }
+}

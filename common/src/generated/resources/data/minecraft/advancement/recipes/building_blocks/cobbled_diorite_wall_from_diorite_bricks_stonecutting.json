@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:cobbled_diorite_wall"
+      "value": "masons_dream:cobbled_diorite_wall"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:diorite_bricks"
+      "value": "masons_dream:diorite_bricks"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:diorite_bricks"
+            "items": "masons_dream:diorite_bricks"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:cobbled_diorite_wall"
+        "masons_dream:cobbled_diorite_wall"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:diorite_bricks"
+        "masons_dream:diorite_bricks"
       ]
     }
   ]

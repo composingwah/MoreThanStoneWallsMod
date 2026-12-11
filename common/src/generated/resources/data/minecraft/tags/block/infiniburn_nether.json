@@ -1,47 +1,47 @@
 {
   "values": [
     {
-      "id": "stonewall:netherrack_stairs",
+      "id": "masons_dream:netherrack_stairs",
       "required": false
     },
     {
-      "id": "stonewall:netherrack_slab",
+      "id": "masons_dream:netherrack_slab",
       "required": false
     },
     {
-      "id": "stonewall:polished_netherrack",
+      "id": "masons_dream:polished_netherrack",
       "required": false
     },
     {
-      "id": "stonewall:polished_netherrack_stairs",
+      "id": "masons_dream:polished_netherrack_stairs",
       "required": false
     },
     {
-      "id": "stonewall:polished_netherrack_slab",
+      "id": "masons_dream:polished_netherrack_slab",
       "required": false
     },
     {
-      "id": "stonewall:netherrack_bricks",
+      "id": "masons_dream:netherrack_bricks",
       "required": false
     },
     {
-      "id": "stonewall:netherrack_brick_stairs",
+      "id": "masons_dream:netherrack_brick_stairs",
       "required": false
     },
     {
-      "id": "stonewall:netherrack_brick_slab",
+      "id": "masons_dream:netherrack_brick_slab",
       "required": false
     },
     {
-      "id": "stonewall:netherrack_tiles",
+      "id": "masons_dream:netherrack_tiles",
       "required": false
     },
     {
-      "id": "stonewall:netherrack_tile_stairs",
+      "id": "masons_dream:netherrack_tile_stairs",
       "required": false
     },
     {
-      "id": "stonewall:netherrack_tile_slab",
+      "id": "masons_dream:netherrack_tile_slab",
       "required": false
     }
   ]

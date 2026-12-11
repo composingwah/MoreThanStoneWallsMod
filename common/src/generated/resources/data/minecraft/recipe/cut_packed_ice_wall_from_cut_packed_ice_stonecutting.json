@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:cut_packed_ice_wall"
+      "value": "masons_dream:cut_packed_ice_wall"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:cut_packed_ice"
+      "value": "masons_dream:cut_packed_ice"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:cut_packed_ice",
+  "ingredient": "masons_dream:cut_packed_ice",
   "result": {
-    "id": "stonewall:cut_packed_ice_wall"
+    "id": "masons_dream:cut_packed_ice_wall"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:cut_packed_ice_wall"
+        "masons_dream:cut_packed_ice_wall"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:cut_packed_ice"
+        "masons_dream:cut_packed_ice"
       ]
     }
   ]

@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_calcite_tile_wall"
+      "value": "masons_dream:mossy_calcite_tile_wall"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_polished_calcite"
+      "value": "masons_dream:mossy_polished_calcite"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:mossy_polished_calcite",
+  "ingredient": "masons_dream:mossy_polished_calcite",
   "result": {
-    "id": "stonewall:mossy_calcite_tile_wall"
+    "id": "masons_dream:mossy_calcite_tile_wall"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_calcite_tile_wall"
+        "masons_dream:mossy_calcite_tile_wall"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_polished_calcite"
+        "masons_dream:mossy_polished_calcite"
       ]
     }
   ]

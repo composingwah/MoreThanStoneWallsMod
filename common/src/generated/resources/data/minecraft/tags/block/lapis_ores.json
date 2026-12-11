@@ -1,43 +1,43 @@
 {
   "values": [
     {
-      "id": "stonewall:tuff_lapis_ore",
+      "id": "masons_dream:tuff_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:granite_lapis_ore",
+      "id": "masons_dream:granite_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:diorite_lapis_ore",
+      "id": "masons_dream:diorite_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:andesite_lapis_ore",
+      "id": "masons_dream:andesite_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:dripstone_lapis_ore",
+      "id": "masons_dream:dripstone_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:calcite_lapis_ore",
+      "id": "masons_dream:calcite_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:basalt_lapis_ore",
+      "id": "masons_dream:basalt_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:chalk_lapis_ore",
+      "id": "masons_dream:chalk_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:argillite_lapis_ore",
+      "id": "masons_dream:argillite_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:travertine_lapis_ore",
+      "id": "masons_dream:travertine_lapis_ore",
       "required": false
     }
   ]

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#masons_dream:generates_emerald_geodes",
+  "features": "masons_dream:emerald_geode_placed",
+  "step": "local_modifications"
+}

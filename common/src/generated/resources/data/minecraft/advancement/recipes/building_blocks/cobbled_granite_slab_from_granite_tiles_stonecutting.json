@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:cobbled_granite_slab"
+      "value": "masons_dream:cobbled_granite_slab"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:granite_tiles"
+      "value": "masons_dream:granite_tiles"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:granite_tiles"
+            "items": "masons_dream:granite_tiles"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:cobbled_granite_slab"
+        "masons_dream:cobbled_granite_slab"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:granite_tiles"
+        "masons_dream:granite_tiles"
       ]
     }
   ]

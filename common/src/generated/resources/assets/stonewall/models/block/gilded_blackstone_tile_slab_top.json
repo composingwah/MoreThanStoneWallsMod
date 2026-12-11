@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "stonewall:block/gilded_blackstone_tiles",
-    "side": "stonewall:block/gilded_blackstone_tiles",
-    "top": "stonewall:block/gilded_blackstone_tiles"
-  }
-}

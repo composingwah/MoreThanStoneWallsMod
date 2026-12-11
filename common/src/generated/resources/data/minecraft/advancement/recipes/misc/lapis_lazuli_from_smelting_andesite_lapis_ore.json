@@ -6,7 +6,7 @@
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:andesite_lapis_ore"
+      "value": "masons_dream:andesite_lapis_ore"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:andesite_lapis_ore"
+            "items": "masons_dream:andesite_lapis_ore"
           }
         ]
       },
@@ -51,7 +51,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:andesite_lapis_ore"
+        "masons_dream:andesite_lapis_ore"
       ]
     }
   ]

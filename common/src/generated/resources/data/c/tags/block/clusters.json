@@ -1,15 +1,15 @@
 {
   "values": [
     {
-      "id": "stonewall:citrine_cluster",
+      "id": "masons_dream:citrine_cluster",
       "required": false
     },
     {
-      "id": "stonewall:emerald_cluster",
+      "id": "masons_dream:emerald_cluster",
       "required": false
     },
     {
-      "id": "stonewall:prismarine_crystal_cluster",
+      "id": "masons_dream:prismarine_crystal_cluster",
       "required": false
     }
   ]

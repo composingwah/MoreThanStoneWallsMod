@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "stonewall:block/blue_ice_bricks",
-    "side": "stonewall:block/blue_ice_bricks",
-    "top": "stonewall:block/blue_ice_bricks"
-  }
-}

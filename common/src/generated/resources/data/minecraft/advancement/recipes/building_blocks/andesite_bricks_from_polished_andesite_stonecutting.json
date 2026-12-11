@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:andesite_bricks"
+      "value": "masons_dream:andesite_bricks"
     },
     {
       "type": "neoforge:registered",
@@ -44,7 +44,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:andesite_bricks"
+        "masons_dream:andesite_bricks"
       ]
     },
     {

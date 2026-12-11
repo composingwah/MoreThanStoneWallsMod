@@ -1,75 +1,75 @@
 {
   "values": [
     {
-      "id": "stonewall:soul_sandstone",
+      "id": "masons_dream:soul_sandstone",
       "required": false
     },
     {
-      "id": "stonewall:chiseled_soul_sandstone",
+      "id": "masons_dream:chiseled_soul_sandstone",
       "required": false
     },
     {
-      "id": "stonewall:soul_sandstone_stairs",
+      "id": "masons_dream:soul_sandstone_stairs",
       "required": false
     },
     {
-      "id": "stonewall:soul_sandstone_slab",
+      "id": "masons_dream:soul_sandstone_slab",
       "required": false
     },
     {
-      "id": "stonewall:smooth_soul_sandstone",
+      "id": "masons_dream:smooth_soul_sandstone",
       "required": false
     },
     {
-      "id": "stonewall:smooth_soul_sandstone_stairs",
+      "id": "masons_dream:smooth_soul_sandstone_stairs",
       "required": false
     },
     {
-      "id": "stonewall:smooth_soul_sandstone_slab",
+      "id": "masons_dream:smooth_soul_sandstone_slab",
       "required": false
     },
     {
-      "id": "stonewall:cut_soul_sandstone",
+      "id": "masons_dream:cut_soul_sandstone",
       "required": false
     },
     {
-      "id": "stonewall:cut_soul_sandstone_stairs",
+      "id": "masons_dream:cut_soul_sandstone_stairs",
       "required": false
     },
     {
-      "id": "stonewall:cut_soul_sandstone_slab",
+      "id": "masons_dream:cut_soul_sandstone_slab",
       "required": false
     },
     {
-      "id": "stonewall:soul_sandstone_bricks",
+      "id": "masons_dream:soul_sandstone_bricks",
       "required": false
     },
     {
-      "id": "stonewall:cracked_soul_sandstone_bricks",
+      "id": "masons_dream:cracked_soul_sandstone_bricks",
       "required": false
     },
     {
-      "id": "stonewall:soul_sandstone_brick_stairs",
+      "id": "masons_dream:soul_sandstone_brick_stairs",
       "required": false
     },
     {
-      "id": "stonewall:soul_sandstone_brick_slab",
+      "id": "masons_dream:soul_sandstone_brick_slab",
       "required": false
     },
     {
-      "id": "stonewall:soul_sandstone_tiles",
+      "id": "masons_dream:soul_sandstone_tiles",
       "required": false
     },
     {
-      "id": "stonewall:cracked_soul_sandstone_tiles",
+      "id": "masons_dream:cracked_soul_sandstone_tiles",
       "required": false
     },
     {
-      "id": "stonewall:soul_sandstone_tile_stairs",
+      "id": "masons_dream:soul_sandstone_tile_stairs",
       "required": false
     },
     {
-      "id": "stonewall:soul_sandstone_tile_slab",
+      "id": "masons_dream:soul_sandstone_tile_slab",
       "required": false
     }
   ]

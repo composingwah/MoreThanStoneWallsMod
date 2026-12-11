@@ -1,0 +1,11 @@
+{
+  "gives": {
+    "id": "masons_dream:basic_biome_staff"
+  },
+  "max_uses": 1.0,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 5.0,
+    "id": "minecraft:emerald"
+  }
+}

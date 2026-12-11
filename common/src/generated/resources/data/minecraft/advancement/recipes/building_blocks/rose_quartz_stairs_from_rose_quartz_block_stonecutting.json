@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:rose_quartz_stairs"
+      "value": "masons_dream:rose_quartz_stairs"
     },
     {
       "type": "neoforge:registered",
@@ -44,7 +44,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:rose_quartz_stairs"
+        "masons_dream:rose_quartz_stairs"
       ]
     },
     {

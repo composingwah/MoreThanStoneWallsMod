@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:black_sandstone_tiles"
+      "value": "masons_dream:black_sandstone_tiles"
     },
     {
       "type": "neoforge:registered",
@@ -12,14 +12,14 @@
   "type": "minecraft:stonecutting",
   "ingredient": "biomesoplenty:cut_black_sandstone",
   "result": {
-    "id": "stonewall:black_sandstone_tiles"
+    "id": "masons_dream:black_sandstone_tiles"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:black_sandstone_tiles"
+        "masons_dream:black_sandstone_tiles"
       ]
     },
     {

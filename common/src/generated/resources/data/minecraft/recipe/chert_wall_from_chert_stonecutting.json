@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:chert_wall"
+      "value": "masons_dream:chert_wall"
     },
     {
       "type": "neoforge:registered",
@@ -12,14 +12,14 @@
   "type": "minecraft:stonecutting",
   "ingredient": "natures_spirit:chert",
   "result": {
-    "id": "stonewall:chert_wall"
+    "id": "masons_dream:chert_wall"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:chert_wall"
+        "masons_dream:chert_wall"
       ]
     },
     {

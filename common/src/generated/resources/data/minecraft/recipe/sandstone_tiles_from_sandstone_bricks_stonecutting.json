@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:sandstone_tiles"
+      "value": "masons_dream:sandstone_tiles"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:sandstone_bricks"
+      "value": "masons_dream:sandstone_bricks"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:sandstone_bricks",
+  "ingredient": "masons_dream:sandstone_bricks",
   "result": {
-    "id": "stonewall:sandstone_tiles"
+    "id": "masons_dream:sandstone_tiles"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:sandstone_tiles"
+        "masons_dream:sandstone_tiles"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:sandstone_bricks"
+        "masons_dream:sandstone_bricks"
       ]
     }
   ]

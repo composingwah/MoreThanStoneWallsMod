@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masons_dream:block/mossy_cobbled_dripstone_slab"
+    },
+    "type=double": {
+      "model": "masons_dream:block/mossy_cobbled_dripstone"
+    },
+    "type=top": {
+      "model": "masons_dream:block/mossy_cobbled_dripstone_slab_top"
+    }
+  }
+}

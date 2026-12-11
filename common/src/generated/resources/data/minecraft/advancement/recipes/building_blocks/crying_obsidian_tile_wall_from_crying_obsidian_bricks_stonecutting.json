@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:crying_obsidian_tile_wall"
+      "value": "masons_dream:crying_obsidian_tile_wall"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:crying_obsidian_bricks"
+      "value": "masons_dream:crying_obsidian_bricks"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:crying_obsidian_bricks"
+            "items": "masons_dream:crying_obsidian_bricks"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:crying_obsidian_tile_wall"
+        "masons_dream:crying_obsidian_tile_wall"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:crying_obsidian_bricks"
+        "masons_dream:crying_obsidian_bricks"
       ]
     }
   ]

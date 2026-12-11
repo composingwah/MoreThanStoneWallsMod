@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "masons_dream:block/amethyst_adorned_bricks"
+  }
+}

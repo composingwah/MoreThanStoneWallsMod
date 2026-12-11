@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:green_horizontal_glass_pane"
+      "value": "masons_dream:green_horizontal_glass_pane"
     },
     {
       "type": "neoforge:registered",
@@ -13,7 +13,7 @@
   "category": "misc",
   "group": "horizontal_panes_reverse",
   "key": {
-    "p": "stonewall:green_horizontal_glass_pane"
+    "p": "masons_dream:green_horizontal_glass_pane"
   },
   "pattern": [
     "p",
@@ -29,7 +29,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:green_horizontal_glass_pane"
+        "masons_dream:green_horizontal_glass_pane"
       ]
     },
     {

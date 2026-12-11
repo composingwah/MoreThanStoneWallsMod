@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masons_dream:block/packed_mud_slab"
+    },
+    "type=double": {
+      "model": "minecraft:block/packed_mud"
+    },
+    "type=top": {
+      "model": "masons_dream:block/packed_mud_slab_top"
+    }
+  }
+}

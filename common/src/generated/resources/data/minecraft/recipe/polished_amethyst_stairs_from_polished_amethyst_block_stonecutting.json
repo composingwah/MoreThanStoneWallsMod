@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_amethyst_stairs"
+      "value": "masons_dream:polished_amethyst_stairs"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_amethyst_block"
+      "value": "masons_dream:polished_amethyst_block"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:polished_amethyst_block",
+  "ingredient": "masons_dream:polished_amethyst_block",
   "result": {
-    "id": "stonewall:polished_amethyst_stairs"
+    "id": "masons_dream:polished_amethyst_stairs"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_amethyst_stairs"
+        "masons_dream:polished_amethyst_stairs"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_amethyst_block"
+        "masons_dream:polished_amethyst_block"
       ]
     }
   ]

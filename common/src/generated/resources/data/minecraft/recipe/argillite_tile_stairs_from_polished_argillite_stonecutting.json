@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:argillite_tile_stairs"
+      "value": "masons_dream:argillite_tile_stairs"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_argillite"
+      "value": "masons_dream:polished_argillite"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:polished_argillite",
+  "ingredient": "masons_dream:polished_argillite",
   "result": {
-    "id": "stonewall:argillite_tile_stairs"
+    "id": "masons_dream:argillite_tile_stairs"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:argillite_tile_stairs"
+        "masons_dream:argillite_tile_stairs"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_argillite"
+        "masons_dream:polished_argillite"
       ]
     }
   ]

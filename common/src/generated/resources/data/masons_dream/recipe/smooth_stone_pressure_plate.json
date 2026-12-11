@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "masons_dream:smooth_stone_pressure_plate"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "minecraft:smooth_stone"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "masons_dream:smooth_stone_pressure_plate"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "masons_dream:smooth_stone_pressure_plate"
+      ]
+    }
+  ]
+}

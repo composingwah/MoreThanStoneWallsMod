@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "masons_dream:block/polished_netherrack",
+    "side": "masons_dream:block/polished_netherrack",
+    "top": "masons_dream:block/polished_netherrack"
+  }
+}

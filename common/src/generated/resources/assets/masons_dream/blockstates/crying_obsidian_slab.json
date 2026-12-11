@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masons_dream:block/crying_obsidian_slab"
+    },
+    "type=double": {
+      "model": "minecraft:block/crying_obsidian"
+    },
+    "type=top": {
+      "model": "masons_dream:block/crying_obsidian_slab_top"
+    }
+  }
+}

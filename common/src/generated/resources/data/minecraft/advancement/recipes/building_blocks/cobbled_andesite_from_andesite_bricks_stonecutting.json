@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:cobbled_andesite"
+      "value": "masons_dream:cobbled_andesite"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:andesite_bricks"
+      "value": "masons_dream:andesite_bricks"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:andesite_bricks"
+            "items": "masons_dream:andesite_bricks"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:cobbled_andesite"
+        "masons_dream:cobbled_andesite"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:andesite_bricks"
+        "masons_dream:andesite_bricks"
       ]
     }
   ]

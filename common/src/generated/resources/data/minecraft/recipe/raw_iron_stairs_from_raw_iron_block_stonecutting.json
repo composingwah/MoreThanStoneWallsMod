@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:raw_iron_stairs"
+      "value": "masons_dream:raw_iron_stairs"
     },
     {
       "type": "neoforge:registered",
@@ -12,14 +12,14 @@
   "type": "minecraft:stonecutting",
   "ingredient": "minecraft:raw_iron_block",
   "result": {
-    "id": "stonewall:raw_iron_stairs"
+    "id": "masons_dream:raw_iron_stairs"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:raw_iron_stairs"
+        "masons_dream:raw_iron_stairs"
       ]
     },
     {

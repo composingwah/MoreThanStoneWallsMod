@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:black_sandstone_brick_slab"
+      "value": "masons_dream:black_sandstone_brick_slab"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:black_sandstone_bricks"
+      "value": "masons_dream:black_sandstone_bricks"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:black_sandstone_bricks"
+            "items": "masons_dream:black_sandstone_bricks"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:black_sandstone_brick_slab"
+        "masons_dream:black_sandstone_brick_slab"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:black_sandstone_bricks"
+        "masons_dream:black_sandstone_bricks"
       ]
     }
   ]

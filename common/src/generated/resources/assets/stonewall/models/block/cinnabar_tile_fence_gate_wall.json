@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/template_fence_gate_wall",
-  "textures": {
-    "texture": "stonewall:block/drop_backport_compat/cinnabar_tiles"
-  }
-}

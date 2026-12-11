@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_left_open",
+  "textures": {
+    "bottom": "masons_dream:block/malachite_door_bottom",
+    "top": "masons_dream:block/malachite_door_top"
+  }
+}

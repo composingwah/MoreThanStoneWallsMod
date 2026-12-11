@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "masons_dream:raw_emerald"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "emerald",
+  "key": {
+    "e": "#c:gems/emerald"
+  },
+  "pattern": [
+    "ee",
+    "ee"
+  ],
+  "result": {
+    "id": "masons_dream:raw_emerald"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "masons_dream:raw_emerald"
+      ]
+    }
+  ]
+}

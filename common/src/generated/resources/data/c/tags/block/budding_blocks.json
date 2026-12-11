@@ -1,15 +1,15 @@
 {
   "values": [
     {
-      "id": "stonewall:budding_citrine",
+      "id": "masons_dream:budding_citrine",
       "required": false
     },
     {
-      "id": "stonewall:budding_emerald",
+      "id": "masons_dream:budding_emerald",
       "required": false
     },
     {
-      "id": "stonewall:budding_prismarine_crystal",
+      "id": "masons_dream:budding_prismarine_crystal",
       "required": false
     }
   ]

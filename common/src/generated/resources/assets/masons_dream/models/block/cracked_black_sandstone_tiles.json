@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "masons_dream:block/bop_compat/cracked_black_sandstone_tiles"
+  }
+}

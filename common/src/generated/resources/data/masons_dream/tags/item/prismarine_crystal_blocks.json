@@ -1,0 +1,44 @@
+{
+  "values": [
+    {
+      "id": "masons_dream:prismarine_crystal_block",
+      "required": false
+    },
+    {
+      "id": "masons_dream:prismarine_crystal_stairs",
+      "required": false
+    },
+    {
+      "id": "masons_dream:prismarine_crystal_wall",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_prismarine_crystal_block",
+      "required": false
+    },
+    {
+      "id": "masons_dream:chiseled_prismarine_crystal_block",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_prismarine_crystal_stairs",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_prismarine_crystal_wall",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_prismarine_crystal_bricks",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_prismarine_crystal_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_prismarine_crystal_brick_wall",
+      "required": false
+    }
+  ]
+}

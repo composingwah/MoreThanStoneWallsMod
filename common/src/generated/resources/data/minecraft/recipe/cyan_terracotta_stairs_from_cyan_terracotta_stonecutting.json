@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:cyan_terracotta_stairs"
+      "value": "masons_dream:cyan_terracotta_stairs"
     },
     {
       "type": "neoforge:registered",
@@ -12,14 +12,14 @@
   "type": "minecraft:stonecutting",
   "ingredient": "minecraft:cyan_terracotta",
   "result": {
-    "id": "stonewall:cyan_terracotta_stairs"
+    "id": "masons_dream:cyan_terracotta_stairs"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:cyan_terracotta_stairs"
+        "masons_dream:cyan_terracotta_stairs"
       ]
     },
     {

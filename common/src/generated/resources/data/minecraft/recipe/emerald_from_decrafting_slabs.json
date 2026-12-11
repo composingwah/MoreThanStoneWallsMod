@@ -6,13 +6,13 @@
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_emerald"
+      "value": "masons_dream:polished_emerald"
     }
   ],
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    "#stonewall:emerald_slabs"
+    "#masons_dream:emerald_slabs"
   ],
   "result": {
     "count": 2,
@@ -30,7 +30,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_emerald"
+        "masons_dream:polished_emerald"
       ]
     }
   ]

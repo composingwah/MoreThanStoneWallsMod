@@ -1,8 +1,0 @@
-{
-  "type": "neoforge:remove_features",
-  "biomes": "#stonewall:overworld_biomes",
-  "features": [
-    "minecraft:ore_dirt",
-    "minecraft:ore_gravel"
-  ]
-}

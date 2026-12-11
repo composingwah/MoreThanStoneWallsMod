@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "masons_dream:redstone_slab",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_redstone_slab",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_redstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "masons_dream:redstone_lamp_slab",
+      "required": false
+    }
+  ]
+}

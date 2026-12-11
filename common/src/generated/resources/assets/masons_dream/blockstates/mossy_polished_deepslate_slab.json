@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masons_dream:block/mossy_polished_deepslate_slab"
+    },
+    "type=double": {
+      "model": "masons_dream:block/mossy_polished_deepslate"
+    },
+    "type=top": {
+      "model": "masons_dream:block/mossy_polished_deepslate_slab_top"
+    }
+  }
+}

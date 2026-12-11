@@ -6,7 +6,7 @@
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:basalt_emerald_ore"
+      "value": "masons_dream:basalt_emerald_ore"
     }
   ],
   "type": "minecraft:blasting",
@@ -14,7 +14,7 @@
   "cookingtime": 100,
   "experience": 1.0,
   "group": "emerald_ores_blasting",
-  "ingredient": "stonewall:basalt_emerald_ore",
+  "ingredient": "masons_dream:basalt_emerald_ore",
   "result": {
     "id": "minecraft:emerald"
   },
@@ -30,7 +30,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:basalt_emerald_ore"
+        "masons_dream:basalt_emerald_ore"
       ]
     }
   ]

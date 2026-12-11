@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:netherrack_bricks"
+      "value": "masons_dream:netherrack_bricks"
     },
     {
       "type": "neoforge:registered",
@@ -12,14 +12,14 @@
   "type": "minecraft:stonecutting",
   "ingredient": "minecraft:netherrack",
   "result": {
-    "id": "stonewall:netherrack_bricks"
+    "id": "masons_dream:netherrack_bricks"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:netherrack_bricks"
+        "masons_dream:netherrack_bricks"
       ]
     },
     {

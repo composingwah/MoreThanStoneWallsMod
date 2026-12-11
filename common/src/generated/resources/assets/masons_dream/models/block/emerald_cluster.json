@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "masons_dream:block/emerald_cluster"
+  }
+}

@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "stonewall:block/ru_compat/argillite_bricks",
-    "side": "stonewall:block/ru_compat/argillite_bricks",
-    "top": "stonewall:block/ru_compat/argillite_bricks"
-  }
-}

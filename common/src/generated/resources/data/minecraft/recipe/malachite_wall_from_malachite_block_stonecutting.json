@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:malachite_wall"
+      "value": "masons_dream:malachite_wall"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:malachite_block"
+      "value": "masons_dream:malachite_block"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:malachite_block",
+  "ingredient": "masons_dream:malachite_block",
   "result": {
-    "id": "stonewall:malachite_wall"
+    "id": "masons_dream:malachite_wall"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:malachite_wall"
+        "masons_dream:malachite_wall"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:malachite_block"
+        "masons_dream:malachite_block"
       ]
     }
   ]

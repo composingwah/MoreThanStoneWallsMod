@@ -1,23 +1,23 @@
 {
   "values": [
     {
-      "id": "stonewall:cut_red_sandstone_pressure_plate",
+      "id": "masons_dream:cut_red_sandstone_pressure_plate",
       "required": false
     },
     {
-      "id": "stonewall:red_sandstone_bricks",
+      "id": "masons_dream:red_sandstone_bricks",
       "required": false
     },
     {
-      "id": "stonewall:cracked_red_sandstone_bricks",
+      "id": "masons_dream:cracked_red_sandstone_bricks",
       "required": false
     },
     {
-      "id": "stonewall:red_sandstone_tiles",
+      "id": "masons_dream:red_sandstone_tiles",
       "required": false
     },
     {
-      "id": "stonewall:cracked_red_sandstone_tiles",
+      "id": "masons_dream:cracked_red_sandstone_tiles",
       "required": false
     }
   ]

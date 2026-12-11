@@ -6,7 +6,7 @@
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:granite_gold_ore"
+      "value": "masons_dream:granite_gold_ore"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:granite_gold_ore"
+            "items": "masons_dream:granite_gold_ore"
           }
         ]
       },
@@ -51,7 +51,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:granite_gold_ore"
+        "masons_dream:granite_gold_ore"
       ]
     }
   ]

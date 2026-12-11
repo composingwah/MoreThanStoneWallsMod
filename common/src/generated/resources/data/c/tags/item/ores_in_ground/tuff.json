@@ -1,39 +1,39 @@
 {
   "values": [
     {
-      "id": "stonewall:tuff_coal_ore",
+      "id": "masons_dream:tuff_coal_ore",
       "required": false
     },
     {
-      "id": "stonewall:tuff_iron_ore",
+      "id": "masons_dream:tuff_iron_ore",
       "required": false
     },
     {
-      "id": "stonewall:tuff_copper_ore",
+      "id": "masons_dream:tuff_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:tuff_gold_ore",
+      "id": "masons_dream:tuff_gold_ore",
       "required": false
     },
     {
-      "id": "stonewall:tuff_redstone_ore",
+      "id": "masons_dream:tuff_redstone_ore",
       "required": false
     },
     {
-      "id": "stonewall:tuff_emerald_ore",
+      "id": "masons_dream:tuff_emerald_ore",
       "required": false
     },
     {
-      "id": "stonewall:tuff_lapis_ore",
+      "id": "masons_dream:tuff_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:tuff_diamond_ore",
+      "id": "masons_dream:tuff_diamond_ore",
       "required": false
     },
     {
-      "id": "stonewall:tuff_malachite_ore",
+      "id": "masons_dream:tuff_malachite_ore",
       "required": false
     }
   ]

@@ -2,32 +2,32 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:magma_tile_slab"
+      "value": "masons_dream:magma_tile_slab"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:magma_tiles"
+      "value": "masons_dream:magma_tiles"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:magma_tiles",
+  "ingredient": "masons_dream:magma_tiles",
   "result": {
     "count": 2,
-    "id": "stonewall:magma_tile_slab"
+    "id": "masons_dream:magma_tile_slab"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:magma_tile_slab"
+        "masons_dream:magma_tile_slab"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:magma_tiles"
+        "masons_dream:magma_tiles"
       ]
     }
   ]

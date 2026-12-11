@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_cobbled_andesite_wall"
+      "value": "masons_dream:mossy_cobbled_andesite_wall"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_andesite_tiles"
+      "value": "masons_dream:mossy_andesite_tiles"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:mossy_andesite_tiles"
+            "items": "masons_dream:mossy_andesite_tiles"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_cobbled_andesite_wall"
+        "masons_dream:mossy_cobbled_andesite_wall"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_andesite_tiles"
+        "masons_dream:mossy_andesite_tiles"
       ]
     }
   ]

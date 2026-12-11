@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:gilded_blackstone_brick_stairs"
+      "value": "masons_dream:gilded_blackstone_brick_stairs"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_gilded_blackstone"
+      "value": "masons_dream:polished_gilded_blackstone"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:polished_gilded_blackstone",
+  "ingredient": "masons_dream:polished_gilded_blackstone",
   "result": {
-    "id": "stonewall:gilded_blackstone_brick_stairs"
+    "id": "masons_dream:gilded_blackstone_brick_stairs"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:gilded_blackstone_brick_stairs"
+        "masons_dream:gilded_blackstone_brick_stairs"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_gilded_blackstone"
+        "masons_dream:polished_gilded_blackstone"
       ]
     }
   ]

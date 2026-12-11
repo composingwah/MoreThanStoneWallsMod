@@ -1,39 +1,39 @@
 {
   "values": [
     {
-      "id": "stonewall:calcite_coal_ore",
+      "id": "masons_dream:calcite_coal_ore",
       "required": false
     },
     {
-      "id": "stonewall:calcite_iron_ore",
+      "id": "masons_dream:calcite_iron_ore",
       "required": false
     },
     {
-      "id": "stonewall:calcite_copper_ore",
+      "id": "masons_dream:calcite_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:calcite_gold_ore",
+      "id": "masons_dream:calcite_gold_ore",
       "required": false
     },
     {
-      "id": "stonewall:calcite_redstone_ore",
+      "id": "masons_dream:calcite_redstone_ore",
       "required": false
     },
     {
-      "id": "stonewall:calcite_emerald_ore",
+      "id": "masons_dream:calcite_emerald_ore",
       "required": false
     },
     {
-      "id": "stonewall:calcite_lapis_ore",
+      "id": "masons_dream:calcite_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:calcite_diamond_ore",
+      "id": "masons_dream:calcite_diamond_ore",
       "required": false
     },
     {
-      "id": "stonewall:calcite_malachite_ore",
+      "id": "masons_dream:calcite_malachite_ore",
       "required": false
     }
   ]

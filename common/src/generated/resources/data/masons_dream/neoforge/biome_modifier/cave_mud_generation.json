@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#masons_dream:generates_cave_mud",
+  "features": "masons_dream:cave_mud_placed",
+  "step": "underground_decoration"
+}

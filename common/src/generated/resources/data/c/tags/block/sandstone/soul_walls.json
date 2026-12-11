@@ -1,23 +1,23 @@
 {
   "values": [
     {
-      "id": "stonewall:soul_sandstone_wall",
+      "id": "masons_dream:soul_sandstone_wall",
       "required": false
     },
     {
-      "id": "stonewall:smooth_soul_sandstone_wall",
+      "id": "masons_dream:smooth_soul_sandstone_wall",
       "required": false
     },
     {
-      "id": "stonewall:cut_soul_sandstone_wall",
+      "id": "masons_dream:cut_soul_sandstone_wall",
       "required": false
     },
     {
-      "id": "stonewall:soul_sandstone_brick_wall",
+      "id": "masons_dream:soul_sandstone_brick_wall",
       "required": false
     },
     {
-      "id": "stonewall:soul_sandstone_tile_wall",
+      "id": "masons_dream:soul_sandstone_tile_wall",
       "required": false
     }
   ]

@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:cobbled_dripstone_slab"
+      "value": "masons_dream:cobbled_dripstone_slab"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:dripstone_bricks"
+      "value": "masons_dream:dripstone_bricks"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:dripstone_bricks"
+            "items": "masons_dream:dripstone_bricks"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:cobbled_dripstone_slab"
+        "masons_dream:cobbled_dripstone_slab"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:dripstone_bricks"
+        "masons_dream:dripstone_bricks"
       ]
     }
   ]

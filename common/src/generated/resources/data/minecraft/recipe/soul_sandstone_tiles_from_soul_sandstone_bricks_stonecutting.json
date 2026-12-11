@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:soul_sandstone_tiles"
+      "value": "masons_dream:soul_sandstone_tiles"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:soul_sandstone_bricks"
+      "value": "masons_dream:soul_sandstone_bricks"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:soul_sandstone_bricks",
+  "ingredient": "masons_dream:soul_sandstone_bricks",
   "result": {
-    "id": "stonewall:soul_sandstone_tiles"
+    "id": "masons_dream:soul_sandstone_tiles"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:soul_sandstone_tiles"
+        "masons_dream:soul_sandstone_tiles"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:soul_sandstone_bricks"
+        "masons_dream:soul_sandstone_bricks"
       ]
     }
   ]

@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "stonewall:block/polished_amethyst_bricks",
-    "side": "stonewall:block/polished_amethyst_bricks",
-    "top": "stonewall:block/polished_amethyst_bricks"
-  }
-}

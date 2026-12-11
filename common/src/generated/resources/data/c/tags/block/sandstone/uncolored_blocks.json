@@ -1,19 +1,19 @@
 {
   "values": [
     {
-      "id": "stonewall:sandstone_bricks",
+      "id": "masons_dream:sandstone_bricks",
       "required": false
     },
     {
-      "id": "stonewall:cracked_sandstone_bricks",
+      "id": "masons_dream:cracked_sandstone_bricks",
       "required": false
     },
     {
-      "id": "stonewall:sandstone_tiles",
+      "id": "masons_dream:sandstone_tiles",
       "required": false
     },
     {
-      "id": "stonewall:cracked_sandstone_tiles",
+      "id": "masons_dream:cracked_sandstone_tiles",
       "required": false
     }
   ]

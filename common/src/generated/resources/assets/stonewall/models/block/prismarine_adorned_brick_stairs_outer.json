@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/outer_stairs",
-  "textures": {
-    "bottom": "stonewall:block/prismarine_adorned_bricks",
-    "side": "stonewall:block/prismarine_adorned_bricks",
-    "top": "stonewall:block/prismarine_adorned_bricks"
-  }
-}

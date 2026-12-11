@@ -1,8 +1,0 @@
-{
-  "feature": "stonewall:stone_variants",
-  "placement": [
-    {
-      "type": "minecraft:biome"
-    }
-  ]
-}

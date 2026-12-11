@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "masons_dream:lapis_slab",
+      "required": false
+    },
+    {
+      "id": "masons_dream:lapis_brick_slab",
+      "required": false
+    }
+  ]
+}

@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_polished_dripstone_slab"
+      "value": "masons_dream:mossy_polished_dripstone_slab"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_polished_dripstone"
+      "value": "masons_dream:mossy_polished_dripstone"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:mossy_polished_dripstone"
+            "items": "masons_dream:mossy_polished_dripstone"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_polished_dripstone_slab"
+        "masons_dream:mossy_polished_dripstone_slab"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_polished_dripstone"
+        "masons_dream:mossy_polished_dripstone"
       ]
     }
   ]

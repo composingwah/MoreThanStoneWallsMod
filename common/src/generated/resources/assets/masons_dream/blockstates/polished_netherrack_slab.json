@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masons_dream:block/polished_netherrack_slab"
+    },
+    "type=double": {
+      "model": "masons_dream:block/polished_netherrack"
+    },
+    "type=top": {
+      "model": "masons_dream:block/polished_netherrack_slab_top"
+    }
+  }
+}

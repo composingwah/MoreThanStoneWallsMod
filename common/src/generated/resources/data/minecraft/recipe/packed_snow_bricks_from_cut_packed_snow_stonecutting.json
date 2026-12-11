@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:packed_snow_bricks"
+      "value": "masons_dream:packed_snow_bricks"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:cut_packed_snow"
+      "value": "masons_dream:cut_packed_snow"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:cut_packed_snow",
+  "ingredient": "masons_dream:cut_packed_snow",
   "result": {
-    "id": "stonewall:packed_snow_bricks"
+    "id": "masons_dream:packed_snow_bricks"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:packed_snow_bricks"
+        "masons_dream:packed_snow_bricks"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:cut_packed_snow"
+        "masons_dream:cut_packed_snow"
       ]
     }
   ]

@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:white_sandstone_tile_stairs"
+      "value": "masons_dream:white_sandstone_tile_stairs"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:white_sandstone_tiles"
+      "value": "masons_dream:white_sandstone_tiles"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -21,7 +21,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:white_sandstone_tiles"
+            "items": "masons_dream:white_sandstone_tiles"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:white_sandstone_tile_stairs"
+        "masons_dream:white_sandstone_tile_stairs"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:white_sandstone_tiles"
+        "masons_dream:white_sandstone_tiles"
       ]
     }
   ]

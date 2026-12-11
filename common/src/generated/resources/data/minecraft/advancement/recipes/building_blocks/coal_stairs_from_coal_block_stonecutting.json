@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:coal_stairs"
+      "value": "masons_dream:coal_stairs"
     },
     {
       "type": "neoforge:registered",
@@ -44,7 +44,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:coal_stairs"
+        "masons_dream:coal_stairs"
       ]
     },
     {

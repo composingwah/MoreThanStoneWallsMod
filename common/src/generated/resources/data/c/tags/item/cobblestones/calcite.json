@@ -1,11 +1,11 @@
 {
   "values": [
     {
-      "id": "stonewall:cobbled_calcite",
+      "id": "masons_dream:cobbled_calcite",
       "required": false
     },
     {
-      "id": "stonewall:mossy_cobbled_calcite",
+      "id": "masons_dream:mossy_cobbled_calcite",
       "required": false
     }
   ]

@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_cobbled_granite"
+      "value": "masons_dream:mossy_cobbled_granite"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_polished_granite"
+      "value": "masons_dream:mossy_polished_granite"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:mossy_polished_granite",
+  "ingredient": "masons_dream:mossy_polished_granite",
   "result": {
-    "id": "stonewall:mossy_cobbled_granite"
+    "id": "masons_dream:mossy_cobbled_granite"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_cobbled_granite"
+        "masons_dream:mossy_cobbled_granite"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_polished_granite"
+        "masons_dream:mossy_polished_granite"
       ]
     }
   ]

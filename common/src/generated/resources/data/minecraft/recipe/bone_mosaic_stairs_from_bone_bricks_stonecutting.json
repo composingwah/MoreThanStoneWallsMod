@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:bone_mosaic_stairs"
+      "value": "masons_dream:bone_mosaic_stairs"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:bone_bricks"
+      "value": "masons_dream:bone_bricks"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:bone_bricks",
+  "ingredient": "masons_dream:bone_bricks",
   "result": {
-    "id": "stonewall:bone_mosaic_stairs"
+    "id": "masons_dream:bone_mosaic_stairs"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:bone_mosaic_stairs"
+        "masons_dream:bone_mosaic_stairs"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:bone_bricks"
+        "masons_dream:bone_bricks"
       ]
     }
   ]

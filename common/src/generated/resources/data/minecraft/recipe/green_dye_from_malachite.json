@@ -6,14 +6,14 @@
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:malachite"
+      "value": "masons_dream:malachite"
     }
   ],
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "group": "malachite",
   "ingredients": [
-    "stonewall:malachite"
+    "masons_dream:malachite"
   ],
   "result": {
     "id": "minecraft:green_dye"
@@ -30,7 +30,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:malachite"
+        "masons_dream:malachite"
       ]
     }
   ]

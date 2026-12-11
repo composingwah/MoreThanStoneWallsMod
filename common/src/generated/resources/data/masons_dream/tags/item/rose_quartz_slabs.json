@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "masons_dream:rose_quartz_slab",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_rose_quartz_slab",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_rose_quartz_brick_slab",
+      "required": false
+    }
+  ]
+}

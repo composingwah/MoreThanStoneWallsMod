@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/button_inventory",
-  "textures": {
-    "texture": "stonewall:block/bop_compat/polished_rose_quartz_block"
-  }
-}

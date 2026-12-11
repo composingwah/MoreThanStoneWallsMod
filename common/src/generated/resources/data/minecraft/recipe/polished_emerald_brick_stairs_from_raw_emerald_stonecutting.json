@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_emerald_brick_stairs"
+      "value": "masons_dream:polished_emerald_brick_stairs"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:raw_emerald"
+      "value": "masons_dream:raw_emerald"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:raw_emerald",
+  "ingredient": "masons_dream:raw_emerald",
   "result": {
-    "id": "stonewall:polished_emerald_brick_stairs"
+    "id": "masons_dream:polished_emerald_brick_stairs"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_emerald_brick_stairs"
+        "masons_dream:polished_emerald_brick_stairs"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:raw_emerald"
+        "masons_dream:raw_emerald"
       ]
     }
   ]

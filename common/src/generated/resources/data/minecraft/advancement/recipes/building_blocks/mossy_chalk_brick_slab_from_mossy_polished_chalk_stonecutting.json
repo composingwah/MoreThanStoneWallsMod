@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_chalk_brick_slab"
+      "value": "masons_dream:mossy_chalk_brick_slab"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_polished_chalk"
+      "value": "masons_dream:mossy_polished_chalk"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:mossy_polished_chalk"
+            "items": "masons_dream:mossy_polished_chalk"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_chalk_brick_slab"
+        "masons_dream:mossy_chalk_brick_slab"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_polished_chalk"
+        "masons_dream:mossy_polished_chalk"
       ]
     }
   ]

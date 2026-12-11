@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#masons_dream:generates_dripstone_malachite",
+  "features": "masons_dream:malachite_ore_dripstone_cave_placed",
+  "step": "underground_ores"
+}

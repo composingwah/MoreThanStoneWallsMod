@@ -6,7 +6,7 @@
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:tuff_emerald_ore"
+      "value": "masons_dream:tuff_emerald_ore"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -21,7 +21,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:tuff_emerald_ore"
+            "items": "masons_dream:tuff_emerald_ore"
           }
         ]
       },
@@ -51,7 +51,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:tuff_emerald_ore"
+        "masons_dream:tuff_emerald_ore"
       ]
     }
   ]

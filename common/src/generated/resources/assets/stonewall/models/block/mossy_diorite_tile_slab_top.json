@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "stonewall:block/mossy_diorite_tiles",
-    "side": "stonewall:block/mossy_diorite_tiles",
-    "top": "stonewall:block/mossy_diorite_tiles"
-  }
-}

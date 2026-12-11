@@ -6,7 +6,7 @@
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:cobbled_calcite"
+      "value": "masons_dream:cobbled_calcite"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:cobbled_calcite"
+            "items": "masons_dream:cobbled_calcite"
           }
         ]
       },
@@ -51,7 +51,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:cobbled_calcite"
+        "masons_dream:cobbled_calcite"
       ]
     }
   ]

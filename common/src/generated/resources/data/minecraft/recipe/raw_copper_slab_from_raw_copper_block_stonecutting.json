@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:raw_copper_slab"
+      "value": "masons_dream:raw_copper_slab"
     },
     {
       "type": "neoforge:registered",
@@ -13,14 +13,14 @@
   "ingredient": "minecraft:raw_copper_block",
   "result": {
     "count": 2,
-    "id": "stonewall:raw_copper_slab"
+    "id": "masons_dream:raw_copper_slab"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:raw_copper_slab"
+        "masons_dream:raw_copper_slab"
       ]
     },
     {

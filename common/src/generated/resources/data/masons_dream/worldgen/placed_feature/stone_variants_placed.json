@@ -1,0 +1,8 @@
+{
+  "feature": "masons_dream:stone_variants",
+  "placement": [
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

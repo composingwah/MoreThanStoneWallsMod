@@ -1,6 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "biomes": "#stonewall:generates_cave_mud",
-  "features": "stonewall:cave_mud_placed",
-  "step": "underground_decoration"
-}

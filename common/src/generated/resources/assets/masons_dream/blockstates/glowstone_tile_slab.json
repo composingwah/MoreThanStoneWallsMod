@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masons_dream:block/glowstone_tile_slab"
+    },
+    "type=double": {
+      "model": "masons_dream:block/glowstone_tiles"
+    },
+    "type=top": {
+      "model": "masons_dream:block/glowstone_tile_slab_top"
+    }
+  }
+}

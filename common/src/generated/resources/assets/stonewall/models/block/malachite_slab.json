@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "stonewall:block/malachite_block",
-    "side": "stonewall:block/malachite_block",
-    "top": "stonewall:block/malachite_block"
-  }
-}

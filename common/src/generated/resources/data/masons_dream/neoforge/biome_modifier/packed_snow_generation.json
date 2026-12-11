@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#masons_dream:overworld_biomes",
+  "features": "masons_dream:packed_snow_placed",
+  "step": "raw_generation"
+}

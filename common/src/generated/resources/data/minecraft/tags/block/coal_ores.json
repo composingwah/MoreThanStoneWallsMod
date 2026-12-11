@@ -1,43 +1,43 @@
 {
   "values": [
     {
-      "id": "stonewall:tuff_coal_ore",
+      "id": "masons_dream:tuff_coal_ore",
       "required": false
     },
     {
-      "id": "stonewall:granite_coal_ore",
+      "id": "masons_dream:granite_coal_ore",
       "required": false
     },
     {
-      "id": "stonewall:diorite_coal_ore",
+      "id": "masons_dream:diorite_coal_ore",
       "required": false
     },
     {
-      "id": "stonewall:andesite_coal_ore",
+      "id": "masons_dream:andesite_coal_ore",
       "required": false
     },
     {
-      "id": "stonewall:dripstone_coal_ore",
+      "id": "masons_dream:dripstone_coal_ore",
       "required": false
     },
     {
-      "id": "stonewall:calcite_coal_ore",
+      "id": "masons_dream:calcite_coal_ore",
       "required": false
     },
     {
-      "id": "stonewall:basalt_coal_ore",
+      "id": "masons_dream:basalt_coal_ore",
       "required": false
     },
     {
-      "id": "stonewall:chalk_coal_ore",
+      "id": "masons_dream:chalk_coal_ore",
       "required": false
     },
     {
-      "id": "stonewall:argillite_coal_ore",
+      "id": "masons_dream:argillite_coal_ore",
       "required": false
     },
     {
-      "id": "stonewall:travertine_coal_ore",
+      "id": "masons_dream:travertine_coal_ore",
       "required": false
     }
   ]

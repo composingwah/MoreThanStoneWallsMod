@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "masons_dream:malachite_slab",
+      "required": false
+    },
+    {
+      "id": "masons_dream:malachite_brick_slab",
+      "required": false
+    }
+  ]
+}

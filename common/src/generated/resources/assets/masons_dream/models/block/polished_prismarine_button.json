@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "masons_dream:block/polished_prismarine"
+  }
+}

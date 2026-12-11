@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_argillite_stairs"
+      "value": "masons_dream:polished_argillite_stairs"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_argillite"
+      "value": "masons_dream:polished_argillite"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:polished_argillite"
+            "items": "masons_dream:polished_argillite"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_argillite_stairs"
+        "masons_dream:polished_argillite_stairs"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_argillite"
+        "masons_dream:polished_argillite"
       ]
     }
   ]

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masons_dream:block/polished_prismarine_slab"
+    },
+    "type=double": {
+      "model": "masons_dream:block/polished_prismarine"
+    },
+    "type=top": {
+      "model": "masons_dream:block/polished_prismarine_slab_top"
+    }
+  }
+}

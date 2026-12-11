@@ -1,0 +1,7 @@
+{
+  "parent": "masons_dream:block/horizontal_glass_pane_template",
+  "textures": {
+    "edge": "minecraft:block/gray_stained_glass_pane_top",
+    "pane": "minecraft:block/gray_stained_glass"
+  }
+}

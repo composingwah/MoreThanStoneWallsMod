@@ -1,39 +1,39 @@
 {
   "values": [
     {
-      "id": "stonewall:granite_coal_ore",
+      "id": "masons_dream:granite_coal_ore",
       "required": false
     },
     {
-      "id": "stonewall:granite_iron_ore",
+      "id": "masons_dream:granite_iron_ore",
       "required": false
     },
     {
-      "id": "stonewall:granite_copper_ore",
+      "id": "masons_dream:granite_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:granite_gold_ore",
+      "id": "masons_dream:granite_gold_ore",
       "required": false
     },
     {
-      "id": "stonewall:granite_redstone_ore",
+      "id": "masons_dream:granite_redstone_ore",
       "required": false
     },
     {
-      "id": "stonewall:granite_emerald_ore",
+      "id": "masons_dream:granite_emerald_ore",
       "required": false
     },
     {
-      "id": "stonewall:granite_lapis_ore",
+      "id": "masons_dream:granite_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:granite_diamond_ore",
+      "id": "masons_dream:granite_diamond_ore",
       "required": false
     },
     {
-      "id": "stonewall:granite_malachite_ore",
+      "id": "masons_dream:granite_malachite_ore",
       "required": false
     }
   ]

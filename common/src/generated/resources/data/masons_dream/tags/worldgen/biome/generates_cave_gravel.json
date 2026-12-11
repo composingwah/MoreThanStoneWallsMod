@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "#masons_dream:generates_cave_dirt",
+      "required": false
+    },
+    {
+      "id": "#masons_dream:generates_cave_mud",
+      "required": false
+    },
+    {
+      "id": "#masons_dream:generates_cave_coarse_dirt",
+      "required": false
+    },
+    {
+      "id": "#minecraft:is_hill",
+      "required": false
+    },
+    {
+      "id": "#minecraft:is_mountain",
+      "required": false
+    },
+    {
+      "id": "#c:is_overworld",
+      "required": false
+    }
+  ]
+}

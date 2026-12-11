@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/stairs",
-  "textures": {
-    "bottom": "stonewall:block/ru_compat/polished_cobalt_obsidian",
-    "side": "stonewall:block/ru_compat/polished_cobalt_obsidian",
-    "top": "stonewall:block/ru_compat/polished_cobalt_obsidian"
-  }
-}

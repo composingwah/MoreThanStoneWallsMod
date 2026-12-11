@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "masons_dream:block/bop_compat/polished_rose_quartz_bricks"
+  }
+}

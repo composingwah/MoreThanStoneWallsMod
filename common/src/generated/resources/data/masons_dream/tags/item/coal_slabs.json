@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "masons_dream:coal_slab",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_coal_slab",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_coal_brick_slab",
+      "required": false
+    }
+  ]
+}
