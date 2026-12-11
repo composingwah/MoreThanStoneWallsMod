@@ -6,7 +6,7 @@
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:andesite_coal_ore"
+      "value": "masons_dream:andesite_coal_ore"
     }
   ],
   "type": "minecraft:smelting",
@@ -14,7 +14,7 @@
   "cookingtime": 200,
   "experience": 0.1,
   "group": "coal_ores_smelting",
-  "ingredient": "stonewall:andesite_coal_ore",
+  "ingredient": "masons_dream:andesite_coal_ore",
   "result": {
     "id": "minecraft:coal"
   },
@@ -30,7 +30,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:andesite_coal_ore"
+        "masons_dream:andesite_coal_ore"
       ]
     }
   ]

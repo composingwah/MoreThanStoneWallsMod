@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_wall_post",
+  "textures": {
+    "wall": "masons_dream:block/ru_compat/argillite_bricks"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "masons_dream:citrine_slab",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_citrine_slab",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_citrine_brick_slab",
+      "required": false
+    }
+  ]
+}

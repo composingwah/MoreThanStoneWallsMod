@@ -1,6 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "biomes": "#stonewall:generates_emerald_geodes",
-  "features": "stonewall:emerald_geode_placed",
-  "step": "local_modifications"
-}

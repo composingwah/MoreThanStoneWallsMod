@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "stonewall:block/fired_mud_block",
-    "side": "stonewall:block/fired_mud_block",
-    "top": "stonewall:block/fired_mud_block"
-  }
-}

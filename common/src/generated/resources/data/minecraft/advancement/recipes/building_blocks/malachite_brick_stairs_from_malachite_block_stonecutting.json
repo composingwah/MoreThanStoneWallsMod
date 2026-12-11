@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:malachite_brick_stairs"
+      "value": "masons_dream:malachite_brick_stairs"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:malachite_block"
+      "value": "masons_dream:malachite_block"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:malachite_block"
+            "items": "masons_dream:malachite_block"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:malachite_brick_stairs"
+        "masons_dream:malachite_brick_stairs"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:malachite_block"
+        "masons_dream:malachite_block"
       ]
     }
   ]

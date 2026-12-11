@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "masons_dream:prismarine_crystal_slab",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_prismarine_crystal_slab",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_prismarine_crystal_brick_slab",
+      "required": false
+    }
+  ]
+}

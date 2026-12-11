@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:prismarine_tile_stairs"
+      "value": "masons_dream:prismarine_tile_stairs"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:prismarine_tiles"
+      "value": "masons_dream:prismarine_tiles"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:prismarine_tiles",
+  "ingredient": "masons_dream:prismarine_tiles",
   "result": {
-    "id": "stonewall:prismarine_tile_stairs"
+    "id": "masons_dream:prismarine_tile_stairs"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:prismarine_tile_stairs"
+        "masons_dream:prismarine_tile_stairs"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:prismarine_tiles"
+        "masons_dream:prismarine_tiles"
       ]
     }
   ]

@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "stonewall:block/ru_compat/cobalt_obsidian_bricks",
-    "side": "stonewall:block/ru_compat/cobalt_obsidian_bricks",
-    "top": "stonewall:block/ru_compat/cobalt_obsidian_bricks"
-  }
-}

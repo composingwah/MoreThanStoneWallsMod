@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "masons_dream:block/mossy_calcite",
+    "side": "masons_dream:block/mossy_calcite",
+    "top": "masons_dream:block/mossy_calcite"
+  }
+}

@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:light_gray_terracotta_slab"
+      "value": "masons_dream:light_gray_terracotta_slab"
     },
     {
       "type": "neoforge:registered",
@@ -13,14 +13,14 @@
   "ingredient": "minecraft:light_gray_terracotta",
   "result": {
     "count": 2,
-    "id": "stonewall:light_gray_terracotta_slab"
+    "id": "masons_dream:light_gray_terracotta_slab"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:light_gray_terracotta_slab"
+        "masons_dream:light_gray_terracotta_slab"
       ]
     },
     {

@@ -1,43 +1,43 @@
 {
   "values": [
     {
-      "id": "stonewall:tuff_iron_ore",
+      "id": "masons_dream:tuff_iron_ore",
       "required": false
     },
     {
-      "id": "stonewall:granite_iron_ore",
+      "id": "masons_dream:granite_iron_ore",
       "required": false
     },
     {
-      "id": "stonewall:diorite_iron_ore",
+      "id": "masons_dream:diorite_iron_ore",
       "required": false
     },
     {
-      "id": "stonewall:andesite_iron_ore",
+      "id": "masons_dream:andesite_iron_ore",
       "required": false
     },
     {
-      "id": "stonewall:dripstone_iron_ore",
+      "id": "masons_dream:dripstone_iron_ore",
       "required": false
     },
     {
-      "id": "stonewall:calcite_iron_ore",
+      "id": "masons_dream:calcite_iron_ore",
       "required": false
     },
     {
-      "id": "stonewall:basalt_iron_ore",
+      "id": "masons_dream:basalt_iron_ore",
       "required": false
     },
     {
-      "id": "stonewall:chalk_iron_ore",
+      "id": "masons_dream:chalk_iron_ore",
       "required": false
     },
     {
-      "id": "stonewall:argillite_iron_ore",
+      "id": "masons_dream:argillite_iron_ore",
       "required": false
     },
     {
-      "id": "stonewall:travertine_iron_ore",
+      "id": "masons_dream:travertine_iron_ore",
       "required": false
     }
   ]

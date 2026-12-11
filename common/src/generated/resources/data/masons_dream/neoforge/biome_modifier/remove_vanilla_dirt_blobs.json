@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": "#masons_dream:overworld_biomes",
+  "features": [
+    "minecraft:ore_dirt",
+    "minecraft:ore_gravel"
+  ]
+}

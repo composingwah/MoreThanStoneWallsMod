@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_side",
+  "textures": {
+    "texture": "masons_dream:block/prismarine_adorned_bricks"
+  }
+}

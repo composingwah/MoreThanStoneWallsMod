@@ -2,32 +2,32 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_magma_slab"
+      "value": "masons_dream:polished_magma_slab"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_magma_block"
+      "value": "masons_dream:polished_magma_block"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:polished_magma_block",
+  "ingredient": "masons_dream:polished_magma_block",
   "result": {
     "count": 2,
-    "id": "stonewall:polished_magma_slab"
+    "id": "masons_dream:polished_magma_slab"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_magma_slab"
+        "masons_dream:polished_magma_slab"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_magma_block"
+        "masons_dream:polished_magma_block"
       ]
     }
   ]

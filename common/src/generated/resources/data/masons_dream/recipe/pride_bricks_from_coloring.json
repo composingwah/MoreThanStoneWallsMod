@@ -1,0 +1,49 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "masons_dream:pride_bricks"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "minecraft:bricks"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": "minecraft:bricks",
+    "b": "minecraft:blue_dye",
+    "c": "minecraft:cyan_dye",
+    "g": "minecraft:green_dye",
+    "o": "minecraft:orange_dye",
+    "p": "minecraft:pink_dye",
+    "r": "minecraft:red_dye",
+    "v": "minecraft:purple_dye",
+    "y": "minecraft:yellow_dye"
+  },
+  "pattern": [
+    "roy",
+    "pag",
+    "vbc"
+  ],
+  "result": {
+    "id": "masons_dream:pride_bricks"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "masons_dream:pride_bricks"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "minecraft:bricks"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "masons_dream:lapis_adorned_bricks"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "adorned_bricks",
+  "key": {
+    "b": "#c:bricks/normal",
+    "m": "#c:gems/lapis"
+  },
+  "pattern": [
+    "bm",
+    "mb"
+  ],
+  "result": {
+    "id": "masons_dream:lapis_adorned_bricks"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "masons_dream:lapis_adorned_bricks"
+      ]
+    }
+  ]
+}

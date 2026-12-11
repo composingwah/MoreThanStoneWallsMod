@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_custom_fence_gate_wall",
+  "textures": {
+    "particle": "masons_dream:block/bone_fence_gate_particle",
+    "texture": "masons_dream:block/bone_fence_gate"
+  }
+}

@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:dripstone_bricks"
+      "value": "masons_dream:dripstone_bricks"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_dripstone"
+      "value": "masons_dream:polished_dripstone"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:polished_dripstone",
+  "ingredient": "masons_dream:polished_dripstone",
   "result": {
-    "id": "stonewall:dripstone_bricks"
+    "id": "masons_dream:dripstone_bricks"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:dripstone_bricks"
+        "masons_dream:dripstone_bricks"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_dripstone"
+        "masons_dream:polished_dripstone"
       ]
     }
   ]

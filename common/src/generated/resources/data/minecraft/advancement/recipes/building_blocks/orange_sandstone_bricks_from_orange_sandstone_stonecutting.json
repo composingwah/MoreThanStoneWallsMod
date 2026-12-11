@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:orange_sandstone_bricks"
+      "value": "masons_dream:orange_sandstone_bricks"
     },
     {
       "type": "neoforge:registered",
@@ -44,7 +44,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:orange_sandstone_bricks"
+        "masons_dream:orange_sandstone_bricks"
       ]
     },
     {

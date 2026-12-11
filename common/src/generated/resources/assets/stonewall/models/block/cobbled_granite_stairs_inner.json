@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "stonewall:block/cobbled_granite",
-    "side": "stonewall:block/cobbled_granite",
-    "top": "stonewall:block/cobbled_granite"
-  }
-}

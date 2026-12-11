@@ -1,11 +1,11 @@
 {
   "values": [
     {
-      "id": "stonewall:cobbled_andesite",
+      "id": "masons_dream:cobbled_andesite",
       "required": false
     },
     {
-      "id": "stonewall:mossy_cobbled_andesite",
+      "id": "masons_dream:mossy_cobbled_andesite",
       "required": false
     }
   ]

@@ -1,39 +1,39 @@
 {
   "values": [
     {
-      "id": "stonewall:argillite_coal_ore",
+      "id": "masons_dream:argillite_coal_ore",
       "required": false
     },
     {
-      "id": "stonewall:argillite_iron_ore",
+      "id": "masons_dream:argillite_iron_ore",
       "required": false
     },
     {
-      "id": "stonewall:argillite_copper_ore",
+      "id": "masons_dream:argillite_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:argillite_gold_ore",
+      "id": "masons_dream:argillite_gold_ore",
       "required": false
     },
     {
-      "id": "stonewall:argillite_redstone_ore",
+      "id": "masons_dream:argillite_redstone_ore",
       "required": false
     },
     {
-      "id": "stonewall:argillite_emerald_ore",
+      "id": "masons_dream:argillite_emerald_ore",
       "required": false
     },
     {
-      "id": "stonewall:argillite_lapis_ore",
+      "id": "masons_dream:argillite_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:argillite_diamond_ore",
+      "id": "masons_dream:argillite_diamond_ore",
       "required": false
     },
     {
-      "id": "stonewall:argillite_malachite_ore",
+      "id": "masons_dream:argillite_malachite_ore",
       "required": false
     }
   ]

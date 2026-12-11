@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "masons_dream:block/bop_compat/white_sandstone_bricks",
+    "side": "masons_dream:block/bop_compat/white_sandstone_bricks",
+    "top": "masons_dream:block/bop_compat/white_sandstone_bricks"
+  }
+}

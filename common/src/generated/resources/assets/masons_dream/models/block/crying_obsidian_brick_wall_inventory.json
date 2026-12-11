@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "masons_dream:block/crying_obsidian_bricks"
+  }
+}

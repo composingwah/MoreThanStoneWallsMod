@@ -6,7 +6,7 @@
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:chalk_gold_ore"
+      "value": "masons_dream:chalk_gold_ore"
     }
   ],
   "type": "minecraft:blasting",
@@ -14,7 +14,7 @@
   "cookingtime": 100,
   "experience": 1.0,
   "group": "gold_ores_blasting",
-  "ingredient": "stonewall:chalk_gold_ore",
+  "ingredient": "masons_dream:chalk_gold_ore",
   "result": {
     "id": "minecraft:gold_ingot"
   },
@@ -30,7 +30,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:chalk_gold_ore"
+        "masons_dream:chalk_gold_ore"
       ]
     }
   ]

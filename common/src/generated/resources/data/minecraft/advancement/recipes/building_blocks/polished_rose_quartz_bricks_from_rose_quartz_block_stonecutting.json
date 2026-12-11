@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_rose_quartz_bricks"
+      "value": "masons_dream:polished_rose_quartz_bricks"
     },
     {
       "type": "neoforge:registered",
@@ -44,7 +44,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_rose_quartz_bricks"
+        "masons_dream:polished_rose_quartz_bricks"
       ]
     },
     {

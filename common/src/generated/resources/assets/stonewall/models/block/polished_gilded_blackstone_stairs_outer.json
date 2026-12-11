@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/outer_stairs",
-  "textures": {
-    "bottom": "stonewall:block/polished_gilded_blackstone",
-    "side": "stonewall:block/polished_gilded_blackstone",
-    "top": "stonewall:block/polished_gilded_blackstone"
-  }
-}

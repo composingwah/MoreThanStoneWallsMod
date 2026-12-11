@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:sulfur_tile_slab"
+      "value": "masons_dream:sulfur_tile_slab"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:sulfur_tiles"
+      "value": "masons_dream:sulfur_tiles"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:sulfur_tiles"
+            "items": "masons_dream:sulfur_tiles"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:sulfur_tile_slab"
+        "masons_dream:sulfur_tile_slab"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:sulfur_tiles"
+        "masons_dream:sulfur_tiles"
       ]
     }
   ]

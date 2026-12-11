@@ -1,51 +1,51 @@
 {
   "values": [
     {
-      "id": "stonewall:white_concrete_wall",
+      "id": "masons_dream:white_concrete_wall",
       "required": false
     },
     {
-      "id": "stonewall:white_terracotta_stairs",
+      "id": "masons_dream:white_terracotta_stairs",
       "required": false
     },
     {
-      "id": "stonewall:white_terracotta_slab",
+      "id": "masons_dream:white_terracotta_slab",
       "required": false
     },
     {
-      "id": "stonewall:white_terracotta_wall",
+      "id": "masons_dream:white_terracotta_wall",
       "required": false
     },
     {
-      "id": "stonewall:white_horizontal_glass_pane",
+      "id": "masons_dream:white_horizontal_glass_pane",
       "required": false
     },
     {
-      "id": "stonewall:white_lamp",
+      "id": "masons_dream:white_lamp",
       "required": false
     },
     {
-      "id": "stonewall:white_lamp_stairs",
+      "id": "masons_dream:white_lamp_stairs",
       "required": false
     },
     {
-      "id": "stonewall:white_lamp_slab",
+      "id": "masons_dream:white_lamp_slab",
       "required": false
     },
     {
-      "id": "stonewall:white_wool_stairs",
+      "id": "masons_dream:white_wool_stairs",
       "required": false
     },
     {
-      "id": "stonewall:white_wool_slab",
+      "id": "masons_dream:white_wool_slab",
       "required": false
     },
     {
-      "id": "stonewall:white_concrete_stairs",
+      "id": "masons_dream:white_concrete_stairs",
       "required": false
     },
     {
-      "id": "stonewall:white_concrete_slab",
+      "id": "masons_dream:white_concrete_slab",
       "required": false
     }
   ]

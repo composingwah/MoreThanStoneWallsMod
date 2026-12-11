@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "masons_dream:block/ru_compat/mossy_chalk",
+    "side": "masons_dream:block/ru_compat/mossy_chalk",
+    "top": "masons_dream:block/ru_compat/mossy_chalk"
+  }
+}

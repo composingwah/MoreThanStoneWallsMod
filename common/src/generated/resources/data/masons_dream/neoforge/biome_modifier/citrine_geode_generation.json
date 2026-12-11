@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#masons_dream:generates_citrine_geodes",
+  "features": "masons_dream:citrine_geode_placed",
+  "step": "local_modifications"
+}

@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "stonewall:block/mossy_diorite",
-    "side": "stonewall:block/mossy_diorite",
-    "top": "stonewall:block/mossy_diorite"
-  }
-}

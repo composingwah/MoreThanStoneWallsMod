@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "masons_dream:block/smooth_end_stone",
+    "side": "masons_dream:block/smooth_end_stone_slab_side",
+    "top": "masons_dream:block/smooth_end_stone"
+  }
+}

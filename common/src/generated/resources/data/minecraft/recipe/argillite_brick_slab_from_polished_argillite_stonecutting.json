@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:argillite_brick_slab"
+      "value": "masons_dream:argillite_brick_slab"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_argillite"
+      "value": "masons_dream:polished_argillite"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:polished_argillite",
+  "ingredient": "masons_dream:polished_argillite",
   "result": {
-    "id": "stonewall:argillite_brick_slab"
+    "id": "masons_dream:argillite_brick_slab"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:argillite_brick_slab"
+        "masons_dream:argillite_brick_slab"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_argillite"
+        "masons_dream:polished_argillite"
       ]
     }
   ]

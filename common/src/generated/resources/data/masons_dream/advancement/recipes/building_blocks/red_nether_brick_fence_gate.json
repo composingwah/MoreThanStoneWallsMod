@@ -1,0 +1,58 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "masons_dream:red_nether_brick_fence_gate"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "minecraft:red_nether_bricks"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_red_nether_bricks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:red_nether_bricks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "masons_dream:red_nether_brick_fence_gate"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_red_nether_bricks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "masons_dream:red_nether_brick_fence_gate"
+    ]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "masons_dream:red_nether_brick_fence_gate"
+      ]
+    },
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "minecraft:red_nether_bricks"
+      ]
+    }
+  ]
+}

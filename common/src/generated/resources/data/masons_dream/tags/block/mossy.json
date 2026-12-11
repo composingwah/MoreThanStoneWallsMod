@@ -1,0 +1,240 @@
+{
+  "values": [
+    {
+      "id": "masons_dream:mossy_stone",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_smooth_stone",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_stone_tiles",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_cobbled_deepslate",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_polished_deepslate",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_deepslate_bricks",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_deepslate_tiles",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_tuff",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_cobbled_tuff",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_polished_tuff",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_tuff_bricks",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_tuff_tiles",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_granite",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_cobbled_granite",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_polished_granite",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_granite_bricks",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_granite_tiles",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_diorite",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_cobbled_diorite",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_polished_diorite",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_diorite_bricks",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_diorite_tiles",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_andesite",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_cobbled_andesite",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_polished_andesite",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_andesite_bricks",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_andesite_tiles",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_dripstone_block",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_cobbled_dripstone",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_polished_dripstone",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_dripstone_bricks",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_dripstone_tiles",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_calcite",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_cobbled_calcite",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_polished_calcite",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_calcite_bricks",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_calcite_tiles",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_chalk",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_cobbled_chalk",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_polished_chalk",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_chalk_bricks",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_chalk_tiles",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_argillite",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_cobbled_argillite",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_polished_argillite",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_argillite_bricks",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_argillite_tiles",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_travertine",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_polished_travertine",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_travertine_tiles",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_cobbled_chert",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_polished_chert",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_chert_bricks",
+      "required": false
+    },
+    {
+      "id": "masons_dream:mossy_chert_tiles",
+      "required": false
+    },
+    {
+      "id": "minecraft:mossy_cobblestone",
+      "required": false
+    },
+    {
+      "id": "minecraft:mossy_stone_bricks",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:mossy_stone",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:mossy_cobbled_travertine",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:mossy_travertine_bricks",
+      "required": false
+    }
+  ]
+}

@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_netherrack_stairs"
+      "value": "masons_dream:polished_netherrack_stairs"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_netherrack"
+      "value": "masons_dream:polished_netherrack"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:polished_netherrack"
+            "items": "masons_dream:polished_netherrack"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_netherrack_stairs"
+        "masons_dream:polished_netherrack_stairs"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_netherrack"
+        "masons_dream:polished_netherrack"
       ]
     }
   ]

@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "stonewall:block/mossy_smooth_stone",
-    "side": "stonewall:block/mossy_smooth_stone_slab_side",
-    "top": "stonewall:block/mossy_smooth_stone"
-  }
-}

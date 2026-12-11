@@ -1,51 +1,51 @@
 {
   "values": [
     {
-      "id": "stonewall:gray_concrete_wall",
+      "id": "masons_dream:gray_concrete_wall",
       "required": false
     },
     {
-      "id": "stonewall:gray_terracotta_stairs",
+      "id": "masons_dream:gray_terracotta_stairs",
       "required": false
     },
     {
-      "id": "stonewall:gray_terracotta_slab",
+      "id": "masons_dream:gray_terracotta_slab",
       "required": false
     },
     {
-      "id": "stonewall:gray_terracotta_wall",
+      "id": "masons_dream:gray_terracotta_wall",
       "required": false
     },
     {
-      "id": "stonewall:gray_horizontal_glass_pane",
+      "id": "masons_dream:gray_horizontal_glass_pane",
       "required": false
     },
     {
-      "id": "stonewall:gray_lamp",
+      "id": "masons_dream:gray_lamp",
       "required": false
     },
     {
-      "id": "stonewall:gray_lamp_stairs",
+      "id": "masons_dream:gray_lamp_stairs",
       "required": false
     },
     {
-      "id": "stonewall:gray_lamp_slab",
+      "id": "masons_dream:gray_lamp_slab",
       "required": false
     },
     {
-      "id": "stonewall:gray_wool_stairs",
+      "id": "masons_dream:gray_wool_stairs",
       "required": false
     },
     {
-      "id": "stonewall:gray_wool_slab",
+      "id": "masons_dream:gray_wool_slab",
       "required": false
     },
     {
-      "id": "stonewall:gray_concrete_stairs",
+      "id": "masons_dream:gray_concrete_stairs",
       "required": false
     },
     {
-      "id": "stonewall:gray_concrete_slab",
+      "id": "masons_dream:gray_concrete_slab",
       "required": false
     }
   ]

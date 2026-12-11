@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_redstone_stairs"
+      "value": "masons_dream:polished_redstone_stairs"
     },
     {
       "type": "neoforge:registered",
@@ -12,14 +12,14 @@
   "type": "minecraft:stonecutting",
   "ingredient": "minecraft:redstone_block",
   "result": {
-    "id": "stonewall:polished_redstone_stairs"
+    "id": "masons_dream:polished_redstone_stairs"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_redstone_stairs"
+        "masons_dream:polished_redstone_stairs"
       ]
     },
     {

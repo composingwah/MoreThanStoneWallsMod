@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "stonewall:block/raw_emerald",
-    "side": "stonewall:block/raw_emerald",
-    "top": "stonewall:block/raw_emerald"
-  }
-}

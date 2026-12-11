@@ -1,11 +1,11 @@
 {
   "values": [
     {
-      "id": "stonewall:cobbled_chert",
+      "id": "masons_dream:cobbled_chert",
       "required": false
     },
     {
-      "id": "stonewall:mossy_cobbled_chert",
+      "id": "masons_dream:mossy_cobbled_chert",
       "required": false
     }
   ]

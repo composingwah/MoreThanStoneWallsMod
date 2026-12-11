@@ -6,13 +6,13 @@
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:quartz_wall"
+      "value": "masons_dream:quartz_wall"
     }
   ],
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    "#stonewall:quartz_blocks"
+    "#masons_dream:quartz_blocks"
   ],
   "result": {
     "count": 4,
@@ -30,7 +30,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:quartz_wall"
+        "masons_dream:quartz_wall"
       ]
     }
   ]

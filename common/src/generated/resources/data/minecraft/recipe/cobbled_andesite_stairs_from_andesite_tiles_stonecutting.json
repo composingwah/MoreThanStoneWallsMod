@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:cobbled_andesite_stairs"
+      "value": "masons_dream:cobbled_andesite_stairs"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:andesite_tiles"
+      "value": "masons_dream:andesite_tiles"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:andesite_tiles",
+  "ingredient": "masons_dream:andesite_tiles",
   "result": {
-    "id": "stonewall:cobbled_andesite_stairs"
+    "id": "masons_dream:cobbled_andesite_stairs"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:cobbled_andesite_stairs"
+        "masons_dream:cobbled_andesite_stairs"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:andesite_tiles"
+        "masons_dream:andesite_tiles"
       ]
     }
   ]

@@ -43,7 +43,7 @@ tasks.named('runData') { finalizedBy 'addFabricConditions' }
 tasks.register('addFabricConditions', JavaExec) {
     dependsOn 'runData'
     classpath = sourceSets.main.runtimeClasspath
-    mainClass = 'stonewall.datagen.SWFabricConditionPostProcessor'
+    mainClass = 'masons_dream.datagen.MDFabricConditionPostProcessor'
     args rootProject.project(':common').file('src/generated/resources/').getAbsolutePath()
 }
 

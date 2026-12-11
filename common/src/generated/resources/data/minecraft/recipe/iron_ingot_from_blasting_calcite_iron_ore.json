@@ -6,7 +6,7 @@
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:calcite_iron_ore"
+      "value": "masons_dream:calcite_iron_ore"
     }
   ],
   "type": "minecraft:blasting",
@@ -14,7 +14,7 @@
   "cookingtime": 100,
   "experience": 0.7,
   "group": "iron_ores_blasting",
-  "ingredient": "stonewall:calcite_iron_ore",
+  "ingredient": "masons_dream:calcite_iron_ore",
   "result": {
     "id": "minecraft:iron_ingot"
   },
@@ -30,7 +30,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:calcite_iron_ore"
+        "masons_dream:calcite_iron_ore"
       ]
     }
   ]

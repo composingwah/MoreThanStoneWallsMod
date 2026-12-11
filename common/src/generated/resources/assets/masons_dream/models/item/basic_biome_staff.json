@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld_rod",
+  "textures": {
+    "layer0": "masons_dream:item/basic_biome_staff"
+  }
+}

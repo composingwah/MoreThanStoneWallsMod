@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "masons_dream:block/mossy_deepslate_top",
+    "side": "masons_dream:block/mossy_deepslate"
+  }
+}

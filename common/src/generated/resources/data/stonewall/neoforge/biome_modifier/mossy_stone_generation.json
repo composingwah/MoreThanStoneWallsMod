@@ -1,6 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "biomes": "#stonewall:generates_mossy_stones",
-  "features": "stonewall:mossy_stones_placed",
-  "step": "underground_decoration"
-}

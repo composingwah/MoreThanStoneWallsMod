@@ -1,15 +1,15 @@
 {
   "values": [
     {
-      "id": "stonewall:cut_sandstone_stairs",
+      "id": "masons_dream:cut_sandstone_stairs",
       "required": false
     },
     {
-      "id": "stonewall:sandstone_brick_stairs",
+      "id": "masons_dream:sandstone_brick_stairs",
       "required": false
     },
     {
-      "id": "stonewall:sandstone_tile_stairs",
+      "id": "masons_dream:sandstone_tile_stairs",
       "required": false
     }
   ]

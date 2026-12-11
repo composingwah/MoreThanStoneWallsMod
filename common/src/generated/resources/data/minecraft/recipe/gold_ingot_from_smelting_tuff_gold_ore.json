@@ -6,7 +6,7 @@
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:tuff_gold_ore"
+      "value": "masons_dream:tuff_gold_ore"
     }
   ],
   "type": "minecraft:smelting",
@@ -14,7 +14,7 @@
   "cookingtime": 200,
   "experience": 1.0,
   "group": "gold_ores_smelting",
-  "ingredient": "stonewall:tuff_gold_ore",
+  "ingredient": "masons_dream:tuff_gold_ore",
   "result": {
     "id": "minecraft:gold_ingot"
   },
@@ -30,7 +30,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:tuff_gold_ore"
+        "masons_dream:tuff_gold_ore"
       ]
     }
   ]

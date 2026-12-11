@@ -6,11 +6,11 @@
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_stone"
+      "value": "masons_dream:mossy_stone"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:mossy_stone",
+  "ingredient": "masons_dream:mossy_stone",
   "result": {
     "id": "minecraft:mossy_stone_bricks"
   },
@@ -26,7 +26,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_stone"
+        "masons_dream:mossy_stone"
       ]
     }
   ]

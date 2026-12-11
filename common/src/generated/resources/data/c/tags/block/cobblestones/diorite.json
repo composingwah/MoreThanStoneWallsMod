@@ -1,11 +1,11 @@
 {
   "values": [
     {
-      "id": "stonewall:cobbled_diorite",
+      "id": "masons_dream:cobbled_diorite",
       "required": false
     },
     {
-      "id": "stonewall:mossy_cobbled_diorite",
+      "id": "masons_dream:mossy_cobbled_diorite",
       "required": false
     }
   ]

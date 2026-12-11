@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "masons_dream:block/small_prismarine_crystal_bud"
+  }
+}

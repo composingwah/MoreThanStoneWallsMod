@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masons_dream:block/mossy_andesite_slab"
+    },
+    "type=double": {
+      "model": "masons_dream:block/mossy_andesite"
+    },
+    "type=top": {
+      "model": "masons_dream:block/mossy_andesite_slab_top"
+    }
+  }
+}

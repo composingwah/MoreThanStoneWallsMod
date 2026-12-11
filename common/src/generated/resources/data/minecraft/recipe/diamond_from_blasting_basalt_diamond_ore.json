@@ -6,7 +6,7 @@
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:basalt_diamond_ore"
+      "value": "masons_dream:basalt_diamond_ore"
     }
   ],
   "type": "minecraft:blasting",
@@ -14,7 +14,7 @@
   "cookingtime": 100,
   "experience": 1.0,
   "group": "diamond_ores_blasting",
-  "ingredient": "stonewall:basalt_diamond_ore",
+  "ingredient": "masons_dream:basalt_diamond_ore",
   "result": {
     "id": "minecraft:diamond"
   },
@@ -30,7 +30,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:basalt_diamond_ore"
+        "masons_dream:basalt_diamond_ore"
       ]
     }
   ]

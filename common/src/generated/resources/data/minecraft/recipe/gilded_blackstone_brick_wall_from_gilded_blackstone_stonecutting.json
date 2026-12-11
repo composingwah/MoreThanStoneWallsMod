@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:gilded_blackstone_brick_wall"
+      "value": "masons_dream:gilded_blackstone_brick_wall"
     },
     {
       "type": "neoforge:registered",
@@ -12,14 +12,14 @@
   "type": "minecraft:stonecutting",
   "ingredient": "minecraft:gilded_blackstone",
   "result": {
-    "id": "stonewall:gilded_blackstone_brick_wall"
+    "id": "masons_dream:gilded_blackstone_brick_wall"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:gilded_blackstone_brick_wall"
+        "masons_dream:gilded_blackstone_brick_wall"
       ]
     },
     {

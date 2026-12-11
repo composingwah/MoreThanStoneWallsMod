@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masons_dream:block/cut_blue_ice_slab"
+    },
+    "type=double": {
+      "model": "masons_dream:block/cut_blue_ice"
+    },
+    "type=top": {
+      "model": "masons_dream:block/cut_blue_ice_slab_top"
+    }
+  }
+}

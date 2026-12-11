@@ -1,43 +1,43 @@
 {
   "values": [
     {
-      "id": "stonewall:tuff_copper_ore",
+      "id": "masons_dream:tuff_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:granite_copper_ore",
+      "id": "masons_dream:granite_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:diorite_copper_ore",
+      "id": "masons_dream:diorite_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:andesite_copper_ore",
+      "id": "masons_dream:andesite_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:dripstone_copper_ore",
+      "id": "masons_dream:dripstone_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:calcite_copper_ore",
+      "id": "masons_dream:calcite_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:basalt_copper_ore",
+      "id": "masons_dream:basalt_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:chalk_copper_ore",
+      "id": "masons_dream:chalk_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:argillite_copper_ore",
+      "id": "masons_dream:argillite_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:travertine_copper_ore",
+      "id": "masons_dream:travertine_copper_ore",
       "required": false
     }
   ]

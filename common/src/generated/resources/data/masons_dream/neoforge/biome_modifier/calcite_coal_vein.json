@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#masons_dream:generates_calcite_coal_veins",
+  "features": "masons_dream:calcite_coal_veins_placed",
+  "step": "local_modifications"
+}

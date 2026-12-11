@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_argillite_wall"
+      "value": "masons_dream:mossy_argillite_wall"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_argillite"
+      "value": "masons_dream:mossy_argillite"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:mossy_argillite",
+  "ingredient": "masons_dream:mossy_argillite",
   "result": {
-    "id": "stonewall:mossy_argillite_wall"
+    "id": "masons_dream:mossy_argillite_wall"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_argillite_wall"
+        "masons_dream:mossy_argillite_wall"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_argillite"
+        "masons_dream:mossy_argillite"
       ]
     }
   ]

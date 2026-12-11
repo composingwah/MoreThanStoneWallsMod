@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "masons_dream:block/cut_packed_snow",
+    "side": "masons_dream:block/cut_packed_snow_slab_side"
+  }
+}

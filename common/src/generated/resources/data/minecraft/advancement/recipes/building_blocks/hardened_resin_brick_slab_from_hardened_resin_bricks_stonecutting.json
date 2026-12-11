@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:hardened_resin_brick_slab"
+      "value": "masons_dream:hardened_resin_brick_slab"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:hardened_resin_bricks"
+      "value": "masons_dream:hardened_resin_bricks"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:hardened_resin_bricks"
+            "items": "masons_dream:hardened_resin_bricks"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:hardened_resin_brick_slab"
+        "masons_dream:hardened_resin_brick_slab"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:hardened_resin_bricks"
+        "masons_dream:hardened_resin_bricks"
       ]
     }
   ]

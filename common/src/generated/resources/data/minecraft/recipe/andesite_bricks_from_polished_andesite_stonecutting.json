@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:andesite_bricks"
+      "value": "masons_dream:andesite_bricks"
     },
     {
       "type": "neoforge:registered",
@@ -12,14 +12,14 @@
   "type": "minecraft:stonecutting",
   "ingredient": "minecraft:polished_andesite",
   "result": {
-    "id": "stonewall:andesite_bricks"
+    "id": "masons_dream:andesite_bricks"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:andesite_bricks"
+        "masons_dream:andesite_bricks"
       ]
     },
     {

@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/custom_fence_post",
-  "textures": {
-    "particle": "stonewall:block/bone_fence_particle",
-    "texture": "stonewall:block/bone_fence"
-  }
-}

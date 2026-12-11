@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masons_dream:block/lime_lamp_slab"
+    },
+    "type=double": {
+      "model": "masons_dream:block/lime_lamp"
+    },
+    "type=top": {
+      "model": "masons_dream:block/lime_lamp_slab_top"
+    }
+  }
+}

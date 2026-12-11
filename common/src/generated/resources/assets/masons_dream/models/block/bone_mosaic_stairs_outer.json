@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "masons_dream:block/bone_mosaic",
+    "side": "masons_dream:block/bone_mosaic",
+    "top": "masons_dream:block/bone_mosaic"
+  }
+}

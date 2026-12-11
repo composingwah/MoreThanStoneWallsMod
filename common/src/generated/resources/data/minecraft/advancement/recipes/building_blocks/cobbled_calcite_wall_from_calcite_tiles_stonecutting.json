@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:cobbled_calcite_wall"
+      "value": "masons_dream:cobbled_calcite_wall"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:calcite_tiles"
+      "value": "masons_dream:calcite_tiles"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:calcite_tiles"
+            "items": "masons_dream:calcite_tiles"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:cobbled_calcite_wall"
+        "masons_dream:cobbled_calcite_wall"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:calcite_tiles"
+        "masons_dream:calcite_tiles"
       ]
     }
   ]

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "masons_dream:block/ru_compat/cobbled_chalk",
+    "side": "masons_dream:block/ru_compat/cobbled_chalk",
+    "top": "masons_dream:block/ru_compat/cobbled_chalk"
+  }
+}

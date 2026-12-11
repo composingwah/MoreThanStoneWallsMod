@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "stonewall:block/crying_obsidian_tiles",
-    "side": "stonewall:block/crying_obsidian_tiles",
-    "top": "stonewall:block/crying_obsidian_tiles"
-  }
-}

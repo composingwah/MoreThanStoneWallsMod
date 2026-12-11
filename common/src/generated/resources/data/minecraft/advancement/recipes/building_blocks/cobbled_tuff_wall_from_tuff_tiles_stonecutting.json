@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:cobbled_tuff_wall"
+      "value": "masons_dream:cobbled_tuff_wall"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:tuff_tiles"
+      "value": "masons_dream:tuff_tiles"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -21,7 +21,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:tuff_tiles"
+            "items": "masons_dream:tuff_tiles"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:cobbled_tuff_wall"
+        "masons_dream:cobbled_tuff_wall"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:tuff_tiles"
+        "masons_dream:tuff_tiles"
       ]
     }
   ]

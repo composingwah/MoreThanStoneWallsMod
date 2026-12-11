@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "masons_dream:block/polished_dripstone",
+    "side": "masons_dream:block/polished_dripstone",
+    "top": "masons_dream:block/polished_dripstone"
+  }
+}

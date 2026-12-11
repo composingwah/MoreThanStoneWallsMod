@@ -2,32 +2,32 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_dripstone_tile_slab"
+      "value": "masons_dream:mossy_dripstone_tile_slab"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_dripstone_tiles"
+      "value": "masons_dream:mossy_dripstone_tiles"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:mossy_dripstone_tiles",
+  "ingredient": "masons_dream:mossy_dripstone_tiles",
   "result": {
     "count": 2,
-    "id": "stonewall:mossy_dripstone_tile_slab"
+    "id": "masons_dream:mossy_dripstone_tile_slab"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_dripstone_tile_slab"
+        "masons_dream:mossy_dripstone_tile_slab"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_dripstone_tiles"
+        "masons_dream:mossy_dripstone_tiles"
       ]
     }
   ]

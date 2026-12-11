@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:cobbled_chert_wall"
+      "value": "masons_dream:cobbled_chert_wall"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:cobbled_chert"
+      "value": "masons_dream:cobbled_chert"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:cobbled_chert",
+  "ingredient": "masons_dream:cobbled_chert",
   "result": {
-    "id": "stonewall:cobbled_chert_wall"
+    "id": "masons_dream:cobbled_chert_wall"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:cobbled_chert_wall"
+        "masons_dream:cobbled_chert_wall"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:cobbled_chert"
+        "masons_dream:cobbled_chert"
       ]
     }
   ]

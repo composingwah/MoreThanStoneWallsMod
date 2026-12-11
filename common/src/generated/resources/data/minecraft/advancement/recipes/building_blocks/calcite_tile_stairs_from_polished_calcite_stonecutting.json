@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:calcite_tile_stairs"
+      "value": "masons_dream:calcite_tile_stairs"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_calcite"
+      "value": "masons_dream:polished_calcite"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:polished_calcite"
+            "items": "masons_dream:polished_calcite"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:calcite_tile_stairs"
+        "masons_dream:calcite_tile_stairs"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_calcite"
+        "masons_dream:polished_calcite"
       ]
     }
   ]

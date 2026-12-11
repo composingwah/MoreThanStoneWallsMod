@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "stonewall:block/polished_prismarine_crystal_block",
-    "side": "stonewall:block/polished_prismarine_crystal_block",
-    "top": "stonewall:block/polished_prismarine_crystal_block"
-  }
-}

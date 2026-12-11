@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_polished_andesite"
+      "value": "masons_dream:mossy_polished_andesite"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_andesite"
+      "value": "masons_dream:mossy_andesite"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:mossy_andesite",
+  "ingredient": "masons_dream:mossy_andesite",
   "result": {
-    "id": "stonewall:mossy_polished_andesite"
+    "id": "masons_dream:mossy_polished_andesite"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_polished_andesite"
+        "masons_dream:mossy_polished_andesite"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_andesite"
+        "masons_dream:mossy_andesite"
       ]
     }
   ]

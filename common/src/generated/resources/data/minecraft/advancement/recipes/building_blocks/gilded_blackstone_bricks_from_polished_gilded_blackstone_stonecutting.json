@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:gilded_blackstone_bricks"
+      "value": "masons_dream:gilded_blackstone_bricks"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_gilded_blackstone"
+      "value": "masons_dream:polished_gilded_blackstone"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:polished_gilded_blackstone"
+            "items": "masons_dream:polished_gilded_blackstone"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:gilded_blackstone_bricks"
+        "masons_dream:gilded_blackstone_bricks"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_gilded_blackstone"
+        "masons_dream:polished_gilded_blackstone"
       ]
     }
   ]

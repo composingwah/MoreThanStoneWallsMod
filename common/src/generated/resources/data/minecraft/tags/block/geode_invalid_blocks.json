@@ -1,11 +1,11 @@
 {
   "values": [
     {
-      "id": "stonewall:packed_snow",
+      "id": "masons_dream:packed_snow",
       "required": false
     },
     {
-      "id": "stonewall:packed_snow",
+      "id": "masons_dream:packed_snow",
       "required": false
     }
   ]

@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_polished_diorite_wall"
+      "value": "masons_dream:mossy_polished_diorite_wall"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_polished_diorite"
+      "value": "masons_dream:mossy_polished_diorite"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:mossy_polished_diorite"
+            "items": "masons_dream:mossy_polished_diorite"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_polished_diorite_wall"
+        "masons_dream:mossy_polished_diorite_wall"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_polished_diorite"
+        "masons_dream:mossy_polished_diorite"
       ]
     }
   ]

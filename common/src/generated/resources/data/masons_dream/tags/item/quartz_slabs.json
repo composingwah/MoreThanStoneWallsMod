@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "masons_dream:quartz_brick_slab",
+      "required": false
+    },
+    {
+      "id": "minecraft:quartz_slab",
+      "required": false
+    },
+    {
+      "id": "minecraft:smooth_quartz_slab",
+      "required": false
+    }
+  ]
+}

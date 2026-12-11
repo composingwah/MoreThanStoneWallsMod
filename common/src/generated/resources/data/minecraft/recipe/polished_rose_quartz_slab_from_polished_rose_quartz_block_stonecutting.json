@@ -2,32 +2,32 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_rose_quartz_slab"
+      "value": "masons_dream:polished_rose_quartz_slab"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_rose_quartz_block"
+      "value": "masons_dream:polished_rose_quartz_block"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:polished_rose_quartz_block",
+  "ingredient": "masons_dream:polished_rose_quartz_block",
   "result": {
     "count": 2,
-    "id": "stonewall:polished_rose_quartz_slab"
+    "id": "masons_dream:polished_rose_quartz_slab"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_rose_quartz_slab"
+        "masons_dream:polished_rose_quartz_slab"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_rose_quartz_block"
+        "masons_dream:polished_rose_quartz_block"
       ]
     }
   ]

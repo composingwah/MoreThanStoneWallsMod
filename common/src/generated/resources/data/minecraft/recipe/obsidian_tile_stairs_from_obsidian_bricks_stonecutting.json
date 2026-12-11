@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:obsidian_tile_stairs"
+      "value": "masons_dream:obsidian_tile_stairs"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:obsidian_bricks"
+      "value": "masons_dream:obsidian_bricks"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:obsidian_bricks",
+  "ingredient": "masons_dream:obsidian_bricks",
   "result": {
-    "id": "stonewall:obsidian_tile_stairs"
+    "id": "masons_dream:obsidian_tile_stairs"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:obsidian_tile_stairs"
+        "masons_dream:obsidian_tile_stairs"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:obsidian_bricks"
+        "masons_dream:obsidian_bricks"
       ]
     }
   ]

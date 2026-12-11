@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_prismarine_crystal_stairs"
+      "value": "masons_dream:polished_prismarine_crystal_stairs"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_prismarine_crystal_block"
+      "value": "masons_dream:polished_prismarine_crystal_block"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:polished_prismarine_crystal_block",
+  "ingredient": "masons_dream:polished_prismarine_crystal_block",
   "result": {
-    "id": "stonewall:polished_prismarine_crystal_stairs"
+    "id": "masons_dream:polished_prismarine_crystal_stairs"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_prismarine_crystal_stairs"
+        "masons_dream:polished_prismarine_crystal_stairs"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_prismarine_crystal_block"
+        "masons_dream:polished_prismarine_crystal_block"
       ]
     }
   ]

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_pressed",
+  "textures": {
+    "texture": "masons_dream:block/ru_compat/polished_argillite"
+  }
+}

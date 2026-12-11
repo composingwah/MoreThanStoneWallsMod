@@ -2,32 +2,32 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_cobbled_diorite_slab"
+      "value": "masons_dream:mossy_cobbled_diorite_slab"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_diorite_tiles"
+      "value": "masons_dream:mossy_diorite_tiles"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:mossy_diorite_tiles",
+  "ingredient": "masons_dream:mossy_diorite_tiles",
   "result": {
     "count": 2,
-    "id": "stonewall:mossy_cobbled_diorite_slab"
+    "id": "masons_dream:mossy_cobbled_diorite_slab"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_cobbled_diorite_slab"
+        "masons_dream:mossy_cobbled_diorite_slab"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_diorite_tiles"
+        "masons_dream:mossy_diorite_tiles"
       ]
     }
   ]

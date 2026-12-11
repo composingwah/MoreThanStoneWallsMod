@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "masons_dream:polished_emerald_pressure_plate"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "masons_dream:polished_emerald"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "masons_dream:polished_emerald_pressure_plate"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "masons_dream:polished_emerald_pressure_plate"
+      ]
+    }
+  ]
+}

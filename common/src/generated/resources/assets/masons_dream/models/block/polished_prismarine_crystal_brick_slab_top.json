@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "masons_dream:block/polished_prismarine_crystal_bricks",
+    "side": "masons_dream:block/polished_prismarine_crystal_bricks",
+    "top": "masons_dream:block/polished_prismarine_crystal_bricks"
+  }
+}

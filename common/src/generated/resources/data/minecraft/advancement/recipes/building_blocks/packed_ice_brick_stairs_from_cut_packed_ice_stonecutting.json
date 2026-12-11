@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:packed_ice_brick_stairs"
+      "value": "masons_dream:packed_ice_brick_stairs"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:cut_packed_ice"
+      "value": "masons_dream:cut_packed_ice"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:cut_packed_ice"
+            "items": "masons_dream:cut_packed_ice"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:packed_ice_brick_stairs"
+        "masons_dream:packed_ice_brick_stairs"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:cut_packed_ice"
+        "masons_dream:cut_packed_ice"
       ]
     }
   ]

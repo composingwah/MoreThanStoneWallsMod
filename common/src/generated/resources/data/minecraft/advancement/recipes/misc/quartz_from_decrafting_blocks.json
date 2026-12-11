@@ -6,7 +6,7 @@
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:quartz_wall"
+      "value": "masons_dream:quartz_wall"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "#stonewall:quartz_blocks"
+            "items": "#masons_dream:quartz_blocks"
           }
         ]
       },
@@ -51,7 +51,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:quartz_wall"
+        "masons_dream:quartz_wall"
       ]
     }
   ]

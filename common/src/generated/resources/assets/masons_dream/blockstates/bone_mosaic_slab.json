@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masons_dream:block/bone_mosaic_slab"
+    },
+    "type=double": {
+      "model": "masons_dream:block/bone_mosaic"
+    },
+    "type=top": {
+      "model": "masons_dream:block/bone_mosaic_slab_top"
+    }
+  }
+}

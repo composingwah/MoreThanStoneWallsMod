@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:white_sandstone_bricks"
+      "value": "masons_dream:white_sandstone_bricks"
     },
     {
       "type": "neoforge:registered",
@@ -12,14 +12,14 @@
   "type": "minecraft:stonecutting",
   "ingredient": "biomesoplenty:cut_white_sandstone",
   "result": {
-    "id": "stonewall:white_sandstone_bricks"
+    "id": "masons_dream:white_sandstone_bricks"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:white_sandstone_bricks"
+        "masons_dream:white_sandstone_bricks"
       ]
     },
     {

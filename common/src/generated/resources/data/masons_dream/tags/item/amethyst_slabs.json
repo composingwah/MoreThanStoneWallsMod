@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "masons_dream:amethyst_slab",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_amethyst_slab",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_amethyst_brick_slab",
+      "required": false
+    }
+  ]
+}

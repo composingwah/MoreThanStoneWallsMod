@@ -6,11 +6,11 @@
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:smooth_brimstone"
+      "value": "masons_dream:smooth_brimstone"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:smooth_brimstone",
+  "ingredient": "masons_dream:smooth_brimstone",
   "result": {
     "id": "biomesoplenty:brimstone_bricks"
   },
@@ -26,7 +26,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:smooth_brimstone"
+        "masons_dream:smooth_brimstone"
       ]
     }
   ]

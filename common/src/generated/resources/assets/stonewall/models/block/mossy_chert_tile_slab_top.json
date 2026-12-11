@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "stonewall:block/natures_spirit_compat/mossy_chert_tiles",
-    "side": "stonewall:block/natures_spirit_compat/mossy_chert_tiles",
-    "top": "stonewall:block/natures_spirit_compat/mossy_chert_tiles"
-  }
-}

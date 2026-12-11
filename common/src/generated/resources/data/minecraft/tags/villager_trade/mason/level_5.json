@@ -1,8 +1,8 @@
 {
   "values": [
-    "stonewall:mason/5/emerald_coal_adorned_bricks",
-    "stonewall:mason/5/emerald_lapis_adorned_bricks",
-    "stonewall:mason/5/emerald_malachite_adorned_bricks",
-    "stonewall:mason/5/emerald_redstone_adorned_bricks"
+    "masons_dream:mason/5/emerald_coal_adorned_bricks",
+    "masons_dream:mason/5/emerald_lapis_adorned_bricks",
+    "masons_dream:mason/5/emerald_malachite_adorned_bricks",
+    "masons_dream:mason/5/emerald_redstone_adorned_bricks"
   ]
 }

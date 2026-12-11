@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_polished_argillite_stairs"
+      "value": "masons_dream:mossy_polished_argillite_stairs"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_argillite"
+      "value": "masons_dream:mossy_argillite"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:mossy_argillite",
+  "ingredient": "masons_dream:mossy_argillite",
   "result": {
-    "id": "stonewall:mossy_polished_argillite_stairs"
+    "id": "masons_dream:mossy_polished_argillite_stairs"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_polished_argillite_stairs"
+        "masons_dream:mossy_polished_argillite_stairs"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_argillite"
+        "masons_dream:mossy_argillite"
       ]
     }
   ]

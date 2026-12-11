@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "masons_dream:block/mossy_andesite",
+    "side": "masons_dream:block/mossy_andesite",
+    "top": "masons_dream:block/mossy_andesite"
+  }
+}

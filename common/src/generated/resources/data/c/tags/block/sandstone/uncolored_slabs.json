@@ -1,11 +1,11 @@
 {
   "values": [
     {
-      "id": "stonewall:sandstone_brick_slab",
+      "id": "masons_dream:sandstone_brick_slab",
       "required": false
     },
     {
-      "id": "stonewall:sandstone_tile_slab",
+      "id": "masons_dream:sandstone_tile_slab",
       "required": false
     }
   ]

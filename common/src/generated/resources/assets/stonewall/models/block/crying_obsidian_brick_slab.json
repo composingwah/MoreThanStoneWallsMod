@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "stonewall:block/crying_obsidian_bricks",
-    "side": "stonewall:block/crying_obsidian_bricks",
-    "top": "stonewall:block/crying_obsidian_bricks"
-  }
-}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "masons_dream:block/cobbled_granite",
+    "side": "masons_dream:block/cobbled_granite",
+    "top": "masons_dream:block/cobbled_granite"
+  }
+}

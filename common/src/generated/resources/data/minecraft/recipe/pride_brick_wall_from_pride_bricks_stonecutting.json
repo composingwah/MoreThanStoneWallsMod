@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:pride_brick_wall"
+      "value": "masons_dream:pride_brick_wall"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:pride_bricks"
+      "value": "masons_dream:pride_bricks"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:pride_bricks",
+  "ingredient": "masons_dream:pride_bricks",
   "result": {
-    "id": "stonewall:pride_brick_wall"
+    "id": "masons_dream:pride_brick_wall"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:pride_brick_wall"
+        "masons_dream:pride_brick_wall"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:pride_bricks"
+        "masons_dream:pride_bricks"
       ]
     }
   ]

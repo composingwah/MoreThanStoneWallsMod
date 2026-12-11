@@ -2,11 +2,11 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_tuff_tile_stairs"
+      "value": "masons_dream:mossy_tuff_tile_stairs"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:mossy_tuff_tiles"
+      "value": "masons_dream:mossy_tuff_tiles"
     }
   ],
   "parent": "minecraft:recipes/root",
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "stonewall:mossy_tuff_tiles"
+            "items": "masons_dream:mossy_tuff_tiles"
           }
         ]
       },
@@ -44,14 +44,14 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_tuff_tile_stairs"
+        "masons_dream:mossy_tuff_tile_stairs"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:mossy_tuff_tiles"
+        "masons_dream:mossy_tuff_tiles"
       ]
     }
   ]

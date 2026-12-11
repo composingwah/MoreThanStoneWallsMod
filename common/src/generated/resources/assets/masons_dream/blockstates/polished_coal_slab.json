@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masons_dream:block/polished_coal_slab"
+    },
+    "type=double": {
+      "model": "masons_dream:block/polished_coal_block"
+    },
+    "type=top": {
+      "model": "masons_dream:block/polished_coal_slab_top"
+    }
+  }
+}

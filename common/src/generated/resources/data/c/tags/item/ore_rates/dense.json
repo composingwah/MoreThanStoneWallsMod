@@ -1,175 +1,175 @@
 {
   "values": [
     {
-      "id": "stonewall:tuff_copper_ore",
+      "id": "masons_dream:tuff_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:granite_copper_ore",
+      "id": "masons_dream:granite_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:diorite_copper_ore",
+      "id": "masons_dream:diorite_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:andesite_copper_ore",
+      "id": "masons_dream:andesite_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:dripstone_copper_ore",
+      "id": "masons_dream:dripstone_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:calcite_copper_ore",
+      "id": "masons_dream:calcite_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:basalt_copper_ore",
+      "id": "masons_dream:basalt_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:tuff_redstone_ore",
+      "id": "masons_dream:tuff_redstone_ore",
       "required": false
     },
     {
-      "id": "stonewall:granite_redstone_ore",
+      "id": "masons_dream:granite_redstone_ore",
       "required": false
     },
     {
-      "id": "stonewall:diorite_redstone_ore",
+      "id": "masons_dream:diorite_redstone_ore",
       "required": false
     },
     {
-      "id": "stonewall:andesite_redstone_ore",
+      "id": "masons_dream:andesite_redstone_ore",
       "required": false
     },
     {
-      "id": "stonewall:dripstone_redstone_ore",
+      "id": "masons_dream:dripstone_redstone_ore",
       "required": false
     },
     {
-      "id": "stonewall:calcite_redstone_ore",
+      "id": "masons_dream:calcite_redstone_ore",
       "required": false
     },
     {
-      "id": "stonewall:basalt_redstone_ore",
+      "id": "masons_dream:basalt_redstone_ore",
       "required": false
     },
     {
-      "id": "stonewall:tuff_lapis_ore",
+      "id": "masons_dream:tuff_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:granite_lapis_ore",
+      "id": "masons_dream:granite_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:diorite_lapis_ore",
+      "id": "masons_dream:diorite_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:andesite_lapis_ore",
+      "id": "masons_dream:andesite_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:dripstone_lapis_ore",
+      "id": "masons_dream:dripstone_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:calcite_lapis_ore",
+      "id": "masons_dream:calcite_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:basalt_lapis_ore",
+      "id": "masons_dream:basalt_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:malachite_ore",
+      "id": "masons_dream:malachite_ore",
       "required": false
     },
     {
-      "id": "stonewall:deepslate_malachite_ore",
+      "id": "masons_dream:deepslate_malachite_ore",
       "required": false
     },
     {
-      "id": "stonewall:tuff_malachite_ore",
+      "id": "masons_dream:tuff_malachite_ore",
       "required": false
     },
     {
-      "id": "stonewall:granite_malachite_ore",
+      "id": "masons_dream:granite_malachite_ore",
       "required": false
     },
     {
-      "id": "stonewall:diorite_malachite_ore",
+      "id": "masons_dream:diorite_malachite_ore",
       "required": false
     },
     {
-      "id": "stonewall:andesite_malachite_ore",
+      "id": "masons_dream:andesite_malachite_ore",
       "required": false
     },
     {
-      "id": "stonewall:dripstone_malachite_ore",
+      "id": "masons_dream:dripstone_malachite_ore",
       "required": false
     },
     {
-      "id": "stonewall:calcite_malachite_ore",
+      "id": "masons_dream:calcite_malachite_ore",
       "required": false
     },
     {
-      "id": "stonewall:basalt_malachite_ore",
+      "id": "masons_dream:basalt_malachite_ore",
       "required": false
     },
     {
-      "id": "stonewall:chalk_copper_ore",
+      "id": "masons_dream:chalk_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:argillite_copper_ore",
+      "id": "masons_dream:argillite_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:chalk_redstone_ore",
+      "id": "masons_dream:chalk_redstone_ore",
       "required": false
     },
     {
-      "id": "stonewall:argillite_redstone_ore",
+      "id": "masons_dream:argillite_redstone_ore",
       "required": false
     },
     {
-      "id": "stonewall:chalk_lapis_ore",
+      "id": "masons_dream:chalk_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:argillite_lapis_ore",
+      "id": "masons_dream:argillite_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:chalk_malachite_ore",
+      "id": "masons_dream:chalk_malachite_ore",
       "required": false
     },
     {
-      "id": "stonewall:argillite_malachite_ore",
+      "id": "masons_dream:argillite_malachite_ore",
       "required": false
     },
     {
-      "id": "stonewall:travertine_copper_ore",
+      "id": "masons_dream:travertine_copper_ore",
       "required": false
     },
     {
-      "id": "stonewall:travertine_redstone_ore",
+      "id": "masons_dream:travertine_redstone_ore",
       "required": false
     },
     {
-      "id": "stonewall:travertine_lapis_ore",
+      "id": "masons_dream:travertine_lapis_ore",
       "required": false
     },
     {
-      "id": "stonewall:travertine_malachite_ore",
+      "id": "masons_dream:travertine_malachite_ore",
       "required": false
     },
     {
-      "id": "stonewall:chert_malachite_ore",
+      "id": "masons_dream:chert_malachite_ore",
       "required": false
     }
   ]

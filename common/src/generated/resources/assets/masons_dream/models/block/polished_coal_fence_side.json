@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_side",
+  "textures": {
+    "texture": "masons_dream:block/polished_coal_block"
+  }
+}

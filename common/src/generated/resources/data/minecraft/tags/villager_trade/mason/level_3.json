@@ -1,8 +1,8 @@
 {
   "values": [
-    "stonewall:mason/3/emerald_polished_calcite",
-    "stonewall:mason/3/emerald_polished_basalt",
-    "stonewall:mason/3/emerald_hardened_mud",
-    "stonewall:mason/3/emerald_polished_tuff"
+    "masons_dream:mason/3/emerald_polished_calcite",
+    "masons_dream:mason/3/emerald_polished_basalt",
+    "masons_dream:mason/3/emerald_hardened_mud",
+    "masons_dream:mason/3/emerald_polished_tuff"
   ]
 }

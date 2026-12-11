@@ -1,0 +1,68 @@
+{
+  "values": [
+    {
+      "id": "#minecraft:base_stone_overworld",
+      "required": false
+    },
+    {
+      "id": "#masons_dream:mossy_stones",
+      "required": false
+    },
+    {
+      "id": "#c:stones",
+      "required": false
+    },
+    {
+      "id": "minecraft:tuff",
+      "required": false
+    },
+    {
+      "id": "minecraft:granite",
+      "required": false
+    },
+    {
+      "id": "minecraft:diorite",
+      "required": false
+    },
+    {
+      "id": "minecraft:andesite",
+      "required": false
+    },
+    {
+      "id": "minecraft:dripstone_block",
+      "required": false
+    },
+    {
+      "id": "minecraft:calcite",
+      "required": false
+    },
+    {
+      "id": "minecraft:smooth_basalt",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:argillite",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:chalk",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:chert",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:travertine",
+      "required": false
+    },
+    {
+      "id": "#natures_spirit:kaolin",
+      "required": false
+    },
+    {
+      "id": "#natures_spirit:chalk",
+      "required": false
+    }
+  ]
+}

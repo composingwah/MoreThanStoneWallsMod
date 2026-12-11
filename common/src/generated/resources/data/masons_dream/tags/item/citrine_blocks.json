@@ -1,0 +1,48 @@
+{
+  "values": [
+    {
+      "id": "masons_dream:citrine_block",
+      "required": false
+    },
+    {
+      "id": "masons_dream:citrine_stairs",
+      "required": false
+    },
+    {
+      "id": "masons_dream:citrine_wall",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_citrine_block",
+      "required": false
+    },
+    {
+      "id": "masons_dream:chiseled_citrine_block",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_citrine_stairs",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_citrine_wall",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_citrine_bricks",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_citrine_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "masons_dream:polished_citrine_brick_wall",
+      "required": false
+    },
+    {
+      "id": "masons_dream:citrine_shard",
+      "required": false
+    }
+  ]
+}

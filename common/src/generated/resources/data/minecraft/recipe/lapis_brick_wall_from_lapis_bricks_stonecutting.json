@@ -2,31 +2,31 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:lapis_brick_wall"
+      "value": "masons_dream:lapis_brick_wall"
     },
     {
       "type": "neoforge:registered",
-      "value": "stonewall:lapis_bricks"
+      "value": "masons_dream:lapis_bricks"
     }
   ],
   "type": "minecraft:stonecutting",
-  "ingredient": "stonewall:lapis_bricks",
+  "ingredient": "masons_dream:lapis_bricks",
   "result": {
-    "id": "stonewall:lapis_brick_wall"
+    "id": "masons_dream:lapis_brick_wall"
   },
   "fabric:load_conditions": [
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:lapis_brick_wall"
+        "masons_dream:lapis_brick_wall"
       ]
     },
     {
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:lapis_bricks"
+        "masons_dream:lapis_bricks"
       ]
     }
   ]

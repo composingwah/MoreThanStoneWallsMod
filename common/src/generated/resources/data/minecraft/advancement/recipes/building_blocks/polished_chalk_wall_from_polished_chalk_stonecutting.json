@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:registered",
-      "value": "stonewall:polished_chalk_wall"
+      "value": "masons_dream:polished_chalk_wall"
     },
     {
       "type": "neoforge:registered",
@@ -44,7 +44,7 @@
       "condition": "fabric:registry_contains",
       "registry": "minecraft:item",
       "values": [
-        "stonewall:polished_chalk_wall"
+        "masons_dream:polished_chalk_wall"
       ]
     },
     {
